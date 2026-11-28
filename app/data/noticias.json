@@ -1,6 +1,6 @@
 {
  "generado": "2026-11-28T07:55:20.936Z",
- "actualizado": "2026-11-28T12:25:36.516Z",
+ "actualizado": "2026-11-28T16:59:55.854Z",
  "modo": "ia",
  "top3": [
   "cd1065a575ca",
@@ -301,7 +301,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
    "fecha": "2026-11-28T07:42:09.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -791,7 +791,7 @@
    ],
    "url": "https://www.dw.com/es/taiwán-vota-en-unas-disputadas-elecciones-locales-que-podrían-adelantar-indicios-del-futuro-político-del-país/a-80084273?maca=spa-rss-sp-all-1122-rdf",
    "fecha": "2026-11-28T10:40:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -812,7 +812,7 @@
    ],
    "url": "https://www.dw.com/es/siete-muertos-y-casi-un-centenar-de-heridos-en-una-explosión-accidental-junto-a-una-escuela-en-afganistán/a-80084073?maca=spa-rss-sp-all-1122-rdf",
    "fecha": "2026-11-28T09:56:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -878,6 +878,96 @@
    ],
    "url": "https://www.eldiario.es/internacional/principal-plataforma-nube-fuerzas-aereas-eeuu-sufre-hackeo_1_13701177.html",
    "fecha": "2026-11-28T11:49:14.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "3699a5b40d95",
+   "titulo": "Varios estudiantes muertos y un centenar de heridos en una explosión en Afganistán",
+   "resumen": "Una explosión accidental cerca de un instituto en Afganistán ha causado la muerte de varios estudiantes y cerca de un centenar de heridos. Las autoridades locales han atribuido el trágico suceso a la falta de precaución en un almacén de empresas mineras cercano.",
+   "porQue": "Evidencia los graves riesgos de seguridad industrial y el impacto continuo de la desregulación en zonas vulnerables.",
+   "pilar": "global",
+   "etiquetas": [
+    "afganistán",
+    "accidentes",
+    "seguridad"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-11-28/varios-estudiantes-muertos-y-casi-un-centenar-de-heridos-tras-una-explosion-accidental-cerca-de-un-instituto-en-afganistan.html",
+   "fecha": "2026-11-28T16:12:49.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "63cf42c94b36",
+   "titulo": "Ataque israelí a una clínica de Médicos sin Fronteras en Gaza mata a dos guardas",
+   "resumen": "Las Fuerzas Armadas israelíes han matado a dos guardas de seguridad en un bombardeo contra una clínica de Médicos Sin Fronteras en Gaza. El ataque se produce mientras aumentan las amenazas gubernamentales de desplazar masivamente a la población de la capital gazatí.",
+   "porQue": "Agrava la crisis humanitaria extrema y vulnera la protección del personal sanitario en zonas de conflicto.",
+   "pilar": "global",
+   "etiquetas": [
+    "gaza",
+    "israel",
+    "conflicto",
+    "sanidad"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-11-28/el-ejercito-israeli-mata-a-dos-guardas-de-seguridad-en-un-ataque-a-una-clinica-de-medicos-sin-fronteras-en-gaza.html",
+   "fecha": "2026-11-28T14:06:51.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7f23ba8881f4",
+   "titulo": "El Tribunal del Mar rechaza frenar la explotación petrolera británica en Malvinas",
+   "resumen": "La corte internacional ha fallado por 18 votos a 3 en contra de la petición de Argentina para detener la explotación de hidrocarburos en las islas Malvinas. El tribunal argumenta que para atender la demanda sudamericana sería necesario resolver primero el litigio de soberanía sobre el archipiélago.",
+   "porQue": "Establece un revés jurídico clave para las reclamaciones territoriales y energéticas de Argentina en el Atlántico Sur.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "argentina",
+    "malvinas",
+    "petróleo",
+    "geopolítica"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/argentina/2026-11-28/el-tribunal-del-mar-rechaza-el-pedido-de-argentina-para-frenar-la-explotacion-petrolera-britanica-en-malvinas.html",
+   "fecha": "2026-11-28T16:00:36.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "fe14bce86582",
+   "titulo": "España clasifica a la gran final de la Copa Davis tras doblegar a Gran Bretaña",
+   "resumen": "Con victorias clave de Jódar y Carlos Alcaraz frente a Gran Bretaña, el equipo español de tenis sella su pase a la final de la Copa Davis. España se medirá en el duelo definitivo contra Italia en busca de una nueva ensaladera de plata.",
+   "porQue": "Supone un hito destacado para el deporte español en una competición internacional de primer nivel.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "tenis",
+    "copa davis",
+    "carlos alcaraz",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Deportes"
+   ],
+   "url": "https://elpais.com/deportes/tenis/2026-11-28/jodar-tenia-la-llave-alcaraz-pone-la-firma-espana-una-imponente-finalista.html",
+   "fecha": "2026-11-28T14:32:23.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

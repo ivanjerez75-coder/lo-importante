@@ -1,6 +1,6 @@
 {
  "generado": "2026-11-28T07:55:20.936Z",
- "actualizado": "2026-11-28T16:59:55.854Z",
+ "actualizado": "2026-11-28T23:47:40.495Z",
  "modo": "ia",
  "top3": [
   "cd1065a575ca",
@@ -748,7 +748,7 @@
    ],
    "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
    "fecha": "2026-11-28T11:31:40.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -770,7 +770,7 @@
    ],
    "url": "https://www.xataka.com/movilidad/norma-euro-7-entra-vigor-29-noviembre-que-cambia-coches-nuevos-que-pasa-tu-vehiculo-actual",
    "fecha": "2026-11-28T11:07:34.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -835,7 +835,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-11-28T12:14:49.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -856,7 +856,7 @@
    ],
    "url": "https://elpais.com/espana/elecciones-generales/2026-11-28/ultima-hora-de-la-jornada-de-reflexion-de-las-elecciones-generales-del-29-n-en-directo.html",
    "fecha": "2026-11-28T12:18:53.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -878,7 +878,7 @@
    ],
    "url": "https://www.eldiario.es/internacional/principal-plataforma-nube-fuerzas-aereas-eeuu-sufre-hackeo_1_13701177.html",
    "fecha": "2026-11-28T11:49:14.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -900,7 +900,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-11-28/varios-estudiantes-muertos-y-casi-un-centenar-de-heridos-tras-una-explosion-accidental-cerca-de-un-instituto-en-afganistan.html",
    "fecha": "2026-11-28T16:12:49.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -923,7 +923,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-11-28/el-ejercito-israeli-mata-a-dos-guardas-de-seguridad-en-un-ataque-a-una-clinica-de-medicos-sin-fronteras-en-gaza.html",
    "fecha": "2026-11-28T14:06:51.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -945,7 +945,7 @@
    ],
    "url": "https://elpais.com/argentina/2026-11-28/el-tribunal-del-mar-rechaza-el-pedido-de-argentina-para-frenar-la-explotacion-petrolera-britanica-en-malvinas.html",
    "fecha": "2026-11-28T16:00:36.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -968,6 +968,120 @@
    ],
    "url": "https://elpais.com/deportes/tenis/2026-11-28/jodar-tenia-la-llave-alcaraz-pone-la-firma-espana-una-imponente-finalista.html",
    "fecha": "2026-11-28T14:32:23.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d255f71cabe5",
+   "titulo": "El Athletic denuncia insultos racistas a Iñaki y Nico Williams en Málaga",
+   "resumen": "El Athletic Club ha denunciado gritos racistas contra Iñaki y Nico Williams durante el partido en La Rosaleda. El Málaga ha confirmado que el aficionado responsable ha sido identificado y será expulsado del club.",
+   "porQue": "El racismo en los estadios de fútbol sigue exigiendo una respuesta firme y tolerancia cero por parte de las instituciones deportivas.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "fútbol",
+    "racismo",
+    "athletic",
+    "liga"
+   ],
+   "importancia": 5,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "20minutos",
+    "El País Deportes",
+    "Mundo Deportivo"
+   ],
+   "url": "https://elpais.com/deportes/futbol/2026-11-28/el-athletic-denuncia-canticos-racistas-en-la-rosaleda-hacia-inaki-y-nico-williams.html",
+   "fecha": "2026-11-28T21:41:21.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1299eb34428e",
+   "titulo": "Hallan 14 migrantes muertos en una embarcación cerca de El Hierro",
+   "resumen": "Al menos 14 migrantes han sido hallados muertos en un cayuco localizado cerca de la isla de El Hierro, en Canarias. Los servicios de emergencia lograron rescatar con vida a otras 84 personas.",
+   "porQue": "Pone de relieve la persistencia de la ruta migratoria atlántica, una de las más peligrosas del mundo hacia Europa.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "migración",
+    "canarias",
+    "españa",
+    "crisis humanitaria"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/video/20261128-hallan-14-migrantes-muertos-en-una-embarcaci%C3%B3n-cerca-de-las-islas-canarias",
+   "fecha": "2026-11-28T21:49:59.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c4fa02f571f3",
+   "titulo": "Airstrikes de la junta de Myanmar en una boda y un mercado matan a 30",
+   "resumen": "Bombardeos del ejército de Myanmar en un salón de bodas en Moe Bye y en un mercado en Mrauk-U han dejado al menos 30 muertos. Estos ataques se suman al balance mortal de la guerra civil en el país asiático.",
+   "porQue": "Ilustra la escalada de violencia indiscriminada contra la población civil por parte del régimen militar birmano.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "myanmar",
+    "guerra civil",
+    "derechos humanos",
+    "asia"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+   "fecha": "2026-11-28T21:40:35.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c0bb5f911d49",
+   "titulo": "El Tribunal del Mar rechaza el reclamo argentino sobre Sea Lion en Malvinas",
+   "resumen": "El Tribunal Internacional del Derecho del Mar ha desestimado la demanda de Argentina para frenar el proyecto petrolero británico Sea Lion en las islas Malvinas. El gobierno de Javier Milei calificó la decisión de grave y de apoyo a la ocupación británica.",
+   "porQue": "Afecta a la disputa soberana histórica en el Atlántico Sur y a la explotación de recursos energéticos en la zona.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "argentina",
+    "malvinas",
+    "geopolítica",
+    "petróleo"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo",
+    "France 24 ES"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-28T23:14:37.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9b9727fe99e2",
+   "titulo": "Inundaciones por El Niño dejan al menos 34 muertos en Ecuador y Perú",
+   "resumen": "Fuertes lluvias y desbordamientos de ríos impulsados por el fenómeno de El Niño han provocado la muerte de al menos 34 personas en Ecuador desde agosto y obligan a rescates continuos en el norte de Perú.",
+   "porQue": "Muestra los impactos climáticos extremos e inmediatos sobre las poblaciones vulnerables en Sudamérica.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "clima",
+    "perú",
+    "ecuador",
+    "inundaciones"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+   "fecha": "2026-11-28T22:52:21.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

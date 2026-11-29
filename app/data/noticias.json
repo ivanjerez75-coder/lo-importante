@@ -1,6 +1,6 @@
 {
  "generado": "2026-11-29T07:34:28.410Z",
- "actualizado": "2026-11-29T11:55:05.836Z",
+ "actualizado": "2026-11-29T12:39:44.387Z",
  "modo": "ia",
  "top3": [
   "6c5f742daed4",
@@ -731,17 +731,17 @@
   },
   {
    "id": "8175d8d6df42",
-   "titulo": "España vota en unas elecciones generales decisivas este 29-N",
-   "resumen": "Más de 38 millones de ciudadanos están llamados a las urnas en una jornada marcada por llamamientos a la alta participación de los principales líderes políticos. El bloque de la izquierda busca frenar un posible gobierno del PP apoyado por la extrema derecha de Vox.",
-   "porQue": "Define el rumbo político y económico de España para la próxima legislatura y el equilibrio de fuerzas en el sur de Europa.",
+   "titulo": "España acude a las urnas en una jornada electoral decisiva para su gobernabilidad",
+   "resumen": "Más de 38,6 millones de españoles están llamados a votar este domingo en unas elecciones generales clave para el futuro del país. Los colegios electorales han registrado una notable afluencia desde primera hora y todos los principales líderes políticos ya han ejercido su derecho al voto.",
+   "porQue": "El resultado definirá si se mantiene el actual bloque de gobierno o si se articula una nueva mayoría conservadora que condicione las políticas públicas de los próximos años.",
    "pilar": "ultima",
    "etiquetas": [
-    "elecciones",
+    "elecciones generales",
     "españa",
-    "sánchez",
-    "feijóo"
+    "política",
+    "29n"
    ],
-   "importancia": 9,
+   "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
@@ -750,23 +750,23 @@
     "Cinco Días"
    ],
    "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-   "fecha": "2026-11-29T11:49:17.000Z",
+   "fecha": "2026-11-29T12:27:25.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "4ff9975caf21",
-   "titulo": "El Gobierno británico advierte de riesgo de más ciberataques tras el hackeo al DWP",
-   "resumen": "La ministra Lucy Powell ha evitado confirmar si Rusia está detrás del reciente ataque informático a los sistemas del Departamento de Trabajo y Pensiones (DWP). Millones de británicos siguen sin poder acceder a servicios esenciales mientras se evalúan los daños.",
-   "porQue": "Pone de relieve la vulnerabilidad de las infraestructuras críticas estatales ante campañas de ciberataques a gran escala.",
-   "pilar": "geopolitica",
+   "titulo": "Un ciberataque a los sistemas de pensiones británico deja sin servicio a millones",
+   "resumen": "El Departamento de Trabajo y Pensiones de Reino Unido ha sufrido una grave intrusión informática que mantiene paralizado el acceso a servicios esenciales para millones de ciudadanos. El Ejecutivo británico ha alertado sobre el riesgo de que se produzcan nuevas ofensivas similares mientras investiga el origen del ataque.",
+   "porQue": "Evidencia la fragilidad de las infraestructuras digitales públicas críticas frente a ciberofensivas capaces de interrumpir prestaciones sociales vitales.",
+   "pilar": "tecnologia",
    "etiquetas": [
+    "ciberataque",
     "ciberseguridad",
     "reino unido",
-    "rusia",
-    "hackeo"
+    "servicios públicos"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "The Guardian World",
    "fuentes": [
     "The Guardian World"

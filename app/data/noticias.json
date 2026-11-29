@@ -1,6 +1,6 @@
 {
  "generado": "2026-11-29T07:34:28.410Z",
- "actualizado": "2026-11-29T12:39:44.387Z",
+ "actualizado": "2026-11-29T16:59:08.250Z",
  "modo": "ia",
  "top3": [
   "6c5f742daed4",
@@ -29,7 +29,7 @@
    ],
    "url": "https://www.europapress.es/nacional/noticia-elecciones-generales-2026-espana-directo-ultima-hora-29n-datos-participacion-20261129075954.html",
    "fecha": "2026-11-29T07:01:02.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Tras una jornada de reflexión tensa, la participación electoral temprana apunta a una movilización similar a la de comicios anteriores, mientras los partidos miden su fortaleza territorial."
   },
   {
@@ -344,7 +344,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-11-29T07:19:21.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -731,26 +731,26 @@
   },
   {
    "id": "8175d8d6df42",
-   "titulo": "España acude a las urnas en una jornada electoral decisiva para su gobernabilidad",
-   "resumen": "Más de 38,6 millones de españoles están llamados a votar este domingo en unas elecciones generales clave para el futuro del país. Los colegios electorales han registrado una notable afluencia desde primera hora y todos los principales líderes políticos ya han ejercido su derecho al voto.",
-   "porQue": "El resultado definirá si se mantiene el actual bloque de gobierno o si se articula una nueva mayoría conservadora que condicione las políticas públicas de los próximos años.",
+   "titulo": "Récord histórico de participación en las elecciones generales del 29-N",
+   "resumen": "La participación en las elecciones generales anticipadas de España alcanza el 45,7% a las 14:00 horas, superando en cinco puntos la cifra registrada en 2023. Los líderes políticos han destacado la alta movilización ciudadana en una jornada marcada por la expectación ante un posible cambio de rumbo político.",
+   "porQue": "Una participación récord en unos comicios tan disputados define directamente la gobernabilidad y el futuro político de España para los próximos años.",
    "pilar": "ultima",
    "etiquetas": [
-    "elecciones generales",
+    "elecciones",
     "españa",
-    "política",
-    "29n"
+    "politica",
+    "participacion"
    ],
    "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "La Vanguardia",
     "El País España",
+    "elDiario.es",
     "Cinco Días"
    ],
    "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-   "fecha": "2026-11-29T12:27:25.000Z",
+   "fecha": "2026-11-29T16:55:02.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -795,7 +795,7 @@
    ],
    "url": "https://www.20minutos.es/canarias/un-fallecido-entre-las-219-personas-rescatadas-dos-cayucos-hierro-llegados-madrugada-este-domingo_7067172_0.html",
    "fecha": "2026-11-29T09:55:48.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -839,6 +839,97 @@
    ],
    "url": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
    "fecha": "2026-11-29T10:06:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "fd8bcce80444",
+   "titulo": "Muere Mike Love, cofundador y vocalista de The Beach Boys, a los 85 años",
+   "resumen": "El cofundador y cantante de la legendaria banda estadounidense The Beach Boys ha fallecido a los 85 años. Love deja un legado imborrable en la historia de la música pop con himnos generacionales como 'Good Vibrations' y 'California Girls'.",
+   "porQue": "Despide a una de las figuras clave de la historia de la música popular moderna y del sonido californiano.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "musica",
+    "fallecimiento",
+    "cultura"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo",
+    "El País",
+    "elDiario.es",
+    "DW Español"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/c68j4m2w8e7xo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-29T15:33:19.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7f3a66d555c5",
+   "titulo": "Rechazada la demanda de Argentina para frenar las prospecciones petrolíferas en Malvinas",
+   "resumen": "Un tribunal internacional ha desestimado la solicitud de Argentina para bloquear la exploración de petróleo y gas impulsada por una empresa conjunta británico-israelí en las islas Malvinas. Buenos Aires reclamaba la paralización en defensa de su soberanía sobre el archipiélago.",
+   "porQue": "Supone un revés jurídico para los intereses soberanos de Argentina y aviva la tensión diplomática en el Atlántico Sur.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "argentina",
+    "malvinas",
+    "geopolitica",
+    "petroleo"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-29T15:30:13.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "df8b127a257c",
+   "titulo": "Suiza aprueba en referéndum flexibilizar la exportación de armamento",
+   "resumen": "El 54% de los votantes suizos ha respaldado en referéndum modificar la legislación actual para permitir una mayor flexibilidad en la exportación de material militar. La medida rompe parcialmente con la histórica doctrina de estricta neutralidad del país alpino.",
+   "porQue": "Representa un giro histórico en la política de defensa y neutralidad de Suiza en el actual contexto geopolítico europeo.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "suiza",
+    "defensa",
+    "europa",
+    "referendum"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261129/11696310/suiza-aprueba-referendum-flexibilizar-exportacion-armamento-pese-neutralidad.html",
+   "fecha": "2026-11-29T15:56:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9e8af9e526ac",
+   "titulo": "Las muertes por ébola superan las 6.000 en la peor epidemia de la historia de RDC",
+   "resumen": "La República Democrática del Récord enfrenta su peor brote histórico de ébola con más de 6.000 fallecidos. Los conflictos armados en la región y las graves deficiencias en la infraestructura sanitaria están obstaculizando los esfuerzos internacionales de contención.",
+   "porQue": "Alerta sobre una crisis humanitaria y sanitaria descontrolada en África central agravada por la inestabilidad armada.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "salud",
+    "africa",
+    "crisis",
+    "ebola"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
+   "fecha": "2026-11-29T15:13:09.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

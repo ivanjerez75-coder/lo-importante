@@ -1,6 +1,6 @@
 {
  "generado": "2026-11-29T07:34:28.410Z",
- "actualizado": "2026-11-29T07:34:28.410Z",
+ "actualizado": "2026-11-29T11:55:05.836Z",
  "modo": "ia",
  "top3": [
   "6c5f742daed4",
@@ -254,7 +254,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
    "fecha": "2026-11-29T05:44:12.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -727,6 +727,119 @@
    "url": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
    "fecha": "2026-11-29T06:00:00.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "8175d8d6df42",
+   "titulo": "España vota en unas elecciones generales decisivas este 29-N",
+   "resumen": "Más de 38 millones de ciudadanos están llamados a las urnas en una jornada marcada por llamamientos a la alta participación de los principales líderes políticos. El bloque de la izquierda busca frenar un posible gobierno del PP apoyado por la extrema derecha de Vox.",
+   "porQue": "Define el rumbo político y económico de España para la próxima legislatura y el equilibrio de fuerzas en el sur de Europa.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "elecciones",
+    "españa",
+    "sánchez",
+    "feijóo"
+   ],
+   "importancia": 9,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "La Vanguardia",
+    "El País España",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+   "fecha": "2026-11-29T11:49:17.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4ff9975caf21",
+   "titulo": "El Gobierno británico advierte de riesgo de más ciberataques tras el hackeo al DWP",
+   "resumen": "La ministra Lucy Powell ha evitado confirmar si Rusia está detrás del reciente ataque informático a los sistemas del Departamento de Trabajo y Pensiones (DWP). Millones de británicos siguen sin poder acceder a servicios esenciales mientras se evalúan los daños.",
+   "porQue": "Pone de relieve la vulnerabilidad de las infraestructuras críticas estatales ante campañas de ciberataques a gran escala.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ciberseguridad",
+    "reino unido",
+    "rusia",
+    "hackeo"
+   ],
+   "importancia": 8,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+   "fecha": "2026-11-29T11:15:05.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "36c9405c18dd",
+   "titulo": "Rescatan dos cayucos en El Hierro con un fallecido y más de 200 migrantes",
+   "resumen": "Los servicios de emergencia han interceptado dos embarcaciones procedentes de África tras hasta ocho días de travesía. Entre los 219 rescatados se encontraban 25 mujeres y 25 menores, además de una persona que llegó sin vida.",
+   "porQue": "Evidencia la persistencia de la peligrosa ruta migratoria atlántica hacia las islas Canarias y su coste humanitario.",
+   "pilar": "global",
+   "etiquetas": [
+    "migración",
+    "canarias",
+    "el hierro",
+    "crisis humanitaria"
+   ],
+   "importancia": 7,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/canarias/un-fallecido-entre-las-219-personas-rescatadas-dos-cayucos-hierro-llegados-madrugada-este-domingo_7067172_0.html",
+   "fecha": "2026-11-29T09:55:48.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cb9959cbd629",
+   "titulo": "La guerra de Ucrania se extiende a África con un ataque a buques rusos en Libia",
+   "resumen": "Dos barcos rusos han sido atacados en puertos libios en plenas conversaciones de paz, en una maniobra atribuida a Kiev para reforzar su posición negociadora. Expertos advierten del riesgo de un efecto en cadena y la apertura de nuevos frentes híbridos.",
+   "porQue": "Muestra la globalización de los conflictos armados y la expansión de operaciones de sabotaje fuera de las fronteras tradicionales.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "libia",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/guerra-ucrania-desborda-sus-fronteras-cruza-mediterraneo-hasta-africa-caso-es-golpear-duro-cualquier-escenario_7065895_0.html",
+   "fecha": "2026-11-29T11:02:07.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "d566ae13c497",
+   "titulo": "Sanitas confirma un ciberataque con alto riesgo de fraude de datos de clientes",
+   "resumen": "La compañía de salud ha alertado de un incidente de seguridad que ha dejado al descubierto información sensible de sus usuarios, incluyendo nombres, DNI y historiales médicos. Se aconseja extremar las precauciones ante posibles suplantaciones de identidad.",
+   "porQue": "Afecta a la privacidad y seguridad de datos médicos sensibles de miles de ciudadanos en España.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "sanitas",
+    "hackeo",
+    "privacidad"
+   ],
+   "importancia": 7,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/seguridad/sanitas-confirma-ciberataque-a-su-app-advierte-riesgo-alto-fraude-estafas",
+   "fecha": "2026-11-29T10:06:00.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

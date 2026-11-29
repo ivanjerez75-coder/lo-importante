@@ -1,387 +1,250 @@
 {
- "generado": "2026-11-28T07:55:20.936Z",
- "actualizado": "2026-11-28T23:47:40.495Z",
+ "generado": "2026-11-29T07:34:28.410Z",
+ "actualizado": "2026-11-29T07:34:28.410Z",
  "modo": "ia",
  "top3": [
-  "cd1065a575ca",
-  "a1309e69db04",
-  "6bcbb85fed1b"
+  "6c5f742daed4",
+  "d52e5f3c003d",
+  "a6a4e741373c"
  ],
  "noticias": [
   {
-   "id": "cd1065a575ca",
-   "titulo": "El OIEA nombra a un alto cargo ruso para dirigir un área clave de la agencia nuclear",
-   "resumen": "El director del Organismo Internacional de Energía Atómica, Rafael Grossi, ha designado al ruso Alexei Ferapontov para liderar un departamento neurálgico. La decisión ha provocado un profundo malestar en Ucrania y los socios de la Unión Europea. El movimiento coincide con la campaña de Grossi para postularse a la secretaría general de Naciones Unidas.",
-   "porQue": "El nombramiento otorga influencia directa a Moscú en la gobernanza atómica internacional en plena tensión bélica sobre las centrales nucleares ucranianas.",
-   "pilar": "geopolitica",
+   "id": "6c5f742daed4",
+   "titulo": "España vota en las elecciones generales del 29-N para renovar las Cortes",
+   "resumen": "Más de 38,6 millones de españoles están llamados este domingo a las urnas para elegir a 350 diputados y 208 senadores. La jornada se celebra con normalidad tras una campaña centrada en la confrontación ideológica y la movilización ciudadana.",
+   "porQue": "Definirá el rumbo del gobierno de la cuarta economía del euro y su estabilidad institucional para los próximos cuatro años.",
+   "pilar": "ultima",
    "etiquetas": [
-    "nuclear",
-    "rusia",
-    "oiea",
-    "guerra"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-11-28/el-director-de-la-agencia-nuclear-de-la-onu-designa-a-un-alto-cargo-de-putin-para-dirigir-un-departamento-clave-de-la-organizacion.html",
-   "fecha": "2026-11-28T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a1309e69db04",
-   "titulo": "Uganda inicia el primer ensayo en África con una vacuna de ARNm contra el ébola",
-   "resumen": "Investigadores en Uganda han comenzado los ensayos clínicos con una nueva vacuna basada en tecnología de ARN mensajero. El fármaco está diseñado específicamente para combatir la cepa Bundibugyo, causante de los últimos brotes mortales en la vecina República Democrática del Congo. Es la primera vez que se prueba esta tecnología contra este virus en el continente africano.",
-   "porQue": "Representa un hito biomédico que podría acelerar la respuesta ante futuras epidemias hemorrágicas con producción y distribución regionalizada.",
-   "pilar": "global",
-   "etiquetas": [
-    "ébola",
-    "salud",
-    "vacunas",
-    "áfrica"
-   ],
-   "importancia": 8,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss",
-   "fecha": "2026-11-28T07:22:17.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "6bcbb85fed1b",
-   "titulo": "El FMI advierte a España de que debe frenar el gasto en pensiones para sanear sus cuentas",
-   "resumen": "Rodrigo Valdés, director de Asuntos Fiscales del Fondo Monetario Internacional, ha alertado de que la sostenibilidad presupuestaria de España exige medidas correctoras en el sistema de jubilación. El directivo señaló que recurrir a gravámenes a las grandes fortunas es insuficiente para compensar el déficit estructural. El organismo reclama reformas de calado para blindar las finanzas públicas ante el envejecimiento demográfico.",
-   "porQue": "Presiona al futuro Ejecutivo español para reformar el marco de gasto de la Seguridad Social ante las exigencias de disciplina fiscal comunitarias.",
-   "pilar": "economia",
-   "etiquetas": [
-    "fmi",
-    "pensiones",
+    "elecciones",
     "españa",
-    "deuda"
+    "29n",
+    "congreso"
    ],
    "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-11-28/rodrigo-valdes-director-de-asuntos-fiscales-del-fmi-la-situacion-fiscal-en-espana-requiere-atencion-a-las-pensiones.html",
-   "fecha": "2026-11-28T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c519282b5ed8",
-   "titulo": "Diseñan un complejo plan para vaciar 7.000 toneladas de gasóleo del buque Med Emre",
-   "resumen": "Ingenieros navales y técnicos de salvamento marítimo estudian la técnica de perforación en caliente ('hot tapping') para extraer el combustible de los depósitos del barco. La operación requiere remolcar la nave volcada a una zona resguardada del oleaje para evitar desgarros en el casco. El objetivo primordial es desactivar el riesgo de una catástrofe ambiental en el litoral mediterráneo.",
-   "porQue": "Un fallo durante la maniobra de trasvase podría provocar un vertido masivo de hidrocarburos de consecuencias devastadoras para el ecosistema marino balear.",
-   "pilar": "global",
-   "etiquetas": [
-    "medio ambiente",
-    "baleares",
-    "contaminación",
-    "marítimo"
-   ],
-   "importancia": 8,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/baleares/hot-tapping-darle-vuelta-barco-asi-podrian-extraerse-las-7-000-toneladas-gasoleo-buque-med-emre_7066723_0.html",
-   "fecha": "2026-11-28T06:55:58.000Z",
-   "ultimaHora": false,
-   "reaccion": "Capitanía Marítima y las aseguradoras ultiman el protocolo técnico para drenar los tanques sellados mientras grupos ecologistas exigen máxima vigilancia costera."
-  },
-  {
-   "id": "27217ba3506c",
-   "titulo": "EE. UU. aprueba desplegar un millón de satélites de SpaceX para computación espacial de IA",
-   "resumen": "Los reguladores estadounidenses han autorizado a SpaceX el lanzamiento de su megaconstelación Starmind, concebida para albergar centros de datos en órbita baja. La iniciativa persigue reducir los costes energéticos y la huella de refrigeración de los modelos avanzados de inteligencia artificial. El despliegue a gran escala transformará el mercado del procesamiento computacional global.",
-   "porQue": "Abre una nueva frontera tecnológica que traslada la infraestructura crítica de la IA fuera de la superficie terrestre con implicaciones geopolíticas y ambientales.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "spacex",
-    "ia",
-    "espacio",
-    "tecnología"
-   ],
-   "importancia": 8,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-11-26T09:27:44.000Z",
-   "ultimaHora": false,
-   "reaccion": "Organizaciones astronómicas y operadores satelitales han mostrado alarma por el riesgo extremo de colisiones orbitales, mientras Wall Street premia la ventaja competitiva de Musk."
-  },
-  {
-   "id": "d3c9cf22c898",
-   "titulo": "Las pensiones contributivas subirán un 3,5% en España de cara al ejercicio 2027",
-   "resumen": "La revalorización general de las pensiones contributivas se situará en el 3,5% según los últimos cálculos del Ministerio de Seguridad Social. Por su parte, las prestaciones mínimas y no contributivas experimentarán incrementos más intensos de entre el 8,8% y el 14,2%. La pensión máxima alcanzará los 3.481 euros mensuales, en paralelo a una subida de la base máxima de cotización hasta los 5.341 euros.",
-   "porQue": "Mejora el poder adquisitivo de diez millones de pensionistas pero incrementa la presión sobre el déficit presupuestario del Estado a medio plazo.",
-   "pilar": "economia",
-   "etiquetas": [
-    "pensiones",
-    "españa",
-    "gasto público",
-    "salarios"
-   ],
-   "importancia": 7,
    "fuente": "Europa Press",
    "fuentes": [
     "Europa Press",
-    "Europa Press Economía"
+    "La Vanguardia",
+    "Mundo Deportivo"
    ],
-   "url": "https://www.europapress.es/economia/laboral-00346/noticia-pensiones-contributivas-subiran-35-2027-minimas-no-contributivas-88-142-20261127090041.html",
-   "fecha": "2026-11-27T08:00:41.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
+   "url": "https://www.europapress.es/nacional/noticia-elecciones-generales-2026-espana-directo-ultima-hora-29n-datos-participacion-20261129075954.html",
+   "fecha": "2026-11-29T07:01:02.000Z",
+   "ultimaHora": true,
+   "reaccion": "Tras una jornada de reflexión tensa, la participación electoral temprana apunta a una movilización similar a la de comicios anteriores, mientras los partidos miden su fortaleza territorial."
   },
   {
-   "id": "630a1c97afe9",
-   "titulo": "El Banco Central Europeo afronta su relevo con dudas sobre el control de la inflación",
-   "resumen": "Analistas advierten de que la nueva cúpula del BCE encabezada por el sucesor de Christine Lagarde hereda un marco de modelos macroeconómicos desgastado. La dependencia de proyecciones basadas en expectativas a corto plazo amenaza con precipitar errores en la fijación de tipos de interés. El debate sobre el equilibrio entre frenar los precios o reactivar el crecimiento divide al Consejo de Gobierno.",
-   "porQue": "Las futuras decisiones sobre los tipos marcarán el coste hipotecario y las condiciones crediticias de familias y empresas en toda la eurozona.",
-   "pilar": "economia",
+   "id": "d52e5f3c003d",
+   "titulo": "El Hierro entierra a 14 migrantes tras una de las travesías más letales en Canarias",
+   "resumen": "Las autoridades locales y vecinos de La Restinga despiden a los 14 migrantes hallados muertos en un cayuco que pasó 36 horas a la deriva. Los servicios de emergencia confirmaron que la falta de agua y víveres causó las bajas en alta mar.",
+   "porQue": "Pone de manifiesto la saturación de los recursos de auxilio insulares y la reactivación crítica de la ruta atlántica de migración irregular.",
+   "pilar": "global",
    "etiquetas": [
-    "bce",
-    "inflación",
-    "tipos de interés",
-    "eurozona"
+    "migración",
+    "canarias",
+    "el hierro",
+    "derechos humanos"
    ],
-   "importancia": 7,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/opinion/2026-11-28/la-nueva-direccion-del-bce-hereda-un-manual-fallido.html",
-   "fecha": "2026-11-28T04:40:00.000Z",
-   "ultimaHora": false,
-   "reaccion": "Tras confirmarse la propuesta de Pablo Hernández de Cos para presidir la entidad, los mercados financieros observan si el banco flexibilizará su política monetaria ante el débil crecimiento del bloque."
-  },
-  {
-   "id": "02cf4b5d4488",
-   "titulo": "La alta velocidad entre Madrid y Andalucía sigue cortada un mes después del siniestro de Urda",
-   "resumen": "El tráfico ferroviario de alta velocidad hacia el sur de España continúa interrumpido cuatro semanas después del grave accidente en Urda (Toledo). Adif señala que, una vez concluyan las obras en la infraestructura, se requerirá un periodo de pruebas técnicas sin fecha fijada de reapertura. Operadores como Ouigo descartan reanudar el servicio de cara al puente de diciembre.",
-   "porQue": "Mantiene aislada por tren de alta velocidad a una región estratégica, generando graves pérdidas económicas y colapso logístico en vísperas de las fiestas.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "trenes",
-    "transporte",
-    "españa",
-    "infraestructuras"
-   ],
-   "importancia": 7,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/nacional/alta-velocidad-madrid-andalucia-sigue-suspendida-un-mes-despues-urda-ouigo-aleja-que-reabra-puente-diciembre_7065793_0.html",
-   "fecha": "2026-11-28T06:59:09.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "da792e37778d",
-   "titulo": "Interior blinda el sistema electoral frente a posibles ciberataques e injerencias rusas",
-   "resumen": "El Ministerio del Interior ha activado un comité de expertos en ciberseguridad para supervisar las redes y el escrutinio de los comicios del 29-N. La célula monitoriza vectores de intoxicación digital y posibles campañas de desestabilización exterior atribuidas a redes rusas. Se han reforzado los protocolos de protección sobre el centro de datos y las plataformas de transmisión de resultados.",
-   "porQue": "Garantiza la limpieza y legitimidad del proceso democrático ante amenazas híbridas diseñadas para sembrar desconfianza institucional.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ciberseguridad",
-    "elecciones",
-    "rusia",
-    "españa"
-   ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
     "El País España"
    ],
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-28/blindaje-frente-a-la-desestabilizacion-rusa-y-el-riesgo-de-ciberataques-ante-el-29-n.html",
-   "fecha": "2026-11-28T04:30:01.000Z",
+   "url": "https://elpais.com/espana/2026-11-29/muertos-sin-nombre-y-sin-sitio-en-el-hierro-36-horas-esperando-el-cayuco-perdido.html",
+   "fecha": "2026-11-29T04:30:01.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "Tras el rescate inicial notificado ayer, los servicios forenses confirmaron la causa de muerte por deshidratación extrema mientras Cruz Roja pide reforzar las patrullas marítimas."
   },
   {
-   "id": "c183faaa6bfe",
-   "titulo": "La liberalización del suelo centra el debate de los partidos contra la crisis de vivienda",
-   "resumen": "Las formaciones políticas coinciden en reformar la legislación del suelo para abaratar y dinamizar la promoción de obra residencial. No obstante, promotores y cooperativas advierten de que la burocracia para transformar parcelas rústicas en solares urbanizables demora los plazos durante años. El encarecimiento de los materiales y la falta de mano de obra cualificada añaden fricción a la oferta.",
-   "porQue": "Condiciona el acceso habitacional para millones de ciudadanos en las grandes áreas urbanas sometidas a una escalada de precios sin precedentes.",
-   "pilar": "economia",
+   "id": "a6a4e741373c",
+   "titulo": "Ataques aéreos de la junta militar en Birmania causan más de 40 víctimas mortales",
+   "resumen": "La aviación del régimen militar birmano bombardeó cinco regiones estratégicas del país según denunciaron portavoces locales de la oposición. El balance provisional supera los 40 civiles muertos, incluyendo varias personas en zonas residenciales.",
+   "porQue": "Intensifica la guerra civil birmana y profundiza la crisis humanitaria de un conflicto silenciado internacionalmente.",
+   "pilar": "global",
    "etiquetas": [
-    "vivienda",
-    "inmobiliario",
-    "españa",
-    "política"
+    "birmania",
+    "conflicto",
+    "derechos humanos",
+    "asia"
    ],
-   "importancia": 7,
-   "fuente": "El País",
+   "importancia": 8,
+   "fuente": "DW Español",
    "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
+    "DW Español"
    ],
-   "url": "https://elpais.com/economia/vivienda/2026-11-28/desatascar-el-suelo-una-de-las-claves-contra-la-crisis-de-la-vivienda.html",
-   "fecha": "2026-11-28T04:30:01.000Z",
+   "url": "https://www.dw.com/es/más-de-40-muertos-dejan-bombardeos-lanzados-por-el-gobierno-militar-en-cinco-regiones-de-birmania/a-80089036?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-11-29T05:57:00.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "El balance de víctimas se incrementó hoy en más de una decena de fallecidos tras los primeros reportes de ataques contra celebraciones y mercados."
   },
   {
-   "id": "80bfbe6f5c07",
-   "titulo": "La megarrefinería nigeriana Dangote prepara la mayor salida a bolsa de la historia africana",
-   "resumen": "El magnate Aliko Dangote ha iniciado los trámites para cotizar en los mercados de capitales su complejo refinador de crudo en Nigeria. La oferta pública de venta podría valorar la compañía en cerca de 47.000 millones de dólares. La operación busca afianzar la autosuficiencia energética del continente y captar capital institucional internacional.",
-   "porQue": "Transformará los equilibrios comerciales del petróleo en África occidental al reducir la dependencia histórica de la importación de derivados.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "petróleo",
-    "bolsa",
-    "áfrica",
-    "finanzas"
-   ],
-   "importancia": 7,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-   "fecha": "2026-11-28T06:00:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f25b42c8197f",
-   "titulo": "La primera ministra danesa desata una tormenta política por su retórica identitaria",
-   "resumen": "Mette Frederiksen ha sido duramente cuestionada por reivindicar la herencia cristiana del país y aproximarse a las tesis del 'Gran Reemplazo'. Sus declaraciones han provocado roces con sus socios de coalición y críticas de organismos de derechos humanos. La mandataria socialdemócrata defiende endurecer los filtros migratorios y las políticas de asilo frente a los estándares comunitarios.",
-   "porQue": "Evidencia cómo el viraje identitario de la socialdemocracia nórdica redefine las líneas rojas del debate migratorio en el conjunto de la Unión Europea.",
+   "id": "c0bb5f911d49",
+   "titulo": "El Tribunal del Mar desestima el recurso de Argentina contra la petrolera en Malvinas",
+   "resumen": "El Tribunal Internacional del Derecho del Mar falló en contra de la solicitud de medidas cautelares presentada por Buenos Aires para paralizar el proyecto petrolero Sea Lion impulsado por Reino Unido. La administración de Javier Milei denunció que consolida la presencia británica en aguas disputadas.",
+   "porQue": "Desbloquea la explotación masiva de crudo en el archipiélago y reaviva la disputa de soberanía en el Atlántico Sur.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "dinamarca",
-    "migración",
-    "europa",
-    "política"
+    "malvinas",
+    "argentina",
+    "reino unido",
+    "petróleo"
    ],
    "importancia": 7,
-   "fuente": "El País",
+   "fuente": "BBC Mundo",
    "fuentes": [
-    "El País",
-    "El País Internacional"
+    "BBC Mundo",
+    "France 24 ES"
    ],
-   "url": "https://elpais.com/internacional/2026-11-28/la-socialdemocrata-frederiksen-coquetea-con-la-teoria-del-gran-reemplazo.html",
-   "fecha": "2026-11-28T04:30:01.000Z",
+   "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-28T23:14:37.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "El gobierno argentino anunció que analiza recursos jurídicos adicionales ante foros internacionales, mientras analistas financieros señalan vía libre para la inversión británica."
   },
   {
-   "id": "086d0c6a6d6d",
-   "titulo": "Una potente explosión en un colegio de Kunar deja decenas de víctimas en Afganistán",
-   "resumen": "Un atentado con explosivos ha tenido lugar en un centro educativo de la provincia afgana de Kunar durante el horario escolar matutino. Las autoridades sanitarias y servicios de socorro confirman la muerte de varios estudiantes y un elevado número de heridos en estado crítico. Ningún grupo armado ha reivindicado la autoría de forma inmediata en una zona golpeada por el terrorismo.",
-   "porQue": "Demuestra la persistente fragilidad de la seguridad interior en Afganistán y el ataque recurrente contra la población civil indefensa.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "afganistán",
-    "terrorismo",
-    "atentado",
-    "seguridad"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
-   "fecha": "2026-11-28T07:42:09.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "701a025c7692",
-   "titulo": "China ensaya con éxito un expansor de 600 MW para almacenar energía mediante aire a presión",
-   "resumen": "Científicos del gigante asiático han completado los ensayos técnicos de un expansor de gran escala diseñado para almacenar excedentes renovables. La tecnología aprovecha los picos de energía solar y eólica para comprimir aire en cavidades subterráneas y liberarlo sobre turbinas en momentos de alta demanda. Supone el mayor sistema de almacenamiento mecánico por aire comprimido del mundo.",
-   "porQue": "Ofrece una solución masiva al cuello de botella de la intermitencia verde sin recurrir a costosas baterías químicas basadas en litio.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "energía",
-    "china",
-    "renovables",
-    "tecnología"
-   ],
-   "importancia": 7,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/energia/china-completa-pruebas-expansor-600-mw-pieza-clave-para-almacenar-electricidad-aire-comprimido",
-   "fecha": "2026-11-28T06:00:22.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f0d3c1e2b43b",
-   "titulo": "El Gobierno podrá bloquear transacciones bancarias sospechosas de blanqueo de capitales",
-   "resumen": "El Consejo de Ministros ha aprobado la transposición parcial de la última directiva comunitaria de lucha contra el fraude financiero. La norma faculta a la Secretaría de Estado de Economía y a los órganos supervisores para intervenir o suspender cuentas bancarias de forma cautelar ante sospechas fundadas. La banca tendrá obligaciones más estrictas para reportar transferencias de alto valor.",
-   "porQue": "Refuerza los mecanismos administrativos del Estado para atajar flujos financieros ilícitos procedentes de tramas delictivas transnacionales.",
+   "id": "6a734106c7dd",
+   "titulo": "El relevo en el BCE y organismos europeos refuerza la presencia institucional española",
+   "resumen": "La llegada de Hernández de Cos a la dirección del BCE complementa las posiciones de Teresa Ribera en la Comisión y Nadia Calviño en el BEI. Los expertos analizan el alcance real de esta cuota ante las reformas fiscales de la eurozona.",
+   "porQue": "Aumenta el peso técnico de España en las decisiones regulatorias y monetarias clave para la economía del bloque.",
    "pilar": "economia",
    "etiquetas": [
-    "banca",
-    "fraude",
+    "bce",
+    "unión europea",
     "españa",
-    "finanzas"
+    "política monetaria"
    ],
-   "importancia": 6,
+   "importancia": 7,
    "fuente": "Cinco Días",
    "fuentes": [
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://cincodias.elpais.com/companias/2026-11-28/economia-podra-bloquear-cuentas-y-transacciones-bancarias-si-tiene-sospechas-de-blanqueo-de-capitales.html",
-   "fecha": "2026-11-28T04:15:00.000Z",
+   "url": "https://elpais.com/economia/2026-11-29/de-que-sirve-tener-a-espanoles-en-el-corazon-del-poder-economico-europeo.html",
+   "fecha": "2026-11-29T04:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": "Analistas bancarios destacan que el nuevo equipo del BCE deberá fijar posición rápida sobre el ritmo de recortes de tipos ante la desaceleración del crecimiento europeo."
+  },
+  {
+   "id": "7e74daf136ae",
+   "titulo": "La AIE advierte de que un invierno gélido en Europa volverá a encarecer la energía",
+   "resumen": "El director ejecutivo de la Agencia Internacional de la Energía, Fatih Birol, avisó de que el sistema energético no ha retornado a la estabilidad previa a la guerra. Explicó que un temporal prolongado tensaría de nuevo las reservas de gas.",
+   "porQue": "Plantea presiones sobre el coste de vida y la competitividad industrial si se desata un nuevo shock de precios.",
+   "pilar": "economia",
+   "etiquetas": [
+    "energía",
+    "gas",
+    "inflación",
+    "europa"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Business",
+   "fuentes": [
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-29T06:55:43.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "a416b5c8c584",
-   "titulo": "El Tribunal Supremo de Canadá avala la prohibición de símbolos religiosos en Quebec",
-   "resumen": "La máxima instancia judicial canadiense ha respaldado sustancialmente la Ley 21, que impide a profesores, jueces y policías lucir prendas religiosas en su jornada laboral. Colectivos de docentes musulmanas, sijs y católicas argumentaban que la medida conculcaba derechos civiles básicos y discriminaba a minorías. El fallo valida la cláusula que permite a la provincia blindar legislaciones sobre la Carta de Derechos.",
-   "porQue": "Sienta un precedente jurídico trascendente sobre los límites del laicismo estatal frente a las libertades fundamentales en Norteamérica.",
-   "pilar": "geopolitica",
+   "id": "285f558d4d08",
+   "titulo": "La sequía extrema y las deportaciones ahogan a comunidades campesinas en Guatemala",
+   "resumen": "La falta persistente de lluvia en el corredor seco guatemalteco empuja al éxodo a comunidades indígenas Ch'orti'. Sin embargo, el endurecimiento de controles migratorios y el aumento de deportaciones en EE. UU. dejan a los desplazados climáticos sin alternativas.",
+   "porQue": "Ilustra el nexo creciente entre emergencia climática, pobreza rural y cerrojazos migratorios globales.",
+   "pilar": "global",
    "etiquetas": [
-    "canadá",
-    "laicismo",
-    "justicia",
-    "religión"
+    "clima",
+    "sequía",
+    "guatemala",
+    "migraciones"
    ],
-   "importancia": 6,
-   "fuente": "BBC World",
+   "importancia": 7,
+   "fuente": "The Guardian Clima",
    "fuentes": [
-    "BBC World",
+    "The Guardian Clima",
     "The Guardian World"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-11-27T16:53:46.000Z",
+   "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+   "fecha": "2026-11-28T16:00:44.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "ea873130cc2e",
-   "titulo": "Israel acelera la construcción de centros de datos para consolidarse como potencia de IA",
-   "resumen": "El Ejecutivo israelí ha autorizado permisos de vía rápida para levantar instalaciones de computación masiva en zonas estratégicas de su territorio. La estrategia busca apuntalar su superioridad militar autónoma, retener firmas tecnológicas punteras y atraer inversión global. La iniciativa contempla subsidios al tendido de líneas eléctricas de alta capacidad y acceso prioritario a recursos hídricos para refrigeración.",
-   "porQue": "Integra la infraestructura computacional de inteligencia artificial como eje nuclear de la doctrina de seguridad y proyección geopolítica estatal.",
+   "id": "62999298ed0d",
+   "titulo": "Europa decidirá un programa de 10.000 millones para enviar astronautas al espacio",
+   "resumen": "Ministros de países miembros de la Agencia Espacial Europea votarán la creación de un sistema propio de vuelos espaciales tripulados. El plan busca romper la subordinación a las naves comerciales de EE. UU. para el transporte orbital.",
+   "porQue": "Supondría el mayor salto de soberanía tecnológica e industrial aeroespacial europea de este siglo.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "ia",
-    "israel",
-    "centros de datos",
+    "espacio",
+    "esa",
+    "aeroespacial",
+    "europa"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+   "fecha": "2026-11-29T07:00:03.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c6aab647dd3f",
+   "titulo": "Rodrigo Duterte comparece ante el Tribunal Penal Internacional por crímenes contra civiles",
+   "resumen": "El expresidente de Filipinas encara a partir de este lunes las sesiones del TPI en La Haya. Se le acusa de crímenes de lesa humanidad por las miles de ejecuciones extrajudiciales cometidas durante su mandato.",
+   "porQue": "Sienta un precedente relevante de rendición de cuentas internacional frente a abusos de poder estatales.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "tpi",
+    "filipinas",
+    "justicia",
+    "derechos humanos"
+   ],
+   "importancia": 7,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/internacional/noticia-expresidente-filipinas-rodrigo-duterte-mide-tpi-historico-juicio-crimenes-lesa-humanidad-20261129082251.html",
+   "fecha": "2026-11-29T07:22:51.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "5b0b467f423e",
+   "titulo": "Estonia cierra su frontera terrestre con Rusia a partir del 1 de diciembre",
+   "resumen": "El paso del último autobús regular marca el fin del tránsito peatonal y por carretera entre Estonia y Rusia por razones de seguridad nacional. La medida aísla aún más a familias binacionales que residían a ambos márgenes del río Narva.",
+   "porQue": "Materializa una nueva fractura física permanente en la frontera oriental de la Unión Europea y la OTAN.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "rusia",
+    "estonia",
+    "fronteras",
+    "geopolítica"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-11-29/ultimo-viaje-a-bordo-del-autobus-que-unia-a-rusia-con-europa.html",
+   "fecha": "2026-11-29T04:40:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f4822fd3208a",
+   "titulo": "Suiza vota en referéndum flexibilizar la exportación de material militar a zonas en conflicto",
+   "resumen": "La ciudadanía suiza decide este domingo si modifica las normas que prohibían vender o triangular armamento helvético hacia países inmersos en hostilidades bélicas. El debate polariza la tradicional política de neutralidad frente a las presiones de socios europeos.",
+   "porQue": "Puede desbloquear el reenvío de munición y defensas a Ucrania y redefinir la doctrina exterior helvética.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "suiza",
+    "armas",
+    "neutralidad",
     "defensa"
    ],
    "importancia": 6,
@@ -389,111 +252,44 @@
    "fuentes": [
     "Al Jazeera"
    ],
-   "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower?traffic_source=rss",
-   "fecha": "2026-11-28T07:21:22.000Z",
-   "ultimaHora": false,
+   "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+   "fecha": "2026-11-29T05:44:12.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "51639c04dd7d",
-   "titulo": "La política de aranceles de Donald Trump se consolida como norma estructural en EE. UU.",
-   "resumen": "Expertos en comercio internacional destacan que las barreras tarifarias implementadas en Estados Unidos difícilmente serán revertidas a corto plazo. La recaudación derivada de los gravámenes a las importaciones se ha convertido en una pieza clave para sostener las rebajas impositivas internas. Socios comerciales clave en Asia y Europa reorganizan sus cadenas logísticas para esquivar penalizaciones.",
-   "porQue": "Certifica el ocaso definitivo del libre comercio multilateral para dar paso a un proteccionismo bilateral permanente de consecuencias globales.",
-   "pilar": "economia",
-   "etiquetas": [
-    "aranceles",
-    "eeuu",
-    "comercio",
-    "trump"
-   ],
-   "importancia": 6,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal?traffic_source=rss",
-   "fecha": "2026-11-28T06:57:19.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "89a758bd0c0f",
-   "titulo": "Arabia Saudí frena el ritmo de gasto de su plan Vision 2030 ante tensiones presupuestarias",
-   "resumen": "El ministro de Economía saudí, Faisal Alibrahim, ha anunciado que el Reino pasará de invertir a cualquier coste a priorizar la disciplina financiera de sus megaproyectos. La caída en los ingresos petroleros y las crecientes tensiones de seguridad en Oriente Medio han obligado a retrasar contratos faraónicos como The Line. El Gobierno busca preservar la solvencia soberana sin ahuyentar la inversión foránea.",
-   "porQue": "Muestra la vulnerabilidad de las monarquías del Golfo a la volatilidad energética y modera sus aspiraciones de diversificación acelerada.",
-   "pilar": "economia",
-   "etiquetas": [
-    "arabia saudí",
-    "petróleo",
-    "inversión",
-    "geopolítica"
-   ],
-   "importancia": 6,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-   "fecha": "2026-11-28T06:00:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1fc3a69d0445",
-   "titulo": "Científicos alertan del aumento de ciclones en España por el calentamiento mediterráneo",
-   "resumen": "Meteorólogos y oceanógrafos advierten de que las anomalías térmicas en la cuenca mediterránea están alterando los patrones atmosféricos peninsulares. El exceso de calor acumulado en la superficie marina actúa como combustible para borrascas profundas y sistemas de características tropicales ('medicanes'). Los expertos reclaman actualizar de urgencia los planes de contingencia en las comunidades costeras.",
-   "porQue": "Incrementa la probabilidad de episodios de inundaciones súbitas y daños catastróficos en el litoral oriental e insular de España.",
-   "pilar": "global",
-   "etiquetas": [
-    "clima",
-    "mediterráneo",
-    "meteorología",
-    "españa"
-   ],
-   "importancia": 6,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/comunidad-valenciana/valencia/marta-almarcha-meteorologa-tropicalizacion-mediterraneo-va-traer-mas-ciclones-espana_7065567_0.html",
-   "fecha": "2026-11-28T07:30:08.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b508e20b7e01",
-   "titulo": "China inicia la fabricación a gran escala de robots humanoides para tareas domésticas",
-   "resumen": "Fabricantes tecnológicos asiáticos han puesto en marcha líneas de ensamblaje para producir decenas de miles de autómatas bípedos destinados al hogar. Equipados con modelos de lenguaje y visión artificial, los robots son capaces de doblar ropa, cocinar o manejar pequeños electrodomésticos. Varias firmas planean iniciar exportaciones comerciales a precios competitivos en los próximos meses.",
-   "porQue": "Acerca la robótica bípedo-cognitiva al gran consumo masivo tras años de demostraciones confinadas a laboratorios de investigación.",
+   "id": "e9ad39ec49c3",
+   "titulo": "Airbus avanza en Toulouse en las pruebas de prototipos aéreos impulsados por hidrógeno",
+   "resumen": "Ingenieros aeronáuticos en Toulouse completaron fases clave de ensayos de propulsión sin emisiones de hidrocarburos para la aviación comercial. El desarrollo pretende operar rutas de medio alcance sustituyendo el queroseno convencional.",
+   "porQue": "Representa una de las vías industriales más ambiciosas para descarbonizar la aviación en las próximas dos décadas.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "robótica",
-    "ia",
-    "china",
-    "innovación"
+    "hidrógeno",
+    "aviación",
+    "descarbonización",
+    "transporte"
    ],
    "importancia": 6,
-   "fuente": "El País",
+   "fuente": "Xataka",
    "fuentes": [
-    "El País",
-    "Cinco Días"
+    "Xataka"
    ],
-   "url": "https://elpais.com/tecnologia/2026-11-28/una-avalancha-de-robots-humanoides-chinos-en-busca-de-empleo-para-hacer-la-colada-planchar-o-cocinar-un-filete.html",
-   "fecha": "2026-11-28T04:30:01.000Z",
+   "url": "https://www.xataka.com/energia/he-viajado-a-toulouse-para-conocer-avion-que-quiere-volar-gota-combustible-funciona-hidrogeno",
+   "fecha": "2026-11-29T07:00:23.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "e0c69bdf1a09",
-   "titulo": "Economía creará un sistema de IA para simplificar la burocracia de autónomos y pymes",
-   "resumen": "El Ministerio de Asuntos Económicos desarrolla una herramienta asistida por algoritmos para centralizar la relación de los pequeños negocios con la Administración. La plataforma integrará trámites dispersos entre ministerios, comunidades y la Seguridad Social para resolver gestiones complejas en un único punto. Se busca reducir el tiempo muerto y los costes administrativos que asfixian a las micropymes.",
-   "porQue": "Podría elevar la productividad del tejido empresarial recortando el gasto indirecto dedicado al cumplimiento normativo.",
+   "id": "924648e57bb7",
+   "titulo": "Palantir afianza su rol como proveedor tecnológico y de vigilancia de fronteras en EE. UU.",
+   "resumen": "La compañía fundada por Alex Karp multiplica sus contratos gubernamentales para análisis masivo de datos aplicados al control migratorio. Analistas examinan las tensiones éticas de la firma entre su perfil de Silicon Valley y su dependencia militar.",
+   "porQue": "Refleja el poder dominante de plataformas de analítica e inteligencia artificial en la gestión de fronteras.",
    "pilar": "tecnologia",
    "etiquetas": [
     "ia",
-    "pymes",
-    "administración",
-    "españa"
+    "palantir",
+    "vigilancia",
+    "defensa"
    ],
    "importancia": 6,
    "fuente": "Cinco Días",
@@ -501,69 +297,317 @@
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://elpais.com/economia/2026-11-28/economia-prepara-una-herramienta-para-que-empresas-y-autonomos-se-relacionen-con-la-administracion-a-traves-de-la-ia.html",
-   "fecha": "2026-11-28T04:30:01.000Z",
+   "url": "https://cincodias.elpais.com/opinion/2026-11-29/alex-karp-un-activista-de-izquierdas-que-acabo-sirviendo-al-ice-a-traves-de-palantir.html",
+   "fecha": "2026-11-29T04:40:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "6dc586ca3d1e",
-   "titulo": "Marc Márquez detalla las razones de su retirada: \"Soy un luchador, pero tengo miedo\"",
-   "resumen": "En una emotiva rueda de prensa tras el anuncio de su adiós, Marc Márquez reconoció el agotamiento psicológico y el temor a secuelas físicas irreversibles por las caídas. El piloto catalán confirmó que tomó la determinación tras ganar el título mundial en Motegi pero quiso despedirse compitiendo en Valencia. La noticia marca el cierre definitivo de una de las trayectorias más laureadas de MotoGP.",
-   "porQue": "Pone fin a la carrera del referente dominante de la última era del motociclismo mundial con un profundo impacto emocional y comercial en el deporte español.",
-   "pilar": "deporte",
+   "id": "66477fbf272a",
+   "titulo": "La pugna por el poder en Venezuela continúa encallada entre tres figuras clave",
+   "resumen": "La interlocución de la administración de Washington con Caracas se centra en el triángulo de fuerzas entre negociadoras, oposición mayoritaria y el aparato institucional. El pulso por el control de recursos petroleros condiciona las conversaciones.",
+   "porQue": "Mantiene en suspense la reactivación institucional del país y la regularización de sus suministros de crudo.",
+   "pilar": "geopolitica",
    "etiquetas": [
-    "motogp",
-    "márquez",
-    "motociclismo",
-    "deporte"
+    "venezuela",
+    "estados unidos",
+    "petróleo",
+    "diplomacia"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/america/2026-11-29/tres-mujeres-que-no-se-hablan-tienen-en-sus-manos-el-futuro-de-venezuela.html",
+   "fecha": "2026-11-29T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "975f27525cfa",
+   "titulo": "Contactos contrarreloj en Israel entre Netanyahu y Eisenkot para evitar nuevas elecciones",
+   "resumen": "El primer ministro saliente y líderes de la oposición celebran conversaciones de urgencia al expirar los plazos legales para constituir una coalición mayoritaria en la Knéset. La falta de consensos sobre la guerra prolonga la parálisis política.",
+   "porQue": "Determina si el país acude a nuevas elecciones o si pacta un ejecutivo que condicione las operaciones en Gaza y Líbano.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "gobierno",
+    "oriente medio",
+    "elecciones"
+   ],
+   "importancia": 6,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-29T07:19:21.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "24ceafc93a35",
+   "titulo": "La cocaína lidera las urgencias toxicológicas en la UE en pleno récord de disponibilidad",
+   "resumen": "Un informe de la Agencia de Drogas de la Unión Europea revela que un tercio de los encuestados afirma poder conseguir estupefacientes en menos de 24 horas. El 60% de los ciudadanos considera el narcotráfico un problema grave de salud y seguridad.",
+   "porQue": "Alerta sobre el impacto del crimen organizado en los puertos europeos y la presión en los sistemas de urgencias.",
+   "pilar": "global",
+   "etiquetas": [
+    "drogas",
+    "salud pública",
+    "unión europea",
+    "seguridad"
    ],
    "importancia": 6,
    "fuente": "20minutos",
    "fuentes": [
     "20minutos"
    ],
-   "url": "https://www.20minutos.es/deportes/deportes_motor/motogp/las-mejores-frases-marc-marquez-explicando-su-retirada-soy-un-luchador-pero-estoy-asustado-tengo-miedo_7066686_0.html",
-   "fecha": "2026-11-28T07:16:49.000Z",
+   "url": "https://www.20minutos.es/internacional/cocaina-lidera-las-urgencias-por-drogas-ue-un-tercio-los-europeos-creen-que-podrian-conseguirla-menos-24-horas_7066772_0.html",
+   "fecha": "2026-11-29T07:26:02.000Z",
    "ultimaHora": false,
-   "reaccion": "Compañeros de parrilla y directivos de la Federación Internacional elogiaron su entereza al retirarse en lo más alto, mientras el circuito de Valencia le rindió tributo."
+   "reaccion": ""
   },
   {
-   "id": "97eda01c4cac",
-   "titulo": "Científicos catalogan por primera vez más de 6.300 lagos y charcas en los Pirineos",
-   "resumen": "Un equipo multidisciplinar ha cartografiado 6.361 humedales de alta montaña a lo largo de toda la cordillera pirenaica. El catálogo revela la existencia de miles de láminas de agua que hasta ahora permanecían invisibles en los mapas oficiales y expuestas a la desecación climática. El estudio documenta además el valor toponímico y biológico de estos reservorios hídricos frágiles.",
-   "porQue": "Proporciona una línea base indispensable para proteger ecosistemas alpinos que alertan tempranamente sobre el impacto del calentamiento en la Península.",
-   "pilar": "global",
+   "id": "c3817bfbd759",
+   "titulo": "Nike reestructura su negocio global y frena su previsión de crecimiento de ventas hasta 2029",
+   "resumen": "El gigante del calzado presentó una profunda hoja de ruta para recortar costes y concentrar sus recursos de diseño en 23 mercados estratégicos. La compañía asumió una ralentización prolongada por la pérdida de cuota frente a marcas emergentes.",
+   "porQue": "Marca un cambio de ciclo en el sector de moda deportiva y evidencia el freno del consumo discrecional.",
+   "pilar": "economia",
    "etiquetas": [
-    "pirineos",
-    "biodiversidad",
-    "agua",
-    "medio ambiente"
+    "nike",
+    "retail",
+    "negocios",
+    "consumo"
    ],
    "importancia": 5,
-   "fuente": "El País Clima",
+   "fuente": "Cinco Días",
    "fuentes": [
-    "El País Clima",
-    "El País"
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-11-28/miles-de-lagos-y-charcas-emergen-en-el-mapa-de-los-pirineos-siempre-nos-habiamos-preguntado-cuantos-habria-en-total.html",
-   "fecha": "2026-11-28T04:30:01.000Z",
+   "url": "https://elpais.com/economia/negocios/2026-11-28/nike-la-cronica-de-una-crisis-a-camara-lenta-asi-es-su-plan-para-recuperar-la-leyenda-de-la-victoria.html",
+   "fecha": "2026-11-28T16:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "4acab6f9706a",
+   "titulo": "El coste del 29-N asciende a 243 millones de euros con fuerte peso de la logística postal",
+   "resumen": "El despliegue logístico de las elecciones generales supone un gasto estimado de 6,30 euros por votante censado. Correos asume más de 100 millones de la partida presupuestaria entre papeletas, envío postal y mesas electorales.",
+   "porQue": "Muestra la complejidad técnica y el gasto operativo que requiere sostener el proceso democrático a gran escala.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "elecciones",
+    "presupuestos",
+    "logística",
+    "correos"
+   ],
+   "importancia": 5,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/invertia/economia/20261129/lectura-dni-digital-dietas-miembros-mesas-electorales-van-millones-cuesta/1003744475704_0.html",
+   "fecha": "2026-11-29T06:34:59.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "e2b9ee364a69",
+   "titulo": "La Audiencia Nacional investiga a un teniente coronel por blanqueo vinculado a proxenetismo",
+   "resumen": "El juzgado central investiga los ingresos de más de 500.000 euros en metálico efectuados por un alto mando de la Guardia Civil y su cónyuge. Las pesquisas apuntan a transferencias opacas vinculadas a locales nocturnos bajo sospecha.",
+   "porQue": "Afecta a la credibilidad del instituto armado y revela fallos en los controles patrimoniales de cargos policiales.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "guardia civil",
+    "tribunales",
+    "corrupción",
+    "españa"
+   ],
+   "importancia": 5,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/2026-11-29/la-audiencia-nacional-investiga-si-una-trama-de-prostitucion-pagaba-la-casa-o-el-coche-de-un-teniente-coronel-de-la-guardia-civil.html",
+   "fecha": "2026-11-29T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "a5f0b36ed5ae",
+   "titulo": "El alcalde de Cannes emerge como aspirante unitario del centroderecha en Francia",
+   "resumen": "David Lisnard gana respaldo en las filas conservadoras como alternativa para competir electoralmente con la extrema derecha de Marine Le Pen. Sus propuestas combinan desregulación económica con un discurso firme en seguridad pública.",
+   "porQue": "Podría reconfigurar el espacio liberal-conservador francés ante el declive parlamentario del macronismo.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "francia",
+    "elecciones",
+    "política",
+    "europa"
+   ],
+   "importancia": 5,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-11-29/el-centroderecha-frances-se-asoma-a-una-lucha-fratricida-para-buscar-un-candidato-unitario.html",
+   "fecha": "2026-11-29T04:40:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "e77352759946",
+   "titulo": "Costa Rica niega la entrada a la relatora especial de la ONU Francesca Albanese",
+   "resumen": "Las autoridades migratorias de San José retuvieron e impidieron el ingreso al país a la experta de Naciones Unidas sobre territorios palestinos ocupados. Albanese tenía previsto acudir a una investidura universitaria honorífica.",
+   "porQue": "Genera un choque diplomático sobre los límites de las inmunidades y misiones de observadores de la ONU.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "costa rica",
+    "onu",
+    "palestina",
+    "diplomacia"
+   ],
+   "importancia": 5,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-28T20:57:51.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "afcfadb77cf9",
+   "titulo": "El Athletic Club denuncia insultos racistas a Iñaki y Nico Williams durante el partido en Málaga",
+   "resumen": "La directiva rojiblanca emitió un escrito oficial instando a las autoridades deportivas a identificar y sancionar los gritos discriminatorios en La Rosaleda. La Policía ha abierto diligencias previas a través de las cámaras de seguridad.",
+   "porQue": "Reabre el debate sobre la eficacia de los protocolos contra el racismo en los estadios españoles.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "racismo",
+    "fútbol",
+    "athletic",
+    "laliga"
+   ],
+   "importancia": 5,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos",
+    "El País Deportes"
+   ],
+   "url": "https://www.20minutos.es/deportes/futbol/athletic-club-denuncia-insultos-racistas-inaki-nico-williams-malaga-mono-puto-negro_7067138_0.html",
+   "fecha": "2026-11-28T21:41:21.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "448c5d25526b",
+   "titulo": "El cultivo de quinoa y pistacho se expande en España ante la rentabilidad del regadío",
+   "resumen": "Agricultores de varias comunidades aumentan las hectáreas dedicadas a superalimentos de alto margen comercial para esquivar los bajos precios del cereal. Las últimas lluvias acumuladas afianzan las previsiones de cosecha para el sector.",
+   "porQue": "Transforma el modelo productivo del campo español hacia nichos de mayor resiliencia económica y climática.",
+   "pilar": "economia",
+   "etiquetas": [
+    "agricultura",
+    "agua",
+    "españa",
+    "alimentación"
+   ],
+   "importancia": 5,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-11-29/llueve-quinoa-en-el-campo-espanol-el-superalimento-crece-gracias-a-la-demanda-y-la-rentabilidad.html",
+   "fecha": "2026-11-29T04:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d5d5d9963045",
+   "titulo": "El asedio económico y judicial debilita la cobertura de la prensa en América Latina",
+   "resumen": "Informes de organizaciones profesionales denuncian el auge del acoso fiscal, querellas penales y el corte de publicidad oficial contra medios independientes en la región. La precariedad laboral fuerza el cierre de redacciones locales de investigación.",
+   "porQue": "Mina la fiscalización democrática y amplifica los vacíos de información en zonas con alto crimen organizado.",
+   "pilar": "global",
+   "etiquetas": [
+    "prensa",
+    "libertad de expresión",
+    "américa latina",
+    "derechos"
+   ],
+   "importancia": 5,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
+   "fecha": "2026-11-29T06:41:06.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "21804c6938d9",
+   "titulo": "La 103ª edición de la Jean Bouin reúne a 21.000 corredores en las calles de Barcelona",
+   "resumen": "La tradicional carrera matinal de atletismo marca un récord histórico de inscripción popular y profesional en la montaña de Montjuïc y el centro urbano. La prueba paraliza el tráfico rodado en varios distritos neurálgicos de la ciudad.",
+   "porQue": "Constituye la cita decana del atletismo catalán y un barómetro de movilización deportiva ciudadana.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "barcelona",
+    "atletismo",
+    "deporte",
+    "carreras"
+   ],
+   "importancia": 4,
+   "fuente": "Mundo Deportivo",
+   "fuentes": [
+    "Mundo Deportivo"
+   ],
+   "url": "https://www.mundodeportivo.com/atletismo/20261129/1004256732/103-allianz-jean-bouin-convierte-hoy-barcelona-gran-capital-atletismo-inscripcion-record-21-000-atletas.html",
+   "fecha": "2026-11-29T06:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "454ab7a5345c",
+   "titulo": "Comunidad docente en alerta ante el aumento de campañas de acoso en redes contra profesores",
+   "resumen": "Sindicatos educativos y unidades de ciberdelincuencia advierten de sanciones penales ante la difusión de vídeos denigrantes y montajes sobre docentes. Las fiscalías de menores registran un alza en expedientes abiertos por humillaciones en línea.",
+   "porQue": "Afecta a la convivencia en las aulas y a la salud mental del personal educativo en institutos.",
+   "pilar": "global",
+   "etiquetas": [
+    "educación",
+    "ciberacoso",
+    "redes sociales",
+    "sociedad"
+   ],
+   "importancia": 4,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/nacional/los-profesores-alerta-por-proliferacion-los-curis-una-nueva-forma-ciberacoso-estamos-empezando-ver-casos-muy-graves_7065679_0.html",
+   "fecha": "2026-11-29T07:17:55.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "6871c240d558",
-   "titulo": "Un temporal histórico de Acción de Gracias deja cientos de miles de hogares sin luz en EE. UU.",
-   "resumen": "Intensas tormentas con vientos huracanados e inundaciones repentinas han azotado ambas costas de Estados Unidos durante el puente festivo. Las autoridades informaron del corte masivo del suministro eléctrico para cientos de miles de usuarios y la cancelación de millares de vuelos comerciales. Equipos de rescate evacuaron áreas residenciales bajas ante el desbordamiento de ríos.",
-   "porQue": "Paraliza el corredor de mayor movilidad del año en el país y constata la vulnerabilidad de las redes eléctricas ante temporales extremos.",
+   "titulo": "Intensas tormentas causan cortes masivos de suministro eléctrico en ambas costas de EE. UU.",
+   "resumen": "El paso de frentes meteorológicos severos durante el puente de Acción de Gracias dejó a cientos de miles de hogares sin luz e inundaciones en carreteras. Las aerolíneas reportaron cancelaciones en aeropuertos de la fachada este y el noroeste.",
+   "porQue": "Comprueba una vez más la vulnerabilidad de las redes eléctricas ante fenómenos atmosféricos extremos.",
    "pilar": "global",
    "etiquetas": [
     "temporal",
     "eeuu",
-    "inundaciones",
+    "infraestructuras",
     "clima"
    ],
-   "importancia": 5,
+   "importancia": 4,
    "fuente": "BBC Ciencia y Medio Ambiente",
    "fuentes": [
     "BBC Ciencia y Medio Ambiente",
@@ -572,517 +616,117 @@
    "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-11-27T16:46:47.000Z",
    "ultimaHora": false,
-   "reaccion": "Las cuadrillas de energía continúan restableciendo tendidos caídos mientras el tráfico en los aeropuertos internacionales intenta normalizarse paulatinamente."
-  },
-  {
-   "id": "9b2769add582",
-   "titulo": "Pacientes del servicio de salud británico rechazan terapia por temor a filtraciones",
-   "resumen": "Numerosos pacientes de salud mental en el Reino Unido han optado por cancelar sus tratamientos tras la decisión del NHS de subir notas clínicas privadas al registro general unificado. Los afectados alegan que datos íntimos podrían ser consultados por otros profesionales médicos sin consentimiento explícito. Diversas asociaciones psiquiátricas advierten de que la medida desalienta la petición de ayuda.",
-   "porQue": "Plantea un dilema crítico entre la digitalización médica centralizada y el secreto profesional terapéutico en la sanidad pública.",
-   "pilar": "global",
-   "etiquetas": [
-    "salud mental",
-    "privacidad",
-    "nhs",
-    "reino unido"
-   ],
-   "importancia": 5,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/society/2026/nov/28/mental-health-patients-refusing-nhs-treatment-medical-history-shared",
-   "fecha": "2026-11-28T06:47:29.000Z",
-   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "289d423238c7",
-   "titulo": "La trama de Núcleo Nacional planeaba ocultar su ideología nazi para concurrir a los comicios",
-   "resumen": "Investigaciones policiales desvelan que dirigentes del colectivo ultra acordaron con una empresa de seguridad contratista pública asesoramiento encubierto para formalizar candidaturas. Las escuchas telefónicas evidencian instrucciones para purgar simbología fascista de los actos públicos y sortear la impugnación de las juntas electorales. La causa judicial analiza presuntas irregularidades en contratos vinculados a la administración.",
-   "porQue": "Destapa la penetración de grupúsculos extremistas en licitaciones de seguridad oficial y sus maniobras para burlar la legalidad de los comicios.",
-   "pilar": "geopolitica",
+   "id": "09d46f1c831b",
+   "titulo": "El modelo de franquicias de grandes museos internacionales muestra signos de agotamiento",
+   "resumen": "Centros de referencia como el Pompidou o el Guggenheim replantean la apertura de sucursales millonarias en el Golfo o ciudades europeas secundarias. El alza de costes de mantenimiento empuja a priorizar colaboraciones digitales y préstamos puntuales.",
+   "porQue": "Anticipa un cambio en la financiación cultural y en las políticas de atracción turística de las metrópolis.",
+   "pilar": "economia",
    "etiquetas": [
-    "justicia",
-    "seguridad",
-    "elecciones",
-    "españa"
+    "museos",
+    "cultura",
+    "finanzas",
+    "turismo"
    ],
-   "importancia": 5,
+   "importancia": 4,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "El País España"
+    "Cinco Días"
    ],
-   "url": "https://elpais.com/espana/2026-11-28/nucleo-nacional-planeaba-ocultar-su-ideologia-nazi-para-presentarse-a-las-elecciones.html",
-   "fecha": "2026-11-28T04:30:01.000Z",
+   "url": "https://elpais.com/cultura/2026-11-29/los-museos-marca-tocan-techo-tras-decadas-de-expansion-internacional.html",
+   "fecha": "2026-11-29T04:30:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "d166f6cfc674",
-   "titulo": "España atrae 5.500 millones en promociones inmobiliarias de marcas de ultralujo",
-   "resumen": "El sector inmobiliario español cuenta ya con 52 proyectos y más de 3.000 residencias asociadas a firmas como Ritz, Dolce & Gabbana o Lamborghini. Las transacciones de este segmento exclusivo alcanzan precios medios superiores a los dos millones de euros por unidad en Madrid, Marbella y Barcelona. Fondos internacionales impulsan el auge de viviendas con servicios de hotelería de cinco estrellas.",
-   "porQue": "Consolida a España como polo neurálgico de captación de patrimonios extranjeros de alto poder adquisitivo en el mercado de alta gama.",
-   "pilar": "economia",
-   "etiquetas": [
-    "inmobiliario",
-    "lujo",
-    "españa",
-    "inversión"
-   ],
-   "importancia": 5,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
-   "fecha": "2026-11-28T04:30:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1f51672d0a30",
-   "titulo": "Biólogos y ganaderos abren el debate sobre la reintroducción del lince boreal en Pirineos",
-   "resumen": "Tras el éxito cosechado con la recuperación del lince ibérico en el sur peninsular, entidades conservacionistas piden reintroducir el lince boreal en los valles pirenaicos. El proyecto genera reticencias entre las asociaciones agrarias locales por el posible impacto sobre el ganado menor y los cupos de caza. Los científicos defienden que el depredador contribuiría a controlar la sobrepoblación de corzos y jabalíes.",
-   "porQue": "Afronta el reto de consensuar la renaturalización de especies extintas con la actividad económica tradicional en las zonas de montaña.",
-   "pilar": "global",
-   "etiquetas": [
-    "biodiversidad",
-    "pirineos",
-    "fauna",
-    "medio ambiente"
-   ],
-   "importancia": 4,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/magnet/piden-retomar-plan-para-devolver-lince-boreal-a-pirineos-problema-buena-idea-reintroducir-esta-especie",
-   "fecha": "2026-11-28T07:00:28.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "209fddab4ba4",
-   "titulo": "El Inter Miami de Lionel Messi cae eliminado en la primera ronda de los playoffs de la MLS",
-   "resumen": "El conjunto de Florida, defensor del título y gran favorito, quedó apeado del torneo tras perder por 1-0 frente al Columbus Crew. La derrota confirma el adiós prematuro de la franquicia dirigida por las estrellas argentinas tras caer derrotada también en el partido de ida. El tropiezo supone un duro golpe para las expectativas mediáticas y comerciales del torneo estadounidense.",
-   "porQue": "Trunca la opción de revalidar el campeonato para el proyecto franquicia más cotizado de la liga norteamericana.",
+   "id": "66672893d92b",
+   "titulo": "Arsenal y Manchester City disputan en Londres un choque trascendental por la Premier League",
+   "resumen": "Los equipos dirigidos por Mikel Arteta y Pep Guardiola se miden en el Emirates Stadium separados por escaso margen de puntos en la cabeza. Los técnicos apuestan por repliegues tácticos y transiciones rápidas ante las bajas por lesión.",
+   "porQue": "Condiciona el liderato del torneo liguero más seguido y con mayores ingresos comerciales del planeta.",
    "pilar": "deporte",
    "etiquetas": [
-    "messi",
     "fútbol",
-    "mls",
-    "estados unidos"
+    "premier league",
+    "arsenal",
+    "manchester city"
    ],
    "importancia": 4,
    "fuente": "Mundo Deportivo",
    "fuentes": [
     "Mundo Deportivo"
    ],
-   "url": "https://www.mundodeportivo.com/futbol/internacional/major-league-soccer/20261128/1004256489/1-0-leo-messi-punto-final.html",
-   "fecha": "2026-11-28T07:15:23.000Z",
+   "url": "https://www.mundodeportivo.com/futbol/premier-league/20261129/1004256775/arsenal-city-gran-duelo-emirates.html",
+   "fecha": "2026-11-29T06:15:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "2b6a0456befd",
-   "titulo": "Las instituciones europeas siguen con atención los posibles equilibrios tras el 29-N",
-   "resumen": "Representantes parlamentarios en Bruselas evalúan el impacto de las elecciones españolas sobre los equilibrios del Consejo de la Unión Europea. Un hipotético cambio de signo político podría alterar la posición del país respecto a las metas climáticas comunitarias y el pacto fiscal común. Fuentes diplomáticas confían en que se mantenga la estabilidad institucional en una de las cuatro grandes economías del euro.",
-   "porQue": "Las alianzas que surjan de las urnas en España incidirán en mayorías clave para la gobernanza y las directivas de la Comisión Europea.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ue",
-    "bruselas",
-    "elecciones",
-    "españa"
-   ],
-   "importancia": 5,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/nacional/asi-ve-29-n-desde-parlamento-europeo-referente-europa-progresista-una-nueva-etapa-liderazgo-sin-sanchez_7064403_0.html",
-   "fecha": "2026-11-28T06:49:59.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "52fee8cbc374",
-   "titulo": "Barcelona acoge la 103ª edición de la Allianz Jean Bouin con récord de 21.000 inscritos",
-   "resumen": "La clásica carrera barcelonesa bate este domingo su registro histórico de participación con más de 21.000 corredores en sus diferentes modalidades. La prueba deportiva recorrerá las arterias de la capital catalana con salida y meta en la montaña de Montjuïc. Atletas internacionales y populares competirán en una jornada emblemática del calendario atlético europeo.",
-   "porQue": "Ratifica la posición de Barcelona como capital europea del atletismo popular y la dinamización de eventos deportivos urbanos.",
+   "id": "53a053ca4c2f",
+   "titulo": "La derrota del Real Madrid ante el Alavés amplía la distancia del Barcelona en el liderato",
+   "resumen": "El conjunto vitoriano venció por 2-1 al equipo blanco tras la expulsión con roja directa de Jude Bellingham en Mendizorroza. El resultado relega a los madrileños a la tercera plaza de LaLiga, a tres puntos del FC Barcelona.",
+   "porQue": "Modifica la correlación de fuerzas en la cabeza del campeonato liguero en el tramo otoñal.",
    "pilar": "deporte",
    "etiquetas": [
-    "barcelona",
-    "atletismo",
-    "carrera",
-    "deporte"
-   ],
-   "importancia": 3,
-   "fuente": "Mundo Deportivo",
-   "fuentes": [
-    "Mundo Deportivo"
-   ],
-   "url": "https://www.mundodeportivo.com/atletismo/20261128/1004256378/barcelona-lista-abrazar-domingo-103-allianz-jean-bouin-inscripcion-record-21-000-atletas.html",
-   "fecha": "2026-11-28T06:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "64d9f1a15102",
-   "titulo": "Histórica derrota laborista en las elecciones de Victoria (Australia)",
-   "resumen": "La Coalición ha ganado por mayoría el gobierno estatal en Victoria, provocando una derrota histórica para el Partido Laborista. Jess Wilson se convertirá en la primera mujer elegida popularmente como jefa de gobierno del estado.",
-   "porQue": "Marca un punto de inflexión político en Australia y releva del poder a los laboristas tras más de una década.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "australia",
-    "elecciones",
-    "politica"
-   ],
-   "importancia": 6,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-   "fecha": "2026-11-28T11:31:40.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "4f1268ec71b5",
-   "titulo": "Entra en vigor la nueva norma de emisiones Euro 7 para vehículos",
-   "resumen": "A partir del 29 de noviembre empieza a aplicarse en la Unión Europea la normativa Euro 7, que establece los nuevos límites y exigencias de emisiones para los automóviles nuevos. La medida busca reducir drásticamente la contaminación, generando nuevos retos de adaptación para la industria de automoción.",
-   "porQue": "Modifica de forma directa los estándares de fabricación de coches en Europa y el mercado de la automoción.",
-   "pilar": "economia",
-   "etiquetas": [
-    "automocion",
-    "union europea",
-    "emisiones",
-    "normativa"
-   ],
-   "importancia": 7,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/movilidad/norma-euro-7-entra-vigor-29-noviembre-que-cambia-coches-nuevos-que-pasa-tu-vehiculo-actual",
-   "fecha": "2026-11-28T11:07:34.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "85d494165431",
-   "titulo": "Cierran los colegios electorales en unas ajustadas elecciones locales en Taiwán",
-   "resumen": "Taiwán ha concluido la votación de unos comicios locales muy reñidos en Taipéi, marcados por la tensión geopolítica y las denuncias cruzadas sobre supuestas injerencias de China.",
-   "porQue": "Sirven como termómetro clave sobre el clima político y la presión constante de Pekín sobre la isla.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "taiwan",
-    "china",
-    "elecciones"
-   ],
-   "importancia": 7,
-   "fuente": "DW Español",
-   "fuentes": [
-    "DW Español"
-   ],
-   "url": "https://www.dw.com/es/taiwán-vota-en-unas-disputadas-elecciones-locales-que-podrían-adelantar-indicios-del-futuro-político-del-país/a-80084273?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-11-28T10:40:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a130f8a845bd",
-   "titulo": "Siete muertos y un centenar de heridos en una explosión accidental en Afganistán",
-   "resumen": "Al menos siete personas murieron y cerca de un centenar resultaron heridas tras detonarse de forma accidental material explosivo destinado a la construcción en una vivienda junto a una escuela en Asadabad.",
-   "porQue": "Pone de relieve los graves peligros por el manejo de explosivos en zonas residenciales bajo el régimen actual.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "afganistan",
-    "explosion",
-    "accidentes"
-   ],
-   "importancia": 7,
-   "fuente": "DW Español",
-   "fuentes": [
-    "DW Español"
-   ],
-   "url": "https://www.dw.com/es/siete-muertos-y-casi-un-centenar-de-heridos-en-una-explosión-accidental-junto-a-una-escuela-en-afganistán/a-80084073?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-11-28T09:56:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8310d666859d",
-   "titulo": "Dos sanitarios muertos en un ataque israelí contra una clínica en Gaza",
-   "resumen": "Un ataque militar israelí contra una clínica médica en Gaza ha causado la muerte de dos miembros del personal sanitario, según ha denunciado Médicos Sin Fronteras (MSF). El ejército israelí sostiene que el objetivo era un grupo de terroristas de Hamás, mientras que la Organización Mundial de la Salud (OMS) ha condenado enérgicamente el bombardeo.",
-   "porQue": "Agrava la crisis humanitaria y sanitaria en la Franja de Gaza y eleva la presión internacional sobre las operaciones militares.",
-   "pilar": "global",
-   "etiquetas": [
-    "gaza",
-    "israel",
-    "salud",
-    "conflicto"
-   ],
-   "importancia": 8,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "The Guardian World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-11-28T12:14:49.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "2902be00f4e1",
-   "titulo": "España afronta la jornada de reflexión previa a unas elecciones clave",
-   "resumen": "Los líderes políticos pasan la jornada de reflexión de este sábado mientras más de 38,6 millones de ciudadanos están llamados a las urnas este domingo 29 de noviembre. Los colegios electorales abrirán en unos comicios generales que las encuestas sitúan como un punto de inflexión para el panorama político del país y la Unión Europea.",
-   "porQue": "Define el rumbo político del Gobierno de España y su estabilidad institucional en un momento de fuerte polarización.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "elecciones",
-    "espana",
-    "politica"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-28/ultima-hora-de-la-jornada-de-reflexion-de-las-elecciones-generales-del-29-n-en-directo.html",
-   "fecha": "2026-11-28T12:18:53.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8e2064581176",
-   "titulo": "Sufre un hackeo la principal plataforma en la nube de las Fuerzas Aéreas de EE.UU.",
-   "resumen": "Un ciberataque detectado hace aproximadamente un mes en la infraestructura en nube de la Fuerza Aérea estadounidense podría haber comprometido datos tácticos, aplicaciones militares e información personal confidencial. El incidente pone en alerta la ciberseguridad de los sistemas de defensa estadounidenses.",
-   "porQue": "Expone vulnerabilidades críticas en infraestructuras militares estratégicas frente a amenazas cibernéticas globales.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ciberseguridad",
-    "eeuu",
-    "defensa",
-    "hackeo"
-   ],
-   "importancia": 8,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/internacional/principal-plataforma-nube-fuerzas-aereas-eeuu-sufre-hackeo_1_13701177.html",
-   "fecha": "2026-11-28T11:49:14.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3699a5b40d95",
-   "titulo": "Varios estudiantes muertos y un centenar de heridos en una explosión en Afganistán",
-   "resumen": "Una explosión accidental cerca de un instituto en Afganistán ha causado la muerte de varios estudiantes y cerca de un centenar de heridos. Las autoridades locales han atribuido el trágico suceso a la falta de precaución en un almacén de empresas mineras cercano.",
-   "porQue": "Evidencia los graves riesgos de seguridad industrial y el impacto continuo de la desregulación en zonas vulnerables.",
-   "pilar": "global",
-   "etiquetas": [
-    "afganistán",
-    "accidentes",
-    "seguridad"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-11-28/varios-estudiantes-muertos-y-casi-un-centenar-de-heridos-tras-una-explosion-accidental-cerca-de-un-instituto-en-afganistan.html",
-   "fecha": "2026-11-28T16:12:49.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "63cf42c94b36",
-   "titulo": "Ataque israelí a una clínica de Médicos sin Fronteras en Gaza mata a dos guardas",
-   "resumen": "Las Fuerzas Armadas israelíes han matado a dos guardas de seguridad en un bombardeo contra una clínica de Médicos Sin Fronteras en Gaza. El ataque se produce mientras aumentan las amenazas gubernamentales de desplazar masivamente a la población de la capital gazatí.",
-   "porQue": "Agrava la crisis humanitaria extrema y vulnera la protección del personal sanitario en zonas de conflicto.",
-   "pilar": "global",
-   "etiquetas": [
-    "gaza",
-    "israel",
-    "conflicto",
-    "sanidad"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-11-28/el-ejercito-israeli-mata-a-dos-guardas-de-seguridad-en-un-ataque-a-una-clinica-de-medicos-sin-fronteras-en-gaza.html",
-   "fecha": "2026-11-28T14:06:51.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "7f23ba8881f4",
-   "titulo": "El Tribunal del Mar rechaza frenar la explotación petrolera británica en Malvinas",
-   "resumen": "La corte internacional ha fallado por 18 votos a 3 en contra de la petición de Argentina para detener la explotación de hidrocarburos en las islas Malvinas. El tribunal argumenta que para atender la demanda sudamericana sería necesario resolver primero el litigio de soberanía sobre el archipiélago.",
-   "porQue": "Establece un revés jurídico clave para las reclamaciones territoriales y energéticas de Argentina en el Atlántico Sur.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "argentina",
-    "malvinas",
-    "petróleo",
-    "geopolítica"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/argentina/2026-11-28/el-tribunal-del-mar-rechaza-el-pedido-de-argentina-para-frenar-la-explotacion-petrolera-britanica-en-malvinas.html",
-   "fecha": "2026-11-28T16:00:36.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "fe14bce86582",
-   "titulo": "España clasifica a la gran final de la Copa Davis tras doblegar a Gran Bretaña",
-   "resumen": "Con victorias clave de Jódar y Carlos Alcaraz frente a Gran Bretaña, el equipo español de tenis sella su pase a la final de la Copa Davis. España se medirá en el duelo definitivo contra Italia en busca de una nueva ensaladera de plata.",
-   "porQue": "Supone un hito destacado para el deporte español en una competición internacional de primer nivel.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "tenis",
-    "copa davis",
-    "carlos alcaraz",
-    "españa"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/deportes/tenis/2026-11-28/jodar-tenia-la-llave-alcaraz-pone-la-firma-espana-una-imponente-finalista.html",
-   "fecha": "2026-11-28T14:32:23.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d255f71cabe5",
-   "titulo": "El Athletic denuncia insultos racistas a Iñaki y Nico Williams en Málaga",
-   "resumen": "El Athletic Club ha denunciado gritos racistas contra Iñaki y Nico Williams durante el partido en La Rosaleda. El Málaga ha confirmado que el aficionado responsable ha sido identificado y será expulsado del club.",
-   "porQue": "El racismo en los estadios de fútbol sigue exigiendo una respuesta firme y tolerancia cero por parte de las instituciones deportivas.",
-   "pilar": "ultima",
-   "etiquetas": [
+    "laliga",
+    "real madrid",
     "fútbol",
-    "racismo",
-    "athletic",
-    "liga"
+    "barça"
    ],
-   "importancia": 5,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "20minutos",
-    "El País Deportes",
-    "Mundo Deportivo"
-   ],
-   "url": "https://elpais.com/deportes/futbol/2026-11-28/el-athletic-denuncia-canticos-racistas-en-la-rosaleda-hacia-inaki-y-nico-williams.html",
-   "fecha": "2026-11-28T21:41:21.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "1299eb34428e",
-   "titulo": "Hallan 14 migrantes muertos en una embarcación cerca de El Hierro",
-   "resumen": "Al menos 14 migrantes han sido hallados muertos en un cayuco localizado cerca de la isla de El Hierro, en Canarias. Los servicios de emergencia lograron rescatar con vida a otras 84 personas.",
-   "porQue": "Pone de relieve la persistencia de la ruta migratoria atlántica, una de las más peligrosas del mundo hacia Europa.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "migración",
-    "canarias",
-    "españa",
-    "crisis humanitaria"
-   ],
-   "importancia": 7,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/video/20261128-hallan-14-migrantes-muertos-en-una-embarcaci%C3%B3n-cerca-de-las-islas-canarias",
-   "fecha": "2026-11-28T21:49:59.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "c4fa02f571f3",
-   "titulo": "Airstrikes de la junta de Myanmar en una boda y un mercado matan a 30",
-   "resumen": "Bombardeos del ejército de Myanmar en un salón de bodas en Moe Bye y en un mercado en Mrauk-U han dejado al menos 30 muertos. Estos ataques se suman al balance mortal de la guerra civil en el país asiático.",
-   "porQue": "Ilustra la escalada de violencia indiscriminada contra la población civil por parte del régimen militar birmano.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "myanmar",
-    "guerra civil",
-    "derechos humanos",
-    "asia"
-   ],
-   "importancia": 7,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-   "fecha": "2026-11-28T21:40:35.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "c0bb5f911d49",
-   "titulo": "El Tribunal del Mar rechaza el reclamo argentino sobre Sea Lion en Malvinas",
-   "resumen": "El Tribunal Internacional del Derecho del Mar ha desestimado la demanda de Argentina para frenar el proyecto petrolero británico Sea Lion en las islas Malvinas. El gobierno de Javier Milei calificó la decisión de grave y de apoyo a la ocupación británica.",
-   "porQue": "Afecta a la disputa soberana histórica en el Atlántico Sur y a la explotación de recursos energéticos en la zona.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "argentina",
-    "malvinas",
-    "geopolítica",
-    "petróleo"
-   ],
-   "importancia": 6,
-   "fuente": "BBC Mundo",
-   "fuentes": [
-    "BBC Mundo",
-    "France 24 ES"
-   ],
-   "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-11-28T23:14:37.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "9b9727fe99e2",
-   "titulo": "Inundaciones por El Niño dejan al menos 34 muertos en Ecuador y Perú",
-   "resumen": "Fuertes lluvias y desbordamientos de ríos impulsados por el fenómeno de El Niño han provocado la muerte de al menos 34 personas en Ecuador desde agosto y obligan a rescates continuos en el norte de Perú.",
-   "porQue": "Muestra los impactos climáticos extremos e inmediatos sobre las poblaciones vulnerables en Sudamérica.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "clima",
-    "perú",
-    "ecuador",
-    "inundaciones"
-   ],
-   "importancia": 7,
+   "importancia": 4,
    "fuente": "Al Jazeera",
    "fuentes": [
     "Al Jazeera"
    ],
-   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-   "fecha": "2026-11-28T22:52:21.000Z",
-   "ultimaHora": true,
+   "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+   "fecha": "2026-11-29T07:13:27.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "0723acac520f",
+   "titulo": "El Partido Laborista sufre una derrota histórica en las elecciones del estado de Victoria",
+   "resumen": "La coalición liberal-conservadora se asegura la mayoría absoluta en el parlamento estatal tras el descalabro del gobierno laborista saliente. El malestar por la deuda pública y el coste de vida desvió votos clave hacia formaciones minoritarias.",
+   "porQue": "Debilita la posición de los laboristas a escala federal en la segunda región más poblada de Australia.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "australia",
+    "elecciones",
+    "laboristas",
+    "política"
+   ],
+   "importancia": 4,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+   "fecha": "2026-11-29T06:39:26.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "0dcef41fe7a9",
+   "titulo": "Expertos instan a rescatar a jóvenes inactivos para paliar el declive demográfico europeo",
+   "resumen": "El informe presentado por Alan Milburn insta a redirigir recursos públicos hacia la formación de jóvenes que ni estudian ni trabajan. Los analistas advierten de que la escasez de mano de obra agravará la sostenibilidad del estado de bienestar.",
+   "porQue": "Apunta a la urgencia de reformas del mercado de trabajo para evitar déficits estructurales de productividad.",
+   "pilar": "economia",
+   "etiquetas": [
+    "empleo",
+    "demografía",
+    "juventud",
+    "europa"
+   ],
+   "importancia": 4,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
+   "fecha": "2026-11-29T06:00:00.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   }
  ]

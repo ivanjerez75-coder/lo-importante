@@ -1,6 +1,6 @@
 {
  "generado": "2026-11-29T07:34:28.410Z",
- "actualizado": "2026-11-29T16:59:08.250Z",
+ "actualizado": "2026-11-30T00:22:25.982Z",
  "modo": "ia",
  "top3": [
   "6c5f742daed4",
@@ -751,7 +751,7 @@
    ],
    "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
    "fecha": "2026-11-29T16:55:02.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -773,7 +773,7 @@
    ],
    "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
    "fecha": "2026-11-29T11:15:05.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -817,7 +817,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/guerra-ucrania-desborda-sus-fronteras-cruza-mediterraneo-hasta-africa-caso-es-golpear-duro-cualquier-escenario_7065895_0.html",
    "fecha": "2026-11-29T11:02:07.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -863,7 +863,7 @@
    ],
    "url": "https://www.bbc.com/mundo/articles/c68j4m2w8e7xo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-11-29T15:33:19.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -886,7 +886,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-11-29T15:30:13.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -908,7 +908,7 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261129/11696310/suiza-aprueba-referendum-flexibilizar-exportacion-armamento-pese-neutralidad.html",
    "fecha": "2026-11-29T15:56:10.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -930,6 +930,95 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
    "fecha": "2026-11-29T15:13:09.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "087f127fe747",
+   "titulo": "El PP gana las elecciones del 29N y suma mayoría absoluta con Vox",
+   "resumen": "Según los datos de escrutinio publicados por medios como El País y Cinco Días, el Partido Popular y Vox alcanzaron una mayoría absoluta combinada de 186 escaños. Pedro Sánchez reconoció el desenlace electoral tras la pérdida de escaños del PSOE y el desplome de Frente Amplio.",
+   "porQue": "Abre la puerta a un cambio de gobierno en España sustentado en un pacto entre las fuerzas conservadoras y la derecha de Vox.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "elecciones",
+    "pp",
+    "vox"
+   ],
+   "importancia": 8,
+   "fuente": "El País España",
+   "fuentes": [
+    "El País España",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
+   "fecha": "2026-11-29T22:07:58.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "af90100c785e",
+   "titulo": "El PSC gana en Cataluña pero retrocede ante el avance de ERC y del PP",
+   "resumen": "De acuerdo con los datos electorales difundidos por La Vanguardia y El País, el PSC fue la fuerza con más sufragios en Cataluña aunque cayó a 15 diputados. Al mismo tiempo, ERC ascendió a 11 escaños y el PP amplió su presencia parlamentaria en la comunidad.",
+   "porQue": "Reconfigura el peso de los partidos catalanes en el Congreso ante el nuevo escenario de mayorías en Madrid.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cataluña",
+    "elecciones",
+    "psc",
+    "erc"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/politica/20261129/11696458/illa-acusa-desgaste-revalida-victoria-amarga-catalunya.html",
+   "fecha": "2026-11-29T22:59:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "95dbc29f0011",
+   "titulo": "Israel aprueba el despliegue piloto de una fuerza extranjera en Gaza",
+   "resumen": "Según informó Al Jazeera, el gabinete de Israel dio luz verde a la entrada piloto de un primer contingente de la Fuerza Internacional de Estabilización, iniciativa con respaldo estadounidense. Las autoridades indicaron que el propósito de la misión es avanzar en el desarme de Hamás.",
+   "porQue": "Establece la primera presencia internacional formal sobre el terreno para intervenir en la seguridad en la Franja.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "gaza",
+    "israel",
+    "oriente medio",
+    "eeuu"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+   "fecha": "2026-11-30T00:02:34.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "345274c7303b",
+   "titulo": "Italia vence a España en el dobles decisivo y gana la Copa Davis",
+   "resumen": "Según informaron medios como BBC Sport y El País, la pareja italiana formada por Lorenzo Musetti y Andrea Vavassori derrotó a Carlos Alcaraz y Marcel Granollers en tres sets en el dobles decisivo. Con esta victoria, el conjunto italiano conquistó su cuarta Ensaladera de forma consecutiva.",
+   "porQue": "Sella el dominio del tenis italiano masculino en la máxima competición internacional por selecciones.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "copa davis",
+    "tenis",
+    "alcaraz",
+    "italia"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Sport",
+   "fuentes": [
+    "BBC Sport"
+   ],
+   "url": "https://www.bbc.co.uk/sport/tennis/videos/cxyvd83gr2lpo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-29T23:31:33.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

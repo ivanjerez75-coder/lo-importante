@@ -1,6 +1,6 @@
 {
  "generado": "2026-11-30T11:45:03.014Z",
- "actualizado": "2026-11-30T13:31:54.701Z",
+ "actualizado": "2026-11-30T14:31:25.240Z",
  "modo": "ia",
  "top3": [
   "cd30ab2cddbe",
@@ -10,9 +10,9 @@
  "noticias": [
   {
    "id": "cd30ab2cddbe",
-   "titulo": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral",
-   "resumen": "El presidente del Gobierno deja el cargo tras ocho años al frente de La Moncloa y anuncia que tampoco recogerá su acta de diputado. El comité federal se reunirá este fin de semana para aprobar una gestora que dirija el partido.",
-   "porQue": "Marca el fin de una era política en España y abre un periodo de profunda incertidumbre institucional tras el giro a la derecha en las urnas.",
+   "titulo": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota en el 29-N",
+   "resumen": "El presidente del Gobierno en funciones deja el liderazgo del PSOE tras ocho años en La Moncloa y anuncia que no recogerá su acta de diputado. El partido reunirá este fin de semana al comité federal para aprobar una gestora.",
+   "porQue": "Marca el fin de una era en la política española y abre una profunda crisis de liderazgo en la izquierda del país.",
    "pilar": "ultima",
    "etiquetas": [
     "psoe",
@@ -20,11 +20,10 @@
     "elecciones",
     "españa"
    ],
-   "importancia": 10,
+   "importancia": 9,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "La Vanguardia",
     "El País España",
     "Cinco Días",
     "DW Español"
@@ -592,6 +591,99 @@
    ],
    "url": "https://www.france24.com/es/francia/20261130-la-justicia-francesa-declara-culpable-a-sarkozy-por-asociaci%C3%B3n-il%C3%ADcita-en-el-caso-de-la-financiaci%C3%B3n-libia-de-su-campa%C3%B1a",
    "fecha": "2026-11-30T13:23:01.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "aec4d7e3ee08",
+   "titulo": "El conservador Ulf Kristersson es reelegido primer ministro de Suecia",
+   "resumen": "El mandatario logra la investidura en el Parlamento sueco gracias a la abstención de la ultraderecha, después de que el centroizquierda fracasara en su intento de formar gobierno.",
+   "porQue": "Condiciona la estabilidad política en Escandinavia y refleja la persistente influencia de la extrema derecha en los pactos de gobierno europeos.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "suecia",
+    "ulf kristersson",
+    "parlamento",
+    "ultraderecha"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "La Vanguardia",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-11-30/el-conservador-ulf-kristersson-es-reelegido-primer-ministro-en-suecia-tras-el-fracaso-del-centroizquierda-para-formar-gobierno.html",
+   "fecha": "2026-11-30T14:11:30.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "673688e412c6",
+   "titulo": "Condenan a Jordi Pujol Ferrusola a 16 años de cárcel por fraude fiscal",
+   "resumen": "La Audiencia Nacional impone una pena de 16 años de prisión al hijo mayor del ‘expresident’ catalán por delitos de fraude y contra la hacienda pública, descartando el origen delictivo de la fortuna en Andorra.",
+   "porQue": "Cierra judicialmente uno de los episodios de corrupción más sonados vinculados a la familia del expresidente catalán.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "jordi pujol",
+    "audiencia nacional",
+    "corrupción",
+    "cataluña"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "20minutos"
+   ],
+   "url": "https://elpais.com/espana/2026-11-30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola.html",
+   "fecha": "2026-11-30T14:20:26.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "22aa0085898f",
+   "titulo": "Nicolas Sarkozy, condenado a cinco años de cárcel por asociación ilícita",
+   "resumen": "Un tribunal de apelación francés confirma la condena al ex presidente Nicolas Sarkozy por pactar la financiación ilegal de su campaña de 2007 con el régimen libio de Muamar el Gadafi.",
+   "porQue": "Supone un hito judicial histórico al ratificar penas de prisión efectiva para un exmandatario de una gran potencia europea.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "nicolas sarkozy",
+    "francia",
+    "libia",
+    "corrupción"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
+   "fecha": "2026-11-30T14:14:14.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "58e16de2f750",
+   "titulo": "Un potente terremoto en Alaska genera una alerta de tsunami",
+   "resumen": "Un seísmo en el mar de Bering ha sacudido la región y activado el aviso temporal para la cadena de islas Aleutianas, habitada por varios miles de personas.",
+   "porQue": "Pone en alerta a las poblaciones costeras del Pacífico ante el riesgo de grandes olas y daños materiales.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "alaska",
+    "terremoto",
+    "tsunami",
+    "seísmo"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-11-30T14:13:21.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

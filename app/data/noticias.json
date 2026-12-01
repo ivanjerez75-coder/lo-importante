@@ -1,6 +1,6 @@
 {
  "generado": "2026-11-30T11:45:03.014Z",
- "actualizado": "2026-11-30T14:31:25.240Z",
+ "actualizado": "2026-12-01T02:16:04.981Z",
  "modo": "ia",
  "top3": [
   "cd30ab2cddbe",
@@ -30,7 +30,7 @@
    ],
    "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
    "fecha": "2026-11-30T12:18:44.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -260,7 +260,7 @@
    ],
    "url": "https://elpais.com/sociedad/2026-11-30/los-vapeadores-incluiran-advertencias-sanitarias-igual-que-el-tabaco-claves-de-la-nueva-legislacion-que-entra-el-martes-en-vigor.html",
    "fecha": "2026-11-30T11:32:16.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -569,7 +569,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-11-30/israel-da-luz-verde-a-un-primer-despliegue-en-gaza-de-una-fuerza-multinacional.html",
    "fecha": "2026-11-30T12:43:53.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -591,7 +591,7 @@
    ],
    "url": "https://www.france24.com/es/francia/20261130-la-justicia-francesa-declara-culpable-a-sarkozy-por-asociaci%C3%B3n-il%C3%ADcita-en-el-caso-de-la-financiaci%C3%B3n-libia-de-su-campa%C3%B1a",
    "fecha": "2026-11-30T13:23:01.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -615,7 +615,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-11-30/el-conservador-ulf-kristersson-es-reelegido-primer-ministro-en-suecia-tras-el-fracaso-del-centroizquierda-para-formar-gobierno.html",
    "fecha": "2026-11-30T14:11:30.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -638,7 +638,7 @@
    ],
    "url": "https://elpais.com/espana/2026-11-30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola.html",
    "fecha": "2026-11-30T14:20:26.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -661,7 +661,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
    "fecha": "2026-11-30T14:14:14.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -684,6 +684,49 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-11-30T14:13:21.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "da1343a36f9a",
+   "titulo": "Kim Jong-un viaja a Pekín para reunirse con Xi Jinping",
+   "resumen": "El líder norcoreano ha emprendido un viaje en tren de 20 horas hacia Pekín para mantener una cumbre oficial con el presidente chino. Es el segundo encuentro entre ambos mandatarios en lo que va de año para estrechar lazos bilaterales.",
+   "porQue": "Mide el equilibrio geopolítico y las alianzas estratégicas en el este de Asia.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "corea del norte",
+    "china",
+    "xi jinping",
+    "diplomacia"
+   ],
+   "importancia": 7,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/el-norcoreano-kim-jong-un-viaja-de-pyongyang-a-pekín-para-reunirse-con-el-presidente-chino-xi-jinping/a-80102561?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-01T00:15:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "69b1d77c211c",
+   "titulo": "Un juez suspende temporalmente la ejecución por fusilamiento de Nidal Hasan",
+   "resumen": "Un tribunal estadounidense ha pausado hasta junio la ejecución prevista por fusilamiento para Nidal Hasan, autor del tiroteo masivo de Fort Hood en 2009. La defensa argumenta influencias ilícitas en la orden y prepara un recurso de hábeas corpus.",
+   "porQue": "Reactiva el debate sobre la pena de muerte militar y los procedimientos judiciales excepcionales en EE. UU.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "eeuu",
+    "justicia",
+    "pena de muerte"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261201/11697733/juez-suspende-primera-ejecucion-fusilamiento-militar-ee-uu-segunda-guerra-mundial.html",
+   "fecha": "2026-11-30T23:55:40.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

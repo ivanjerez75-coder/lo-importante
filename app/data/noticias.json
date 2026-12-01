@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-01T19:24:02.022Z",
- "actualizado": "2026-12-01T20:59:48.267Z",
+ "actualizado": "2026-12-01T21:58:37.409Z",
  "modo": "ia",
  "top3": [
   "5a6d3676b4c6",
@@ -10,26 +10,26 @@
  "noticias": [
   {
    "id": "5a6d3676b4c6",
-   "titulo": "Jensen Huang declara ante el Congreso de EE. UU. por sus vínculos con China",
-   "resumen": "El consejero delegado de Nvidia ha comparecido ante dos comités del Congreso para responder a las preguntas sobre el supuesto flujo de información sensible a una ejecutiva vinculada a Pekín. Huang ha defendido su actuación y ha negado haber filtrado datos confidenciales.",
-   "porQue": "Afecta de lleno a la geopolítica tecnológica global y al principal actor de la industria de la inteligencia artificial.",
+   "titulo": "Jensen Huang declara ante el Congreso de EE. UU. por presuntas filtraciones a China",
+   "resumen": "El consejero delegado de Nvidia ha comparecido a puerta cerrada ante dos comités del Capitolio para responder a acusaciones relativas a la seguridad nacional. Huang rechazó haber entregado información tecnológica confidencial a una presunta espía del Gobierno chino.",
+   "porQue": "Subraya el escrutinio geopolítico y de inteligencia que amenaza a los líderes de semiconductores en plena batalla por la inteligencia artificial.",
    "pilar": "tecnologia",
    "etiquetas": [
     "nvidia",
-    "ia",
-    "eeuu",
+    "chips",
+    "estados unidos",
     "china"
    ],
-   "importancia": 9,
+   "importancia": 7,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World",
     "BBC Business"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-01T19:04:12.000Z",
+   "fecha": "2026-12-01T21:10:26.000Z",
    "ultimaHora": true,
-   "reaccion": "El CEO de Nvidia ha asegurado en su comparecencia que no creía haber entregado información sensible, declaraciones que han recibido el respaldo público de Donald Trump, calificando su testimonio de muy sincero."
+   "reaccion": ""
   },
   {
    "id": "fb81b59ce0f9",
@@ -79,16 +79,17 @@
   },
   {
    "id": "e5f47c2a628b",
-   "titulo": "Muere el legendario actor británico Michael Caine a los 93 años",
-   "resumen": "El icónico intérprete de más de 100 películas y dos veces ganador del Óscar fallece dejando una huella imborrable en la historia del cine universal. Su acento cockney y su porte elegante le convirtieron en un referente generacional.",
-   "porQue": "Despide a una de las figuras más grandes y universales de la gran pantalla del siglo XX.",
-   "pilar": "global",
+   "titulo": "Muere a los 93 años Michael Caine, referente emblemático del cine británico",
+   "resumen": "El veterano actor londinense, ganador de dos premios Óscar y protagonista de cintas históricas como 'The Italian Job' o la trilogía de 'Batman', ha fallecido a los 93 años. Su trayectoria se extendió durante siete décadas a lo largo de más de 100 largometrajes.",
+   "porQue": "Supone la despedida de uno de los intérpretes más respetados y representativos de la cultura cinematográfica mundial del siglo XX.",
+   "pilar": "ultima",
    "etiquetas": [
     "cine",
     "cultura",
-    "obituario"
+    "obituario",
+    "reino unido"
    ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "BBC Mundo",
    "fuentes": [
     "BBC Mundo",
@@ -98,8 +99,8 @@
     "DW Español"
    ],
    "url": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-01T18:01:00.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-01T20:13:33.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -150,15 +151,15 @@
   },
   {
    "id": "46f434f88066",
-   "titulo": "Eisenkot sella un acuerdo para echar a Netanyahu en Israel",
-   "resumen": "El pacto con el partido de Bennett permitirá formar un Ejecutivo en minoría con apoyo ultraortodoxo y al menos una formación árabe. El previsible nuevo primer ministro ya ha mantenido una primera conversación telefónica con Donald Trump.",
-   "porQue": "Representa un giro político mayúsculo en Israel tras años de mandato de Benjamin Netanyahu y abre una nueva etapa diplomática con Estados Unidos.",
+   "titulo": "Gadi Eisenkot pacta una coalición de gobierno para desbancar a Netanyahu en Israel",
+   "resumen": "El dirigente opositor Gadi Eisenkot ha cerrado un pacto con el partido de Naftali Bennett para articular un Ejecutivo en minoría con apoyos externos. El acuerdo, que aspira a poner fin al mandato de Benjamin Netanyahu, se produce tras un primer contacto telefónico con Donald Trump.",
+   "porQue": "Supondría el relevo de Netanyahu tras años de hegemonía y un giro crucial en la estrategia política y militar en Oriente Próximo.",
    "pilar": "geopolitica",
    "etiquetas": [
     "israel",
     "netanyahu",
-    "eisenkot",
-    "eeuu"
+    "oriente próximo",
+    "trump"
    ],
    "importancia": 8,
    "fuente": "El País",
@@ -547,6 +548,50 @@
    ],
    "url": "https://www.eldiario.es/canariasahora/migraciones/350-personas-llegan-canarias-ultimas-horas-cayucos-16-menores-bordo_1_13709595.html",
    "fecha": "2026-12-01T20:37:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4d35a0ac4813",
+   "titulo": "El PSOE propone a Francina Armengol para dirigir la gestora tras la dimisión de Sánchez",
+   "resumen": "La dirección socialista ha solicitado a la secretaria general balear que lidere la comisión gestora encargada de convocar el congreso extraordinario que elegirá un nuevo liderazgo. En paralelo, el Gobierno saliente ha iniciado contactos técnicos con el PP para organizar el traspaso de poderes.",
+   "porQue": "Abre formalmente el relevo interno en el socialismo y activa los engranajes institucionales de la transición tras las elecciones generales.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "psoe",
+    "elecciones",
+    "política"
+   ],
+   "importancia": 7,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/illes-balears/noticia-psoe-pide-armengol-lidere-comision-gestora-dimision-sanchez-20261201223800.html",
+   "fecha": "2026-12-01T21:38:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7975b25b5b6b",
+   "titulo": "El Gobierno venezolano de Delcy Rodríguez anuncia indultos para presos políticos",
+   "resumen": "La presidenta encargada de Venezuela ha prometido medidas de gracia destinadas a detenidos políticos y presos en situación vulnerable. El pronunciamiento se produce en medio de la disputa con la oposición liderada por María Corina Machado y sin un calendario electoral fijado.",
+   "porQue": "Representa un gesto destinado a aliviar la presión internacional sobre Caracas y reconfigurar la correlación de fuerzas con la disidencia.",
+   "pilar": "global",
+   "etiquetas": [
+    "venezuela",
+    "derechos humanos",
+    "presos políticos",
+    "latinoamérica"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/america/2026-12-01/delcy-rodriguez-anuncia-indultos-en-venezuela.html",
+   "fecha": "2026-12-01T21:00:12.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-01T19:24:02.022Z",
- "actualizado": "2026-12-01T19:24:02.022Z",
+ "actualizado": "2026-12-01T20:59:48.267Z",
  "modo": "ia",
  "top3": [
   "5a6d3676b4c6",
@@ -150,14 +150,15 @@
   },
   {
    "id": "46f434f88066",
-   "titulo": "Eisenkot sella un acuerdo en Israel para formar un Gobierno en minoría",
-   "resumen": "El pacto político alcanzado con el partido de Bennett busca desplazar del poder a Benjamín Netanyahu. La nueva fórmula gubernamental contaría con el apoyo condicionado de formaciones ultraortodoxas y árabes.",
-   "porQue": "Puede propiciar un giro político histórico en Oriente Medio y alterar la interlocución internacional de Israel.",
+   "titulo": "Eisenkot sella un acuerdo para echar a Netanyahu en Israel",
+   "resumen": "El pacto con el partido de Bennett permitirá formar un Ejecutivo en minoría con apoyo ultraortodoxo y al menos una formación árabe. El previsible nuevo primer ministro ya ha mantenido una primera conversación telefónica con Donald Trump.",
+   "porQue": "Representa un giro político mayúsculo en Israel tras años de mandato de Benjamin Netanyahu y abre una nueva etapa diplomática con Estados Unidos.",
    "pilar": "geopolitica",
    "etiquetas": [
     "israel",
     "netanyahu",
-    "oriente medio"
+    "eisenkot",
+    "eeuu"
    ],
    "importancia": 8,
    "fuente": "El País",
@@ -166,8 +167,8 @@
     "El País Internacional"
    ],
    "url": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
-   "fecha": "2026-12-01T18:02:02.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-01T19:38:38.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -459,6 +460,94 @@
    "url": "https://www.20minutos.es/cultura/oxford-elige-slopaganda-como-palabra-ano-debido-impacto-inteligencia-artificial-sociedad_7068358_0.html",
    "fecha": "2026-12-01T18:06:15.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "3c3bf9ad4084",
+   "titulo": "Sánchez ofrecerá a Feijóo un equipo de transición ministerial",
+   "resumen": "El presidente saliente ha designado al ministro Félix Bolaños y a su jefe de gabinete, Diego Rubio, como interlocutores para facilitar el aterrizaje del PP. Ambos líderes se reunirán para consensuar la postura de España ante el Consejo Europeo.",
+   "porQue": "Garantiza un traspaso de poderes ordenado y una postura institucional común en la política exterior española en un momento clave.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "psoe",
+    "pp",
+    "gobierno"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/politica/sanchez-ofrecera-feijoo-equipo-transicion-ministerial-facilitar-aterrizaje-nuevo-gobierno_1_13709087.html",
+   "fecha": "2026-12-01T20:16:23.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "960bb592f6ee",
+   "titulo": "La restricción migratoria de Trump frena la economía y reduce población",
+   "resumen": "Un nuevo informe detalla que el crecimiento del PIB estadounidense se reducirá este año unas dos décimas debido a la menor llegada y salida de inmigrantes. La política de mano dura empieza a tener un impacto macroeconómico medible.",
+   "porQue": "Muestra las consecuencias económicas directas de las políticas migratorias restrictivas sobre el crecimiento y la demografía de una potencia global.",
+   "pilar": "economia",
+   "etiquetas": [
+    "eeuu",
+    "trump",
+    "economia",
+    "inmigracion"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "fecha": "2026-12-01T19:57:38.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "bcf69291fa49",
+   "titulo": "Alerta espacial: una bomba nuclear en órbita destruiría el 98% de satélites",
+   "resumen": "Nuevos cálculos científicos advierten de la extrema vulnerabilidad de la infraestructura espacial actual ante un hipotético ataque nuclear en órbita. El estudio subraya los riesgos de la creciente militarización del espacio exterior.",
+   "porQue": "Pone de relieve una amenaza existencial invisible para las comunicaciones globales, la economía digital y la seguridad internacional.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "espacio",
+    "satelites",
+    "seguridad",
+    "ciencia"
+   ],
+   "importancia": 8,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana",
+   "fecha": "2026-12-01T19:30:23.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "5e7a45680416",
+   "titulo": "Más de 350 personas llegan a Canarias en varias embarcaciones",
+   "resumen": "Nuevos cayucos, con al menos 16 menores a bordo, han arribado en las últimas horas a los puertos de El Hierro y Tenerife. La llegada de migrantes contrasta con la persistencia de tragedias recientes en rutas alternativas del Atlántico.",
+   "porQue": "Evidencia la continuidad de la crisis migratoria en la frontera sur de Europa y la presión constante sobre los recursos de las islas.",
+   "pilar": "global",
+   "etiquetas": [
+    "migracion",
+    "canarias",
+    "africa",
+    "espana"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/canariasahora/migraciones/350-personas-llegan-canarias-ultimas-horas-cayucos-16-menores-bordo_1_13709595.html",
+   "fecha": "2026-12-01T20:37:10.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

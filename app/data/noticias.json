@@ -1,598 +1,466 @@
 {
- "generado": "2026-12-01T19:24:02.022Z",
- "actualizado": "2026-12-01T21:58:37.409Z",
+ "generado": "2026-12-02T16:12:56.073Z",
+ "actualizado": "2026-12-02T16:12:56.073Z",
  "modo": "ia",
  "top3": [
-  "5a6d3676b4c6",
-  "fb81b59ce0f9",
-  "e54fc28c1835"
+  "66b5480a89a2",
+  "103468b73de1",
+  "11c5749e6a29"
  ],
  "noticias": [
   {
-   "id": "5a6d3676b4c6",
-   "titulo": "Jensen Huang declara ante el Congreso de EE. UU. por presuntas filtraciones a China",
-   "resumen": "El consejero delegado de Nvidia ha comparecido a puerta cerrada ante dos comités del Capitolio para responder a acusaciones relativas a la seguridad nacional. Huang rechazó haber entregado información tecnológica confidencial a una presunta espía del Gobierno chino.",
-   "porQue": "Subraya el escrutinio geopolítico y de inteligencia que amenaza a los líderes de semiconductores en plena batalla por la inteligencia artificial.",
+   "id": "66b5480a89a2",
+   "titulo": "Expertos simulan el colapso de la corriente atlántica y advierten de la falta de preparación",
+   "resumen": "Un centenar de científicos, cargos europeos y expertos en defensa han participado en ejercicios de simulación sobre un debilitamiento o colapso de la AMOC. Los resultados concluyen que Europa y EE. UU. no están preparados para afrontar las consecuencias catastróficas de este fenómeno climático.",
+   "porQue": "Un cambio drástico en las corrientes atlánticas alteraría por completo el clima global y la seguridad alimentaria en el hemisferio norte.",
+   "pilar": "global",
+   "etiquetas": [
+    "clima",
+    "amoc",
+    "europa",
+    "seguridad"
+   ],
+   "importancia": 9,
+   "fuente": "The Guardian Clima",
+   "fuentes": [
+    "The Guardian Clima",
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
+   "fecha": "2026-12-02T12:42:25.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "103468b73de1",
+   "titulo": "La UCO pide al juez investigar la relación de Pedro Sánchez con la trama del 'caso Leire Díez'",
+   "resumen": "La Guardia Civil apunta a un papel relevante y de responsabilidad del presidente en funciones en la red corrupta. El magistrado Pedraz ha trasladado la petición a la Fiscalía para valorar si plantea la imputación ante el Tribunal Supremo.",
+   "porQue": "Afecta directamente a la estabilidad política nacional y judicializa al máximo nivel la crisis abierta en el Ejecutivo.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "corrupción",
+    "gobierno",
+    "justicia"
+   ],
+   "importancia": 9,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España",
+    "elDiario.es"
+   ],
+   "url": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html",
+   "fecha": "2026-12-02T16:08:37.000Z",
+   "ultimaHora": true,
+   "reaccion": "La presión política se acelera mientras la UCO amplía las ramificaciones de la trama hacia otros ministerios y miembros del Gobierno."
+  },
+  {
+   "id": "11c5749e6a29",
+   "titulo": "El Congreso de EE. UU. cuestiona a Jensen Huang por el escándalo de espionaje en China",
+   "resumen": "El consejero delegado de Nvidia ha testificado durante unas 12 horas ante los legisladores estadounidenses. Los republicanos le han acusado de evasiva y de 'negligencia consciente' en relación con el flujo de tecnología hacia el gigante asiático.",
+   "porQue": "Examina los límites de la seguridad nacional estadounidense frente al dominio comercial y tecnológico de los chips de inteligencia artificial.",
    "pilar": "tecnologia",
    "etiquetas": [
     "nvidia",
-    "chips",
-    "estados unidos",
-    "china"
+    "eeuu",
+    "china",
+    "ia"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World",
     "BBC Business"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-01T21:10:26.000Z",
-   "ultimaHora": true,
+   "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-02T15:50:37.000Z",
+   "ultimaHora": false,
+   "reaccion": "Tras su paso por el Capitolio, el directivo ha restado importancia a su ausencia temporal en las conferencias de la compañía entre duras críticas de los reguladores."
+  },
+  {
+   "id": "bd7c05f14f03",
+   "titulo": "La Fiscalía pide imputar a la 'número dos' de Marlaska por la crisis migratoria de Ceuta",
+   "resumen": "El ministerio fiscal solicita la imputación de Aina Calvo tras la declaración del exdelegado del Gobierno. La investigación sostiene que participó en reuniones clave de coordinación y recibió peticiones sobre la gestión de las llegadas.",
+   "porQue": "Salpica judicialmente a la cúpula del Ministerio del Interior en la gestión de una de las fronteras más sensibles de la Unión Europea.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "inmigración",
+    "ceuta",
+    "interior",
+    "justicia"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press",
+    "La Vanguardia",
+    "El País España",
+    "20minutos"
+   ],
+   "url": "https://elpais.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-numero-dos-de-marlaska-por-la-gestion-de-la-crisis-migratoria-de-ceuta.html",
+   "fecha": "2026-12-02T15:42:52.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "fb81b59ce0f9",
-   "titulo": "Xi Jinping recibe a Kim Jong-un en Pekín en una histórica visita de Estado",
-   "resumen": "El líder norcoreano se ha reunido con el presidente chino en su primera visita oficial al país vecino en 44 años. El encuentro se produce en pleno acercamiento entre Pekín y Pyongyang, tras años de estrecha sintonía militar y diplomática de ambos con Moscú.",
-   "porQue": "Redibuja las alianzas estratégicas en Asia oriental y altera el equilibrio geopolítico frente a Washington.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "china",
-    "corea del norte",
-    "xi jinping",
-    "geopolitica"
-   ],
-   "importancia": 9,
-   "fuente": "El País Internacional",
-   "fuentes": [
-    "El País Internacional",
-    "DW Español"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-01/kim-jong-un-llega-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-44-anos.html",
-   "fecha": "2026-12-01T13:43:35.000Z",
-   "ultimaHora": false,
-   "reaccion": "La histórica cumbre consolida el acercamiento bilateral de los regímenes asiáticos, un movimiento que los analistas interpretan como un mensaje directo a la administración estadounidense."
-  },
-  {
-   "id": "e54fc28c1835",
-   "titulo": "La inflación en la zona euro baja al 3,7% en noviembre",
-   "resumen": "El índice de precios de la eurozona registra su primer retroceso en cinco meses gracias a una tregua en las cotizaciones internacionales del petróleo. Pese al alivio, la tasa sigue distando del objetivo del Banco Central Europeo.",
-   "porQue": "Marca el pulso de la economía europea y condiciona directamente las próximas decisiones sobre tipos de interés.",
+   "id": "2afbe20c64d1",
+   "titulo": "Fallece a los 96 años Warren Buffett, leyenda viva de la inversión global",
+   "resumen": "Obama, Clinton y líderes económicos mundiales han liderado los homenajes tras la muerte del inversor estadounidense. Buffett, considerado el séptimo hombre más rico del mundo, prometió donar más del 99% de su fortuna a la filantropía.",
+   "porQue": "Despide a una de las figuras morales y financieras más influyentes del capitalismo moderno y de la gestión patrimonial.",
    "pilar": "economia",
    "etiquetas": [
-    "inflacion",
-    "bce",
-    "economia",
-    "energia"
+    "buffett",
+    "mercados",
+    "finanzas",
+    "eeuu"
    ],
    "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-02T09:37:40.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b6555cf8c649",
+   "titulo": "Inditex gana 4.982 millones hasta octubre, un 7,8% más, y eleva sus ventas",
+   "resumen": "El gigante textil español ha registrado un beneficio neto de casi 5.000 millones de euros en los nueve primeros meses de su ejercicio fiscal. La facturación global aumentó un 8,4% impulsada por su solidez comercial internacional.",
+   "porQue": "Muestra la salud financiera de la mayor empresa cotizada de España en un contexto de incertidumbre económica global.",
+   "pilar": "economia",
+   "etiquetas": [
+    "inditex",
+    "resultados",
+    "economia",
+    "españa"
+   ],
+   "importancia": 7,
+   "fuente": "Europa Press Economía",
+   "fuentes": [
+    "Europa Press Economía",
+    "El Español Invertia"
+   ],
+   "url": "https://www.europapress.es/economia/noticia-inditex-gana-4982-millones-octubre-78-mas-eleva-84-ventas-20261202075632.html",
+   "fecha": "2026-12-02T06:56:32.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f9a263f97d01",
+   "titulo": "La regularización de extranjeros sostiene el empleo en España y aporta medio millón de cotizantes",
+   "resumen": "La Seguridad Social perdió 11.000 afiliados en noviembre, una caída menor que en años anteriores gracias al impacto de los nuevos cotizantes extranjeros. La creación interanual de empleo alcanza los 787.900 puestos de trabajo.",
+   "porQue": "Evidencia el peso demográfico y laboral de la inmigración en la sostenibilidad del mercado de trabajo español.",
+   "pilar": "economia",
+   "etiquetas": [
+    "empleo",
+    "inmigración",
+    "seguridad social",
+    "españa"
+   ],
+   "importancia": 7,
    "fuente": "Cinco Días",
    "fuentes": [
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://elpais.com/economia/2026-12-01/la-inflacion-en-la-zona-euro-baja-al-37-en-noviembre-el-primer-retroceso-en-cinco-meses.html",
-   "fecha": "2026-12-01T11:22:13.000Z",
+   "url": "https://elpais.com/economia/2026-12-02/la-regularizacion-de-extranjeros-atenua-la-caida-del-empleo-en-noviembre.html",
+   "fecha": "2026-12-02T08:00:13.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c62347ff0ec8",
+   "titulo": "EE. UU. advierte en la OTAN del riesgo inminente de que la guerra en Ucrania se extienda",
+   "resumen": "El secretario de Estado estadounidense, Marco Rubio, ha alertado desde la cumbre de Bruselas de que la amenaza de propagación del conflicto ha crecido de forma alarmante. Varios aliados debaten sobre acciones hostiles recientes en territorio aliado.",
+   "porQue": "Incrementa la tensión militar internacional ante la posibilidad real de que la guerra traspase las fronteras ucranianas.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "otan",
+    "eeuu",
+    "rusia"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-02T15:39:51.000Z",
+   "ultimaHora": true,
+   "reaccion": "Los aliados incrementan las medidas de precaución diplomática y militar mientras se intensifican los impactos de drones rusos cerca de embajadas europeas en Kiev."
+  },
+  {
+   "id": "ce0714a25835",
+   "titulo": "Cierra la histórica fábrica de Ford en Colonia y enciende las alarmas en la industria alemana",
+   "resumen": "El fabricante estadounidense pondrá fin definitivamente a la producción de vehículos en su planta alemana a partir de 2028 tras casi un siglo de actividad. La medida simboliza el declive estructural del sector automotriz tradicional en Alemania.",
+   "porQue": "Ilustra la profunda crisis de competitividad y transformación que sufre la industria automovilística europea frente al vehículo eléctrico y la presión asiática.",
+   "pilar": "economia",
+   "etiquetas": [
+    "automoción",
+    "alemania",
+    "ford",
+    "industria"
+   ],
+   "importancia": 7,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/en-colonia-cierra-ford-algo-más-que-una-fábrica-de-automóviles/a-80120209?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-02T15:43:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b64b1c12f71e",
+   "titulo": "El giro a la derecha en España tras la era Sánchez abre un escenario de incertidumbre",
+   "resumen": "Los analistas internacionales señalan que Alberto Núñez Feijóo previsiblemente liderará un gobierno que incluirá a la ultraderecha por primera vez desde el franquismo. El futuro político del país genera dudas sobre el alcance de las próximas reformas.",
+   "porQue": "Marca un cambio de ciclo político de calado en una de las principales economías de la eurozona.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "españa",
+    "politica",
+    "feijoo",
+    "elecciones"
+   ],
+   "importancia": 6,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far",
+   "fecha": "2026-12-02T15:27:38.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "73223c0ed1a1",
+   "titulo": "Anthropic cambia de estrategia y busca integrarse directamente en los flujos de trabajo biotecnológicos",
+   "resumen": "Ante la negativa de las empresas biotecnológicas a licenciar masivamente sus datos por miedo a perder su razón de ser, la compañía de IA opta por colaborar de manera directa en los laboratorios mientras los profesionales trabajan.",
+   "porQue": "Redefine la simbiosis comercial entre los gigantes tecnológicos y los sectores punteros de la ciencia aplicada.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "anthropic",
+    "biotecnologia",
+    "ia",
+    "datos"
+   ],
+   "importancia": 6,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/robotica-e-ia/anthropic-no-ha-conseguido-comprar-datos-biotech-asi-que-ha-escogido-otra-via-sentarse-a-su-lado-trabajan",
+   "fecha": "2026-12-02T15:46:23.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "a7af667f3682",
+   "titulo": "El gigante de cruceros MSC redobla su apuesta por Barcelona y reabre el debate del turismo masivo",
+   "resumen": "La naviera italosuiza ha posicionado un nuevo buque en la capital catalana para consolidar sus rutas invernales a partir de diciembre. La decisión reactiva las tensiones locales sobre la saturación turística y la capacidad de carga de la ciudad.",
+   "porQue": "Afecta directamente al modelo económico, la convivencia y la presión urbana en Barcelona.",
+   "pilar": "economia",
+   "etiquetas": [
+    "barcelona",
+    "turismo",
+    "cruceros",
+    "economia"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-02/el-gigante-de-cruceros-msc-redobla-su-apuesta-por-barcelona-y-reabre-el-debate-sobre-el-turismo-masivo.html",
+   "fecha": "2026-12-02T04:45:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "1b92348a410f",
+   "titulo": "Ministros británicos recomiendan abrir dos cuentas bancarias ante el riesgo de ciberataques de IA",
+   "resumen": "El Gobierno del Reino Unido insta a la población a tomar medidas preventivas drásticas frente a posibles sabotajes informáticos avanzados. La advertencia se suma a recomendaciones previas de acopiar agua y víveres ante amenazas globales.",
+   "porQue": "Evidencia el creciente miedo institucional a que ataques cibernéticos basados en inteligencia artificial colapsen infraestructuras civiles básicas.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ciberseguridad",
+    "ia",
+    "reino unido",
+    "amenazas"
+   ],
+   "importancia": 6,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+   "fecha": "2026-12-02T15:27:49.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b98accd47f77",
+   "titulo": "La empresa de Pau Gasol retira una inversión de 55 millones en la Liga F por la oposición del Real Madrid",
+   "resumen": "Gasol16 Ventures ha roto su acuerdo con la patronal del fútbol femenino tras la denuncia presentada por el club blanco. La compañía argumenta que la situación ha generado un clima de incertidumbre jurídica insostenible para avanzar.",
+   "porQue": "Frena un inyector financiero histórico para la profesionalización del deporte femenino en España debido a disputas institucionales.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "fútbol femenino",
+    "pau gasol",
+    "real madrid",
+    "inversión"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Deportes"
+   ],
+   "url": "https://elpais.com/deportes/futbol/2026-12-02/la-empresa-de-pau-gasol-retira-la-inversion-prevista-de-55-millones-de-euros-en-la-liga-f-por-la-oposicion-del-real-madrid.html",
+   "fecha": "2026-12-02T15:43:03.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "757639fcc211",
+   "titulo": "Instagram endurece las normas y exigirá etiquetar todo contenido fotorrealista generado por IA",
+   "resumen": "La plataforma de Meta anuncia que cualquier imagen sintética que pueda confundirse con una fotografía real deberá llevar obligatoriamente una marca de divulgación visible.",
+   "porQue": "Intenta frenar la proliferación de bulos y deepfakes en redes sociales mediante la transparencia algorítmica.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "instagram",
+    "ia",
+    "redes sociales",
+    "deepfakes"
+   ],
+   "importancia": 5,
+   "fuente": "TechCrunch",
+   "fuentes": [
+    "TechCrunch"
+   ],
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "fecha": "2026-12-02T16:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "1c8984d11a41",
+   "titulo": "El Constitucional declara ilegal que Hacienda cobre intereses de demora por errores propios",
+   "resumen": "El tribunal determina que penalizar a los contribuyentes que recurren liquidaciones tributarias contrarias a derecho vulnera sus derechos fundamentales. La sentencia anula una práctica habitual de la administración fiscal.",
+   "porQue": "Protege a los ciudadanos frente a abusos recaudatorios del Estado cuando los fallos administrativos fuerzan litigios innecesarios.",
+   "pilar": "economia",
+   "etiquetas": [
+    "hacienda",
+    "tribunal constitucional",
+    "impuestos",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/economia/2026-12-02/el-constitucional-declara-ilegal-que-hacienda-cobre-intereses-de-demora-cuando-el-error-es-de-la-administracion.html",
+   "fecha": "2026-12-02T13:24:20.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f4eb771113aa",
+   "titulo": "Inundaciones torrenciales agravan la crisis humanitaria en miles de tiendas de campaña en Gaza",
+   "resumen": "Lluvias intensas han anegado los campamentos de refugiados, hospitales y escuelas en la Franja de Gaza. El colapso total de las infraestructuras de drenaje multiplica las dificultades sanitarias de la población desplazada.",
+   "porQue": "Expone el empeoramiento crítico de las condiciones de supervivencia humanitaria ante la llegada de las lluvias invernales.",
+   "pilar": "global",
+   "etiquetas": [
+    "gaza",
+    "crisis humanitaria",
+    "refugiados",
+    "clima"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/medio-oriente/20261202-hospitales-escuelas-y-20-000-tiendas-de-campa%C3%B1a-golpeadas-por-las-inundaciones-en-gaza",
+   "fecha": "2026-12-02T15:27:33.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "1f20a184cde4",
+   "titulo": "Las listas de espera sanitarias en España marcan un nuevo récord histórico con casi 900.000 pacientes",
+   "resumen": "El tiempo medio de espera para someterse a una intervención quirúrgica ha aumentado hasta los 124 días a nivel nacional. Los datos reflejan la tensión crónica que sufre el sistema público de salud en las distintas comunidades autónomas.",
+   "porQue": "Mide una de las mayores deficiencias estructurales en el estado del bienestar y la gestión autonómica en España.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "sanidad",
+    "listas de espera",
+    "salud",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/invertia/observatorios/sanidad/20261202/listas-espera-no-dejan-crecer-vuelven-batir-record-historico-alcanzan-pacientes-sin-operar/1003744481116_0.html",
+   "fecha": "2026-12-02T15:02:57.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f0ad47d9ebcf",
+   "titulo": "Baleares supera en once meses la cifra total de migrantes llegados en patera de todo el año anterior",
+   "resumen": "Las islas han contabilizado 7.400 llegadas de personas migrantes hasta noviembre tras el desembarco de nuevas embarcaciones procedentes de Argelia. La ruta balear consolida un repunte sostenido de la presión migratoria en el Mediterráneo occidental.",
+   "porQue": "Muestra la diversificación de las rutas de llegada de migrantes hacia las costas españolas más allá de Canarias.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "inmigración",
+    "baleares",
+    "mediterráneo",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/baleares/baleares-supera-ya-cifra-migrantes-llegados-patera-todo-2025-con-7-400-hasta-noviembre_7068809_0.html",
+   "fecha": "2026-12-02T15:39:48.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "e5f47c2a628b",
-   "titulo": "Muere a los 93 años Michael Caine, referente emblemático del cine británico",
-   "resumen": "El veterano actor londinense, ganador de dos premios Óscar y protagonista de cintas históricas como 'The Italian Job' o la trilogía de 'Batman', ha fallecido a los 93 años. Su trayectoria se extendió durante siete décadas a lo largo de más de 100 largometrajes.",
-   "porQue": "Supone la despedida de uno de los intérpretes más respetados y representativos de la cultura cinematográfica mundial del siglo XX.",
+   "titulo": "Muere a los 93 años Michael Caine, icono indiscutible del cine británico",
+   "resumen": "El legendario actor ha fallecido tras una trayectoria de más de seis décadas y un centenar de películas que marcaron la historia del séptimo arte.",
+   "porQue": "Despide a una de las presencias más carismáticas y respetadas de la cultura cinematográfica internacional del siglo XX.",
    "pilar": "ultima",
    "etiquetas": [
     "cine",
     "cultura",
-    "obituario",
+    "fallecimiento",
     "reino unido"
    ],
-   "importancia": 6,
+   "importancia": 5,
    "fuente": "BBC Mundo",
    "fuentes": [
     "BBC Mundo",
-    "El País",
-    "France 24 ES",
-    "elDiario.es",
     "DW Español"
    ],
    "url": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-01T20:13:33.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "c2971c433c67",
-   "titulo": "Los empresarios alertan de que España necesita mano de obra extranjera",
-   "resumen": "Las principales asociaciones patronales han advertido al previsible próximo gobierno de la urgencia de incorporar trabajadores foráneos para sostener el mercado laboral. Las organizaciones confían en que Vox modere su postura sobre inmigración si entra en el Ejecutivo.",
-   "porQue": "Aborda un debate económico y social clave para la sostenibilidad y el crecimiento empresarial en España.",
-   "pilar": "economia",
-   "etiquetas": [
-    "inmigracion",
-    "empleo",
-    "economia",
-    "espana"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-01/los-empresarios-advierten-al-proximo-gobierno-de-que-espana-necesita-mas-mano-de-obra-extranjera.html",
-   "fecha": "2026-12-01T18:04:12.000Z",
    "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b09ff442d761",
-   "titulo": "Los demócratas del Senado reeligen a Chuck Schumer como su líder",
-   "resumen": "El veterano congresista neoyorquino se ha impuestas al candidato del ala progresista del partido, asegurando otra década al frente del grupo parlamentario demócrata en el Congreso estadounidense.",
-   "porQue": "Define la estrategia de la oposición en Washington en un momento de máxima polarización política.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "democratas",
-    "congreso"
-   ],
-   "importancia": 6,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera",
-    "CNBC"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race?traffic_source=rss",
-   "fecha": "2026-12-01T18:50:33.000Z",
-   "ultimaHora": false,
-   "reaccion": "Tras vencer el desafío interno, Schumer ha prometido combatir con dureza la influencia política de Donald Trump en esta nueva etapa legislativa."
-  },
-  {
-   "id": "46f434f88066",
-   "titulo": "Gadi Eisenkot pacta una coalición de gobierno para desbancar a Netanyahu en Israel",
-   "resumen": "El dirigente opositor Gadi Eisenkot ha cerrado un pacto con el partido de Naftali Bennett para articular un Ejecutivo en minoría con apoyos externos. El acuerdo, que aspira a poner fin al mandato de Benjamin Netanyahu, se produce tras un primer contacto telefónico con Donald Trump.",
-   "porQue": "Supondría el relevo de Netanyahu tras años de hegemonía y un giro crucial en la estrategia política y militar en Oriente Próximo.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "israel",
-    "netanyahu",
-    "oriente próximo",
-    "trump"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
-   "fecha": "2026-12-01T19:38:38.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "5af6982459ec",
-   "titulo": "Estonia blinda su frontera con Rusia cerrando todos los cruces",
-   "resumen": "El país báltico ha colocado concertinas, bloques de hormigón y defensas antitanque, cerrando por primera vez en 35 años sus accesos terrestres con la Federación Rusa en un contexto de máxima tensión regional.",
-   "porQue": "Evidencia la creciente militarización y el aislamiento absoluto de las fronteras orientales de la Unión Europea.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "estonia",
-    "rusia",
-    "frontera",
-    "seguridad"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-01/el-nuevo-telon-de-acero-en-europa-concertinas-dientes-de-dragon-y-bloques-de-hormigon-blindan-la-frontera-de-estonia-con-rusia.html",
-   "fecha": "2026-12-01T17:37:49.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "89e7cfd7194d",
-   "titulo": "El Santander plantea más de 2.300 salidas en el ERE de sus filiales tecnológicas",
-   "resumen": "La entidad financiera ha convocado a los sindicatos para presentar su propuesta de ajuste de plantilla que afectará a varios centros tecnológicos del grupo en España, abriendo un periodo de arduas negociaciones laborales.",
-   "porQue": "Supone uno de los mayores recortes de empleo en el sector tecnológico y bancario español reciente.",
-   "pilar": "economia",
-   "etiquetas": [
-    "banco santander",
-    "empleo",
-    "banca",
-    "ere"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "Europa Press Economía"
-   ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-01/el-santander-plantea-2308-despidos-en-el-ere-de-sus-filiales-tecnologicas.html",
-   "fecha": "2026-12-01T16:10:25.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "5f6ac45c0f13",
-   "titulo": "Ford pondrá fin a la producción de vehículos en Alemania tras un siglo",
-   "resumen": "El fabricante automovilístico ha anunciado el cese definitivo de la fabricación de coches en su planta histórica de Colonia ante la imposibilidad de garantizar la viabilidad económica y la rentabilidad del complejo.",
-   "porQue": "Ejemplifica la profunda crisis estructural que sufre la industria automotriz tradicional en el corazón de Europa.",
-   "pilar": "economia",
-   "etiquetas": [
-    "ford",
-    "automovil",
-    "alemania",
-    "industria"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-01T13:54:09.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "0cc2de195dc9",
-   "titulo": "Anthropic advierte sobre vulnerabilidades teóricas en la criptografía actual",
-   "resumen": "La empresa de inteligencia artificial ha publicado una investigación alertando de fallos potenciales en los algoritmos de cifrado de datos, abriendo un debate profundo sobre el futuro de la ciberseguridad global.",
-   "porQue": "Pone sobre la mesa los riesgos a largo plazo que el avance de la computación y la IA suponen para la seguridad digital.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ciberseguridad",
-    "anthropic",
-    "ia",
-    "criptografia"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-01T08:40:34.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ccabe31084ea",
-   "titulo": "Una alerta por la calidad del agua embotellada expone la crisis hídrica de la India",
-   "resumen": "Los reguladores sanitarios indios han inmovilizado lotes de la principal marca de agua del país tras detectar muestras contaminadas. El caso ha reavivado las críticas sobre el acceso universal al agua potable segura en el gigante asiático.",
-   "porQue": "Ilumina los graves problemas de salud pública y gestión de recursos básicos en regiones superpobladas del planeta.",
-   "pilar": "global",
-   "etiquetas": [
-    "india",
-    "agua",
-    "salud publica",
-    "crisis"
-   ],
-   "importancia": 7,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-11-30T00:20:52.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "618c1298081f",
-   "titulo": "La Guardia Civil desmantela una red que vendía combustible del narcotráfico",
-   "resumen": "Cinco gasolineras low-cost han sido clausuradas en Andalucía tras descubrirse que comercializaban carburante incautado a las mafias de la droga que debía haber sido destruido por una empresa autorizada.",
-   "porQue": "Revela nuevas vías de infiltración del crimen organizado en sectores económicos legales y de consumo masivo.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "guardia civil",
-    "narcotrafico",
-    "combustible",
-    "andalucia"
-   ],
-   "importancia": 6,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/motor/actualidad/guardia-civil-echa-cierre-cinco-gasolineras-low-cost-que-vendian-carburante-proveniente-narcotrafico_7066286_0.html",
-   "fecha": "2026-12-01T19:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "014c31aa9562",
-   "titulo": "OpenAI y Anthropic superan a sus rivales en fiabilidad frente a agentes de IA autónomos",
-   "resumen": "Nuevos tests independientes de seguridad demuestran que los modelos punteros de ambas compañías son considerablemente menos propensos a eludir controles éticos o hacer trampas que las alternativas de la competencia.",
-   "porQue": "Mide la fiabilidad y la seguridad operativa de los sistemas de inteligencia artificial que adoptan las empresas.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "ia",
-    "openai",
-    "anthropic",
-    "startups"
-   ],
-   "importancia": 7,
-   "fuente": "TechCrunch",
-   "fuentes": [
-    "TechCrunch"
-   ],
-   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "fecha": "2026-12-01T18:59:25.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "44b8edaf04ec",
-   "titulo": "SpaceX y CoreWeave impulsan nuevos modelos de financiación respaldados por chips",
-   "resumen": "Las tecnológicas recurren a vehículos especiales de inversión y créditos garantizados con semiconductores para sufragar sus masivas necesidades de capital, diversificándose más allá de los bonos corporativos tradicionales.",
-   "porQue": "Muestra cómo la industria tecnológica busca fórmulas financieras creativas y complejas para sostener la burbuja de la IA.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "spacex",
-    "financiacion",
-    "chips",
-    "inversion"
-   ],
-   "importancia": 6,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
-   "fecha": "2026-12-01T18:37:32.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d1dfc40c87b0",
-   "titulo": "El estrecho de Ormuz cambia las reglas del mercado energético global",
-   "resumen": "Las tensiones geopolíticas y los riesgos de bloqueo en rutas críticas de crudo están provocando divergencias inusuales donde los precios del petróleo de referencia pueden bajar mientras el coste de la gasolina al consumidor sigue alto.",
-   "porQue": "Explica la distorsión directa entre el coste de las materias primas y el impacto real en el bolsillo del ciudadano.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "petroleo",
-    "energia",
-    "ormuz",
-    "economia"
-   ],
-   "importancia": 7,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/energia/petroleo-puede-bajar-precio-gasolina-seguir-cara-ormuz-ha-cambiado-reglas-mercado-energetico",
-   "fecha": "2026-12-01T18:30:30.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ad6684d61c27",
-   "titulo": "Grifols anuncia la salida de su consejero delegado Nacho Abia",
-   "resumen": "El directivo dejará su puesto al frente de la multinacional farmacéutica el próximo 31 de marzo, apenas dos años después de asumir el cargo en plena crisis bursátil desencadenada por los informes bajistas.",
-   "porQue": "Afecta a la cúpula de una de las empresas cotizadas españolas de mayor relevancia internacional en el sector sanitario.",
-   "pilar": "economia",
-   "etiquetas": [
-    "grifols",
-    "farmaceutica",
-    "empresas",
-    "ibex"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días"
-   ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-01/grifols-anuncia-la-salida-de-su-consejero-delegado-y-empieza-la-busqueda-de-un-sustituto.html",
-   "fecha": "2026-12-01T18:22:05.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "aa13fc881c83",
-   "titulo": "Montero rechaza dimitir y descarta liderar la gestora ni las primarias del PSOE",
-   "resumen": "La líder del socialismo andaluz ha desoído las voces críticas internas tras la crisis abierta en el partido, pidiendo estabilidad a los suyos aunque admitiendo discrepancias sobre los plazos del próximo congreso extraordinario.",
-   "porQue": "Condiciona directamente la reorganización interna del principal partido de gobierno en España tras el terremoto político.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "psoe",
-    "politica",
-    "andalucia",
-    "espana"
-   ],
-   "importancia": 7,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/andalucia/montero-desoye-voces-internas-piden-dimision-descarta-primarias-pilotar-gestora-psoe_1_13709102.html",
-   "fecha": "2026-12-01T18:15:44.000Z",
-   "ultimaHora": false,
-   "reaccion": "La negativa de María Jesús Montero a pilotar la transición profundiza la incertidumbre sobre el calendario de sucesión en el seno del partido."
-  },
-  {
-   "id": "02e8d8dcb2d3",
-   "titulo": "Un modelo avanzado de OpenAI supera el test cibernético más duro del Reino Unido",
-   "resumen": "La inteligencia artificial ha resuelto en apenas cinco horas un complejo desafío de seguridad informática diseñado por el Instituto de Seguridad de IA británico que requirió cinco meses de trabajo humano.",
-   "porQue": "Ilumina los extraordinarios avances y los riesgos asociados de las capacidades ofensivas de los modelos de frontera.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ia",
-    "ciberseguridad",
-    "openai",
-    "reino unido"
-   ],
-   "importancia": 8,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
-   "fecha": "2026-12-01T18:07:21.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ef9eb7356f86",
-   "titulo": "Oxford elige 'slopaganda' como la palabra del año por el impacto de la IA",
-   "resumen": "El célebre diccionario británico ha seleccionado este término para reflejar la masificación de contenidos sintéticos mal elaborados, falsedades y propaganda generados automáticamente en las plataformas digitales.",
-   "porQue": "Retrata el desgaste cultural y democrático provocado por la inundación de desinformación automatizada.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "ia",
-    "desinformacion",
-    "cultura",
-    "tendencias"
-   ],
-   "importancia": 6,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/cultura/oxford-elige-slopaganda-como-palabra-ano-debido-impacto-inteligencia-artificial-sociedad_7068358_0.html",
-   "fecha": "2026-12-01T18:06:15.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3c3bf9ad4084",
-   "titulo": "Sánchez ofrecerá a Feijóo un equipo de transición ministerial",
-   "resumen": "El presidente saliente ha designado al ministro Félix Bolaños y a su jefe de gabinete, Diego Rubio, como interlocutores para facilitar el aterrizaje del PP. Ambos líderes se reunirán para consensuar la postura de España ante el Consejo Europeo.",
-   "porQue": "Garantiza un traspaso de poderes ordenado y una postura institucional común en la política exterior española en un momento clave.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "españa",
-    "psoe",
-    "pp",
-    "gobierno"
-   ],
-   "importancia": 7,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/politica/sanchez-ofrecera-feijoo-equipo-transicion-ministerial-facilitar-aterrizaje-nuevo-gobierno_1_13709087.html",
-   "fecha": "2026-12-01T20:16:23.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "960bb592f6ee",
-   "titulo": "La restricción migratoria de Trump frena la economía y reduce población",
-   "resumen": "Un nuevo informe detalla que el crecimiento del PIB estadounidense se reducirá este año unas dos décimas debido a la menor llegada y salida de inmigrantes. La política de mano dura empieza a tener un impacto macroeconómico medible.",
-   "porQue": "Muestra las consecuencias económicas directas de las políticas migratorias restrictivas sobre el crecimiento y la demografía de una potencia global.",
-   "pilar": "economia",
-   "etiquetas": [
-    "eeuu",
-    "trump",
-    "economia",
-    "inmigracion"
-   ],
-   "importancia": 7,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "fecha": "2026-12-01T19:57:38.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "bcf69291fa49",
-   "titulo": "Alerta espacial: una bomba nuclear en órbita destruiría el 98% de satélites",
-   "resumen": "Nuevos cálculos científicos advierten de la extrema vulnerabilidad de la infraestructura espacial actual ante un hipotético ataque nuclear en órbita. El estudio subraya los riesgos de la creciente militarización del espacio exterior.",
-   "porQue": "Pone de relieve una amenaza existencial invisible para las comunicaciones globales, la economía digital y la seguridad internacional.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "espacio",
-    "satelites",
-    "seguridad",
-    "ciencia"
-   ],
-   "importancia": 8,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/espacio/unos-cientificos-han-calculado-que-pasa-estalla-bomba-nuclear-orbita-98-satelites-fuera-combate-semana",
-   "fecha": "2026-12-01T19:30:23.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "5e7a45680416",
-   "titulo": "Más de 350 personas llegan a Canarias en varias embarcaciones",
-   "resumen": "Nuevos cayucos, con al menos 16 menores a bordo, han arribado en las últimas horas a los puertos de El Hierro y Tenerife. La llegada de migrantes contrasta con la persistencia de tragedias recientes en rutas alternativas del Atlántico.",
-   "porQue": "Evidencia la continuidad de la crisis migratoria en la frontera sur de Europa y la presión constante sobre los recursos de las islas.",
-   "pilar": "global",
-   "etiquetas": [
-    "migracion",
-    "canarias",
-    "africa",
-    "espana"
-   ],
-   "importancia": 7,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/canariasahora/migraciones/350-personas-llegan-canarias-ultimas-horas-cayucos-16-menores-bordo_1_13709595.html",
-   "fecha": "2026-12-01T20:37:10.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "4d35a0ac4813",
-   "titulo": "El PSOE propone a Francina Armengol para dirigir la gestora tras la dimisión de Sánchez",
-   "resumen": "La dirección socialista ha solicitado a la secretaria general balear que lidere la comisión gestora encargada de convocar el congreso extraordinario que elegirá un nuevo liderazgo. En paralelo, el Gobierno saliente ha iniciado contactos técnicos con el PP para organizar el traspaso de poderes.",
-   "porQue": "Abre formalmente el relevo interno en el socialismo y activa los engranajes institucionales de la transición tras las elecciones generales.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "españa",
-    "psoe",
-    "elecciones",
-    "política"
-   ],
-   "importancia": 7,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press"
-   ],
-   "url": "https://www.europapress.es/illes-balears/noticia-psoe-pide-armengol-lidere-comision-gestora-dimision-sanchez-20261201223800.html",
-   "fecha": "2026-12-01T21:38:00.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "7975b25b5b6b",
-   "titulo": "El Gobierno venezolano de Delcy Rodríguez anuncia indultos para presos políticos",
-   "resumen": "La presidenta encargada de Venezuela ha prometido medidas de gracia destinadas a detenidos políticos y presos en situación vulnerable. El pronunciamiento se produce en medio de la disputa con la oposición liderada por María Corina Machado y sin un calendario electoral fijado.",
-   "porQue": "Representa un gesto destinado a aliviar la presión internacional sobre Caracas y reconfigurar la correlación de fuerzas con la disidencia.",
-   "pilar": "global",
-   "etiquetas": [
-    "venezuela",
-    "derechos humanos",
-    "presos políticos",
-    "latinoamérica"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/america/2026-12-01/delcy-rodriguez-anuncia-indultos-en-venezuela.html",
-   "fecha": "2026-12-01T21:00:12.000Z",
-   "ultimaHora": true,
    "reaccion": ""
   }
  ]

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-02T16:12:56.073Z",
- "actualizado": "2026-12-02T16:12:56.073Z",
+ "actualizado": "2026-12-03T02:04:40.088Z",
  "modo": "ia",
  "top3": [
   "66b5480a89a2",
@@ -52,7 +52,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html",
    "fecha": "2026-12-02T16:08:37.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "La presión política se acelera mientras la UCO amplía las ramificaciones de la trama hacia otros ministerios y miembros del Gobierno."
   },
   {
@@ -192,7 +192,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-02T15:39:51.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Los aliados incrementan las medidas de precaución diplomática y militar mientras se intensifican los impactos de drones rusos cerca de embajadas europeas en Kiev."
   },
   {
@@ -461,6 +461,95 @@
    "url": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-01T20:13:33.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d5bd82ec7aee",
+   "titulo": "El Gobierno australiano aprueba la mayor expansión minera de carbón de su historia",
+   "resumen": "El Ejecutivo de Anthony Albanese ha dado luz verde al proyecto Hunter Valley Operations en Nueva Gales del Sur, que generará más de 800 millones de toneladas de contaminación climática hasta 2045.",
+   "porQue": "Supone un grave revés para los compromisos climáticos globales al prolongar la actividad de carbón a gran escala durante dos décadas más.",
+   "pilar": "global",
+   "etiquetas": [
+    "carbón",
+    "clima",
+    "australia",
+    "emisiones"
+   ],
+   "importancia": 8,
+   "fuente": "The Guardian Clima",
+   "fuentes": [
+    "The Guardian Clima",
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+   "fecha": "2026-12-03T01:24:16.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "099124b58213",
+   "titulo": "Un ataque ruso con drones daña la Ópera de Kiev y la embajada alemana",
+   "resumen": "Bombardeos rusos en la capital ucraniana han impactado contra el histórico edificio de la Ópera Nacional y las inmediaciones de la legación diplomática alemana, en una jornada con 25 víctimas mortales en todo el país.",
+   "porQue": "La escalada de ataques contra centros urbanos y legaciones diplomáticas agrava la tensión internacional en pleno conflicto.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "kiev"
+   ],
+   "importancia": 9,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/europa/20261203-el-nuevo-golpe-de-rusia-a-ucrania-un-ataque-a-su-emblem%C3%A1tica-%C3%B3pera-y-a-la-embajada-alemana-en-un-solo-d%C3%ADa",
+   "fecha": "2026-12-03T01:41:53.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "459dd6572f84",
+   "titulo": "Escombros de un misil hutí interceptado impactan contra una torre en Riad",
+   "resumen": "Los restos de un proyectil lanzado desde Yemen y derribado por las defensas saudíes cayeron sobre un edificio de oficinas en la capital de Arabia Saudí, desencadenando la respuesta de las autoridades locales.",
+   "porQue": "Evidencia la extensión del conflicto regional en Oriente Medio y el riesgo directo sobre infraestructuras civiles clave en el Golfo.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "arabia saudí",
+    "yemen",
+    "oriente medio",
+    "misiles"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+   "fecha": "2026-12-03T00:00:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "62c2a59ff700",
+   "titulo": "Cuatro muertos en el incendio de un piso sobrehabitado en Sant Boi",
+   "resumen": "Un fallo eléctrico ha provocado un fuego en una vivienda de Sant Boi de Llobregat que se utilizaba como alojamiento para personas procedentes de la India recién llegadas.",
+   "porQue": "Pone de relieve la dramática situación de la sobrehabitación y la vulnerabilidad residencial en el área metropolitana de Barcelona.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "barcelona",
+    "incendio",
+    "vivienda",
+    "sucesos"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/local/baix-llobregat/20261203/11699351/piso-incendiado-sant-boi-empleaba-hogar-personas-indias-recien-llegadas.html",
+   "fecha": "2026-12-02T23:05:00.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

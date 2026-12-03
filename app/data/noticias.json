@@ -1,24 +1,48 @@
 {
- "generado": "2026-12-02T16:12:56.073Z",
- "actualizado": "2026-12-03T02:04:40.088Z",
+ "generado": "2026-12-03T03:15:44.115Z",
+ "actualizado": "2026-12-03T03:15:44.115Z",
  "modo": "ia",
  "top3": [
-  "66b5480a89a2",
-  "103468b73de1",
-  "11c5749e6a29"
+  "759a4d43a18a",
+  "d5bd82ec7aee",
+  "b3faec28cda5"
  ],
  "noticias": [
   {
-   "id": "66b5480a89a2",
-   "titulo": "Expertos simulan el colapso de la corriente atlántica y advierten de la falta de preparación",
-   "resumen": "Un centenar de científicos, cargos europeos y expertos en defensa han participado en ejercicios de simulación sobre un debilitamiento o colapso de la AMOC. Los resultados concluyen que Europa y EE. UU. no están preparados para afrontar las consecuencias catastróficas de este fenómeno climático.",
-   "porQue": "Un cambio drástico en las corrientes atlánticas alteraría por completo el clima global y la seguridad alimentaria en el hemisferio norte.",
+   "id": "759a4d43a18a",
+   "titulo": "El Foro Económico Mundial prevé una reestructuración de 46 millones de empleos por la IA",
+   "resumen": "El informe vaticina la pérdida de 16 millones de puestos de oficina hasta 2032, compensados por la creación de 30 millones de nuevos empleos en sanidad y construcción. El saldo global será positivo con casi 90 millones de nuevos puestos, aunque exigirá recualificación masiva.",
+   "porQue": "Anticipa la magnitud de la transformación laboral impulsada por la inteligencia artificial y los desafíos de formación para la fuerza de trabajo global.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "empleo",
+    "economia",
+    "futuro"
+   ],
+   "importancia": 9,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-03/la-mutacion-del-empleo-en-tiempos-de-la-ia-16-millones-menos-de-puestos-de-oficina-y-30-millones-mas-en-sanidad-y-construccion.html",
+   "fecha": "2026-12-02T23:01:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d5bd82ec7aee",
+   "titulo": "Australia aprueba la mayor expansión minera de carbón de su historia en Nueva Gales del Sur",
+   "resumen": "El Gobierno de Anthony Albanese ha dado luz verde al proyecto Hunter Valley Operations, que prolongará la actividad y generará más de 800 millones de toneladas de emisiones contaminantes hasta 2045.",
+   "porQue": "Supone un grave revés para los compromisos climáticos globales al priorizar combustibles fósiles de gran impacto a largo plazo.",
    "pilar": "global",
    "etiquetas": [
     "clima",
-    "amoc",
-    "europa",
-    "seguridad"
+    "carbón",
+    "australia",
+    "emisiones"
    ],
    "importancia": 9,
    "fuente": "The Guardian Clima",
@@ -26,46 +50,232 @@
     "The Guardian Clima",
     "The Guardian World"
    ],
-   "url": "https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate",
-   "fecha": "2026-12-02T12:42:25.000Z",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
+   "fecha": "2026-12-03T02:29:51.000Z",
+   "ultimaHora": false,
+   "reaccion": "El Gobierno australiano mantiene su apuesta por los combustibles fósiles a pesar de las crecientes críticas internacionales y los récords de olas de calor en el continente."
+  },
+  {
+   "id": "b3faec28cda5",
+   "titulo": "Al menos seis muertos en un ataque ruso contra una estación de autobuses en Járkiv",
+   "resumen": "Un bombardeo ruso mató al menos a seis personas y dejó 13 heridos en una concurrida terminal de autobuses en el noreste de Ucrania. El ataque se suma a la intensa campaña de misiles y drones que también golpeó infraestructuras civiles en Kiev.",
+   "porQue": "Refleja la continua y devastadora ofensiva sobre áreas civiles ucranianas mientras aumentan los temores de escalada regional.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "ataque"
+   ],
+   "importancia": 8,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES",
+    "DW Español"
+   ],
+   "url": "https://www.france24.com/es/video/20261202-al-menos-seis-muertos-y-varios-heridos-tras-ataque-ruso-contra-estaci%C3%B3n-de-buses-en-j%C3%A1rkiv",
+   "fecha": "2026-12-02T18:16:50.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "84a78bae0f1b",
+   "titulo": "Plus Ultra prevé presentar el concurso de acreedores este viernes",
+   "resumen": "La aerolínea y los sindicatos han roto las negociaciones sin acuerdo para el cierre y el despido de los 659 empleados de la compañía. La presentación del concurso se materializará de forma inminente.",
+   "porQue": "Marca el colapso definitivo de una compañía aérea participada y rescatada con fondos públicos españoles en el pasado.",
+   "pilar": "economia",
+   "etiquetas": [
+    "plus ultra",
+    "aerolíneas",
+    "concurso de acreedores",
+    "empleo"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "20minutos",
+    "Cinco Días",
+    "Europa Press Economía"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-02/plus-ultra-preve-presentar-el-concurso-de-acreedores-este-viernes-segun-los-sindicatos.html",
+   "fecha": "2026-12-02T22:30:46.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6a9dabe24db1",
+   "titulo": "Moody's alerta de que los planes de vivienda de PP y Vox pueden encarecer los precios",
+   "resumen": "La agencia estadounidense advierte de que el lento avance de la construcción y los estímulos fiscales a la demanda propuestos por la derecha agravarán las tensiones de un mercado inmobiliario ya sobrecalentado en España.",
+   "porQue": "Pone el foco en el impacto económico de las medidas políticas sobre el principal problema de acceso a la vivienda en el país.",
+   "pilar": "economia",
+   "etiquetas": [
+    "vivienda",
+    "españa",
+    "moodys",
+    "economia"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-02/moodys-alerta-del-riesgo-de-que-los-planes-de-pp-y-vox-encarezcan-la-vivienda.html",
+   "fecha": "2026-12-02T17:51:18.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "ac3817b3df23",
+   "titulo": "La BBC lanza una revisión independiente sobre su cobertura del conflicto en Oriente Medio",
+   "resumen": "Un panel de cinco expertos evaluará durante un año la precisión, equidad y contexto de las informaciones emitidas por la cadena pública británica sobre Israel y Palestina.",
+   "porQue": "Cuestiona los estándares periodísticos y la neutralidad de uno de los mayores medios globales en medio de una intensa polarización informativa.",
+   "pilar": "global",
+   "etiquetas": [
+    "bbc",
+    "medios",
+    "israel",
+    "palestina"
+   ],
+   "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera",
+    "The Guardian World"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+   "fecha": "2026-12-03T02:41:59.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "e904ab63c17d",
+   "titulo": "Imputan por blanqueo a la ex primera dama de Paraguay tras el colapso de Ueno Bank",
+   "resumen": "Leticia Ocampos, esposa del ex presidente Santiago Peña, ha sido acusada de blanqueo de capitales en el marco de la investigación por la quiebra de la entidad financiera que desató una crisis en el país.",
+   "porQue": "Evidencia la profundidad de la corrupción política y financiera en las altas esferas de Paraguay.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "paraguay",
+    "corrupción",
+    "banca",
+    "justicia"
+   ],
+   "importancia": 6,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-03T00:36:27.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "bf36be51f1ce",
+   "titulo": "Francina Armengol presidirá la gestora del PSOE con apoyo unánime",
+   "resumen": "Los responsables territoriales socialistas han designado a la líder balear al frente de la dirección transitoria del partido, que estará coordinada por Torró y compuesta por 21 miembros.",
+   "porQue": "Define el nuevo organigrama de control interno del PSOE en un momento de máxima tensión política institucional en España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "psoe",
+    "armengol",
+    "politica",
+    "españa"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press"
+   ],
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/francina-armengol-presidira-la-gestora-del-psoe.html",
+   "fecha": "2026-12-02T21:17:14.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "156c5b68e500",
+   "titulo": "La Unesco declara el pan palestino de sésamo Patrimonio Cultural Inmaterial",
+   "resumen": "La organización de la ONU ha otorgado la distinción al tradicional alimento, una decisión criticada por Israel, que ha subrayado que la medida no altera la conexión histórica judía con Jerusalén.",
+   "porQue": "Ilustra cómo los reconocimientos culturales internacionales se entrelazan con las disputas geopolíticas en Oriente Medio.",
+   "pilar": "global",
+   "etiquetas": [
+    "unesco",
+    "palestina",
+    "cultura",
+    "israel"
+   ],
+   "importancia": 5,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-02/la-unesco-declara-el-pan-palestino-de-sesamo-patrimonio-cultural-inmaterial-de-la-humanidad.html",
+   "fecha": "2026-12-02T21:11:59.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "103468b73de1",
-   "titulo": "La UCO pide al juez investigar la relación de Pedro Sánchez con la trama del 'caso Leire Díez'",
-   "resumen": "La Guardia Civil apunta a un papel relevante y de responsabilidad del presidente en funciones en la red corrupta. El magistrado Pedraz ha trasladado la petición a la Fiscalía para valorar si plantea la imputación ante el Tribunal Supremo.",
-   "porQue": "Afecta directamente a la estabilidad política nacional y judicializa al máximo nivel la crisis abierta en el Ejecutivo.",
+   "titulo": "La UCO pide al juez investigar la relación de Pedro Sánchez con el 'caso Leire Díez'",
+   "resumen": "La Guardia Civil apunta a un papel relevante y de responsabilidad del presidente del Gobierno en funciones dentro de la trama corrupta. El magistrado Pedraz ha trasladado la petición a la Fiscalía para valorar su imputación ante el Tribunal Supremo.",
+   "porQue": "Abre un escenario judicial crítico para el futuro político inmediato del jefe del Ejecutivo español.",
    "pilar": "ultima",
    "etiquetas": [
-    "españa",
     "corrupción",
-    "gobierno",
-    "justicia"
+    "pedro sánchez",
+    "uco",
+    "españa"
    ],
    "importancia": 9,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "El País España",
-    "elDiario.es"
+    "El País España"
    ],
    "url": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html",
-   "fecha": "2026-12-02T16:08:37.000Z",
+   "fecha": "2026-12-02T19:43:12.000Z",
    "ultimaHora": false,
-   "reaccion": "La presión política se acelera mientras la UCO amplía las ramificaciones de la trama hacia otros ministerios y miembros del Gobierno."
+   "reaccion": "El presidente en funciones ha negado tajantemente su participación en la trama y ha denunciado una investigación policial sin garantías, mientras la Fiscalía evalúa si eleva el caso al Tribunal Supremo."
+  },
+  {
+   "id": "b4dafa75a380",
+   "titulo": "Inditex sortea el conflicto en Oriente Medio y roza los 5.000 millones de beneficio",
+   "resumen": "El gigante textil español elevó sus ventas un 8% y alcanzó un beneficio neto de 4.982 millones de euros hasta el tercer trimestre de su ejercicio fiscal, impulsando su cotización bursátil un 2%.",
+   "porQue": "Demuestra la solidez financiera de la mayor empresa cotizada española frente a las tensiones macroeconómicas globales.",
+   "pilar": "economia",
+   "etiquetas": [
+    "inditex",
+    "resultados",
+    "bolsa",
+    "economia"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-02/inditex-eleva-un-8-sus-ventas-y-roza-los-5000-millones-de-beneficio-hasta-octubre.html",
+   "fecha": "2026-12-02T16:52:45.000Z",
+   "ultimaHora": false,
+   "reaccion": "Los inversores respaldan los sólidos números presentados por la compañía, que afianzan su crecimiento pese al complejo entorno geopolítico internacional."
   },
   {
    "id": "11c5749e6a29",
-   "titulo": "El Congreso de EE. UU. cuestiona a Jensen Huang por el escándalo de espionaje en China",
-   "resumen": "El consejero delegado de Nvidia ha testificado durante unas 12 horas ante los legisladores estadounidenses. Los republicanos le han acusado de evasiva y de 'negligencia consciente' en relación con el flujo de tecnología hacia el gigante asiático.",
-   "porQue": "Examina los límites de la seguridad nacional estadounidense frente al dominio comercial y tecnológico de los chips de inteligencia artificial.",
-   "pilar": "tecnologia",
+   "titulo": "Legisladores de EE. UU. acusan a Jensen Huang de 'ceguera voluntaria' en el caso de espionaje",
+   "resumen": "El consejero delegado de Nvidia ha sido sometido a intensos interrogatorios en el Congreso sobre sus vínculos con China y la filtración de información tecnológica sensible, en medio de crecientes presiones políticas.",
+   "porQue": "Pone bajo escrutinio las operaciones de los gigantes tecnológicos estadounidenses en plena rivalidad geopolítica con Pekín.",
+   "pilar": "geopolitica",
    "etiquetas": [
     "nvidia",
-    "eeuu",
+    "jensen huang",
     "china",
-    "ia"
+    "eeuu"
    ],
    "importancia": 8,
    "fuente": "BBC World",
@@ -74,47 +284,67 @@
     "BBC Business"
    ],
    "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-02T15:50:37.000Z",
+   "fecha": "2026-12-02T16:12:07.000Z",
    "ultimaHora": false,
-   "reaccion": "Tras su paso por el Capitolio, el directivo ha restado importancia a su ausencia temporal en las conferencias de la compañía entre duras críticas de los reguladores."
+   "reaccion": "Las comparecencias públicas en el Senado y el Congreso continúan generando contradicciones entre las declaraciones del CEO y el testimonio de los asesores legales de la compañía."
   },
   {
-   "id": "bd7c05f14f03",
-   "titulo": "La Fiscalía pide imputar a la 'número dos' de Marlaska por la crisis migratoria de Ceuta",
-   "resumen": "El ministerio fiscal solicita la imputación de Aina Calvo tras la declaración del exdelegado del Gobierno. La investigación sostiene que participó en reuniones clave de coordinación y recibió peticiones sobre la gestión de las llegadas.",
-   "porQue": "Salpica judicialmente a la cúpula del Ministerio del Interior en la gestión de una de las fronteras más sensibles de la Unión Europea.",
+   "id": "a292ac189dcc",
+   "titulo": "La Fiscalía pide imputar a la 'número dos' de Interior por la crisis migratoria de Ceuta",
+   "resumen": "El ministerio público ha solicitado la citación como investigada de la secretaria de Estado de Seguridad en funciones, Aina Calvo, debido a su gestión durante la entrada masiva de personas en la frontera.",
+   "porQue": "Involucra penalmente a la cúpula del Ministerio del Interior en la gestión de políticas migratorias fronterizas.",
    "pilar": "ultima",
    "etiquetas": [
     "inmigración",
     "ceuta",
     "interior",
-    "justicia"
+    "fiscalia"
    ],
    "importancia": 7,
-   "fuente": "El País",
+   "fuente": "Europa Press",
    "fuentes": [
-    "El País",
     "Europa Press",
-    "La Vanguardia",
-    "El País España",
-    "20minutos"
+    "El País España"
    ],
-   "url": "https://elpais.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-numero-dos-de-marlaska-por-la-gestion-de-la-crisis-migratoria-de-ceuta.html",
+   "url": "https://www.europapress.es/nacional/noticia-fiscalia-pide-imputar-numero-dos-interior-gestion-crisis-migratoria-ceuta-20261202150235.html",
    "fecha": "2026-12-02T15:42:52.000Z",
+   "ultimaHora": false,
+   "reaccion": "La solicitud de la Fiscalía agrava la presión judicial sobre el departamento de Interior tras las declaraciones previas de altos cargos delegados."
+  },
+  {
+   "id": "2e425fb42809",
+   "titulo": "Telecom obtiene el visto bueno definitivo para comprar Telefónica Argentina",
+   "resumen": "La operadora ha recibido los avales regulatorios preceptivos tras ceder seis millones de líneas móviles y accesos fijos a Metrotel para cumplir con las condiciones de competencia.",
+   "porQue": "Reconfigura de forma drástica el mercado de las telecomunicaciones y la presencia histórica de Telefónica en Latinoamérica.",
+   "pilar": "economia",
+   "etiquetas": [
+    "telefonica",
+    "argentina",
+    "telecom",
+    "fusiones"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-02/telecom-obtiene-el-permiso-definitivo-para-la-compra-de-telefonica-argentina.html",
+   "fecha": "2026-12-02T13:16:15.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "2afbe20c64d1",
-   "titulo": "Fallece a los 96 años Warren Buffett, leyenda viva de la inversión global",
-   "resumen": "Obama, Clinton y líderes económicos mundiales han liderado los homenajes tras la muerte del inversor estadounidense. Buffett, considerado el séptimo hombre más rico del mundo, prometió donar más del 99% de su fortuna a la filantropía.",
-   "porQue": "Despide a una de las figuras morales y financieras más influyentes del capitalismo moderno y de la gestión patrimonial.",
+   "titulo": "Líderes mundiales rinden homenaje tras la muerte de Warren Buffett a los 96 años",
+   "resumen": "Figuras como Barack Obama y Bill Clinton han encabezado las muestras de duelo y reconocimiento hacia el legendario inversor, conocido por acumular una inmensa fortuna y comprometerse a donar el 99% de ella a la filantropía.",
+   "porQue": "Despide a una de las figuras económicas y morales más influyentes del capitalismo moderno y la inversión global.",
    "pilar": "economia",
    "etiquetas": [
-    "buffett",
-    "mercados",
-    "finanzas",
-    "eeuu"
+    "warren buffett",
+    "inversión",
+    "fallecimiento",
+    "economia"
    ],
    "importancia": 8,
    "fuente": "BBC World",
@@ -125,432 +355,359 @@
    "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-02T09:37:40.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "El legado del inversor genera un intenso debate en los mercados financieros sobre la vigencia de su estrategia a largo plazo frente a la especulación cortoplacista."
   },
   {
-   "id": "b6555cf8c649",
-   "titulo": "Inditex gana 4.982 millones hasta octubre, un 7,8% más, y eleva sus ventas",
-   "resumen": "El gigante textil español ha registrado un beneficio neto de casi 5.000 millones de euros en los nueve primeros meses de su ejercicio fiscal. La facturación global aumentó un 8,4% impulsada por su solidez comercial internacional.",
-   "porQue": "Muestra la salud financiera de la mayor empresa cotizada de España en un contexto de incertidumbre económica global.",
-   "pilar": "economia",
-   "etiquetas": [
-    "inditex",
-    "resultados",
-    "economia",
-    "españa"
-   ],
-   "importancia": 7,
-   "fuente": "Europa Press Economía",
-   "fuentes": [
-    "Europa Press Economía",
-    "El Español Invertia"
-   ],
-   "url": "https://www.europapress.es/economia/noticia-inditex-gana-4982-millones-octubre-78-mas-eleva-84-ventas-20261202075632.html",
-   "fecha": "2026-12-02T06:56:32.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f9a263f97d01",
-   "titulo": "La regularización de extranjeros sostiene el empleo en España y aporta medio millón de cotizantes",
-   "resumen": "La Seguridad Social perdió 11.000 afiliados en noviembre, una caída menor que en años anteriores gracias al impacto de los nuevos cotizantes extranjeros. La creación interanual de empleo alcanza los 787.900 puestos de trabajo.",
-   "porQue": "Evidencia el peso demográfico y laboral de la inmigración en la sostenibilidad del mercado de trabajo español.",
-   "pilar": "economia",
-   "etiquetas": [
-    "empleo",
-    "inmigración",
-    "seguridad social",
-    "españa"
-   ],
-   "importancia": 7,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-02/la-regularizacion-de-extranjeros-atenua-la-caida-del-empleo-en-noviembre.html",
-   "fecha": "2026-12-02T08:00:13.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c62347ff0ec8",
-   "titulo": "EE. UU. advierte en la OTAN del riesgo inminente de que la guerra en Ucrania se extienda",
-   "resumen": "El secretario de Estado estadounidense, Marco Rubio, ha alertado desde la cumbre de Bruselas de que la amenaza de propagación del conflicto ha crecido de forma alarmante. Varios aliados debaten sobre acciones hostiles recientes en territorio aliado.",
-   "porQue": "Incrementa la tensión militar internacional ante la posibilidad real de que la guerra traspase las fronteras ucranianas.",
+   "id": "c16909f591f8",
+   "titulo": "Al menos 17 muertos en Papúa durante disturbios por el aniversario de independencia",
+   "resumen": "Una oleada de violencia estalló en varias ciudades de la región indonesia con quemas de viviendas y vehículos, coincidiendo con las manifestaciones por la declaración independentista de 1961.",
+   "porQue": "Destaca la persistente inestabilidad y represión en una de las zonas con mayor tensión separatista de Indonesia.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "ucrania",
-    "otan",
-    "eeuu",
-    "rusia"
+    "indonesia",
+    "papua",
+    "protestas",
+    "enfrentamientos"
    ],
-   "importancia": 8,
-   "fuente": "BBC World",
+   "importancia": 6,
+   "fuente": "The Guardian World",
    "fuentes": [
-    "BBC World"
+    "The Guardian World"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-02T15:39:51.000Z",
+   "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+   "fecha": "2026-12-03T02:48:06.000Z",
    "ultimaHora": false,
-   "reaccion": "Los aliados incrementan las medidas de precaución diplomática y militar mientras se intensifican los impactos de drones rusos cerca de embajadas europeas en Kiev."
+   "reaccion": ""
   },
   {
-   "id": "ce0714a25835",
-   "titulo": "Cierra la histórica fábrica de Ford en Colonia y enciende las alarmas en la industria alemana",
-   "resumen": "El fabricante estadounidense pondrá fin definitivamente a la producción de vehículos en su planta alemana a partir de 2028 tras casi un siglo de actividad. La medida simboliza el declive estructural del sector automotriz tradicional en Alemania.",
-   "porQue": "Ilustra la profunda crisis de competitividad y transformación que sufre la industria automovilística europea frente al vehículo eléctrico y la presión asiática.",
+   "id": "217f2189b389",
+   "titulo": "El Congreso de EE. UU. votará un proyecto para vetar a los fabricantes de coches chinos",
+   "resumen": "Los legisladores estadounidenses preparan una ley para prohibir la entrada de automóviles procedentes de China en el mercado norteamericano, en medio de una escalada de proteccionismo industrial.",
+   "porQue": "Profundiza en la guerra comercial global y en el bloqueo mutuo de sectores estratégicos entre las dos superpotencias.",
    "pilar": "economia",
    "etiquetas": [
     "automoción",
-    "alemania",
-    "ford",
-    "industria"
+    "china",
+    "eeuu",
+    "aranceles"
    ],
    "importancia": 7,
-   "fuente": "DW Español",
+   "fuente": "CNBC",
    "fuentes": [
-    "DW Español"
+    "CNBC"
    ],
-   "url": "https://www.dw.com/es/en-colonia-cierra-ford-algo-más-que-una-fábrica-de-automóviles/a-80120209?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-02T15:43:00.000Z",
+   "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+   "fecha": "2026-12-03T02:09:52.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "b64b1c12f71e",
-   "titulo": "El giro a la derecha en España tras la era Sánchez abre un escenario de incertidumbre",
-   "resumen": "Los analistas internacionales señalan que Alberto Núñez Feijóo previsiblemente liderará un gobierno que incluirá a la ultraderecha por primera vez desde el franquismo. El futuro político del país genera dudas sobre el alcance de las próximas reformas.",
-   "porQue": "Marca un cambio de ciclo político de calado en una de las principales economías de la eurozona.",
-   "pilar": "geopolitica",
+   "id": "54a5fe0be6dc",
+   "titulo": "Kenia inicia la producción comercial de petróleo tras 15 años de retrasos",
+   "resumen": "El país africano ha comenzado la extracción en la cuenca de Lokichar, un proyecto con reservas estimadas en 560 millones de barriles que busca diversificar las exportaciones nacionales.",
+   "porQue": "Transforma el mapa energético del este de África y abre nuevas fuentes de ingresos para la economía keniana.",
+   "pilar": "ultima",
    "etiquetas": [
-    "españa",
-    "politica",
-    "feijoo",
-    "elecciones"
-   ],
-   "importancia": 6,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/02/the-sanchez-era-is-over-as-spain-moves-to-the-right-but-no-one-knows-quite-how-far",
-   "fecha": "2026-12-02T15:27:38.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "73223c0ed1a1",
-   "titulo": "Anthropic cambia de estrategia y busca integrarse directamente en los flujos de trabajo biotecnológicos",
-   "resumen": "Ante la negativa de las empresas biotecnológicas a licenciar masivamente sus datos por miedo a perder su razón de ser, la compañía de IA opta por colaborar de manera directa en los laboratorios mientras los profesionales trabajan.",
-   "porQue": "Redefine la simbiosis comercial entre los gigantes tecnológicos y los sectores punteros de la ciencia aplicada.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "anthropic",
-    "biotecnologia",
-    "ia",
-    "datos"
-   ],
-   "importancia": 6,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/robotica-e-ia/anthropic-no-ha-conseguido-comprar-datos-biotech-asi-que-ha-escogido-otra-via-sentarse-a-su-lado-trabajan",
-   "fecha": "2026-12-02T15:46:23.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a7af667f3682",
-   "titulo": "El gigante de cruceros MSC redobla su apuesta por Barcelona y reabre el debate del turismo masivo",
-   "resumen": "La naviera italosuiza ha posicionado un nuevo buque en la capital catalana para consolidar sus rutas invernales a partir de diciembre. La decisión reactiva las tensiones locales sobre la saturación turística y la capacidad de carga de la ciudad.",
-   "porQue": "Afecta directamente al modelo económico, la convivencia y la presión urbana en Barcelona.",
-   "pilar": "economia",
-   "etiquetas": [
-    "barcelona",
-    "turismo",
-    "cruceros",
+    "kenia",
+    "petróleo",
+    "energia",
     "economia"
    ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-02/el-gigante-de-cruceros-msc-redobla-su-apuesta-por-barcelona-y-reabre-el-debate-sobre-el-turismo-masivo.html",
-   "fecha": "2026-12-02T04:45:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1b92348a410f",
-   "titulo": "Ministros británicos recomiendan abrir dos cuentas bancarias ante el riesgo de ciberataques de IA",
-   "resumen": "El Gobierno del Reino Unido insta a la población a tomar medidas preventivas drásticas frente a posibles sabotajes informáticos avanzados. La advertencia se suma a recomendaciones previas de acopiar agua y víveres ante amenazas globales.",
-   "porQue": "Evidencia el creciente miedo institucional a que ataques cibernéticos basados en inteligencia artificial colapsen infraestructuras civiles básicas.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ciberseguridad",
-    "ia",
-    "reino unido",
-    "amenazas"
-   ],
-   "importancia": 6,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
-   "fecha": "2026-12-02T15:27:49.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b98accd47f77",
-   "titulo": "La empresa de Pau Gasol retira una inversión de 55 millones en la Liga F por la oposición del Real Madrid",
-   "resumen": "Gasol16 Ventures ha roto su acuerdo con la patronal del fútbol femenino tras la denuncia presentada por el club blanco. La compañía argumenta que la situación ha generado un clima de incertidumbre jurídica insostenible para avanzar.",
-   "porQue": "Frena un inyector financiero histórico para la profesionalización del deporte femenino en España debido a disputas institucionales.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "fútbol femenino",
-    "pau gasol",
-    "real madrid",
-    "inversión"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/deportes/futbol/2026-12-02/la-empresa-de-pau-gasol-retira-la-inversion-prevista-de-55-millones-de-euros-en-la-liga-f-por-la-oposicion-del-real-madrid.html",
-   "fecha": "2026-12-02T15:43:03.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "757639fcc211",
-   "titulo": "Instagram endurece las normas y exigirá etiquetar todo contenido fotorrealista generado por IA",
-   "resumen": "La plataforma de Meta anuncia que cualquier imagen sintética que pueda confundirse con una fotografía real deberá llevar obligatoriamente una marca de divulgación visible.",
-   "porQue": "Intenta frenar la proliferación de bulos y deepfakes en redes sociales mediante la transparencia algorítmica.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "instagram",
-    "ia",
-    "redes sociales",
-    "deepfakes"
-   ],
    "importancia": 5,
-   "fuente": "TechCrunch",
-   "fuentes": [
-    "TechCrunch"
-   ],
-   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-   "fecha": "2026-12-02T16:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1c8984d11a41",
-   "titulo": "El Constitucional declara ilegal que Hacienda cobre intereses de demora por errores propios",
-   "resumen": "El tribunal determina que penalizar a los contribuyentes que recurren liquidaciones tributarias contrarias a derecho vulnera sus derechos fundamentales. La sentencia anula una práctica habitual de la administración fiscal.",
-   "porQue": "Protege a los ciudadanos frente a abusos recaudatorios del Estado cuando los fallos administrativos fuerzan litigios innecesarios.",
-   "pilar": "economia",
-   "etiquetas": [
-    "hacienda",
-    "tribunal constitucional",
-    "impuestos",
-    "españa"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días"
-   ],
-   "url": "https://elpais.com/economia/2026-12-02/el-constitucional-declara-ilegal-que-hacienda-cobre-intereses-de-demora-cuando-el-error-es-de-la-administracion.html",
-   "fecha": "2026-12-02T13:24:20.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f4eb771113aa",
-   "titulo": "Inundaciones torrenciales agravan la crisis humanitaria en miles de tiendas de campaña en Gaza",
-   "resumen": "Lluvias intensas han anegado los campamentos de refugiados, hospitales y escuelas en la Franja de Gaza. El colapso total de las infraestructuras de drenaje multiplica las dificultades sanitarias de la población desplazada.",
-   "porQue": "Expone el empeoramiento crítico de las condiciones de supervivencia humanitaria ante la llegada de las lluvias invernales.",
-   "pilar": "global",
-   "etiquetas": [
-    "gaza",
-    "crisis humanitaria",
-    "refugiados",
-    "clima"
-   ],
-   "importancia": 7,
    "fuente": "France 24 ES",
    "fuentes": [
     "France 24 ES"
    ],
-   "url": "https://www.france24.com/es/medio-oriente/20261202-hospitales-escuelas-y-20-000-tiendas-de-campa%C3%B1a-golpeadas-por-las-inundaciones-en-gaza",
-   "fecha": "2026-12-02T15:27:33.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1f20a184cde4",
-   "titulo": "Las listas de espera sanitarias en España marcan un nuevo récord histórico con casi 900.000 pacientes",
-   "resumen": "El tiempo medio de espera para someterse a una intervención quirúrgica ha aumentado hasta los 124 días a nivel nacional. Los datos reflejan la tensión crónica que sufre el sistema público de salud en las distintas comunidades autónomas.",
-   "porQue": "Mide una de las mayores deficiencias estructurales en el estado del bienestar y la gestión autonómica en España.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "sanidad",
-    "listas de espera",
-    "salud",
-    "españa"
-   ],
-   "importancia": 6,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/invertia/observatorios/sanidad/20261202/listas-espera-no-dejan-crecer-vuelven-batir-record-historico-alcanzan-pacientes-sin-operar/1003744481116_0.html",
-   "fecha": "2026-12-02T15:02:57.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f0ad47d9ebcf",
-   "titulo": "Baleares supera en once meses la cifra total de migrantes llegados en patera de todo el año anterior",
-   "resumen": "Las islas han contabilizado 7.400 llegadas de personas migrantes hasta noviembre tras el desembarco de nuevas embarcaciones procedentes de Argelia. La ruta balear consolida un repunte sostenido de la presión migratoria en el Mediterráneo occidental.",
-   "porQue": "Muestra la diversificación de las rutas de llegada de migrantes hacia las costas españolas más allá de Canarias.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "inmigración",
-    "baleares",
-    "mediterráneo",
-    "españa"
-   ],
-   "importancia": 6,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/baleares/baleares-supera-ya-cifra-migrantes-llegados-patera-todo-2025-con-7-400-hasta-noviembre_7068809_0.html",
-   "fecha": "2026-12-02T15:39:48.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e5f47c2a628b",
-   "titulo": "Muere a los 93 años Michael Caine, icono indiscutible del cine británico",
-   "resumen": "El legendario actor ha fallecido tras una trayectoria de más de seis décadas y un centenar de películas que marcaron la historia del séptimo arte.",
-   "porQue": "Despide a una de las presencias más carismáticas y respetadas de la cultura cinematográfica internacional del siglo XX.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "cine",
-    "cultura",
-    "fallecimiento",
-    "reino unido"
-   ],
-   "importancia": 5,
-   "fuente": "BBC Mundo",
-   "fuentes": [
-    "BBC Mundo",
-    "DW Español"
-   ],
-   "url": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-01T20:13:33.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d5bd82ec7aee",
-   "titulo": "El Gobierno australiano aprueba la mayor expansión minera de carbón de su historia",
-   "resumen": "El Ejecutivo de Anthony Albanese ha dado luz verde al proyecto Hunter Valley Operations en Nueva Gales del Sur, que generará más de 800 millones de toneladas de contaminación climática hasta 2045.",
-   "porQue": "Supone un grave revés para los compromisos climáticos globales al prolongar la actividad de carbón a gran escala durante dos décadas más.",
-   "pilar": "global",
-   "etiquetas": [
-    "carbón",
-    "clima",
-    "australia",
-    "emisiones"
-   ],
-   "importancia": 8,
-   "fuente": "The Guardian Clima",
-   "fuentes": [
-    "The Guardian Clima",
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
-   "fecha": "2026-12-03T01:24:16.000Z",
+   "url": "https://www.france24.com/es/video/20261203-kenia-comienza-a-producir-petr%C3%B3leo-tras-15-a%C3%B1os-de-espera",
+   "fecha": "2026-12-03T02:06:46.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
+   "id": "54200f73baf7",
+   "titulo": "La ONU pone fin a su misión de paz Minurso al este del muro del Sáhara Occidental",
+   "resumen": "La organización internacional clausura la operación desplegada en 1991 para supervisar el alto el fuego entre Marruecos y el Frente Polisario en esa zona.",
+   "porQue": "Modifica el estatus de supervisión internacional en uno de los conflictos enquistados más prolongados del norte de África.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "onu",
+    "sahara occidental",
+    "marruecos",
+    "polisario"
+   ],
+   "importancia": 6,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/la-onu-pone-fin-a-su-misión-de-paz-minurso-al-este-del-muro-del-sáhara-occidental/a-80124554?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-03T02:03:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
    "id": "099124b58213",
-   "titulo": "Un ataque ruso con drones daña la Ópera de Kiev y la embajada alemana",
-   "resumen": "Bombardeos rusos en la capital ucraniana han impactado contra el histórico edificio de la Ópera Nacional y las inmediaciones de la legación diplomática alemana, en una jornada con 25 víctimas mortales en todo el país.",
-   "porQue": "La escalada de ataques contra centros urbanos y legaciones diplomáticas agrava la tensión internacional en pleno conflicto.",
+   "titulo": "Un ataque con drones rusos daña la Ópera de Kiev y la embajada de Alemania",
+   "resumen": "Los bombardeos sobre la capital ucraniana afectaron al histórico edificio de la Ópera Nacional, con 125 años de antigüedad, y a las inmediaciones de la legación diplomática alemana, provocando al menos la muerte de un músico.",
+   "porQue": "Subraya la vulnerabilidad del patrimonio cultural ucraniano y el riesgo directo sobre las representaciones diplomáticas extranjeras.",
    "pilar": "ultima",
    "etiquetas": [
     "ucrania",
     "rusia",
-    "guerra",
-    "kiev"
+    "kiev",
+    "ataque"
    ],
-   "importancia": 9,
+   "importancia": 8,
    "fuente": "France 24 ES",
    "fuentes": [
     "France 24 ES"
    ],
    "url": "https://www.france24.com/es/europa/20261203-el-nuevo-golpe-de-rusia-a-ucrania-un-ataque-a-su-emblem%C3%A1tica-%C3%B3pera-y-a-la-embajada-alemana-en-un-solo-d%C3%ADa",
    "fecha": "2026-12-03T01:41:53.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
+   "reaccion": "Los daños en la embajada alemana y el colapso patrimonial refuerzan las peticiones de los aliados occidentales para endurecer las defensas antiaéreas en Kiev."
+  },
+  {
+   "id": "513830284ecd",
+   "titulo": "Inauguran en Los Ángeles el mayor puente de fauna del mundo para salvar la autopista",
+   "resumen": "La gigantesca infraestructura verde ofrece un paso seguro a los animales sobre una de las vías de tráfico más transitadas de Estados Unidos, buscando preservar la biodiversidad local.",
+   "porQue": "Representa un hito monumental en la ecología urbana y la mitigación de la fragmentación de hábitats por infraestructuras humanas.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "biodiversidad",
+    "fauna",
+    "eeuu",
+    "ecología"
+   ],
+   "importancia": 5,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/los-angeles-bridge-wildlife-crossing",
+   "fecha": "2026-12-03T01:31:42.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "459dd6572f84",
-   "titulo": "Escombros de un misil hutí interceptado impactan contra una torre en Riad",
-   "resumen": "Los restos de un proyectil lanzado desde Yemen y derribado por las defensas saudíes cayeron sobre un edificio de oficinas en la capital de Arabia Saudí, desencadenando la respuesta de las autoridades locales.",
-   "porQue": "Evidencia la extensión del conflicto regional en Oriente Medio y el riesgo directo sobre infraestructuras civiles clave en el Golfo.",
+   "id": "681661c01deb",
+   "titulo": "EE. UU. advierte en la OTAN sobre el riesgo de expansión de la guerra en Ucrania",
+   "resumen": "El secretario de Estado estadounidense, Marco Rubio, alertó desde Bruselas sobre la creciente amenaza de propagación del conflicto a territorio aliado tras peticiones de interceptación de misiles por parte de Polonia.",
+   "porQue": "Aumenta la tensión estratégica entre los miembros de la Alianza Atlántica ante la posible extensión del frente bélico europeo.",
    "pilar": "ultima",
    "etiquetas": [
-    "arabia saudí",
-    "yemen",
-    "oriente medio",
-    "misiles"
+    "otan",
+    "ucrania",
+    "eeuu",
+    "guerra"
    ],
    "importancia": 8,
    "fuente": "Al Jazeera",
    "fuentes": [
     "Al Jazeera"
    ],
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
-   "fecha": "2026-12-03T00:00:00.000Z",
-   "ultimaHora": true,
+   "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+   "fecha": "2026-12-03T00:55:43.000Z",
+   "ultimaHora": false,
+   "reaccion": "Los aliados mantienen posturas divididas en la cumbre de Bruselas sobre cómo gestionar la interceptación de proyectiles rusos sin cruzar la línea de confrontación directa con Moscú."
+  },
+  {
+   "id": "17c9ed8c521c",
+   "titulo": "Revelan detalles de una nueva prueba secreta de un arma espacial por parte de China",
+   "resumen": "Informes de inteligencia confirman que el ensayo militar se llevó a cabo a varios cientos de kilómetros sobre la superficie terrestre a finales del pasado mes de octubre.",
+   "porQue": "Evidencia la acelerada militarización del espacio exterior en la carrera armamentística entre potencias globales.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "espacio",
+    "china",
+    "militar",
+    "tecnologia"
+   ],
+   "importancia": 7,
+   "fuente": "Ars Technica",
+   "fuentes": [
+    "Ars Technica"
+   ],
+   "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+   "fecha": "2026-12-03T00:54:35.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "62c2a59ff700",
-   "titulo": "Cuatro muertos en el incendio de un piso sobrehabitado en Sant Boi",
-   "resumen": "Un fallo eléctrico ha provocado un fuego en una vivienda de Sant Boi de Llobregat que se utilizaba como alojamiento para personas procedentes de la India recién llegadas.",
-   "porQue": "Pone de relieve la dramática situación de la sobrehabitación y la vulnerabilidad residencial en el área metropolitana de Barcelona.",
+   "id": "5bcb29a2c955",
+   "titulo": "EE. UU. propone la primera definición federal oficial para los alimentos ultraprocesados",
+   "resumen": "Los departamentos de Salud y Agricultura han presentado una normativa estandarizada para clasificar estos productos e implantar nuevas reglas en los menús escolares.",
+   "porQue": "Establece un marco regulador sanitario pionero para combatir los problemas de salud pública derivados de la dieta industrial.",
+   "pilar": "economia",
+   "etiquetas": [
+    "salud",
+    "alimentación",
+    "eeuu",
+    "regulacion"
+   ],
+   "importancia": 5,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+   "fecha": "2026-12-03T00:39:07.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "6ba71686a914",
+   "titulo": "Achraf Hakimi es coronado por segundo año consecutivo como el mejor jugador africano",
+   "resumen": "El defensa marroquí del Paris Saint-Germain ha sido galardonado con el premio al Jugador Africano del Año gracias a su rendimiento estelar en su club y selección.",
+   "porQue": "Reconoce la regularidad y el peso competitivo de uno de los mejores laterales del fútbol mundial actual.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "fútbol",
+    "hakimi",
+    "premios",
+    "deportes"
+   ],
+   "importancia": 4,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moroccos-hakimi-named-african-player-of-the-year?traffic_source=rss",
+   "fecha": "2026-12-03T00:36:14.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "1b0b0f3bca9e",
+   "titulo": "Emiratos Árabes Unidos abandona el grupo mediador en la guerra civil de Sudán",
+   "resumen": "La salida de Abu Dabi agrava el aislamiento diplomático de los esfuerzos de paz en un conflicto que enfrenta al Ejército con las Fuerzas de Apoyo Rápido y devasta el país humanitariamente.",
+   "porQue": "Debilita sustancialmente la arquitectura internacional de mediación para frenar una de las peores crisis humanitarias actuales.",
    "pilar": "ultima",
    "etiquetas": [
-    "barcelona",
-    "incendio",
-    "vivienda",
-    "sucesos"
+    "sudán",
+    "emiratos árabes",
+    "guerra",
+    "diplomacia"
+   ],
+   "importancia": 6,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/video/20261203-emiratos-%C3%A1rabes-abandona-grupo-mediador-en-la-crisis-de-sud%C3%A1n",
+   "fecha": "2026-12-03T00:30:49.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "27f60c9ec8c4",
+   "titulo": "La ONU advierte de un riesgo inminente de hambruna extrema en Somalia, Sudán y Sudán del Sur",
+   "resumen": "El secretario general Antonio Guterres ha instado a actuar con urgencia ante los indicadores de hambre severa que afectan a millones de personas en el este y norte de África.",
+   "porQue": "Alerta sobre una crisis alimentaria masiva agravada por conflictos armados y el colapso institucional en la región.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "hambre",
+    "onu",
+    "áfrica",
+    "crisis humanitaria"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss",
+   "fecha": "2026-12-03T00:15:55.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "96b4c9b087ae",
+   "titulo": "El auge de las 'startups' de defensa atrae a jóvenes emprendedores tecnológicos",
+   "resumen": "La guerra en Ucrania y el nuevo escenario geopolítico han estimulado la creación de empresas emergentes especializadas en tecnología militar y armamento avanzado.",
+   "porQue": "Muestra un cambio cultural y de inversión en el ecosistema emprendedor, donde el sector militar vuelve a ser un polo de innovación comercial.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "startups",
+    "defensa",
+    "tecnologia",
+    "inversión"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Business",
+   "fuentes": [
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-03T00:08:05.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f7de3fd141ea",
+   "titulo": "Universidades en Inglaterra afrontan pérdidas de 1.400 millones por la caída de alumnos extranjeros",
+   "resumen": "El regulador educativo Office for Students advierte de que al menos 15 instituciones sufren graves problemas financieros debido al desplome en los ingresos por tasas internacionales.",
+   "porQue": "Pone de manifiesto la vulnerabilidad del modelo universitario británico ante los cambios en las políticas migratorias y de visados.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "universidades",
+    "reino unido",
+    "educacion",
+    "economia"
+   ],
+   "importancia": 6,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
+   "fecha": "2026-12-03T00:01:36.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "9300133d4ff0",
+   "titulo": "Los precios de los carburantes registran en noviembre su mayor caída mensual histórica",
+   "resumen": "El coste de la gasolina y el diésel descendió de forma notable en los surtidores durante el último mes, aunque los precios continúan por encima de los niveles previos al conflicto de Oriente Medio.",
+   "porQue": "Alivia de forma temporal la presión inflacionista sobre los consumidores y el sector del transporte.",
+   "pilar": "economia",
+   "etiquetas": [
+    "combustible",
+    "inflacion",
+    "economia",
+    "petróleo"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Business",
+   "fuentes": [
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-03T00:01:15.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "459dd6572f84",
+   "titulo": "Restos de un misil hutí interceptado impactan contra una torre de oficinas en Riad",
+   "resumen": "La defensa antiaérea saudí derribó un crucero lanzado desde Yemen, pero los escombros provocaron daños materiales y cuatro heridos leves al caer sobre un edificio en la capital de Arabia Saudí.",
+   "porQue": "Confirma la persistencia de las amenazas balísticas regionales contra infraestructuras estratégicas en el Golfo Pérsico.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "arabia saudí",
+    "hutíes",
+    "yemen",
+    "misiles"
    ],
    "importancia": 7,
-   "fuente": "La Vanguardia",
+   "fuente": "Al Jazeera",
    "fuentes": [
-    "La Vanguardia"
+    "Al Jazeera"
    ],
-   "url": "https://www.lavanguardia.com/local/baix-llobregat/20261203/11699351/piso-incendiado-sant-boi-empleaba-hogar-personas-indias-recien-llegadas.html",
-   "fecha": "2026-12-02T23:05:00.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+   "fecha": "2026-12-03T00:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": "Los sistemas de defensa antiaérea continúan en máxima alerta en Arabia Saudí tras este nuevo impacto de metralla en zonas urbanas de Riad."
   }
  ]
 }

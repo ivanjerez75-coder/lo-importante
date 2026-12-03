@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-03T03:15:44.115Z",
- "actualizado": "2026-12-03T03:15:44.115Z",
+ "actualizado": "2026-12-03T18:15:42.439Z",
  "modo": "ia",
  "top3": [
   "759a4d43a18a",
@@ -75,7 +75,7 @@
    ],
    "url": "https://www.france24.com/es/video/20261202-al-menos-seis-muertos-y-varios-heridos-tras-ataque-ruso-contra-estaci%C3%B3n-de-buses-en-j%C3%A1rkiv",
    "fecha": "2026-12-02T18:16:50.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -100,7 +100,7 @@
    ],
    "url": "https://cincodias.elpais.com/companias/2026-12-02/plus-ultra-preve-presentar-el-concurso-de-acreedores-este-viernes-segun-los-sindicatos.html",
    "fecha": "2026-12-02T22:30:46.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -420,7 +420,7 @@
    ],
    "url": "https://www.france24.com/es/video/20261203-kenia-comienza-a-producir-petr%C3%B3leo-tras-15-a%C3%B1os-de-espera",
    "fecha": "2026-12-03T02:06:46.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -708,6 +708,96 @@
    "fecha": "2026-12-03T00:00:00.000Z",
    "ultimaHora": false,
    "reaccion": "Los sistemas de defensa antiaérea continúan en máxima alerta en Arabia Saudí tras este nuevo impacto de metralla en zonas urbanas de Riad."
+  },
+  {
+   "id": "e9390a7fb447",
+   "titulo": "Jensen Huang admite en el Senado de EE UU que chips de Nvidia llegan a China",
+   "resumen": "El CEO de Nvidia ha comparecido ante el Congreso estadounidense y ha reconocido que es probable que se hayan desviado chips avanzados de inteligencia artificial hacia China de contrabando. La declaración se produce tras dos semanas de gran revuelo político y su renuncia temporal por motivos personales vinculados a una investigación de seguridad.",
+   "porQue": "Evidencia los agujeros en las sanciones tecnológicas a Pekín y la dificultad para controlar las cadenas de suministro de hardware de IA.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "nvidia",
+    "ia",
+    "eeuu",
+    "china"
+   ],
+   "importancia": 8,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES",
+    "elDiario.es"
+   ],
+   "url": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261203-el-ceo-de-nvidia-comparece-ante-el-senado-de-ee-uu-por-el-posible-desv%C3%ADo-de-chips-a-china",
+   "fecha": "2026-12-03T17:00:54.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "0378b9b2d140",
+   "titulo": "Adif concluye la reparación de la línea Madrid-Sevilla, pero sin fecha de apertura",
+   "resumen": "El gestor de infraestructuras ha finalizado las obras en el tramo de Urda tras el accidente, pero el Ministerio de Transportes no ha fijado una fecha para reanudar la circulación de la alta velocidad. Las operadoras mantienen por ahora la venta de billetes a partir del 13 de diciembre a la espera de las pruebas de seguridad.",
+   "porQue": "Afecta de lleno a la movilidad y transporte de pasajeros en uno de los corredores ferroviarios principales de España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "renfe",
+    "adif",
+    "transporte",
+    "alta velocidad"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
+   "fecha": "2026-12-03T17:25:33.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "681c0d67c1d8",
+   "titulo": "Hezbolá eleva la tensión en Beirut en respuesta a su ilegalización en Líbano",
+   "resumen": "Miles de seguidores de la milicia chií han salido a las calles de la capital libanesa en protesta por la decisión gubernamental de aplicar su prohibición y juzgar su actividad armada. La movilización ha provocado un despliegue masivo del ejército en el centro urbano.",
+   "porQue": "Amenaza con desestabilizar aún más la frágil seguridad interior de Líbano en plena reconfiguración regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "libano",
+    "hezbola",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-03/hezbola-eleva-la-tension-en-libano-en-respuesta-a-la-decision-del-gobierno-de-juzgarlo-por-su-actividad-militar.html",
+   "fecha": "2026-12-03T17:05:41.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "837d7f5966f8",
+   "titulo": "Edmundo González regresa a Venezuela tras su exilio en España",
+   "resumen": "El excandidato presidencial venezolano ha emprendido su viaje de vuelta a Venezuela desde el aeropuerto de Barajas, donde residía como asilado político desde hacía más de dos años tras la persecución judicial en su contra tras los comicios.",
+   "porQue": "Marca un nuevo hito en la compleja y cambiante situación política institucional de Venezuela.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "venezuela",
+    "exilio",
+    "politica"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/videos/2026-12-03/edmundo-gonzalez-vuelve-a-venezuela-de-su-exilio-en-espana-regresamos-con-esperanzas.html",
+   "fecha": "2026-12-03T17:26:06.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
   }
  ]
 }

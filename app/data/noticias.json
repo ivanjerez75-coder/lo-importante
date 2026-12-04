@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-04T04:11:07.461Z",
- "actualizado": "2026-12-04T09:45:24.361Z",
+ "actualizado": "2026-12-04T19:08:31.766Z",
  "modo": "ia",
  "top3": [
   "9e05735498cc",
@@ -797,7 +797,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-04T04:33:50.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -820,7 +820,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
    "fecha": "2026-12-04T09:05:47.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -844,7 +844,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-04/cabify-prepara-un-ere-para-hasta-130-empleados-en-espana.html",
    "fecha": "2026-12-04T08:27:49.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -867,7 +867,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-04T07:16:32.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -888,7 +888,7 @@
    ],
    "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
    "fecha": "2026-12-04T09:32:55.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -909,6 +909,118 @@
    ],
    "url": "https://elpais.com/espana/catalunya/2026-12-04/barcelona-multa-con-580000-euros-al-fondo-vandor-por-no-cumplir-la-reserva-del-30-de-vpo.html",
    "fecha": "2026-12-04T08:59:56.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "18eac88920fa",
+   "titulo": "Nvidia se desploma en Bolsa ante el retraso de su informe trimestral",
+   "resumen": "Las acciones de Nvidia han caído cerca de un 10% en Wall Street tras conocerse que retrasará la presentación de su informe financiero a la SEC. La caída se produce también en un contexto de fuerte presión política y críticas de parlamentarios estadounidenses a su consejero delegado, Jensen Huang.",
+   "porQue": "Sacude el sector tecnológico global y los mercados financieros por el peso sistémico de la inteligencia artificial.",
+   "pilar": "economia",
+   "etiquetas": [
+    "nvidia",
+    "bolsa",
+    "tecnologia",
+    "ia"
+   ],
+   "importancia": 8,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "Europa Press Economía",
+    "El Español Invertia"
+   ],
+   "url": "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html",
+   "fecha": "2026-12-04T16:31:53.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "33d46c4499f3",
+   "titulo": "Belarra anuncia una asamblea extraordinaria de Podemos y dejará la dirección",
+   "resumen": "La secretaria general de Podemos, Ione Belarra, ha convocado una asamblea extraordinaria para el mes de marzo en la que no se presentará a la reelección ni como candidata a la Comunidad de Madrid. La decisión llega tras la debacle electoral del 29-N y la renuncia previa de Irene Montero, abriendo una profunda crisis en el partido.",
+   "porQue": "Marca el declive definitivo o la posible refundación del espacio político a la izquierda del PSOE en España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "podemos",
+    "politica",
+    "espana",
+    "elecciones"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
+   "fecha": "2026-12-04T18:40:03.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "b321d7bd1124",
+   "titulo": "Condenan a seis meses de cárcel a John Bolton por manejo de secretos",
+   "resumen": "Un tribunal estadounidense ha condenado a seis meses de prisión a John Bolton, exasesor de seguridad nacional durante la administración de Trump, por retener información clasificada de defensa. Los fiscales habían solicitado inicialmente una pena de cinco años para quien se convirtió en un acérrimo crítico del expresidente.",
+   "porQue": "Ejemplifica el uso del sistema judicial contra antiguos altos cargos caídos en desgracia política en Estados Unidos.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "trump",
+    "justicia",
+    "politica"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-04T19:04:22.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a9b1bf67bcdf",
+   "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos anticastristas",
+   "resumen": "Una avioneta no identificada sobrevoló la capital cubana para arrojar panfletos que exigían elecciones libres y libertad de expresión. El presidente Miguel Díaz-Canel calificó el suceso de clara provocación contrarrevolucionaria y flagrante violación del espacio aéreo nacional.",
+   "porQue": "Aumenta la tensión política en la isla en un momento de grave crisis económica y malestar social.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cuba",
+    "protestas",
+    "geopolitica"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-04T18:49:08.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "b0bc5647cd91",
+   "titulo": "El Foro Económico de Davos elige a Christine Lagarde como nueva presidenta",
+   "resumen": "La actual presidenta del Banco Central Europeo (BCE), Christine Lagarde, ha sido elegida para presidir el Foro Económico de Davos a partir del próximo mes de febrero, cuando concluirá su mandato al frente de la institución monetaria europea.",
+   "porQue": "Sitúa a una de las figuras económicas más influyentes del mundo al frente del principal foro de debate global de las élites.",
+   "pilar": "economia",
+   "etiquetas": [
+    "davos",
+    "bce",
+    "economia",
+    "liderazgo"
+   ],
+   "importancia": 8,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/economia/foro-economico-davos-elige-christine-lagarde-nueva-presidenta_1_13718303.html",
+   "fecha": "2026-12-04T18:22:54.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

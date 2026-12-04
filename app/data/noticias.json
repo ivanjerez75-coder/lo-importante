@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-04T04:11:07.461Z",
- "actualizado": "2026-12-04T04:51:52.546Z",
+ "actualizado": "2026-12-04T09:45:24.361Z",
  "modo": "ia",
  "top3": [
   "9e05735498cc",
@@ -31,7 +31,7 @@
    ],
    "url": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html",
    "fecha": "2026-12-04T02:54:48.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -53,7 +53,7 @@
    ],
    "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
    "fecha": "2026-12-04T03:09:18.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -75,7 +75,7 @@
    ],
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
    "fecha": "2026-12-04T00:00:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -797,6 +797,118 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-04T04:33:50.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9d4823fc668c",
+   "titulo": "Al menos cinco muertos por un incidente en un centro nuclear en Rusia",
+   "resumen": "Un suceso en una zona de armas no nucleares en la ciudad secreta de Sarov ha provocado al menos cinco fallecidos. Las autoridades rusas aseguran que no existe amenaza para el medio ambiente y que los niveles de radiación son normales.",
+   "porQue": "Cualquier incidente en instalaciones atómicas rusas genera máxima alerta internacional por el riesgo de seguridad nuclear.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "rusia",
+    "nuclear",
+    "seguridad"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
+   "fecha": "2026-12-04T09:05:47.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "95e718064bcc",
+   "titulo": "Cabify prepara un ERE para hasta 130 empleados en España",
+   "resumen": "La plataforma de movilidad y transporte con conductor ha anunciado un expediente de regulación de empleo que afectará a cerca del 10% de su plantilla en España.",
+   "porQue": "Refleja la presión de costes y la reestructuración en el sector de las plataformas tecnológicas de transporte.",
+   "pilar": "economia",
+   "etiquetas": [
+    "cabify",
+    "empleo",
+    "españa",
+    "startups"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El Español Invertia"
+   ],
+   "url": "https://elpais.com/economia/2026-12-04/cabify-prepara-un-ere-para-hasta-130-empleados-en-espana.html",
+   "fecha": "2026-12-04T08:27:49.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "91357d3317b1",
+   "titulo": "Jensen Huang admite en el Senado de EE UU el contrabando de chips de IA a China",
+   "resumen": "El consejero delegado de Nvidia ha comparecido ante los legisladores estadounidenses en una tensa audiencia donde se ha abordado el tráfico ilegal de semiconductores hacia China y cuestiones de seguridad nacional.",
+   "porQue": "Evidencia las tensiones geopolíticas en torno a la tecnología crítica y el control comercial de la inteligencia artificial.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ia",
+    "nvidia",
+    "eeuu",
+    "china"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-04T07:16:32.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8ef246ce88f1",
+   "titulo": "Lluvias récord en California provocan inundaciones y corrimientos de tierra",
+   "resumen": "Un potente sistema de baja presión ha descargado hasta 25 centímetros de lluvia en 24 horas en varias zonas del estado estadounidense, causando importantes daños e inundaciones.",
+   "porQue": "Los fenómenos meteorológicos extremos en zonas densamente pobladas evidencian la creciente vulnerabilidad climática.",
+   "pilar": "global",
+   "etiquetas": [
+    "clima",
+    "eeuu",
+    "inundaciones"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+   "fecha": "2026-12-04T09:32:55.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cda06d14ef1e",
+   "titulo": "Barcelona multa con 580.000 euros al fondo Vandor por incumplir la VPO",
+   "resumen": "El Ayuntamiento de Barcelona ha sancionado al fondo de inversión por no cumplir con la reserva obligatoria del 30% de protección oficial en sus promociones inmobiliarias.",
+   "porQue": "Ilumina los conflictos regulatorios entre las grandes administraciones locales y los fondos institucionales por el acceso a la vivienda.",
+   "pilar": "economia",
+   "etiquetas": [
+    "barcelona",
+    "vivienda",
+    "fondos"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/espana/catalunya/2026-12-04/barcelona-multa-con-580000-euros-al-fondo-vandor-por-no-cumplir-la-reserva-del-30-de-vpo.html",
+   "fecha": "2026-12-04T08:59:56.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

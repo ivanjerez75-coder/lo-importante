@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-04T04:11:07.461Z",
- "actualizado": "2026-12-04T04:11:07.461Z",
+ "actualizado": "2026-12-04T04:51:52.546Z",
  "modo": "ia",
  "top3": [
   "9e05735498cc",
@@ -11,14 +11,14 @@
   {
    "id": "9e05735498cc",
    "titulo": "Jensen Huang admite en el Senado de EE. UU. el contrabando de chips de Nvidia a China",
-   "resumen": "El consejero delegado de Nvidia reconoció ante el Comité de Banca del Senado que procesadores avanzados de su compañía fueron introducidos clandestinamente en China. Legisladores de ambos partidos cuestionaron duramente su credibilidad y le acusaron de poner en riesgo la seguridad nacional de Estados Unidos.",
-   "porQue": "El caso acelera la presión regulatoria sobre la industria de semiconductores e intensifica la guerra tecnológica entre Washington y Pekín.",
+   "resumen": "El consejero delegado de Nvidia reconoció ante legisladores estadounidenses que servidores con sus chips avanzados fueron introducidos de forma clandestina en el mercado chino. Varios senadores acusaron a la tecnológica de eludir los controles de exportación y pusieron en duda su credibilidad.",
+   "porQue": "Pone en entredicho la eficacia de las restricciones comerciales de Washington y podría acelerar sanciones legislativas más severas contra los gigantes de la IA.",
    "pilar": "tecnologia",
    "etiquetas": [
     "nvidia",
-    "ia",
-    "semiconductores",
-    "eeuu"
+    "chips",
+    "estados unidos",
+    "china"
    ],
    "importancia": 8,
    "fuente": "El País",
@@ -31,20 +31,20 @@
    ],
    "url": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html",
    "fecha": "2026-12-04T02:54:48.000Z",
-   "ultimaHora": false,
-   "reaccion": "La senadora demócrata Elizabeth Warren exigió remitir el caso al Departamento de Justicia por perjurio, mientras Wall Street vigila posibles sanciones o trabas a las ventas exteriores de Nvidia."
+   "ultimaHora": true,
+   "reaccion": ""
   },
   {
    "id": "7d2da7fe2b90",
-   "titulo": "Edmundo González regresa a Venezuela tras su exilio de dos años en España",
-   "resumen": "El dirigente opositor venezolano aterrizó en Caracas y fue recibido por María Corina Machado junto a cientos de simpatizantes en el aeropuerto. Su retorno se produce tras un cambio radical en el panorama político del país sudamericano.",
-   "porQue": "Marca el comienzo de una nueva etapa de reorganización política e institucional en Venezuela tras años de crisis de gobernabilidad y éxodo masivo.",
+   "titulo": "Edmundo González regresa a Venezuela tras su exilio en España",
+   "resumen": "El dirigente opositor venezolano aterrizó en Caracas tras más de dos años de exilio en Madrid. Fue recibido en el aeropuerto por María Corina Machado y cientos de seguidores en medio de un clima de máxima expectación política.",
+   "porQue": "Supone un desafío frontal al régimen de Caracas y reactiva la movilización interna por el reconocimiento del resultado electoral de 2024.",
    "pilar": "geopolitica",
    "etiquetas": [
     "venezuela",
     "edmundo gonzález",
-    "españa",
-    "democracia"
+    "latinoamérica",
+    "españa"
    ],
    "importancia": 8,
    "fuente": "El País",
@@ -54,7 +54,7 @@
    "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
    "fecha": "2026-12-04T03:09:18.000Z",
    "ultimaHora": true,
-   "reaccion": "La oposición celebra el regreso como un hito hacia la normalización institucional, mientras la comunidad internacional sigue de cerca las garantías políticas de la transición venezolana."
+   "reaccion": ""
   },
   {
    "id": "d52db6121468",
@@ -776,6 +776,28 @@
    "url": "https://elpais.com/deportes/2026-12-03/espana-choca-contra-su-dura-realidad-ante-dinamarca-en-el-estreno-en-el-europeo-femenino-de-balonmano.html",
    "fecha": "2026-12-03T20:08:04.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "436042d15670",
+   "titulo": "El bitcóin cae a mínimos de dos años ante el temor a que la IA vulnere el cifrado",
+   "resumen": "La principal criptomoneda sufrió fuertes ventas tras los llamamientos de grandes empresas tecnológicas estadounidenses para modernizar con urgencia los sistemas de encriptación. El mercado teme que las nuevas capacidades de la computación avanzada y la IA pongan en riesgo la seguridad de las redes 'blockchain'.",
+   "porQue": "Muestra la vulnerabilidad de la infraestructura financiera digital ante el rápido desarrollo de la computación y sacude la confianza en los criptoactivos.",
+   "pilar": "economia",
+   "etiquetas": [
+    "bitcoin",
+    "criptomonedas",
+    "ciberseguridad",
+    "ia"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Business",
+   "fuentes": [
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-04T04:33:50.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

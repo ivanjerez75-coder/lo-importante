@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-05T11:50:41.348Z",
- "actualizado": "2026-12-05T12:39:04.888Z",
+ "actualizado": "2026-12-05T13:26:12.572Z",
  "modo": "ia",
  "top3": [
   "00d160a730dc",
@@ -10,14 +10,14 @@
  "noticias": [
   {
    "id": "00d160a730dc",
-   "titulo": "EE. UU. rescata al piloto de un caza derribado en el estrecho de Ormuz",
-   "resumen": "Un avión de combate F-16 estadounidense ha caído cerca de aguas iraníes en el estratégico estrecho de Ormuz. Las fuerzas armadas lograron rescatar al piloto con vida, mientras Washington afirma investigar las causas exactas del siniestro.",
-   "porQue": "El incidente agrava la crisis militar en una de las rutas marítimas más críticas para el comercio mundial de crudo.",
+   "titulo": "Rescatan a un piloto de EE. UU. tras caer su caza en el estrecho de Ormuz",
+   "resumen": "Un piloto militar estadounidense ha sido rescatado ileso tras precipitarse su avión de combate F-16 en aguas del estrecho de Ormuz. Teherán se retractó tras sugerir inicialmente un derribo propio, mientras Washington investiga el origen del incidente en la zona. El presidente Donald Trump confirmó que el militar se encuentra a salvo.",
+   "porQue": "Cualquier incidente armado en este paso estratégico amenaza con disparar la tensión bélica y perturbar el suministro global de crudo.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "ormuz",
     "eeuu",
     "iran",
+    "hormuz",
     "defensa"
    ],
    "importancia": 8,
@@ -33,9 +33,9 @@
   },
   {
    "id": "490c2efd7d75",
-   "titulo": "Nvidia aplaza su informe a la SEC por las pesquisas sobre Jensen Huang",
-   "resumen": "La compañía tecnológica ha comunicado que retrasará la entrega de su informe trimestral ante el regulador bursátil estadounidense. La decisión responde a las investigaciones en curso sobre su director ejecutivo y ha provocado nuevas caídas de la acción en los mercados.",
-   "porQue": "La crisis de gobernanza del mayor fabricante de chips sacude las valoraciones globales del sector de la inteligencia artificial.",
+   "titulo": "Nvidia aplaza sus cuentas ante el regulador por las investigaciones a Jensen Huang",
+   "resumen": "Nvidia ha comunicado un retraso en la entrega de su informe financiero trimestral obligatorio a la SEC estadounidense. La compañía justifica la demora en la necesidad de tiempo extra vinculada a las investigaciones legislativas sobre su consejero delegado. Las acciones del gigante de semiconductores han ampliado sus caídas en bolsa.",
+   "porQue": "Suma incertidumbre regulatoria y financiera al principal motor bursátil y tecnológico del auge de la inteligencia artificial.",
    "pilar": "economia",
    "etiquetas": [
     "nvidia",
@@ -43,7 +43,7 @@
     "wall street",
     "chips"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "El País",
    "fuentes": [
     "El País",
@@ -756,15 +756,15 @@
   },
   {
    "id": "2e85b3299bc6",
-   "titulo": "Cinco muertos y secuestro de extranjeros en un ataque armado a una mina en Pakistán",
-   "resumen": "Milicianos separatistas asaltaron el campamento del proyecto de cobre y oro Reko Diq, en la provincia de Baluchistán. El ataque se saldó con cinco víctimas mortales y varios trabajadores extranjeros retenidos, entre ellos ciudadanos australianos y sudafricanos.",
-   "porQue": "Cuestiona la capacidad de Islamabad para garantizar la seguridad de proyectos de inversión extranjera clave para su economía.",
+   "titulo": "Ataque insurgente en una gran mina de Pakistán deja cinco muertos y rehenes",
+   "resumen": "Militantes separatistas de Baluchistán han asaltado el complejo minero de Reko Diq, operado por Barrick Gold en el suroeste paquistaní. Las fuerzas de seguridad evacuaron a unas 950 personas, pero al menos una veintena de empleados, incluidos ciudadanos australianos y sudafricanos, permanecen retenidos. El tiroteo inicial provocó la muerte de cinco personas.",
+   "porQue": "Golpea uno de los mayores proyectos mundiales de cobre y oro y agrava la inestabilidad de seguridad en la región.",
    "pilar": "geopolitica",
    "etiquetas": [
     "pakistan",
     "baluchistan",
     "mineria",
-    "seguridad"
+    "terrorismo"
    ],
    "importancia": 6,
    "fuente": "BBC World",
@@ -773,6 +773,50 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-05T11:46:11.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "5628a2077318",
+   "titulo": "Caos y largas colas en El Prat por la huelga de seguridad en pleno puente",
+   "resumen": "El aeropuerto de Barcelona-El Prat sufre graves retenciones en los controles de seguridad debido al paro convocado por el sindicato CSIF. Los vigilantes denuncian jornadas laborales abusivas de hasta 260 horas al mes e incumplimientos en el convenio. La protesta coincide con una de las jornadas de mayor afluencia de pasajeros del puente de diciembre.",
+   "porQue": "Afecta a miles de viajeros en Cataluña durante uno de los periodos de mayor tráfico aéreo del año.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "barcelona",
+    "el prat",
+    "huelga",
+    "aeropuertos"
+   ],
+   "importancia": 6,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/cataluna/barcelona/colas-aglomeraciones-aeropuerto-barcelona-prat-por-huelga-personal-seguridad-pleno-puente-diciembre_7070177_0.html",
+   "fecha": "2026-12-05T12:47:15.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e47fc2cfae67",
+   "titulo": "El PSOE aprueba por unanimidad la gestora que presidirá Francina Armengol",
+   "resumen": "El Comité Federal de los socialistas ha ratificado la composición del órgano transitorio que pilotará el partido tras la salida de Pedro Sánchez. La expresidenta del Congreso asume el liderazgo interino fijando como prioridad frenar el avance de un posible gobierno de PP y Vox. La dirección aplaza por ahora fijar fecha para el congreso extraordinario.",
+   "porQue": "Define el rumbo interno de la oposición de izquierdas tras el vuelco político derivado de las elecciones generales.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "psoe",
+    "espana",
+    "politica",
+    "congreso"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
+   "fecha": "2026-12-05T12:20:53.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

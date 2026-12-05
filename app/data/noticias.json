@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-04T04:11:07.461Z",
- "actualizado": "2026-12-04T19:08:31.766Z",
+ "actualizado": "2026-12-05T02:28:49.666Z",
  "modo": "ia",
  "top3": [
   "9e05735498cc",
@@ -933,7 +933,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html",
    "fecha": "2026-12-04T16:31:53.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -956,7 +956,7 @@
    ],
    "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
    "fecha": "2026-12-04T18:40:03.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -978,7 +978,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-04T19:04:22.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -999,7 +999,7 @@
    ],
    "url": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-04T18:49:08.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1021,6 +1021,96 @@
    ],
    "url": "https://www.eldiario.es/economia/foro-economico-davos-elige-christine-lagarde-nueva-presidenta_1_13718303.html",
    "fecha": "2026-12-04T18:22:54.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "e59c4b251468",
+   "titulo": "Un caza F-16 de EE. UU. se estrella cerca del estratégico estrecho de Ormuz",
+   "resumen": "Un avión de combate F-16 de la Fuerza Aérea estadounidense cayó en las inmediaciones del estrecho de Ormuz. El piloto fue rescatado ileso y el mando militar investiga si el siniestro se debió a un fallo mecánico o a fuego hostil.",
+   "porQue": "Cualquier incidente militar en este paso clave del petróleo mundial eleva el riesgo de confrontación directa entre Washington y Teherán.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "iran",
+    "golfo pérsico",
+    "defensa"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+   "fecha": "2026-12-05T02:14:48.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8ebcedc0dd1e",
+   "titulo": "El Supremo de EE. UU. autoriza el fusilamiento del autor de la masacre de Fort Hood",
+   "resumen": "El Tribunal Supremo rechazó el recurso de última hora presentado por Nidal Hasan, autor del tiroteo en una base de Texas en 2009 que dejó 13 muertos. La ejecución militar mediante pelotón de fusilamiento está fijada para este sábado.",
+   "porQue": "Supone la primera ejecución militar llevada a cabo por las fuerzas armadas estadounidenses desde 1961.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "eeuu",
+    "justicia",
+    "tribunal supremo",
+    "ejército"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
+   "fecha": "2026-12-05T01:36:51.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "47cf18b87cf5",
+   "titulo": "John Bolton, exasesor de Trump, condenado a seis meses de prisión",
+   "resumen": "Un tribunal federal sentenció al exasesor de Seguridad Nacional por retención no autorizada de material clasificado tras dejar el cargo. Bolton, figura clave del ala dura republicana, se había distanciado abiertamente de Donald Trump.",
+   "porQue": "Sienta un precedente judicial estricto sobre el manejo de secretos de Estado por parte de altos cargos políticos de la Casa Blanca.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "justicia",
+    "trump",
+    "seguridad nacional"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "France 24 ES",
+    "elDiario.es"
+   ],
+   "url": "https://elpais.com/us/2026-12-04/john-bolton-exasesor-de-trump-sentenciado-a-seis-meses-de-prision-por-retener-ilegalmente-documentos-clasificados.html",
+   "fecha": "2026-12-05T01:53:05.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c24eb9c10597",
+   "titulo": "Al menos 23 migrantes mueren en un naufragio frente a las costas de Túnez",
+   "resumen": "Una embarcación precaria que partió de Maloulch con dirección a Europa zozobró en aguas tunecinas. Los equipos de emergencia han logrado rescatar a 14 supervivientes, mientras continúan las labores de búsqueda en el mar.",
+   "porQue": "Subraya la persistente letalidad de la ruta migratoria del Mediterráneo central en plena crisis de refugiados africanos.",
+   "pilar": "global",
+   "etiquetas": [
+    "migración",
+    "mediterráneo",
+    "túnez",
+    "derechos humanos"
+   ],
+   "importancia": 7,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/mueren-23-migrantes-africanos-en-naufragio-frente-a-costas-de-túnez/a-80147249?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-05T01:53:00.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

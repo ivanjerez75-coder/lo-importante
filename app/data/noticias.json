@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-05T11:50:41.348Z",
- "actualizado": "2026-12-05T11:50:41.348Z",
+ "actualizado": "2026-12-05T12:39:04.888Z",
  "modo": "ia",
  "top3": [
   "00d160a730dc",
@@ -10,14 +10,14 @@
  "noticias": [
   {
    "id": "00d160a730dc",
-   "titulo": "Rescatan al piloto de un caza F-16 de EE. UU. derribado en el estrecho de Ormuz",
-   "resumen": "Un avión de combate F-16 estadounidense cayó este sábado en aguas cercanas al estrecho de Ormuz en circunstancias aún bajo investigación. El piloto fue rescatado en buenas condiciones por fuerzas aliadas tras eyectarse. Las autoridades militares de Irán sostienen que el derribo fue causado por fuego amigo de las propias fuerzas estadounidenses.",
-   "porQue": "Cualquier incidente armado en el estrecho de Ormuz eleva el riesgo de una escalada militar directa que afectaría de inmediato al suministro mundial de crudo.",
+   "titulo": "EE. UU. rescata al piloto de un caza derribado en el estrecho de Ormuz",
+   "resumen": "Un avión de combate F-16 estadounidense ha caído cerca de aguas iraníes en el estratégico estrecho de Ormuz. Las fuerzas armadas lograron rescatar al piloto con vida, mientras Washington afirma investigar las causas exactas del siniestro.",
+   "porQue": "El incidente agrava la crisis militar en una de las rutas marítimas más críticas para el comercio mundial de crudo.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "eeuu",
-    "irán",
     "ormuz",
+    "eeuu",
+    "iran",
     "defensa"
    ],
    "importancia": 8,
@@ -27,21 +27,21 @@
     "The Guardian World"
    ],
    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-05T11:20:56.000Z",
+   "fecha": "2026-12-05T12:28:39.000Z",
    "ultimaHora": true,
-   "reaccion": "Irán atribuyó formalmente el siniestro a un error de identificación y fuego amigo del mando estadounidense, mientras Donald Trump declaró que el piloto está a salvo y que las causas siguen sin esclarecerse."
+   "reaccion": ""
   },
   {
    "id": "490c2efd7d75",
-   "titulo": "Nvidia aplaza su informe a la SEC por las pesquisas sobre Jensen Huang y cae en Bolsa",
-   "resumen": "Nvidia ha comunicado al regulador bursátil estadounidense (SEC) que necesitará tiempo adicional para presentar sus resultados trimestrales. La prórroga responde a las investigaciones abiertas sobre su consejero delegado, Jensen Huang, tras sus comparecencias en el Congreso. La cotización de la tecnológica ha profundizado su caída en Wall Street ante la inquietud de los inversores.",
-   "porQue": "Nvidia es el pilar central del auge global de la inteligencia artificial y sus problemas regulatorios amenazan con lastrar las valoraciones de todo el sector tecnológico.",
-   "pilar": "tecnologia",
+   "titulo": "Nvidia aplaza su informe a la SEC por las pesquisas sobre Jensen Huang",
+   "resumen": "La compañía tecnológica ha comunicado que retrasará la entrega de su informe trimestral ante el regulador bursátil estadounidense. La decisión responde a las investigaciones en curso sobre su director ejecutivo y ha provocado nuevas caídas de la acción en los mercados.",
+   "porQue": "La crisis de gobernanza del mayor fabricante de chips sacude las valoraciones globales del sector de la inteligencia artificial.",
+   "pilar": "economia",
    "etiquetas": [
     "nvidia",
     "ia",
-    "semiconductores",
-    "wall street"
+    "wall street",
+    "chips"
    ],
    "importancia": 8,
    "fuente": "El País",
@@ -51,8 +51,8 @@
    ],
    "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
    "fecha": "2026-12-05T11:00:18.000Z",
-   "ultimaHora": false,
-   "reaccion": "Las acciones de Nvidia llegaron a dejarse un 8% adicional en Wall Street tras confirmarse el aplazamiento ante la SEC, pese a que Donald Trump salió públicamente en defensa de Jensen Huang calificando los chips como armamento estratégico."
+   "ultimaHora": true,
+   "reaccion": ""
   },
   {
    "id": "b3e48e1a9d6e",
@@ -281,9 +281,9 @@
   },
   {
    "id": "30820273b330",
-   "titulo": "Trump nombra portavoz de la Casa Blanca a Michael Waltz tras dimisiones previas",
-   "resumen": "El presidente de Estados Unidos ha elegido a Michael Waltz, hasta ahora embajador ante la ONU y anterior asesor de seguridad nacional, como nuevo secretario de prensa. La designación cubre una vacante convulsa tras la renuncia fulminante de Katie Zacharia, quien se mantuvo solo cinco días en el cargo. Waltz asumirá formalmente el puesto en enero para centralizar los mensajes del Ejecutivo republicano.",
-   "porQue": "Coloca a una figura del ala dura de seguridad nacional al frente de la comunicación presidencial estadounidense en plena crisis en Oriente Medio.",
+   "titulo": "Trump nombra a Michael Waltz como nuevo secretario de prensa de la Casa Blanca",
+   "resumen": "Donald Trump ha designado a Michael Waltz, actual embajador estadounidense ante la ONU, como nuevo portavoz del gobierno. La vacante se mantenía abierta desde la salida exprés de Katie Zacharia, quien dimitió a los cinco días de asumir.",
+   "porQue": "Coloca a una figura de corte conservador duro y perfil de seguridad al frente de la estrategia informativa de la Administración.",
    "pilar": "geopolitica",
    "etiquetas": [
     "trump",
@@ -299,8 +299,8 @@
     "El País Internacional"
    ],
    "url": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
-   "fecha": "2026-12-05T11:43:05.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-05T12:07:04.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -730,6 +730,50 @@
    "url": "https://elpais.com/deportes/2026-12-05/el-espanol-luka-hoek-bate-el-record-del-mundo-junior-de-los-50-libre-en-piscina-corta.html",
    "fecha": "2026-12-05T10:20:59.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d5cd4bb0b759",
+   "titulo": "El PSOE ratifica por unanimidad la gestora encabezada por Francina Armengol",
+   "resumen": "El Comité Federal socialista ha aprobado la comisión transitoria que pilotará el partido tras la renuncia de Pedro Sánchez. La dirección aplaza la convocatoria del congreso extraordinario para elegir a la nueva dirección definitiva.",
+   "porQue": "Define el control temporal y la cohesión interna del principal partido de la izquierda española ante una nueva etapa política.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "psoe",
+    "politica",
+    "congreso"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+   "fecha": "2026-12-05T12:22:20.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2e85b3299bc6",
+   "titulo": "Cinco muertos y secuestro de extranjeros en un ataque armado a una mina en Pakistán",
+   "resumen": "Milicianos separatistas asaltaron el campamento del proyecto de cobre y oro Reko Diq, en la provincia de Baluchistán. El ataque se saldó con cinco víctimas mortales y varios trabajadores extranjeros retenidos, entre ellos ciudadanos australianos y sudafricanos.",
+   "porQue": "Cuestiona la capacidad de Islamabad para garantizar la seguridad de proyectos de inversión extranjera clave para su economía.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "pakistan",
+    "baluchistan",
+    "mineria",
+    "seguridad"
+   ],
+   "importancia": 6,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-05T11:46:11.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

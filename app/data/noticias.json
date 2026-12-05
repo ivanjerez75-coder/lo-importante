@@ -1,1117 +1,735 @@
 {
- "generado": "2026-12-04T04:11:07.461Z",
- "actualizado": "2026-12-05T02:28:49.666Z",
+ "generado": "2026-12-05T11:50:41.348Z",
+ "actualizado": "2026-12-05T11:50:41.348Z",
  "modo": "ia",
  "top3": [
-  "9e05735498cc",
-  "7d2da7fe2b90",
-  "d52db6121468"
+  "00d160a730dc",
+  "490c2efd7d75",
+  "b3e48e1a9d6e"
  ],
  "noticias": [
   {
-   "id": "9e05735498cc",
-   "titulo": "Jensen Huang admite en el Senado de EE. UU. el contrabando de chips de Nvidia a China",
-   "resumen": "El consejero delegado de Nvidia reconoció ante legisladores estadounidenses que servidores con sus chips avanzados fueron introducidos de forma clandestina en el mercado chino. Varios senadores acusaron a la tecnológica de eludir los controles de exportación y pusieron en duda su credibilidad.",
-   "porQue": "Pone en entredicho la eficacia de las restricciones comerciales de Washington y podría acelerar sanciones legislativas más severas contra los gigantes de la IA.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "nvidia",
-    "chips",
-    "estados unidos",
-    "china"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "France 24 ES",
-    "elDiario.es",
-    "Cinco Días",
-    "El Español Invertia"
-   ],
-   "url": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html",
-   "fecha": "2026-12-04T02:54:48.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "7d2da7fe2b90",
-   "titulo": "Edmundo González regresa a Venezuela tras su exilio en España",
-   "resumen": "El dirigente opositor venezolano aterrizó en Caracas tras más de dos años de exilio en Madrid. Fue recibido en el aeropuerto por María Corina Machado y cientos de seguidores en medio de un clima de máxima expectación política.",
-   "porQue": "Supone un desafío frontal al régimen de Caracas y reactiva la movilización interna por el reconocimiento del resultado electoral de 2024.",
+   "id": "00d160a730dc",
+   "titulo": "Rescatan al piloto de un caza F-16 de EE. UU. derribado en el estrecho de Ormuz",
+   "resumen": "Un avión de combate F-16 estadounidense cayó este sábado en aguas cercanas al estrecho de Ormuz en circunstancias aún bajo investigación. El piloto fue rescatado en buenas condiciones por fuerzas aliadas tras eyectarse. Las autoridades militares de Irán sostienen que el derribo fue causado por fuego amigo de las propias fuerzas estadounidenses.",
+   "porQue": "Cualquier incidente armado en el estrecho de Ormuz eleva el riesgo de una escalada militar directa que afectaría de inmediato al suministro mundial de crudo.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "venezuela",
-    "edmundo gonzález",
-    "latinoamérica",
-    "españa"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
-   "fecha": "2026-12-04T03:09:18.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d52db6121468",
-   "titulo": "Un petrolero arde en el estrecho de Ormuz tras impactar contra una mina naval",
-   "resumen": "La Guardia Revolucionaria de Irán confirmó que un buque cisterna se incendió tras chocar con una mina en una de las rutas marítimas más transitadas del planeta. El incidente eleva al máximo la alarma sobre la seguridad del transporte de crudo en la región.",
-   "porQue": "Cualquier disrupción sostenida en este paso marítimo clave puede disparar los costes del transporte marítimo y el precio global de la energía.",
-   "pilar": "geopolitica",
-   "etiquetas": [
+    "eeuu",
     "irán",
-    "petróleo",
     "ormuz",
-    "energía"
+    "defensa"
    ],
    "importancia": 8,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-   "fecha": "2026-12-04T00:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c87da565e9b6",
-   "titulo": "Canadá renuncia a su meta climática para 2030 para acelerar macroproyectos",
-   "resumen": "El primer ministro Mark Carney confirmó que Canadá no cumplirá los objetivos de reducción de emisiones fijados para 2030 para priorizar el crecimiento económico. La Cámara de los Comunes aprobó de forma paralela la ley C-39 para acelerar autorizaciones de grandes infraestructuras energéticas.",
-   "porQue": "Supone un giro radical en las políticas verdes del G7, sacrificando compromisos contra el calentamiento global frente a urgencias de competitividad.",
-   "pilar": "global",
-   "etiquetas": [
-    "clima",
-    "canadá",
-    "emisiones",
-    "energía"
-   ],
-   "importancia": 7,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-04T01:41:18.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a107f6ee18fd",
-   "titulo": "Rusia recrudece los ataques contra Ucrania y Berlín alerta de una guerra híbrida",
-   "resumen": "Moscú encadenó su tercera jornada consecutiva de bombardeos sobre territorio ucraniano, causando más de 20 muertos e impactando en infraestructuras civiles de Kiev y otras ciudades. El Gobierno alemán mostró su alarma ante la intensificación simultánea de sabotajes y amenazas del Kremlin.",
-   "porQue": "Evidencia el desgaste de las defensas aéreas de Kiev y eleva el riesgo de fricción militar directa en el flanco este de Europa.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ucrania",
-    "rusia",
-    "guerra",
-    "alemania"
-   ],
-   "importancia": 8,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/video/20261204-ataques-rusos-sacuden-ucrania-por-tercer-d%C3%ADa-y-alarman-a-alemania-por-la-guerra-h%C3%ADbrida",
-   "fecha": "2026-12-04T02:08:08.000Z",
-   "ultimaHora": false,
-   "reaccion": "Volodímir Zelenski intensificó sus contactos con aliados europeos y Estados Unidos para el envío urgente de interceptores antimisiles ante la escasez crítica de munición."
-  },
-  {
-   "id": "79520cdcc4c2",
-   "titulo": "La riqueza combinada de los milmillonarios roza ya los 20 billones de dólares",
-   "resumen": "El informe anual de banca privada de UBS reveló que el número de multimillonarios en el mundo alcanzó un nuevo récord histórico. La fortuna agregada de este colectivo se sitúa en torno a los 20 billones de dólares gracias al empuje bursátil de los sectores tecnológico y financiero.",
-   "porQue": "Ilustra la concentración extrema de patrimonio privado a nivel global, avivando el debate sobre fiscalidad patrimonial y desigualdad socioeconómica.",
-   "pilar": "economia",
-   "etiquetas": [
-    "riqueza",
-    "ubs",
-    "desigualdad",
-    "banca"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-04T01:51:56.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e79e1d658c73",
-   "titulo": "Grandes tecnológicas exigen blindar la criptografía ante amenazas avanzadas de IA",
-   "resumen": "Las mayores firmas tecnológicas instaron a adoptar urgentemente estándares de cifrado post-cuántico tras una advertencia formal de la NSA estadounidense. El organismo alertó del uso de modelos de inteligencia artificial para vulnerar sistemas de seguridad tradicionales y desencadenar ciberataques masivos.",
-   "porQue": "La vulneración de los protocolos criptográficos básicos pondría en riesgo la infraestructura bancaria, estatal y comercial del planeta.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ciberseguridad",
-    "ia",
-    "criptografía",
-    "tecnología"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-03T14:55:41.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b99eaafec159",
-   "titulo": "Ribera pide fusiones comunitarias y mayor control sobre los monopolios de la IA",
-   "resumen": "La vicepresidenta de la Comisión Europea, Teresa Ribera, defendió en Madrid favorecer fusiones transeuropeas para ganar competitividad frente a EE. UU. y China. Al mismo tiempo, exigió un escrutinio estricto sobre las grandes tecnológicas que dominan el ecosistema de inteligencia artificial.",
-   "porQue": "Anticipa las prioridades de competencia y regulación industrial de la nueva cúpula comunitaria en Bruselas.",
-   "pilar": "economia",
-   "etiquetas": [
-    "ue",
-    "competencia",
-    "ia",
-    "teresa ribera"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días"
-   ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-03/ribera-aboga-por-las-fusiones-transeuropeas-y-estrechar-el-control-sobre-los-gigantes-de-la-ia.html",
-   "fecha": "2026-12-03T19:44:28.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "87b260399880",
-   "titulo": "El Banco de España pide disciplina fiscal ante el riesgo de una sacudida por la IA",
-   "resumen": "El organismo supervisor reclamó rigor presupuestario al próximo Ejecutivo español para proteger el sistema financiero frente a la volatilidad macroeconómica. En sus análisis de estrés, constató que la banca resiste impactos geopolíticos, pero advirtió del riesgo potencial de una corrección severa ligada a la IA.",
-   "porQue": "Condiciona los márgenes de gasto del nuevo Gobierno español y pone bajo lupa la dependencia de las valoraciones tecnológicas.",
-   "pilar": "economia",
-   "etiquetas": [
-    "banco de españa",
-    "deuda",
-    "banca",
-    "españa"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-03/el-banco-de-espana-pide-al-futuro-gobierno-rigor-fiscal-para-evitar-danos-al-sistema-financiero.html",
-   "fecha": "2026-12-03T13:31:53.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ed481249cd6a",
-   "titulo": "La ONU alerta de que El Niño provocará más calor extremo e inundaciones globales",
-   "resumen": "La Organización Meteorológica Mundial avisó de que los patrones de El Niño intensificarán los fenómenos meteorológicos destructivos en varias regiones del planeta. Las proyecciones contemplan olas de calor récord, precipitaciones torrenciales y graves afectaciones a las cosechas agrícolas.",
-   "porQue": "Amenaza la seguridad alimentaria mundial y desborda los servicios de emergencia de economías vulnerables.",
-   "pilar": "global",
-   "etiquetas": [
-    "el niño",
-    "clima",
-    "onu",
-    "medioambiente"
-   ],
-   "importancia": 7,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-03T18:02:08.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "0378b9b2d140",
-   "titulo": "Adif finaliza las obras en Urda pero no fija la fecha de reapertura del Madrid-Sevilla",
-   "resumen": "El gestor ferroviario concluyó los trabajos de reconstrucción en el tramo afectado de Urda, en el corredor Sur de alta velocidad. Pese a que las operadoras mantienen reservas abiertas a partir del 13 de diciembre, las autoridades no garantizan la fecha definitiva para restablecer la circulación.",
-   "porQue": "Afecta a miles de pasajeros en fechas previas a la campaña navideña y mantiene la incertidumbre operativa en el principal corredor ferroviario del sur peninsular.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "trenes",
-    "adif",
-    "ave",
-    "españa"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
-   "fecha": "2026-12-03T17:25:33.000Z",
-   "ultimaHora": false,
-   "reaccion": "Renfe, Iryo y Ouigo siguen ajustando sus calendarios pendientes del certificado definitivo de seguridad que permita reactivar las conexiones comerciales."
-  },
-  {
-   "id": "9015d879ce79",
-   "titulo": "Anticorrupción pide imputar a Santos Cerdán y Leire Díez en la Audiencia Nacional",
-   "resumen": "La Fiscalía Anticorrupción solicitó al juez Santiago Pedraz tomar declaración como investigados al exsecretario de Organización del PSOE y a la exmilitante Leire Díez. El ministerio público busca esclarecer su implicación antes de decidir sobre una eventual investigación al presidente Pedro Sánchez.",
-   "porQue": "Aumenta la tensión judicial en torno a la cúpula socialista en plena fase de transición política en España.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "justicia",
-    "corrupción",
-    "psoe",
-    "audiencia nacional"
-   ],
-   "importancia": 6,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press",
-    "El País España"
-   ],
-   "url": "https://www.europapress.es/nacional/noticia-anticorrupcion-pide-juez-tome-declaracion-cerdan-leire-diez-perez-dolset-antes-decidir-sanchez-20261203134742.html",
-   "fecha": "2026-12-03T12:47:42.000Z",
-   "ultimaHora": false,
-   "reaccion": "El movimiento de la Fiscalía formaliza las pesquisas de la Guardia Civil que situaban a dirigentes clave del partido en el centro de las decisiones investigadas."
-  },
-  {
-   "id": "eb0d828e49cf",
-   "titulo": "Anthropic entra al índice Nasdaq-100 mediante un mecanismo de acceso rápido",
-   "resumen": "La compañía creadora del modelo de lenguaje Claude se incorporará al índice tecnológico Nasdaq-100 este mismo mes de diciembre. Nasdaq activó un protocolo acelerado diseñado para recién cotizadas con un volumen bursátil y peso estratégico extraordinarios.",
-   "porQue": "Consolida a las empresas de modelos fundacionales de IA como pilares del mercado financiero institucional mundial.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "anthropic",
-    "nasdaq",
-    "ia",
-    "mercados"
-   ],
-   "importancia": 6,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-   "fecha": "2026-12-04T01:49:17.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "7bf895e2113e",
-   "titulo": "La startup de infraestructura de IA Baseten capta 3.000 millones de dólares",
-   "resumen": "La firma especializada en servicios de inferencia para modelos de inteligencia artificial cerró una ronda de financiación de 3.000 millones de dólares. La operación sitúa su valoración en 30.000 millones, duplicando sus cifras de hace apenas seis meses.",
-   "porQue": "Muestra que el apetito inversor de capital riesgo se está concentrando en el cuello de botella del despliegue y cómputo de la IA.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "startups",
-    "baseten",
-    "ia",
-    "venture capital"
-   ],
-   "importancia": 6,
-   "fuente": "TechCrunch",
-   "fuentes": [
-    "TechCrunch"
-   ],
-   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-   "fecha": "2026-12-03T23:49:46.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "514fbbca7c35",
-   "titulo": "Graves choques en Beirut entre seguidores de Hezbolá y las fuerzas de seguridad",
-   "resumen": "La capital de Líbano registró su tercera jornada de disturbios violentos entre militantes proiraníes y la policía libanesa. Las protestas estallaron tras la decisión del Gobierno de implementar la ilegalización y el desarme forzoso del grupo chií.",
-   "porQue": "Amenaza con reabrir fracturas sectarias armadas dentro de Líbano en plena fragilidad de Oriente Medio.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "líbano",
-    "hezbolá",
-    "beirut",
-    "oriente medio"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
-   "fecha": "2026-12-04T00:35:06.000Z",
-   "ultimaHora": false,
-   "reaccion": "Las fuerzas armadas libanesas han desplegado blindados en torno a edificios gubernamentales ante el temor a una escalada armada descontrolada."
-  },
-  {
-   "id": "d7d9ed88b586",
-   "titulo": "Moscú acusa sin pruebas a Europa de preparar una guerra nuclear en Kaliningrado",
-   "resumen": "El aparato propagandístico del Kremlin difundió grabaciones sin contrastar para acusar a los países europeos de planear una ofensiva militar contra el enclave de Kaliningrado. La acusación forma parte de una retórica rusa cada vez más agresiva hacia las capitales del continente.",
-   "porQue": "Eleva la presión psicológica sobre la OTAN y normaliza el discurso de la disuasión atómica en territorio europeo.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "rusia",
-    "europa",
-    "desinformación",
-    "nuclear"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-03/rusia-acusa-sin-pruebas-a-europa-de-planear-una-guerra-nuclear-y-de-querer-tomar-kaliningrado.html",
-   "fecha": "2026-12-03T18:28:51.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "91ebe589a2fc",
-   "titulo": "China regulará las relaciones emocionales y afectivas entre humanos y robots",
-   "resumen": "Las autoridades chinas presentaron un borrador normativo para prohibir que los sistemas robóticos generen apegos románticos en los usuarios. El texto pretende atajar el compañerismo emocional excesivo y proteger la salud psicológica de la población frente al avance de humanoides interactivos.",
-   "porQue": "Pionera a nivel mundial, la norma aborda los dilemas éticos y psicosociales que plantea la convivencia con la robótica de consumo.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "china",
-    "robots",
-    "ia",
-    "regulación"
-   ],
-   "importancia": 6,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-03T18:53:03.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "2155354d3714",
-   "titulo": "Tropas salvadoreñas y haitianas recuperan infraestructura clave tomada por bandas",
-   "resumen": "Un contingente militar salvadoreño respaldó a las fuerzas locales de Haití para desalojar a las pandillas de una central eléctrica y la sede de los guardacostas en Puerto Príncipe. El operativo representa uno de los mayores avances tácticos de la misión internacional de estabilización.",
-   "porQue": "Ofrece un respiro operativo al colapsado Estado haitiano en su pugna por recuperar servicios esenciales de manos de los grupos criminales.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "haití",
-    "el salvador",
-    "seguridad",
-    "caribe"
-   ],
-   "importancia": 6,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
-   "fecha": "2026-12-04T02:23:24.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b573fa8c8891",
-   "titulo": "El Parlamento noruego destituye al presidente del Comité del Nobel de la Paz",
-   "resumen": "En una decisión excepcional, la asamblea legislativa de Noruega cesó a Jørgen Watne Frydnes de la presidencia del órgano encargado de fallar el Nobel de la Paz. Expertos y diplomáticos advirtieron del golpe reputacional sobre la independencia histórica del galardón.",
-   "porQue": "Cuestiona la neutralidad política de una de las instituciones morales con mayor influencia diplomática internacional.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "nobel",
-    "noruega",
-    "diplomacia",
-    "paz"
-   ],
-   "importancia": 6,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World",
     "The Guardian World"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-03T17:18:12.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
+   "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-05T11:20:56.000Z",
+   "ultimaHora": true,
+   "reaccion": "Irán atribuyó formalmente el siniestro a un error de identificación y fuego amigo del mando estadounidense, mientras Donald Trump declaró que el piloto está a salvo y que las causas siguen sin esclarecerse."
   },
   {
-   "id": "d1f1cef7a349",
-   "titulo": "Aena pospone su plan estratégico 2027-2031 tras el vuelco electoral en España",
-   "resumen": "El gestor aeroportuario Aena aplazó la presentación de sus líneas de inversión para el próximo quinquenio a la espera del nuevo Gobierno central. La compañía cotizada, participada en un 51% por el Estado, busca alinear sus proyectos aeroportuarios con las nuevas directrices del Ministerio de Transportes.",
-   "porQue": "Congela temporalmente planes clave de ampliación en terminales de alto tráfico como El Prat y Barajas.",
-   "pilar": "economia",
-   "etiquetas": [
-    "aena",
-    "aeropuertos",
-    "españa",
-    "inversión"
-   ],
-   "importancia": 5,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es",
-    "El Español Invertia"
-   ],
-   "url": "https://www.eldiario.es/economia/aena-aplaza-presentacion-plan-estrategico-2027-2031-elecciones-generales_1_13714877.html",
-   "fecha": "2026-12-03T15:51:05.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b7f74c27be38",
-   "titulo": "T. Rowe Price reúne 880 millones de dólares para invertir en startups maduras de IA",
-   "resumen": "La gestora de inversiones estadounidense captó 880 millones de dólares en un vehículo enfocado en rondas pre-salida a bolsa. El fondo financiará exclusivamente a líderes del software y modelos de lenguaje como Anthropic y Databricks antes de su cotización pública.",
-   "porQue": "Refleja cómo el capital tradicional busca capturar el valor de las grandes promesas tecnológicas antes de sus salidas a bolsa.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "fondos",
-    "venture capital",
-    "startups",
-    "inversión"
-   ],
-   "importancia": 5,
-   "fuente": "TechCrunch",
-   "fuentes": [
-    "TechCrunch"
-   ],
-   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-   "fecha": "2026-12-04T00:38:56.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "aa4198d5d4bf",
-   "titulo": "Startups con 800 millones de inversión compiten por llevar centros de datos al espacio",
-   "resumen": "Diversas empresas emergentes compiten con las iniciativas de Elon Musk y Jeff Bezos para instalar infraestructura de computación en órbita baja. Los proyectos buscan alimentar centros de datos para IA aprovechando la radiación solar continua y la refrigeración pasiva espacial.",
-   "porQue": "Propone una vía de escape innovadora frente al cuello de botella de consumo eléctrico que satura las redes terrestres.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "espacio",
-    "centros de datos",
-    "ia",
-    "startups"
-   ],
-   "importancia": 5,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/invertia/disruptores-americas/20261204/startups-millones-invertidos-compiten-musk-bezos-llevar-centros-datos-orbita/1003744475876_0.html",
-   "fecha": "2026-12-04T04:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e18d7938149d",
-   "titulo": "EE. UU. cancela la licencia a más de 5.000 camioneros inmigrantes por el idioma",
-   "resumen": "La administración estadounidense retiró las habilitaciones profesionales a miles de conductores extranjeros por no superar los requisitos de dominio del inglés. Paralelamente, se ordenó el cierre de 10.000 escuelas de formación por irregularidades en los cursos de conducción pesada.",
-   "porQue": "Presiona las cadenas logísticas del transporte por carretera en Estados Unidos en plena temporada alta de distribución.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "inmigración",
-    "logística",
-    "trabajo"
-   ],
-   "importancia": 6,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/internacional/eeuu-retira-las-licencias-mas-5-000-camioneros-inmigrantes-si-no-sabe-leer-ni-escribir-ingles-no-deberia-estar-volante_7069550_0.html",
-   "fecha": "2026-12-04T02:57:54.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c881169cd70f",
-   "titulo": "Trump firma 63 indultos, incluyendo a condenados por delitos medioambientales",
-   "resumen": "El presidente de Estados Unidos concedió una nueva tanda de medidas de gracia a decenas de personas procesadas por infracciones a la legislación ambiental y federal. Las órdenes elevan a cifras históricas el uso de la prerrogativa presidencial durante su mandato.",
-   "porQue": "Desmonta sanciones dictadas por agencias reguladoras y sienta un precedente sobre la impunidad en delitos contra el entorno.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "trump",
-    "indultos",
-    "medioambiente",
-    "eeuu"
-   ],
-   "importancia": 6,
-   "fuente": "DW Español",
-   "fuentes": [
-    "DW Español"
-   ],
-   "url": "https://www.dw.com/es/trump-indulta-a-63-personas-varias-condenadas-por-faltas-ambientales/a-80137293?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-04T03:26:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8ab21ccd9447",
-   "titulo": "México detiene a cuatro alcaldes por vínculos con el crimen organizado",
-   "resumen": "El Gobierno mexicano desplegó la 'Operación Enjambre' y detuvo a 13 funcionarios y exfuncionarios municipales en el Estado de México. Entre los apresados figuran cuatro alcaldes acusados de colaborar activamente con cárteles de la droga.",
-   "porQue": "Supone un golpe directo contra la penetración de las mafias en las instituciones locales de seguridad y gobierno en México.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "méxico",
-    "narcotráfico",
-    "seguridad",
-    "justicia"
-   ],
-   "importancia": 6,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-operaci%C3%B3n-enjambre-el-dispositivo-de-seguridad-que-ha-dejado-cuatro-alcaldes-detenidos-en-m%C3%A9xico",
-   "fecha": "2026-12-04T02:46:13.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "233de698fd78",
-   "titulo": "Elon Musk advierte a los inversores sobre la complejidad operativa del Cybercab",
-   "resumen": "En la junta general de accionistas de Tesla en Austin, Elon Musk moderó las expectativas inmediatas sobre el despliegue del taxi sin conductor. Reconoció que la explotación de flotas comerciales autónomas presenta riesgos técnicos y de negocio sumamente elevados.",
-   "porQue": "Enfrenta a los inversores de Tesla a los plazos reales y costes asociados a la conducción totalmente autónoma.",
+   "id": "490c2efd7d75",
+   "titulo": "Nvidia aplaza su informe a la SEC por las pesquisas sobre Jensen Huang y cae en Bolsa",
+   "resumen": "Nvidia ha comunicado al regulador bursátil estadounidense (SEC) que necesitará tiempo adicional para presentar sus resultados trimestrales. La prórroga responde a las investigaciones abiertas sobre su consejero delegado, Jensen Huang, tras sus comparecencias en el Congreso. La cotización de la tecnológica ha profundizado su caída en Wall Street ante la inquietud de los inversores.",
+   "porQue": "Nvidia es el pilar central del auge global de la inteligencia artificial y sus problemas regulatorios amenazan con lastrar las valoraciones de todo el sector tecnológico.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "tesla",
-    "elon musk",
-    "robotaxis",
-    "automoción"
+    "nvidia",
+    "ia",
+    "semiconductores",
+    "wall street"
    ],
-   "importancia": 5,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-   "fecha": "2026-12-04T00:38:44.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "dc21103256a2",
-   "titulo": "Botsuana investiga la muerte de más de 40 elefantes tras fallar bombas de agua",
-   "resumen": "Las autoridades medioambientales de Botsuana abrieron una investigación urgente tras hallar decenas de cadáveres de elefantes en zonas áridas. La avería simultánea de pozos y bombas de bombeo coincidió con una fuerte ola de calor que agotó las reservas de agua de la fauna salvaje.",
-   "porQue": "Subraya la vulnerabilidad de las mayores reservas de biodiversidad del planeta ante la conjunción de fallos de gestión y sequía extrema.",
-   "pilar": "global",
-   "etiquetas": [
-    "biodiversidad",
-    "botsuana",
-    "fauna",
-    "sequía"
-   ],
-   "importancia": 6,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-03T13:56:25.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f6f7e33e660d",
-   "titulo": "La OCDE pide a España reformar la salud laboral para frenar el gasto en bajas",
-   "resumen": "El organismo internacional recomendó a España descentralizar la gestión de las incapacidades temporales y reducir la dependencia del médico de familia. El informe propone que las mutuas y empresas asuman mayor responsabilidad y costes directos para atajar el repunte continuado de bajas.",
-   "porQue": "Apunta a una reforma profunda del sistema sanitario y de protección social que impactaría en costes laborales y saturación médica.",
-   "pilar": "economia",
-   "etiquetas": [
-    "ocde",
-    "salud",
-    "laboral",
-    "españa"
-   ],
-   "importancia": 5,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/invertia/observatorios/sanidad/20261204/dejar-depender-medico-familia-ocde-insta-espana-revisar-salud-laboral-frenar-repunte-bajas/1003744482291_0.html",
-   "fecha": "2026-12-04T04:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "df6d7ccad391",
-   "titulo": "Isidro Fainé recibe la Medalla de Oro de la Generalitat de Cataluña",
-   "resumen": "El presidente de la Fundación Bancaria La Caixa fue galardonado con la máxima distinción del Govern en un acto en Barcelona. Durante su discurso, defendió que la solidaridad debe entenderse como un compromiso estructural con la cohesión y no como mera beneficencia.",
-   "porQue": "Reconoce la influencia central de la primera entidad filantrópica y financiera de Cataluña y España en el tejido social.",
-   "pilar": "economia",
-   "etiquetas": [
-    "cataluña",
-    "la caixa",
-    "fainé",
-    "sociedad"
-   ],
-   "importancia": 4,
+   "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
     "Cinco Días"
    ],
-   "url": "https://elpais.com/economia/2026-12-03/faine-recibe-la-medalla-de-oro-de-la-generalitat-la-solidaridad-no-es-caridad-es-compromiso-con-los-demas.html",
-   "fecha": "2026-12-03T19:59:23.000Z",
+   "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+   "fecha": "2026-12-05T11:00:18.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "Las acciones de Nvidia llegaron a dejarse un 8% adicional en Wall Street tras confirmarse el aplazamiento ante la SEC, pese a que Donald Trump salió públicamente en defensa de Jensen Huang calificando los chips como armamento estratégico."
   },
   {
-   "id": "d7c31a933606",
-   "titulo": "Alibaba lanza Qwen4-35B-A3B e impulsa los modelos abiertos de IA para empresas",
-   "resumen": "El equipo de desarrollo de Alibaba publicó los pesos de su nuevo modelo Qwen4-35B-A3B, optimizado para alto rendimiento con menor consumo de cómputo. La comunidad técnica acogió con entusiasmo sus marcas de referencia, que rivalizan con sistemas propietarios occidentales de mayor tamaño.",
-   "porQue": "Intensifica la competencia global del código abierto frente a las plataformas cerradas de Silicon Valley.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "qwen",
-    "ia",
-    "código abierto",
-    "china"
-   ],
-   "importancia": 5,
-   "fuente": "Hacker News",
-   "fuentes": [
-    "Hacker News"
-   ],
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "fecha": "2026-12-04T02:12:12.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "47f30de415cf",
-   "titulo": "El Tribunal de Cuentas de Brasil archiva la causa que costó el cargo a Rousseff",
-   "resumen": "Diez años después del proceso de destitución presidencial contra Dilma Rousseff, el órgano fiscalizador brasileño archivó por unanimidad la investigación de las cuentas públicas de 2014. El tribunal concluyó que no hubo dolo ni irregularidad punible en los préstamos estatales.",
-   "porQue": "Cierra de forma jurídica e histórica uno de los episodios de mayor convulsión institucional y polarización en América Latina.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "brasil",
-    "dilma rousseff",
-    "justicia",
-    "política"
-   ],
-   "importancia": 5,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-ni-dolo-ni-error-10-a%C3%B1os-despu%C3%A9s-del-impeachment-de-dilma-rousseff-un-tribunal-archiva-la-causa",
-   "fecha": "2026-12-04T02:17:20.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "9804990bf26b",
-   "titulo": "El Real Madrid vence al Barça en el Clásico de baloncesto con un ataque coral (89-77)",
-   "resumen": "El conjunto blanco, dirigido por Pedro Martínez, dominó al FC Barcelona en la jornada de Euroliga gracias a una gran defensa interior y ritmo anotador sostenido. El equipo azulgrana peleó el partido pero acusó sus malos porcentajes exteriores.",
-   "porQue": "Afianza el proyecto deportivo del Real Madrid en la élite europea y frena la progresión liguera del Barça.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "baloncesto",
-    "barça",
-    "real madrid",
-    "euroliga"
-   ],
-   "importancia": 4,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/deportes/baloncesto/2026-12-03/el-clasico-tambien-es-blanco-con-pedro-martinez.html",
-   "fecha": "2026-12-03T22:11:35.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d1b256802170",
-   "titulo": "El Real Ávila sorprende al Getafe y lo elimina en la Copa del Rey",
-   "resumen": "El modesto club abulense dio la gran sorpresa de la ronda copera al derrotar al Getafe de Primera División. En otros duelos de la jornada, Sevilla, Valencia, Málaga y Osasuna sellaron su pase a la siguiente fase sin mayores contratiempos.",
-   "porQue": "Agudiza la crisis institucional y deportiva del equipo madrileño y ensalza el valor de las eliminatorias a partido único.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "fútbol",
-    "copa del rey",
-    "getafe",
-    "españa"
-   ],
-   "importancia": 3,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/deportes/futbol/2026-12-03/el-real-avila-agrava-la-crisis-del-getafe-y-lo-elimina-de-la-copa.html",
-   "fecha": "2026-12-03T20:25:21.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "81cf93afad2c",
-   "titulo": "Dinamarca arrolla a España en su estreno en el Europeo femenino de balonmano (36-23)",
-   "resumen": "La selección española femenina de balonmano no pudo competir con el poderío físico del combinado danés en su primer encuentro del torneo continental. Las Guerreras, en pleno relevo generacional y con notables bajas, acusaron las pérdidas de balón y el rigor rival.",
-   "porQue": "Obliga a la selección española a ganar sus dos siguientes partidos de grupo para evitar una eliminación prematura del Europeo.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "balonmano",
-    "españa",
-    "dinamarca",
-    "europeo"
-   ],
-   "importancia": 3,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/deportes/2026-12-03/espana-choca-contra-su-dura-realidad-ante-dinamarca-en-el-estreno-en-el-europeo-femenino-de-balonmano.html",
-   "fecha": "2026-12-03T20:08:04.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "436042d15670",
-   "titulo": "El bitcóin cae a mínimos de dos años ante el temor a que la IA vulnere el cifrado",
-   "resumen": "La principal criptomoneda sufrió fuertes ventas tras los llamamientos de grandes empresas tecnológicas estadounidenses para modernizar con urgencia los sistemas de encriptación. El mercado teme que las nuevas capacidades de la computación avanzada y la IA pongan en riesgo la seguridad de las redes 'blockchain'.",
-   "porQue": "Muestra la vulnerabilidad de la infraestructura financiera digital ante el rápido desarrollo de la computación y sacude la confianza en los criptoactivos.",
-   "pilar": "economia",
-   "etiquetas": [
-    "bitcoin",
-    "criptomonedas",
-    "ciberseguridad",
-    "ia"
-   ],
-   "importancia": 7,
-   "fuente": "BBC Business",
-   "fuentes": [
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-04T04:33:50.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "9d4823fc668c",
-   "titulo": "Al menos cinco muertos por un incidente en un centro nuclear en Rusia",
-   "resumen": "Un suceso en una zona de armas no nucleares en la ciudad secreta de Sarov ha provocado al menos cinco fallecidos. Las autoridades rusas aseguran que no existe amenaza para el medio ambiente y que los niveles de radiación son normales.",
-   "porQue": "Cualquier incidente en instalaciones atómicas rusas genera máxima alerta internacional por el riesgo de seguridad nuclear.",
+   "id": "b3e48e1a9d6e",
+   "titulo": "El PSOE aprueba por unanimidad la gestora de Francina Armengol para relevar a Sánchez",
+   "resumen": "El Comité Federal del PSOE ha ratificado por unanimidad la creación de una comisión gestora encabezada por Francina Armengol tras la salida de Pedro Sánchez. La dirección provisional buscará evitar fracturas internas y pilotar la transición del partido hacia un congreso extraordinario. La formación busca recomponer su espacio político tras el revés en las elecciones generales.",
+   "porQue": "Abre una etapa de reorganización total en el principal partido de la oposición española que definirá los futuros equilibrios de poder parlamentario.",
    "pilar": "ultima",
    "etiquetas": [
-    "rusia",
-    "nuclear",
-    "seguridad"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Europa Press",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
-   "fecha": "2026-12-04T09:05:47.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "95e718064bcc",
-   "titulo": "Cabify prepara un ERE para hasta 130 empleados en España",
-   "resumen": "La plataforma de movilidad y transporte con conductor ha anunciado un expediente de regulación de empleo que afectará a cerca del 10% de su plantilla en España.",
-   "porQue": "Refleja la presión de costes y la reestructuración en el sector de las plataformas tecnológicas de transporte.",
-   "pilar": "economia",
-   "etiquetas": [
-    "cabify",
-    "empleo",
     "españa",
-    "startups"
+    "psoe",
+    "congreso",
+    "política"
    ],
-   "importancia": 6,
-   "fuente": "El País",
+   "importancia": 7,
+   "fuente": "Europa Press",
    "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El Español Invertia"
+    "Europa Press",
+    "elDiario.es"
    ],
-   "url": "https://elpais.com/economia/2026-12-04/cabify-prepara-un-ere-para-hasta-130-empleados-en-espana.html",
-   "fecha": "2026-12-04T08:27:49.000Z",
+   "url": "https://www.europapress.es/nacional/noticia-comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol-20261205115100.html",
+   "fecha": "2026-12-05T11:00:16.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "91357d3317b1",
-   "titulo": "Jensen Huang admite en el Senado de EE UU el contrabando de chips de IA a China",
-   "resumen": "El consejero delegado de Nvidia ha comparecido ante los legisladores estadounidenses en una tensa audiencia donde se ha abordado el tráfico ilegal de semiconductores hacia China y cuestiones de seguridad nacional.",
-   "porQue": "Evidencia las tensiones geopolíticas en torno a la tecnología crítica y el control comercial de la inteligencia artificial.",
+   "id": "4d17df94b6fe",
+   "titulo": "Guterres plantea que Irán reabra Ormuz si EE. UU. respeta sus derechos nucleares",
+   "resumen": "El secretario general de Naciones Unidas, António Guterres, afirmó que el conflicto entre Washington y Teherán puede resolverse si se garantiza la navegación en Ormuz. A cambio, propone que Estados Unidos reconozca formalmente el estatus de Irán dentro del Tratado de No Proliferación Nuclear. El diplomático instó a blindar los cauces multilaterales antes de que expire su mandato.",
+   "porQue": "Supone la primera propuesta formal de intermediación internacional para frenar el bloqueo de la ruta marítima por la que transita una quinta parte del petróleo mundial.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "ia",
-    "nvidia",
+    "onu",
+    "irán",
     "eeuu",
-    "china"
-   ],
-   "importancia": 8,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-04T07:16:32.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8ef246ce88f1",
-   "titulo": "Lluvias récord en California provocan inundaciones y corrimientos de tierra",
-   "resumen": "Un potente sistema de baja presión ha descargado hasta 25 centímetros de lluvia en 24 horas en varias zonas del estado estadounidense, causando importantes daños e inundaciones.",
-   "porQue": "Los fenómenos meteorológicos extremos en zonas densamente pobladas evidencian la creciente vulnerabilidad climática.",
-   "pilar": "global",
-   "etiquetas": [
-    "clima",
-    "eeuu",
-    "inundaciones"
+    "petróleo"
    ],
    "importancia": 7,
    "fuente": "The Guardian World",
    "fuentes": [
     "The Guardian World"
    ],
-   "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
-   "fecha": "2026-12-04T09:32:55.000Z",
+   "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+   "fecha": "2026-12-05T11:39:34.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "cda06d14ef1e",
-   "titulo": "Barcelona multa con 580.000 euros al fondo Vandor por incumplir la VPO",
-   "resumen": "El Ayuntamiento de Barcelona ha sancionado al fondo de inversión por no cumplir con la reserva obligatoria del 30% de protección oficial en sus promociones inmobiliarias.",
-   "porQue": "Ilumina los conflictos regulatorios entre las grandes administraciones locales y los fondos institucionales por el acceso a la vivienda.",
-   "pilar": "economia",
+   "id": "195f0578036a",
+   "titulo": "Un episodio récord de El Niño agrava sequías, tormentas e incendios en todo el planeta",
+   "resumen": "Científicos y meteorólogos constatan que el actual ciclo de El Niño figura entre los más intensos jamás registrados. El fenómeno está alterando los patrones de precipitaciones, provocando inundaciones extremas en América y severas sequías en amplias zonas de África y Oceanía. Los modelos climáticos prevén que los desajustes en cosechas e infraestructuras se prolonguen durante meses.",
+   "porQue": "La agudización de fenómenos meteorológicos extremos compromete la seguridad alimentaria mundial y eleva los costes de los seguros y la energía.",
+   "pilar": "global",
    "etiquetas": [
-    "barcelona",
-    "vivienda",
-    "fondos"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/espana/catalunya/2026-12-04/barcelona-multa-con-580000-euros-al-fondo-vandor-por-no-cumplir-la-reserva-del-30-de-vpo.html",
-   "fecha": "2026-12-04T08:59:56.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "18eac88920fa",
-   "titulo": "Nvidia se desploma en Bolsa ante el retraso de su informe trimestral",
-   "resumen": "Las acciones de Nvidia han caído cerca de un 10% en Wall Street tras conocerse que retrasará la presentación de su informe financiero a la SEC. La caída se produce también en un contexto de fuerte presión política y críticas de parlamentarios estadounidenses a su consejero delegado, Jensen Huang.",
-   "porQue": "Sacude el sector tecnológico global y los mercados financieros por el peso sistémico de la inteligencia artificial.",
-   "pilar": "economia",
-   "etiquetas": [
-    "nvidia",
-    "bolsa",
-    "tecnologia",
-    "ia"
+    "clima",
+    "medio ambiente",
+    "el niño",
+    "sequía"
    ],
    "importancia": 8,
-   "fuente": "Cinco Días",
+   "fuente": "BBC Ciencia y Medio Ambiente",
    "fuentes": [
-    "Cinco Días",
-    "Europa Press Economía",
-    "El Español Invertia"
+    "BBC Ciencia y Medio Ambiente"
    ],
-   "url": "https://elpais.com/economia/2026-12-04/nvidia-se-desploma-en-bolsa-ante-el-posible-retraso-de-su-informe-trimestral-a-la-sec.html",
-   "fecha": "2026-12-04T16:31:53.000Z",
+   "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-05T10:09:33.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "La Organización Meteorológica Mundial alertó de que los impactos combinados de calor y lluvias torrenciales continuarán batiendo registros históricos durante los próximos trimestres."
   },
   {
-   "id": "33d46c4499f3",
-   "titulo": "Belarra anuncia una asamblea extraordinaria de Podemos y dejará la dirección",
-   "resumen": "La secretaria general de Podemos, Ione Belarra, ha convocado una asamblea extraordinaria para el mes de marzo en la que no se presentará a la reelección ni como candidata a la Comunidad de Madrid. La decisión llega tras la debacle electoral del 29-N y la renuncia previa de Irene Montero, abriendo una profunda crisis en el partido.",
-   "porQue": "Marca el declive definitivo o la posible refundación del espacio político a la izquierda del PSOE en España.",
-   "pilar": "ultima",
+   "id": "7d94e93f33b6",
+   "titulo": "Las tormentas invernales agravan la emergencia de miles de familias en Gaza",
+   "resumen": "La llegada de intensas lluvias y vientos ha anegado los campamentos de refugiados en la Franja de Gaza, donde miles de personas malviven en tiendas de campaña improvisadas. Las agencias humanitarias denuncian la falta de material de aislamiento, mantas y alimentos básicos para afrontar las bajas temperaturas. La saturación de los precarios sistemas de drenaje aumenta el riesgo de brotes de enfermedades.",
+   "porQue": "El empeoramiento del clima amenaza con disparar la mortalidad infantil en una población civil atrapada sin infraestructuras sanitarias operativas.",
+   "pilar": "global",
    "etiquetas": [
-    "podemos",
-    "politica",
-    "espana",
-    "elecciones"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España"
-   ],
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
-   "fecha": "2026-12-04T18:40:03.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b321d7bd1124",
-   "titulo": "Condenan a seis meses de cárcel a John Bolton por manejo de secretos",
-   "resumen": "Un tribunal estadounidense ha condenado a seis meses de prisión a John Bolton, exasesor de seguridad nacional durante la administración de Trump, por retener información clasificada de defensa. Los fiscales habían solicitado inicialmente una pena de cinco años para quien se convirtió en un acérrimo crítico del expresidente.",
-   "porQue": "Ejemplifica el uso del sistema judicial contra antiguos altos cargos caídos en desgracia política en Estados Unidos.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "trump",
-    "justicia",
-    "politica"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-04T19:04:22.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a9b1bf67bcdf",
-   "titulo": "Una avioneta sobrevuela La Habana y lanza panfletos anticastristas",
-   "resumen": "Una avioneta no identificada sobrevoló la capital cubana para arrojar panfletos que exigían elecciones libres y libertad de expresión. El presidente Miguel Díaz-Canel calificó el suceso de clara provocación contrarrevolucionaria y flagrante violación del espacio aéreo nacional.",
-   "porQue": "Aumenta la tensión política en la isla en un momento de grave crisis económica y malestar social.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "cuba",
-    "protestas",
-    "geopolitica"
-   ],
-   "importancia": 7,
-   "fuente": "BBC Mundo",
-   "fuentes": [
-    "BBC Mundo"
-   ],
-   "url": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-04T18:49:08.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b0bc5647cd91",
-   "titulo": "El Foro Económico de Davos elige a Christine Lagarde como nueva presidenta",
-   "resumen": "La actual presidenta del Banco Central Europeo (BCE), Christine Lagarde, ha sido elegida para presidir el Foro Económico de Davos a partir del próximo mes de febrero, cuando concluirá su mandato al frente de la institución monetaria europea.",
-   "porQue": "Sitúa a una de las figuras económicas más influyentes del mundo al frente del principal foro de debate global de las élites.",
-   "pilar": "economia",
-   "etiquetas": [
-    "davos",
-    "bce",
-    "economia",
-    "liderazgo"
-   ],
-   "importancia": 8,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/economia/foro-economico-davos-elige-christine-lagarde-nueva-presidenta_1_13718303.html",
-   "fecha": "2026-12-04T18:22:54.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e59c4b251468",
-   "titulo": "Un caza F-16 de EE. UU. se estrella cerca del estratégico estrecho de Ormuz",
-   "resumen": "Un avión de combate F-16 de la Fuerza Aérea estadounidense cayó en las inmediaciones del estrecho de Ormuz. El piloto fue rescatado ileso y el mando militar investiga si el siniestro se debió a un fallo mecánico o a fuego hostil.",
-   "porQue": "Cualquier incidente militar en este paso clave del petróleo mundial eleva el riesgo de confrontación directa entre Washington y Teherán.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "iran",
-    "golfo pérsico",
-    "defensa"
+    "gaza",
+    "crisis humanitaria",
+    "oriente medio",
+    "refugiados"
    ],
    "importancia": 7,
    "fuente": "Al Jazeera",
    "fuentes": [
     "Al Jazeera"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-   "fecha": "2026-12-05T02:14:48.000Z",
-   "ultimaHora": true,
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+   "fecha": "2026-12-05T10:54:13.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "8ebcedc0dd1e",
-   "titulo": "El Supremo de EE. UU. autoriza el fusilamiento del autor de la masacre de Fort Hood",
-   "resumen": "El Tribunal Supremo rechazó el recurso de última hora presentado por Nidal Hasan, autor del tiroteo en una base de Texas en 2009 que dejó 13 muertos. La ejecución militar mediante pelotón de fusilamiento está fijada para este sábado.",
-   "porQue": "Supone la primera ejecución militar llevada a cabo por las fuerzas armadas estadounidenses desde 1961.",
-   "pilar": "ultima",
+   "id": "9f077e38a1e0",
+   "titulo": "Las cocinas comunitarias de Sudán se quedan sin fondos en plena hambruna",
+   "resumen": "Las redes de comedores voluntarios que alimentan a millones de personas desplazadas en Sudán están al borde de la paralización por falta de recursos. El conflicto armado y el colapso del suministro internacional han encarecido los alimentos básicos a niveles insostenibles. Organizaciones locales advierten de que el cierre de estos puntos de reparto dejará a comunidades enteras al borde de la inanición.",
+   "porQue": "Visibiliza la mayor crisis alimentaria y de desplazamiento del planeta, desatendida por el repliegue de la financiación humanitaria internacional.",
+   "pilar": "global",
    "etiquetas": [
-    "eeuu",
-    "justicia",
-    "tribunal supremo",
-    "ejército"
+    "sudán",
+    "hambre",
+    "crisis humanitaria",
+    "áfrica"
    ],
-   "importancia": 6,
-   "fuente": "El País",
+   "importancia": 7,
+   "fuente": "Al Jazeera",
    "fuentes": [
-    "El País"
+    "Al Jazeera"
    ],
-   "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
-   "fecha": "2026-12-05T01:36:51.000Z",
-   "ultimaHora": true,
+   "url": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
+   "fecha": "2026-12-05T11:08:45.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "47cf18b87cf5",
-   "titulo": "John Bolton, exasesor de Trump, condenado a seis meses de prisión",
-   "resumen": "Un tribunal federal sentenció al exasesor de Seguridad Nacional por retención no autorizada de material clasificado tras dejar el cargo. Bolton, figura clave del ala dura republicana, se había distanciado abiertamente de Donald Trump.",
-   "porQue": "Sienta un precedente judicial estricto sobre el manejo de secretos de Estado por parte de altos cargos políticos de la Casa Blanca.",
+   "id": "3e786faff5df",
+   "titulo": "El jefe del MI6 advierte de que la IA traslada el frente de guerra a la retaguardia civil",
+   "resumen": "Blaise Metreweli, director del servicio de inteligencia exterior británico, alertó sobre los riesgos de la aplicación militar de la inteligencia artificial. Según Metreweli, potencias hostiles como Rusia están utilizando modelos avanzados de guerra cibernética y cognitiva para polarizar y desestabilizar sociedades democráticas. El espionaje británico reclama marcos de protección urgentes ante la creciente letalidad de estos sistemas.",
+   "porQue": "Constata la transformación doctrinal de la defensa occidental hacia un escenario donde los algoritmos atacan directamente infraestructuras críticas y opinión pública.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "eeuu",
-    "justicia",
-    "trump",
-    "seguridad nacional"
+    "ia",
+    "ciberseguridad",
+    "reino unido",
+    "defensa"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+   "fecha": "2026-12-05T11:28:06.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "015b76a64ee3",
+   "titulo": "Un inversor clave de Anthropic alerta de riesgo de extinción si no se controla la IA",
+   "resumen": "El multimillonario e inversor tecnológico Jaan Tallinn ha afirmado que la falta de supervisión estricta sobre la inteligencia artificial sitúa a la humanidad ante un riesgo existencial inminente. Tallinn urgió a los gobiernos a imponer frenos normativos vinculantes antes de que los modelos adquieran capacidades autónomas incontrolables. Sus declaraciones reabren el debate sobre las salvaguardas en el sector puntero de los grandes modelos.",
+   "porQue": "Refleja la fractura interna entre los fundadores del sector de la IA sobre si priorizar la aceleración comercial o la contención de riesgos catastróficos.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "seguridad",
+    "anthropic",
+    "regulación"
+   ],
+   "importancia": 6,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-05T10:59:40.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "8aea74d25b19",
+   "titulo": "Los populares y la ultraderecha alteran las mayorías en el Parlamento Europeo",
+   "resumen": "El Partido Popular Europeo y tres grupos de la derecha radical han articulado acuerdos puntuales para sacar adelante piezas legislativas clave al margen de los socialdemócratas. Aunque las fuerzas más conservadoras sólo suman 197 de los 720 escaños, sus votos combinados con el PPE logran imponer directrices restrictivas en materia migratoria y ambiental. La fractura amenaza la estabilidad de la coalición que sostenía la Comisión Europea.",
+   "porQue": "Modifica el rumbo regulatorio de la Unión Europea y presagia un bloqueo permanente en las normativas del pacto verde y derechos comunitarios.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "unión europea",
+    "parlamento europeo",
+    "política",
+    "bruselas"
    ],
    "importancia": 6,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "France 24 ES",
-    "elDiario.es"
+    "El País Internacional"
    ],
-   "url": "https://elpais.com/us/2026-12-04/john-bolton-exasesor-de-trump-sentenciado-a-seis-meses-de-prision-por-retener-ilegalmente-documentos-clasificados.html",
-   "fecha": "2026-12-05T01:53:05.000Z",
-   "ultimaHora": true,
+   "url": "https://elpais.com/internacional/2026-12-05/los-populares-sucumben-al-empuje-ultra-y-dinamitan-el-equilibrio-de-las-mayorias-en-el-parlamento-europeo.html",
+   "fecha": "2026-12-05T04:45:01.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "c24eb9c10597",
-   "titulo": "Al menos 23 migrantes mueren en un naufragio frente a las costas de Túnez",
-   "resumen": "Una embarcación precaria que partió de Maloulch con dirección a Europa zozobró en aguas tunecinas. Los equipos de emergencia han logrado rescatar a 14 supervivientes, mientras continúan las labores de búsqueda en el mar.",
-   "porQue": "Subraya la persistente letalidad de la ruta migratoria del Mediterráneo central en plena crisis de refugiados africanos.",
-   "pilar": "global",
+   "id": "386e5526b7ca",
+   "titulo": "Wall Street negocia ampliar sus mercados de valores a 23 horas diarias",
+   "resumen": "El Nasdaq, NYSE Arca y otros tres parqués de Estados Unidos ultiman un plan para operar casi ininterrumpidamente durante las jornadas laborables. La propuesta contempla ampliar la negociación hasta 23 horas al día de lunes a viernes para captar el volumen procedente de Asia y Europa. Los reguladores examinan el impacto de esta medida en la liquidez y en los riesgos de liquidación nocturna.",
+   "porQue": "Transformaría los ritmos financieros globales y forzaría a intermediarios y fondos internacionales a monitorizar carteras a tiempo real sin descanso.",
+   "pilar": "economia",
    "etiquetas": [
-    "migración",
-    "mediterráneo",
-    "túnez",
-    "derechos humanos"
+    "wall street",
+    "bolsa",
+    "mercados",
+    "eeuu"
    ],
-   "importancia": 7,
-   "fuente": "DW Español",
+   "importancia": 6,
+   "fuente": "El País",
    "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
+   "fecha": "2026-12-05T04:45:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "6f70e814b8c0",
+   "titulo": "El Gobierno y la CNMC recortan la parte fija de la factura de la luz en España",
+   "resumen": "La Comisión Nacional de los Mercados y la Competencia ha propuesto una rebaja del 3,7% en los peajes eléctricos, mientras Transición Ecológica tramita un descenso del 5,65% en los cargos del sistema. Ambas medidas permitirán abaratar el término fijo del recibo de los consumidores domésticos y las empresas en los próximos meses. El Ejecutivo busca contener los costes energéticos estructurales en un entorno de alta volatilidad.",
+   "porQue": "Alivia de manera inmediata los costes fijos de hogares y tejido productivo en plena temporada invernal.",
+   "pilar": "economia",
+   "etiquetas": [
+    "energía",
+    "electricidad",
+    "cnmc",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-05/el-gobierno-y-la-cnmc-aprueban-un-importante-recorte-de-la-parte-fija-de-la-factura-de-la-luz.html",
+   "fecha": "2026-12-05T04:15:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "30820273b330",
+   "titulo": "Trump nombra portavoz de la Casa Blanca a Michael Waltz tras dimisiones previas",
+   "resumen": "El presidente de Estados Unidos ha elegido a Michael Waltz, hasta ahora embajador ante la ONU y anterior asesor de seguridad nacional, como nuevo secretario de prensa. La designación cubre una vacante convulsa tras la renuncia fulminante de Katie Zacharia, quien se mantuvo solo cinco días en el cargo. Waltz asumirá formalmente el puesto en enero para centralizar los mensajes del Ejecutivo republicano.",
+   "porQue": "Coloca a una figura del ala dura de seguridad nacional al frente de la comunicación presidencial estadounidense en plena crisis en Oriente Medio.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "trump",
+    "eeuu",
+    "casa blanca",
+    "diplomacia"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/us/2026-12-05/trump-nombra-secretario-de-prensa-de-la-casa-blanca-a-michael-waltz-embajador-ante-naciones-unidas.html",
+   "fecha": "2026-12-05T11:43:05.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c8273e49eb9f",
+   "titulo": "Al menos cinco muertos y más de 20 rehenes en un ataque a una mina en Pakistán",
+   "resumen": "Milicianos del grupo separatista Frente de Liberación de Baluchistán asaltaron las instalaciones del megaproyecto minero de Reko Diq, matando a cinco trabajadores. Entre los más de veinte rehenes retenidos se encuentran ingenieros y técnicos de nacionalidad australiana y sudafricana. Las fuerzas de seguridad paquistaníes han desplegado un operativo antiterrorista a gran escala en la zona.",
+   "porQue": "Pone en peligro grandes proyectos internacionales de extracción de minerales críticos en Asia meridional y eleva la tensión geopolítica regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "pakistán",
+    "terrorismo",
+    "minería",
+    "seguridad"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
     "DW Español"
    ],
-   "url": "https://www.dw.com/es/mueren-23-migrantes-africanos-en-naufragio-frente-a-costas-de-túnez/a-80147249?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-05T01:53:00.000Z",
-   "ultimaHora": true,
+   "url": "https://www.lavanguardia.com/internacional/20261205/11701618/cinco-muertos-mas-20-rehenes-ataque-mina-pakistan.html",
+   "fecha": "2026-12-05T09:12:49.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "a2c717856bf3",
+   "titulo": "La banca española se blinda ante el salto cuántico de la inteligencia artificial",
+   "resumen": "Las principales entidades financieras de España han comenzado a acelerar la adopción de protocolos criptográficos resistentes a la computación cuántica. El sector prevé que los avances rápidos de la IA puedan romper los cifrados convencionales bancarios a corto plazo. Paralelamente, los bancos estudian el nuevo escenario regulatorio derivado del cambio de ciclo político.",
+   "porQue": "La vulnerabilidad del cifrado tradicional pondría en jaque la custodia de depósitos y pagos de millones de clientes frente a ciberataques avanzados.",
+   "pilar": "economia",
+   "etiquetas": [
+    "banca",
+    "ciberseguridad",
+    "ia",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/opinion/2026-12-05/la-banca-y-el-nuevo-gobierno-del-impuesto-al-escudo-cuantico.html",
+   "fecha": "2026-12-05T04:40:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "90e2b348dbd8",
+   "titulo": "La Justicia absuelve a Jordi Pujol de asociación ilícita pero condena a su hijo",
+   "resumen": "La Audiencia Nacional ha eximido al expresidente de la Generalitat de Cataluña, Jordi Pujol, de los cargos de pertenencia a organización criminal en la causa sobre el patrimonio familiar. La sentencia condena a su primogénito, Jordi Pujol Ferrusola, por delitos contra la Hacienda pública y falsedad documental. La resolución judicial cierra judicialmente más de una década de instrucción.",
+   "porQue": "Clausura el proceso judicial más emblemático de la historia política reciente de Cataluña y despeja el horizonte penal del histórico líder de CiU.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cataluña",
+    "justicia",
+    "pujol",
+    "corrupción"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/catalunya/2026-12-05/el-alivio-de-jordi-pujol-ante-una-sentencia-que-exime-a-la-familia-de-corrupcion-asi-que-estoy-absuelto.html",
+   "fecha": "2026-12-05T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "5a83c80da120",
+   "titulo": "Economistas advierten de la inviabilidad de recortar gasto público sin tocar pensiones",
+   "resumen": "Expertos presupuestarios señalan que las promesas de rebajas fiscales masivas y recorte de gasto formuladas por el bloque de la derecha resultan matemáticamente inviables. Los analistas recuerdan que el peso del gasto social y las pensiones copan la mayor parte de las cuentas del Estado, impidiendo ajustes sustanciales en partidas superfluas. Advierten de que una rebaja drástica de ingresos amenazaría la sostenibilidad de la deuda pública.",
+   "porQue": "Condiciona las negociaciones de investidura y las metas de déficit exigidas por las reglas fiscales de la Unión Europea.",
+   "pilar": "economia",
+   "etiquetas": [
+    "economía",
+    "pensiones",
+    "españa",
+    "presupuestos"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+   "fecha": "2026-12-05T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "60f7ee109132",
+   "titulo": "Advierten de los riesgos patrimoniales al avalar la compra de vivienda de hijos",
+   "resumen": "Analistas inmobiliarios y legales alertan de la creciente exigencia de fiadores solidarios tanto en hipotecas como en contratos de alquiler residencial en España. Los expertos advierten de que un aval compromete todo el patrimonio presente y futuro de los progenitores ante cualquier impago sobrevenido. Recomiendan recurrir a donaciones dinerarias directas tasadas antes que asumir responsabilidades ilimitadas.",
+   "porQue": "La crisis de acceso a la vivienda en España traslada riesgos financieros severos a las generaciones mayores ante el encarecimiento de precios.",
+   "pilar": "economia",
+   "etiquetas": [
+    "vivienda",
+    "hipotecas",
+    "finanzas",
+    "españa"
+   ],
+   "importancia": 5,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
+   "fecha": "2026-12-05T04:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "ebcc359cd263",
+   "titulo": "La huelga educativa en la Comunidad de Madrid supera los 50 días sin avances",
+   "resumen": "El conflicto docente en los centros educativos públicos de Madrid acumula más de cincuenta días de paros intermitentes sin que se hayan retomado las mesas de negociación. Los sindicatos reclaman la reducción del horario lectivo y una bajada de ratios por aula, mientras la Consejería insiste en el cumplimiento de los servicios mínimos. La falta de diálogo mantiene movilizada a la comunidad escolar en las calles.",
+   "porQue": "La prolongada parálisis afecta al rendimiento escolar de miles de alumnos y cronifica el deterioro de la escuela pública en la región.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "educación",
+    "madrid",
+    "huelga",
+    "servicios públicos"
+   ],
+   "importancia": 5,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press",
+    "20minutos"
+   ],
+   "url": "https://www.europapress.es/madrid/noticia-mas-50-dias-huelga-educativa-madrid-reivindicaciones-posturas-enfrentadas-falta-negociacion-20261205105955.html",
+   "fecha": "2026-12-05T10:48:23.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "22347ce30566",
+   "titulo": "Bill Gates advierte del caos que la IA generará en bancos y hospitales sin adaptación",
+   "resumen": "El cofundador de Microsoft ha señalado que la integración deficiente de sistemas de IA puede convertirse en una pesadilla operativa para entidades bancarias y centros sanitarios. Gates aseguró que corregir vulnerabilidades y adaptar los sistemas críticos requerirá al menos cinco años de trabajo intensivo en ciberseguridad. Subrayó que los fallos en estos sectores no admiten el margen de error típico del software de consumo.",
+   "porQue": "Avisa del coste millonario y el riesgo asistencial de adoptar herramientas de IA sin protocolos robustos de fiabilidad y privacidad.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "bill gates",
+    "ia",
+    "salud",
+    "ciberseguridad"
+   ],
+   "importancia": 5,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
+   "fecha": "2026-12-05T11:00:26.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "404e0935cfce",
+   "titulo": "YouTube dejará de retribuir la música creada íntegramente con IA con suscripciones",
+   "resumen": "La plataforma de vídeo de Google ha anunciado un cambio en sus condiciones de monetización para excluir a las pistas generadas por inteligencia artificial de las tarifas de suscripción prémium. A diferencia de otros servicios como Spotify que solo añaden etiquetas informativas, YouTube penaliza directamente los ingresos de este contenido sintético. La decisión pretende proteger los royalties destinados a músicos humanos.",
+   "porQue": "Sienta un precedente en el modelo de negocio digital que frena la proliferación de granjas de música sintética para capturar ingresos pasivos.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "youtube",
+    "ia",
+    "música",
+    "derechos de autor"
+   ],
+   "importancia": 5,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
+   "fecha": "2026-12-05T10:00:29.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "13f18c9c5201",
+   "titulo": "Geely advierte de una inminente guerra de precios de coches eléctricos chinos en Europa",
+   "resumen": "El fabricante chino Geely anticipó una drástica bajada de precios en su desembarco automotriz en Reino Unido y otros mercados europeos con menores barreras arancelarias. Los directivos asiáticos señalan que las marcas occidentales se verán obligadas a reducir márgenes comerciales para competir con su tecnología de baterías. La estrategia busca consolidar cuota de mercado antes de posibles medidas proteccionistas adicionales.",
+   "porQue": "Acelera la presión competitiva sobre la industria automotriz europea, forzando un ajuste severo en precios y modelos de producción.",
+   "pilar": "economia",
+   "etiquetas": [
+    "coches eléctricos",
+    "china",
+    "automoción",
+    "comercio"
+   ],
+   "importancia": 5,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+   "fecha": "2026-12-05T11:00:24.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c3348c17da5d",
+   "titulo": "Alerta en el Reino Unido por riesgo de vertido de un petrolero ruso interceptado",
+   "resumen": "Autoridades locales de Dorset alertaron al Gobierno británico del riesgo ambiental que supone un petrolero vinculado a la flota encubierta rusa apresado por los Royal Marines. El buque, completamente cargado de crudo, se encuentra fondeado cerca de la Costa Jurásica, paraje protegido por la Unesco, en medio de fuertes temporales. Los técnicos temen una catástrofe ecológica si el casco resulta dañado por las corrientes.",
+   "porQue": "Refleja los riesgos ambientales colaterales que genera la persecución marítima de las exportaciones petroleras rusas cerca de costas habitadas.",
+   "pilar": "global",
+   "etiquetas": [
+    "medio ambiente",
+    "petróleo",
+    "reino unido",
+    "rusia"
+   ],
+   "importancia": 5,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+   "fecha": "2026-12-05T11:00:24.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c31d5781cabe",
+   "titulo": "Militares españoles inspeccionan un petrolero de la flota fantasma rusa en Atalanta",
+   "resumen": "Efectivos de la Armada española destacados en la Operación Atalanta llevaron a cabo su primera operación de abordaje para verificar el pabellón de un petrolero sospechoso de burlar las sanciones contra Moscú. El Ministerio de Defensa confirmó que la intervención se ejecutó con éxito en aguas internacionales del océano Índico. La misión europea intensifica el control sobre buques con banderas de conveniencia que financian al Kremlin.",
+   "porQue": "Marca un salto cualitativo en la implicación de las Fuerzas Armadas españolas en el cerco logístico al transporte ilegal de crudo ruso.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "defensa",
+    "españa",
+    "rusia",
+    "petróleo"
+   ],
+   "importancia": 5,
+   "fuente": "Mundo Deportivo",
+   "fuentes": [
+    "Mundo Deportivo"
+   ],
+   "url": "https://www.mundodeportivo.com/actualidad/20261205/1004259443/oficial-ministerio-defensa-confirma-militares-espanoles-han-abordado-petrolero-sospechoso-pertenecer-flota-fantasma-rusa-dml-dct.html",
+   "fecha": "2026-12-05T11:02:35.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "9c862e6354f4",
+   "titulo": "Crece la tensión política en Líbano ante los intentos de desarmar a Hezbolá",
+   "resumen": "Manifestaciones multitudinarias y choques callejeros sacuden varias ciudades libanesas mientras el Ejecutivo intenta poner en marcha planes para limitar el arsenal del movimiento chií. Analistas advierten del riesgo de un enfrentamiento directo entre el Ejército libanés y las milicias proiraníes si se endurecen las órdenes de control de armas. La crisis institucional amenaza con quebrar la precaria estabilidad lograda tras el alto el fuego con Israel.",
+   "porQue": "Un rebrote de la violencia civil en Beirut dinamitaría las opciones de reconstrucción económica en el castigado país levantino.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "líbano",
+    "hezbolá",
+    "oriente medio",
+    "conflicto"
+   ],
+   "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+   "fecha": "2026-12-05T10:42:21.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "a3a236f873fe",
+   "titulo": "La percepción de infelicidad ligada a la crianza acelera la caída de la fertilidad global",
+   "resumen": "Nuevas investigaciones sociológicas sugieren que la caída de la natalidad en los países industrializados responde a la creencia extendida entre los jóvenes de que tener hijos reduce su bienestar personal. La precariedad económica, las dificultades de conciliación y la renuncia a metas individuales alimentan este cambio cultural. El fenómeno afecta con especial intensidad a Europa y Asia oriental.",
+   "porQue": "El colapso de las tasas de natalidad agrava la crisis demográfica y compromete el sostenimiento del Estado del bienestar a medio plazo.",
+   "pilar": "global",
+   "etiquetas": [
+    "demografía",
+    "natalidad",
+    "sociedad",
+    "bienestar"
+   ],
+   "importancia": 6,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/magnet/teoria-amarga-declive-fertilidad-jovenes-creen-que-tener-hijos-les-hara-infelices",
+   "fecha": "2026-12-05T10:30:17.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "42572ecb77af",
+   "titulo": "Mueren 26 personas tras incendiarse un camión en el túnel de una autopista en China",
+   "resumen": "Al menos 26 personas fallecieron atrapadas por el fuego y el humo en el interior de un túnel carretero en la provincia de Fujian, al sureste de China. El fuego se originó tras el reventón del neumático de un camión pesado que prendió rápidamente la carga inflamable que transportaba. Los equipos de rescate lograron evacuar a decenas de conductores antes de controlar el siniestro.",
+   "porQue": "Pone bajo revisión la eficacia de los protocolos de ventilación y escape de emergencias en las macroinfraestructuras de transporte terrestre.",
+   "pilar": "global",
+   "etiquetas": [
+    "china",
+    "accidentes",
+    "infraestructuras",
+    "seguridad"
+   ],
+   "importancia": 5,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+   "fecha": "2026-12-05T11:24:02.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "22164b49316f",
+   "titulo": "Podemos encara una refundación tras el anuncio de salida de Ione Belarra",
+   "resumen": "La secretaria general de Podemos dejará la dirección del partido en una asamblea extraordinaria convocada para marzo, a la que no optará a la reelección. La salida de Belarra culmina cinco años al frente de la organización morada marcados por un continuo desgaste electoral y la pérdida de peso institucional. La formación afronta ahora el reto de redefinir su liderazgo y su política de alianzas a la izquierda del PSOE.",
+   "porQue": "Reordena el mapa de la izquierda española y acelera la reconfiguración del espacio político alternativo de cara a futuros comicios.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "podemos",
+    "política",
+    "españa",
+    "elecciones"
+   ],
+   "importancia": 5,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
+   "fecha": "2026-12-05T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": "La formación morada prepara su asamblea extraordinaria de marzo mientras debate internamente cómo recomponer su base electoral tras los comicios generales del 29N."
+  },
+  {
+   "id": "ff6918e8a56e",
+   "titulo": "El Consorci de la Zona Franca de Barcelona impulsa la IA para acelerar la innovación",
+   "resumen": "Blanca Sorigué, directora general del Consorci de la Zona Franca de Barcelona, defendió la inteligencia artificial como palanca imprescindible para liberar tiempo directivo y fomentar nuevos modelos de negocio. Durante la recogida del Premio Cinco Días al directivo más innovador, destacó la consolidación de Barcelona como polo industrial tecnológico y sostenible. La institución sigue expandiendo viveros e incubadoras de alta tecnología en la capital catalana.",
+   "porQue": "Refuerza la posición de Barcelona como núcleo de atracción de empresas emergentes y proyectos de digitalización industrial en el sur de Europa.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "barcelona",
+    "innovación",
+    "ia",
+    "startups"
+   ],
+   "importancia": 5,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/fortunas/2026-12-05/blanca-sorigue-la-gran-ventaja-de-la-ia-es-que-tienes-mas-tiempo-para-innovar.html",
+   "fecha": "2026-12-05T04:45:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "63090fd2fce9",
+   "titulo": "Los grandes almacenes parisinos BHV suspenden actividad tras su alianza con Shein",
+   "resumen": "Los históricos grandes almacenes Bazar de l'Hôtel de Ville (BHV) de París han anunciado el cierre temporal de su emblemática tienda tras 170 años de actividad continuada. El establecimiento arrastraba tensiones de tesorería e impagos agravados tras la polémica entrada de la plataforma china de moda ultrarrápida Shein en sus instalaciones. La crisis simboliza la dura reconversión del comercio minorista tradicional ante el comercio electrónico asiático.",
+   "porQue": "Evidencia el colapso de los formatos comerciales históricos europeos frente a los gigantes del comercio digital de bajo coste.",
+   "pilar": "economia",
+   "etiquetas": [
+    "comercio",
+    "francia",
+    "shein",
+    "retail"
+   ],
+   "importancia": 5,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/negocios/carta-del-corresponsal/2026-12-05/un-acuerdo-con-shein-da-la-puntilla-a-170-anos-de-comercio-en-paris.html",
+   "fecha": "2026-12-05T04:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "15ce7ef502ef",
+   "titulo": "La CNMV publica circulares para agilizar los trámites de las gestoras de fondos",
+   "resumen": "El Boletín Oficial del Estado ha recogido dos nuevas circulares de la Comisión Nacional del Mercado de Valores destinadas a reducir cargas burocráticas a gestoras e instituciones de inversión colectiva. Las normas flexibilizan la remisión periódica de información financiera y digitalizan trámites de supervisión prudencial. El organismo regulador busca dotar de mayor agilidad operativa a la industria de inversión española.",
+   "porQue": "Reduce costes regulatorios y facilita la comercialización de productos de ahorro e inversión colectiva en el mercado español.",
+   "pilar": "economia",
+   "etiquetas": [
+    "cnmv",
+    "fondos",
+    "inversión",
+    "regulación"
+   ],
+   "importancia": 4,
+   "fuente": "Europa Press Economía",
+   "fuentes": [
+    "Europa Press Economía"
+   ],
+   "url": "https://www.europapress.es/economia/finanzas-00340/noticia-boe-publica-circulares-cnmv-simplificar-tramites-gestoras-fondos-informes-financieros-20261205123110.html",
+   "fecha": "2026-12-05T11:31:10.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "ac58eada1463",
+   "titulo": "El español Luka Hoek bate el récord del mundo júnior de los 50 libre en piscina corta",
+   "resumen": "El nadador español Luka Hoek, de 18 años, estableció un nuevo récord mundial júnior en la prueba de 50 metros libre durante el Mundial en piscina corta celebrado en Pekín. Hoek detuvo el cronómetro en un tiempo de 20.51 segundos, superando la anterior plusmarca de la categoría. La marca sitúa a la joven promesa entre los nadadores más rápidos de la velocidad internacional.",
+   "porQue": "Supone un hito para la natación española y confirma a Hoek como un serio aspirante a medallas en el próximo ciclo olímpico.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "natación",
+    "deporte",
+    "españa",
+    "récord"
+   ],
+   "importancia": 4,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Deportes"
+   ],
+   "url": "https://elpais.com/deportes/2026-12-05/el-espanol-luka-hoek-bate-el-record-del-mundo-junior-de-los-50-libre-en-piscina-corta.html",
+   "fecha": "2026-12-05T10:20:59.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   }
  ]

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-06T03:18:15.873Z",
- "actualizado": "2026-12-06T12:42:43.703Z",
+ "actualizado": "2026-12-06T13:37:19.960Z",
  "modo": "ia",
  "top3": [
   "4699b2694958",
@@ -909,9 +909,9 @@
   },
   {
    "id": "b5f072444267",
-   "titulo": "Drones ucranianos golpean una planta química estratégica cerca de Moscú",
-   "resumen": "Fuerzas ucranianas alcanzaron con aviones no tripulados una factoría química en la región moscovita. La instalación bombardeada elabora materias primas destinadas a la producción de combustible para misiles de crucero rusos.",
-   "porQue": "Demuestra la capacidad de Ucrania para sabotear la cadena de suministros y producción militar dentro del núcleo operativo ruso.",
+   "titulo": "Ucrania ataca con drones una planta química estratégica para misiles cerca de Moscú",
+   "resumen": "Drones ucranianos alcanzaron una factoría química en las inmediaciones de la capital rusa que produce componentes indispensables para fabricar combustible de misiles de crucero. Las autoridades rusas no han detallado la magnitud de los daños materiales.",
+   "porQue": "Subraya la capacidad militar de Kiev para golpear la cadena de suministro industrial de armamento pesado en territorio ruso.",
    "pilar": "geopolitica",
    "etiquetas": [
     "ucrania",
@@ -919,13 +919,79 @@
     "guerra",
     "drones"
    ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "DW Español",
    "fuentes": [
     "DW Español"
    ],
    "url": "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-rdf",
    "fecha": "2026-12-06T12:28:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "07407e4b3529",
+   "titulo": "Feijóo defiende pactar una coalición con Vox y Sánchez ofrece un traspaso ejemplar",
+   "resumen": "Durante los actos del Día de la Constitución, Alberto Núñez Feijóo apostó formalmente por un Gobierno de coalición con Vox bien acordado para garantizar estabilidad, esperando cerrarlo antes de Nochebuena. Por su parte, el presidente en funciones, Pedro Sánchez, garantizó una transición institucional impecable tras defender sus ocho años en el poder.",
+   "porQue": "Define el inicio formal del cambio de ciclo político en España y la configuración del próximo Ejecutivo.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "gobierno",
+    "feijóo",
+    "vox"
+   ],
+   "importancia": 7,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/nacional/feijoo-apuesta-por-una-coalicion-con-vox-bien-acordada-que-estabilidad-ve-dificil-una-investidura-antes-reyes_7070353_0.html",
+   "fecha": "2026-12-06T12:38:19.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "859a57d09925",
+   "titulo": "Israel afirma haber matado al jefe de la rama militar de Hamás en Gaza",
+   "resumen": "Las Fuerzas de Defensa de Israel anunciaron la muerte de Nafez Sabih, comandante del brazo militar de Hamás, durante un bombardeo nocturno en la Franja. El ejército israelí aseguró que el ataque se llevó a cabo para neutralizar una amenaza directa a su seguridad.",
+   "porQue": "Golpea la estructura de mando operativo de la milicia palestina en un momento crítico de la ofensiva en el enclave.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "gaza",
+    "israel",
+    "hamás",
+    "oriente próximo"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-06T12:17:02.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "bf050da0f1a1",
+   "titulo": "La OMS advierte de que los ataques armados hacen casi imposible contener el ébola en la RDC",
+   "resumen": "El director de la Organización Mundial de la Salud alertó de una situación límite en la República Democrática del Congo tras el asesinato de dos chóferes que transportaban suministros médicos esenciales. La violencia de grupos armados impide el despliegue sanitario y el rastreo de contactos en las zonas afectadas por el brote.",
+   "porQue": "La imposibilidad de aislar el foco de contagio eleva drásticamente el riesgo de una crisis sanitaria a escala regional.",
+   "pilar": "global",
+   "etiquetas": [
+    "ébola",
+    "oms",
+    "congo",
+    "salud pública"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+   "fecha": "2026-12-06T12:49:19.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

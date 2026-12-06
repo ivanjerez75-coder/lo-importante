@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-06T03:18:15.873Z",
- "actualizado": "2026-12-06T13:37:19.960Z",
+ "actualizado": "2026-12-06T21:55:35.699Z",
  "modo": "ia",
  "top3": [
   "4699b2694958",
@@ -838,7 +838,7 @@
    ],
    "url": "https://www.eldiario.es/internacional/israel-mata-lider-brazo-armado-hamas-ataque-edificio-norte-gaza_1_13719774.html",
    "fecha": "2026-12-06T10:27:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -860,7 +860,7 @@
    ],
    "url": "https://www.europapress.es/islas-canarias/noticia-rescatan-cuatro-cayucos-507-inmigrantes-aguas-hierro-continua-busqueda-desaparecidos-20261206103111.html",
    "fecha": "2026-12-06T09:31:11.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -882,7 +882,7 @@
    ],
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
    "fecha": "2026-12-06T10:23:58.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -904,7 +904,7 @@
    ],
    "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-saludan-congreso-prometen-verse-traspaso-poderes-20261206131111.html",
    "fecha": "2026-12-06T12:11:11.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -926,7 +926,7 @@
    ],
    "url": "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-rdf",
    "fecha": "2026-12-06T12:28:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -948,7 +948,7 @@
    ],
    "url": "https://www.20minutos.es/nacional/feijoo-apuesta-por-una-coalicion-con-vox-bien-acordada-que-estabilidad-ve-dificil-una-investidura-antes-reyes_7070353_0.html",
    "fecha": "2026-12-06T12:38:19.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -970,7 +970,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-06T12:17:02.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -992,6 +992,30 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
    "fecha": "2026-12-06T12:49:19.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "4ed6ff9621c7",
+   "titulo": "Gadi Eisenkot anuncia que formará gobierno en Israel para apartar a Netanyahu",
+   "resumen": "El líder de la oposición israelí, Gadi Eisenkot, ha comunicado al presidente Isaac Herzog que ha alcanzado un acuerdo para formar un nuevo gobierno de emergencia y someterlo a votación en la Knéset, con el objetivo de desplazar a Benjamín Netanyahu del poder antes de que expirara el plazo límite.",
+   "porQue": "Representa un cambio político histórico en Oriente Medio tras décadas de liderazgo de Netanyahu, con profundas implicaciones para la estabilidad regional y las relaciones con Estados Unidos.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "netanyahu",
+    "eisenkot",
+    "oriente medio"
+   ],
+   "importancia": 9,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo",
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-06T21:06:12.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-06T03:18:15.873Z",
- "actualizado": "2026-12-06T11:46:09.923Z",
+ "actualizado": "2026-12-06T12:42:43.703Z",
  "modo": "ia",
  "top3": [
   "4699b2694958",
@@ -820,9 +820,9 @@
   },
   {
    "id": "2aad2cfc46f2",
-   "titulo": "Israel mata al líder del brazo militar de Hamás en un bombardeo en Gaza",
-   "resumen": "El Ejército israelí ha anunciado la muerte de Nafid Zibé, identificado como el máximo jefe militar de Hamás, tras un ataque aéreo contra un edificio en el centro de la ciudad de Gaza. En el bombardeo fallecieron al menos cinco personas más, entre ellas dos niños.",
-   "porQue": "La eliminación del mando militar gazatí intensifica la ofensiva en la Franja y aleja las posibilidades de reactivar negociaciones de tregua.",
+   "titulo": "Israel mata al jefe del brazo armado de Hamás en un bombardeo en Gaza",
+   "resumen": "El ejército israelí abatió a Nafez Sabih, jefe del ala militar de Hamás, durante un ataque aéreo contra un edificio en el barrio de Al Sahaba de Gaza. En la operación murieron al menos otras cinco personas, entre ellas dos menores.",
+   "porQue": "La eliminación de mandos clave de Hamás altera los equilibrios sobre el terreno y endurece el escenario para cualquier negociación de tregua.",
    "pilar": "geopolitica",
    "etiquetas": [
     "gaza",
@@ -882,6 +882,50 @@
    ],
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
    "fecha": "2026-12-06T10:23:58.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "de5fd96ce7d8",
+   "titulo": "Sánchez y Feijóo pactan reunirse para coordinar el traspaso de poderes",
+   "resumen": "Durante los actos del Día de la Constitución, el presidente en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, mantuvieron su primer intercambio tras los comicios del 29-N. Sánchez garantizó una transición ejemplar mientras el PP negocia con Vox para conformar el nuevo Gobierno.",
+   "porQue": "Inicia formalmente el relevo institucional en España y marca las condiciones políticas del arranque de la nueva legislatura.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "españa",
+    "política",
+    "pp",
+    "psoe"
+   ],
+   "importancia": 7,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-saludan-congreso-prometen-verse-traspaso-poderes-20261206131111.html",
+   "fecha": "2026-12-06T12:11:11.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "b5f072444267",
+   "titulo": "Drones ucranianos golpean una planta química estratégica cerca de Moscú",
+   "resumen": "Fuerzas ucranianas alcanzaron con aviones no tripulados una factoría química en la región moscovita. La instalación bombardeada elabora materias primas destinadas a la producción de combustible para misiles de crucero rusos.",
+   "porQue": "Demuestra la capacidad de Ucrania para sabotear la cadena de suministros y producción militar dentro del núcleo operativo ruso.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "drones"
+   ],
+   "importancia": 7,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-06T12:28:00.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

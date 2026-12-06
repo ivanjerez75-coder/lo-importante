@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-06T03:18:15.873Z",
- "actualizado": "2026-12-06T03:18:15.873Z",
+ "actualizado": "2026-12-06T11:46:09.923Z",
  "modo": "ia",
  "top3": [
   "4699b2694958",
@@ -27,7 +27,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
    "fecha": "2026-12-05T23:34:18.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Tras el rescate de un piloto de combate estadounidense ayer en la zona, este nuevo incidente eleva al máximo la alerta de los mercados energéticos ante una posible interrupción del tráfico de crudo."
   },
   {
@@ -95,7 +95,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-05/un-grupo-insurgente-baluchi-mata-a-cinco-personas-y-toma-decenas-de-rehenes-en-una-mina-en-pakistan.html",
    "fecha": "2026-12-05T18:46:42.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -816,6 +816,73 @@
    "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-06T00:49:54.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "2aad2cfc46f2",
+   "titulo": "Israel mata al líder del brazo militar de Hamás en un bombardeo en Gaza",
+   "resumen": "El Ejército israelí ha anunciado la muerte de Nafid Zibé, identificado como el máximo jefe militar de Hamás, tras un ataque aéreo contra un edificio en el centro de la ciudad de Gaza. En el bombardeo fallecieron al menos cinco personas más, entre ellas dos niños.",
+   "porQue": "La eliminación del mando militar gazatí intensifica la ofensiva en la Franja y aleja las posibilidades de reactivar negociaciones de tregua.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "gaza",
+    "israel",
+    "hamás",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es",
+    "DW Español"
+   ],
+   "url": "https://www.eldiario.es/internacional/israel-mata-lider-brazo-armado-hamas-ataque-edificio-norte-gaza_1_13719774.html",
+   "fecha": "2026-12-06T10:27:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "75da070224e8",
+   "titulo": "Rescatan a más de 500 migrantes en El Hierro y hallan dos muertos en el mar",
+   "resumen": "Salvamento Marítimo ha interceptado varios cayucos con medio millar de supervivientes en aguas canarias en las últimas horas. Los equipos de rescate han recuperado dos cadáveres y buscan a otros cinco náufragos que cayeron al mar cerca de Gran Canaria.",
+   "porQue": "Refleja la presión ininterrumpida de la ruta atlántica hacia España y el elevado coste humano en una de las vías migratorias más letales del mundo.",
+   "pilar": "global",
+   "etiquetas": [
+    "migración",
+    "canarias",
+    "españa",
+    "salvamento marítimo"
+   ],
+   "importancia": 7,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/islas-canarias/noticia-rescatan-cuatro-cayucos-507-inmigrantes-aguas-hierro-continua-busqueda-desaparecidos-20261206103111.html",
+   "fecha": "2026-12-06T09:31:11.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f61f38c07d76",
+   "titulo": "Irán asegura haber capturado un dron naval militar de Estados Unidos",
+   "resumen": "Teherán ha difundido vídeos de una embarcación no tripulada estadounidense supuestamente confiscada en aguas del golfo. Según las autoridades iraníes, el dron participó en la operación de rescate del piloto de un caza F-16 derribado en la zona.",
+   "porQue": "El episodio añade una peligrosa chispa militar entre Washington y Teherán en un paso estratégico clave para el comercio petrolero mundial.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "irán",
+    "estados unidos",
+    "defensa",
+    "petróleo"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+   "fecha": "2026-12-06T10:23:58.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

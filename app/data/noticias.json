@@ -1,1011 +1,24 @@
 {
- "generado": "2026-12-06T03:18:15.873Z",
- "actualizado": "2026-12-06T21:55:35.699Z",
+ "generado": "2026-12-07T03:37:47.087Z",
+ "actualizado": "2026-12-07T03:37:47.087Z",
  "modo": "ia",
  "top3": [
-  "4699b2694958",
-  "490c2efd7d75",
-  "2d43cec533e7"
+  "4ed6ff9621c7",
+  "01c581274e2e",
+  "c2be529a29b1"
  ],
  "noticias": [
   {
-   "id": "4699b2694958",
-   "titulo": "Irán reporta el incendio de cinco petroleros en el estrecho de Ormuz",
-   "resumen": "La Guardia Revolucionaria de Irán informó de que cinco buques cisterna se incendiaron en el estrecho de Ormuz mientras transportaban crudo de manera irregular por rutas no autorizadas. El suceso se produce en plena escalada bélica en las aguas del golfo Pérsico tras el derribo y rescate de un piloto estadounidense en la zona. Las autoridades marítimas internacionales evalúan el impacto ambiental y el riesgo para el tráfico de hidrocarburos.",
-   "porQue": "Cualquier disrupción en este paso marítimo pone en riesgo cerca del 20% del consumo mundial de petróleo y puede disparar los precios de la energía a escala global.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "petróleo",
-    "irán",
-    "ormuz",
-    "energía"
-   ],
-   "importancia": 9,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-   "fecha": "2026-12-05T23:34:18.000Z",
-   "ultimaHora": false,
-   "reaccion": "Tras el rescate de un piloto de combate estadounidense ayer en la zona, este nuevo incidente eleva al máximo la alerta de los mercados energéticos ante una posible interrupción del tráfico de crudo."
-  },
-  {
-   "id": "490c2efd7d75",
-   "titulo": "Nvidia aplaza su informe a la SEC por las pesquisas sobre Jensen Huang",
-   "resumen": "Nvidia ha retrasado oficialmente la entrega de su informe financiero trimestral ante la Comisión de Bolsa y Valores de Estados Unidos. La compañía admitió que necesita tiempo adicional debido a las investigaciones regulatorias centradas en su consejero delegado, Jensen Huang. Las acciones del gigante tecnológico registraron caídas de hasta el 8% en Wall Street tras el anuncio.",
-   "porQue": "Nvidia es el pilar central de la infraestructura mundial de inteligencia artificial, por lo que dudas sobre su gobernanza amenazan la estabilidad de todo el sector tecnológico.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "nvidia",
-    "ia",
-    "wall street",
-    "chips"
-   ],
-   "importancia": 8,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-   "fecha": "2026-12-05T11:00:18.000Z",
-   "ultimaHora": false,
-   "reaccion": "Las acciones de la compañía han profundizado su desplome bursátil mientras analistas e inversores institucionales exigen mayor claridad sobre el alcance legal de la investigación."
-  },
-  {
-   "id": "2d43cec533e7",
-   "titulo": "Las inundaciones por El Niño dejan ya 38 fallecidos en Ecuador",
-   "resumen": "Al menos dos personas murieron este sábado en la provincia de Manabí debido a las fuertes lluvias torrenciales, elevando a 38 el número total de víctimas mortales desde agosto. El Comité de Operaciones de Emergencia mantiene activados protocolos de asistencia en varias provincias costeras anegadas por el desbordamiento de ríos. Científicos advierten de que las anomalías oceánicas del fenómeno continúan intensificando las precipitaciones en la región andina.",
-   "porQue": "Confirma la gravedad del actual ciclo climático extremo de El Niño, con severos costes en vidas humanas, infraestructuras agrícolas y desplazamientos forzosos en América Latina.",
-   "pilar": "global",
-   "etiquetas": [
-    "clima",
-    "el niño",
-    "ecuador",
-    "inundaciones"
-   ],
-   "importancia": 8,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-38-muertos-desde-agosto-inundaciones-por-el-fen%C3%B3meno-el-ni%C3%B1o-siguen-cobrando-vidas-en-ecuador",
-   "fecha": "2026-12-06T02:22:54.000Z",
-   "ultimaHora": false,
-   "reaccion": "Los servicios de rescate locales alertan de que la persistencia de las lluvias amenaza con desbordar los diques fluviales y agravar las pérdidas en las cosechas de subsistencia."
-  },
-  {
-   "id": "d14eeb568c64",
-   "titulo": "Ocho muertos y rehenes en un ataque rebelde a una mina en Pakistán",
-   "resumen": "Insurgentes separatistas baluchíes asaltaron el campamento del proyecto minero Reko Diq, en el suroeste de Pakistán, dejando al menos ocho trabajadores muertos, entre ellos tres extranjeros. Las fuerzas de seguridad paquistaníes desplegaron un operativo militar de rescate en el que liberaron a más de 950 personas y abatieron a siete milicianos. El Ejército de Liberación de Baluchistán reivindicó la autoría de la acción.",
-   "porQue": "El ataque pone bajo fuego estratégico las multimillonarias inversiones extranjeras en minerales críticos de la región y reactiva la inestabilidad en una zona clave para el comercio asiático.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "pakistán",
-    "baluchistán",
-    "minería",
-    "terrorismo"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-05/un-grupo-insurgente-baluchi-mata-a-cinco-personas-y-toma-decenas-de-rehenes-en-una-mina-en-pakistan.html",
-   "fecha": "2026-12-05T18:46:42.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "eeed6ce1aa38",
-   "titulo": "Combates rebeldes cercan la ciudad de Uvira en la RD del Congo",
-   "resumen": "La reanudación de los enfrentamientos armados en el este de la República Democrática del Congo amenaza con la caída de la estratégica ciudad fronteriza de Uvira a manos de grupos rebeldes. Miles de familias han abandonado sus hogares en las últimas horas y cruzan la frontera hacia la vecina Burundi en busca de refugio. Organizaciones humanitarias denuncian una crisis de desplazados sin precedentes en la provincia de Kivu del Sur.",
-   "porQue": "La pérdida de Uvira representaría un colapso defensivo estatal en una región devastada por décadas de conflicto y agravaría una de las crisis humanitarias más ignoradas del planeta.",
-   "pilar": "global",
-   "etiquetas": [
-    "congo",
-    "crisis humanitaria",
-    "refugiados",
-    "áfrica"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-   "fecha": "2026-12-06T02:02:16.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "6b1a785933cd",
-   "titulo": "EE. UU. ejecuta por fusilamiento al autor de la matanza de Fort Hood",
-   "resumen": "El Ejército de Estados Unidos ejecutó mediante un pelotón de fusilamiento al expsiquiatra militar Nidal Hasan, condenado a muerte por el asesinato de 13 personas en la base de Fort Hood en 2009. La ejecución tuvo lugar después de que el Tribunal Supremo desestimara una apelación de urgencia presentada por sus abogados horas antes. Se trata de la primera ejecución llevada a cabo por las Fuerzas Armadas estadounidenses desde el año 1961.",
-   "porQue": "Cierra un polémico litigio militar de quince años y sienta un precedente judicial histórico sobre la reactivación de la pena capital en la justicia castrense de EE. UU.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "justicia",
-    "ejército",
-    "pena de muerte"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "Al Jazeera",
-    "The Guardian World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-05T21:48:29.000Z",
-   "ultimaHora": false,
-   "reaccion": "El secretario de Defensa, Pete Hegseth, calificó la ejecución como un acto de estricta justicia militar, mientras defensores de libertades civiles cuestionan el uso del fusilamiento."
-  },
-  {
-   "id": "5115e577eb4c",
-   "titulo": "Quinientas personas compiten por alquilar un piso de 900 euros en Madrid",
-   "resumen": "Un modesto apartamento en el centro de Madrid ha registrado un alud de medio millar de solicitudes de alquiler en apenas 24 horas, colapsando las líneas de la propietaria. Los aspirantes afrontan exigencias draconianas de solvencia en un mercado con precios desorbitados y falta crónica de oferta residencial accesible. El caso ilustra la tensión extrema que sufren las principales áreas metropolitanas de España.",
-   "porQue": "Refleja la asfixia cotidiana de millones de trabajadores y familias en España para acceder a un techo digno en los grandes núcleos urbanos.",
-   "pilar": "economia",
-   "etiquetas": [
-    "vivienda",
-    "alquiler",
-    "españa",
-    "madrid"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
-   "fecha": "2026-12-05T14:54:39.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e3eb96d496f7",
-   "titulo": "La gestora del PSOE echa a andar tras la renuncia de Pedro Sánchez",
-   "resumen": "La comisión gestora del PSOE, presidida por Francina Armengol, ha asumido formalmente las riendas de la dirección del partido tras la salida de Pedro Sánchez. El nuevo órgano transitorio busca coordinar a los secretarios generales autonómicos y preparar el calendario congresual sin abrir fisuras internas. Su prioridad inmediata será garantizar la estabilidad del grupo parlamentario en el Congreso.",
-   "porQue": "La gobernabilidad de España y la continuidad de las políticas progresistas dependen de la capacidad del PSOE para rearmarse internamente y fijar un liderazgo estable.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "psoe",
-    "españa",
-    "política",
-    "armengol"
-   ],
-   "importancia": 7,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/opinion/20261206/11701877/gestora-psoe-echa-andar.html",
-   "fecha": "2026-12-05T23:05:00.000Z",
-   "ultimaHora": false,
-   "reaccion": "Los cuadros territoriales del partido han cerrado filas con la gestora en sus primeras horas para evitar disputas públicas previas a la convocatoria del congreso extraordinario."
-  },
-  {
-   "id": "5a83c80da120",
-   "titulo": "Dudas económicas sobre los recortes de gasto público que promete la derecha",
-   "resumen": "Economistas y analistas presupuestarios han cuestionado la viabilidad técnica del plan de ajuste fiscal promovido por PP y Vox en España. Los expertos señalan que recortar de forma drástica el gasto público sin reducir partidas esenciales como pensiones o sanidad resulta una quimera contable. El debate se intensifica ante la necesidad de cumplir con las reglas fiscales europeas en el próximo ejercicio.",
-   "porQue": "El equilibrio presupuestario español condiciona el bienestar de los servicios públicos esenciales y las inversiones del país en los próximos años.",
-   "pilar": "economia",
-   "etiquetas": [
-    "presupuestos",
-    "economía",
-    "españa",
-    "gasto público"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
-   "fecha": "2026-12-05T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "386e5526b7ca",
-   "titulo": "Wall Street operará 23 horas al día de lunes a viernes",
-   "resumen": "El Nasdaq, NYSE Arca y otras plataformas bursátiles estadounidenses ampliarán sus jornadas de negociación hasta cubrir 23 horas diarias durante cinco días a la semana. La iniciativa busca responder a la creciente demanda de inversores internacionales y adecuarse a la operativa continua propia de las finanzas digitales. La medida transformará los mecanismos tradicionales de liquidación, gestión de riesgos y volatilidad nocturna.",
-   "porQue": "Cambia radicalmente la dinámica de los mercados financieros mundiales al eliminar los periodos de cierre y forzar a bancos y brókers a operar sin pausa.",
-   "pilar": "economia",
-   "etiquetas": [
-    "wall street",
-    "bolsa",
-    "mercados",
-    "finanzas"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
-   "fecha": "2026-12-05T04:45:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "63090fd2fce9",
-   "titulo": "Un acuerdo con Shein fuerza el cierre de los almacenes BHV en París",
-   "resumen": "Los históricos grandes almacenes franceses BHV, con 170 años de historia comercial en París, han suspendido temporalmente sus operaciones tras un controvertido pacto con la cadena china Shein. La alianza precipitó impagos y una fuerte caída de ventas tradicionales que llevaron a la empresa al borde del concurso. La crisis marca un punto de inflexión en el choque entre el comercio minorista tradicional y los gigantes del comercio ultrarrápido.",
-   "porQue": "Simboliza la transformación radical que sufren los centros urbanos europeos por el empuje agresivo de las plataformas asiáticas de comercio electrónico.",
-   "pilar": "economia",
-   "etiquetas": [
-    "comercio",
-    "shein",
-    "francia",
-    "retail"
-   ],
-   "importancia": 5,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/negocios/carta-del-corresponsal/2026-12-05/un-acuerdo-con-shein-da-la-puntilla-a-170-anos-de-comercio-en-paris.html",
-   "fecha": "2026-12-05T04:30:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b6b7de511304",
-   "titulo": "Crece la incertidumbre en bolsa sobre el modelo de rentabilidad de la IA",
-   "resumen": "Los mercados de capitales están frenando la euforia desmedida en torno a los proyectos de inteligencia artificial tras los últimos movimientos de firmas como Anthropic. Analistas financieros destacan que las multimillonarias inversiones en computación aún no se traducen en flujos de ingresos estables acordes a las valoraciones. La cautela empieza a sustituir al entusiasmo ciego en las carteras de los grandes fondos.",
-   "porQue": "Un ajuste en las expectativas de negocio de la IA podría desencadenar correcciones bursátiles profundas en las tecnológicas más valoradas del mundo.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ia",
-    "bolsa",
-    "inversión",
-    "anthropic"
-   ],
-   "importancia": 6,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/dinero/20261206/11701151/anthropic-volatilidad-ia-bolsa.html",
-   "fecha": "2026-12-05T23:05:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "dec842cdc4e3",
-   "titulo": "La rentabilidad del alquiler residencial toca suelo por el alza de precios",
-   "resumen": "Comprar una vivienda para ponerla en alquiler ofrece rendimientos cada vez más reducidos en el mercado inmobiliario español debido al elevado coste de adquisición. Los informes de coyuntura indican que los precios de compraventa han crecido a un ritmo superior al de las rentas netas, comprimiendo los márgenes del inversor. Los costes de mantenimiento, reformas y tipos de interés también desincentivan las operaciones minoristas.",
-   "porQue": "Modifica el comportamiento del capital privado en el ladrillo y anticipa cambios en el flujo de oferta de pisos en alquiler en las ciudades.",
-   "pilar": "economia",
-   "etiquetas": [
-    "vivienda",
-    "inmobiliario",
-    "inversión",
-    "rentabilidad"
-   ],
-   "importancia": 5,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/dinero/20261206/11701254/ladrillo-toca-suelo-rentabilidad.html",
-   "fecha": "2026-12-05T23:05:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b14e148d3fa2",
-   "titulo": "España diseña cuentas de ahorro e inversión con ventajas fiscales",
-   "resumen": "El Gobierno de España ultima un nuevo vehículo de inversión financiera dirigido a pequeños ahorradores particulares, con beneficios tributarios para aportaciones de hasta 10.000 euros. El plan persigue que el capital estancado en depósitos bancarios de baja remuneración fluya hacia activos productivos y renta variable. El mecanismo se inspira en modelos de ahorro minorista aplicados con éxito en Reino Unido o Suecia.",
-   "porQue": "Facilitará a las familias españolas proteger su ahorro de la inflación y diversificar su patrimonio en los mercados financieros con menor coste fiscal.",
-   "pilar": "economia",
-   "etiquetas": [
-    "ahorro",
-    "fiscalidad",
-    "inversión",
-    "españa"
-   ],
-   "importancia": 5,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/dinero/20261206/11701138/cuenta-warren-buffett-andar-casa.html",
-   "fecha": "2026-12-05T23:05:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "9b902982e6b6",
-   "titulo": "Grupos chavistas atacan la caravana de Machado y González en Venezuela",
-   "resumen": "Simpatizantes del oficialismo arrojaron piedras y hostigaron a los vehículos de la primera caravana conjunta de María Corina Machado y Edmundo González en Venezuela. Se registraron altercados violentos y tensión callejera al término del recorrido, en las inmediaciones de una iglesia donde se celebraba un oficio religioso. Los líderes opositores reafirmaron su determinación de mantener la movilización popular pacífica.",
-   "porQue": "El endurecimiento del hostigamiento en las calles evidencia la negativa del régimen venezolano a facilitar una transición democrática pacífica.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "venezuela",
-    "oposición",
-    "machado",
-    "elecciones"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html",
-   "fecha": "2026-12-06T01:36:52.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "48dea70c03d8",
-   "titulo": "Más de 80 militares heridos en choques con partidarios de Hezbolá",
-   "resumen": "Graves disturbios en Beirut entre las fuerzas de seguridad libanesas y manifestantes vinculados a Hezbolá dejaron más de 80 agentes heridos, varios de ellos por la explosión de granadas. Las protestas estallaron tras la decisión judicial de remitir un expediente clave sobre el armamento de la milicia chií ante el máximo tribunal del Líbano. La cúpula militar advirtió de que actuará con firmeza para preservar el orden civil.",
-   "porQue": "La fragilidad institucional del Líbano amenaza con desatar enfrentamientos internos en un contexto de devastación económica y tensión regional con Israel.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "líbano",
-    "hezbolá",
-    "beirut",
-    "oriente medio"
-   ],
-   "importancia": 6,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-   "fecha": "2026-12-06T02:19:56.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "6096cc86eae7",
-   "titulo": "Mike Waltz es designado nuevo portavoz de la Casa Blanca por Donald Trump",
-   "resumen": "El presidente estadounidense Donald Trump anunció el nombramiento de Mike Waltz como próximo portavoz de la Casa Blanca a partir de enero. Waltz, excongresista y diplomático, asume la jefatura de prensa de la Administración tras haber superado la controversia del incidente de comunicaciones diplomáticas 'Signalgate'. Su designación busca proyectar una línea de comunicación más dura y disciplinada en materia de seguridad.",
-   "porQue": "Marca el tono agresivo y el enfoque estratégico de la diplomacia de la Casa Blanca frente a la prensa y los organismos internacionales.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "trump",
-    "eeuu",
-    "casa blanca",
-    "diplomacia"
-   ],
-   "importancia": 6,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES",
-    "DW Español"
-   ],
-   "url": "https://www.france24.com/es/video/20261205-waltz-nuevo-portavoz-de-la-casa-blanca-qu%C3%A9-se-puede-esperar-de-su-nombramiento",
-   "fecha": "2026-12-05T22:13:24.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "60f7ee109132",
-   "titulo": "Alertan del riesgo patrimonial de avalar la vivienda de los hijos",
-   "resumen": "Expertos legales y del sector hipotecario han advertido de las consecuencias financieras imprevistas para los padres que actúan como avalistas en la compra o alquiler de vivienda de sus hijos. Al asumir una fianza solidaria, los progenitores comprometen todo su patrimonio presente y futuro en caso de cualquier impago sobrevenido. Recomiendan optar por donaciones directas puntuales antes que por compromisos de aval perpetuos.",
-   "porQue": "Las barreras de acceso a la vivienda están arrastrando la seguridad patrimonial de las generaciones sénior a un escenario de alto riesgo financiero.",
-   "pilar": "economia",
-   "etiquetas": [
-    "vivienda",
-    "hipotecas",
-    "finanzas",
-    "familias"
-   ],
-   "importancia": 5,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
-   "fecha": "2026-12-05T04:30:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "cc9424e4451a",
-   "titulo": "El auge de la derecha radical en España impulsa las alianzas en la UE",
-   "resumen": "La fortaleza electoral de Vox en España está acelerando la normalización política y la coordinación de partidos afines como el Reagrupamiento Nacional de Marine Le Pen en Francia. Los líderes de este espacio político preparan una ofensiva coordinada contra las regulaciones de Bruselas en materias migratorias, energéticas y de soberanía nacional. El bloque aspira a condicionar las mayorías parlamentarias en el Parlamento Europeo.",
-   "porQue": "La articulación de un frente soberanista fuerte en el sur y centro de Europa redefine las políticas comunes de la Unión Europea para los próximos años.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "unión europea",
-    "vox",
-    "francia",
-    "elecciones"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-05/el-avance-de-vox-en-espana-apuntala-la-normalizacion-de-le-pen-y-la-ultraderecha-europea.html",
-   "fecha": "2026-12-05T17:48:27.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "56de19094dd6",
-   "titulo": "Lluvias torrenciales provocan graves inundaciones en las islas Azores",
-   "resumen": "Un temporal de precipitaciones récord causó riadas masivas en la isla de São Miguel, arrastrando vehículos y anegando viviendas e infraestructuras viales. Los servicios de protección civil de Portugal han declarado el estado de alerta en el archipiélago atlántico ante los cortes de carreteras y daños en la red eléctrica. No se han registrado víctimas mortales pero sí cuantiosos destrozos materiales.",
-   "porQue": "Subraya la vulnerabilidad extrema de los territorios insulares europeos frente a episodios meteorológicos cada vez más violentos e imprevistos.",
-   "pilar": "global",
-   "etiquetas": [
-    "clima",
-    "azores",
-    "portugal",
-    "inundaciones"
-   ],
-   "importancia": 6,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-   "fecha": "2026-12-06T00:21:19.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d0fddda81a7c",
-   "titulo": "EE. UU. advierte de posibles ataques de la Mara Salvatrucha en Guatemala",
-   "resumen": "La embajada de Estados Unidos en Ciudad de Guatemala emitió una alerta de seguridad por informes de inteligencia que apuntan a posibles ataques de la MS-13 en áreas de ocio y clubes nocturnos. Las autoridades locales y las fuerzas de seguridad guatemaltecas han reforzado el patrullaje preventivo en las zonas turísticas de la capital. La medida ha generado inquietud entre el sector hostelero y los visitantes extranjeros.",
-   "porQue": "El poder de fuego de las pandillas en Centroamérica sigue desafiando la seguridad ciudadana y la estabilidad económica de la región.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "guatemala",
-    "seguridad",
-    "maras",
-    "crimen"
-   ],
-   "importancia": 5,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-guatemala-por-qu%C3%A9-la-embajada-de-estado-unidos-advierte-sobre-posibles-ataques-de-la-ms-13",
-   "fecha": "2026-12-06T01:04:59.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ba1a61e9f476",
-   "titulo": "Francia reducirá a la mitad los visados turísticos a rusos en 2027",
-   "resumen": "El Gobierno de Francia ha decidido recortar en un 50% la concesión de visados turísticos para ciudadanos rusos de cara a 2027 y endurecer los controles de viaje de diplomáticos rusos dentro del espacio Schengen. París exigirá que los delegados de Moscú soliciten una autorización expresa para cruzar hacia otros países comunitarios desde suelo francés. La medida busca estrechar las sanciones de la Unión Europea contra Moscú.",
-   "porQue": "Supone un nuevo endurecimiento de la política migratoria y diplomática europea frente a Rusia en plena prolongación de la guerra de Ucrania.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "francia",
-    "rusia",
-    "schengen",
-    "visados"
-   ],
-   "importancia": 5,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-   "fecha": "2026-12-06T01:31:54.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "315bd91d3a2e",
-   "titulo": "Luigi Mangione pide perdón y renuncia al relato heroico de su crimen",
-   "resumen": "A la espera de su sentencia judicial, Luigi Mangione pidió disculpas a la familia del directivo de UnitedHealthcare al que mató a tiros en Nueva York, afirmando tajantemente que no es un héroe. Mangione, que se declaró culpable de cargos federales de acoso, buscó restar cualquier épica romántica a su acción tras haber provocado un intenso debate social sobre el sistema de salud privado en Estados Unidos.",
-   "porQue": "Desactiva la mitificación de la violencia individual armada como respuesta a las injusticias del sistema de seguros médicos en Norteamérica.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "justicia",
-    "salud",
-    "violencia"
-   ],
-   "importancia": 5,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-no-soy-un-h%C3%A9roe-a-la-espera-de-sentencia-luigi-mangione-pide-disculpas-y-le-quita-%C3%A9pica-a-su-relato",
-   "fecha": "2026-12-05T23:28:08.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "5b548a6a7164",
-   "titulo": "El directivo español José Muñoz consolida su liderazgo al frente de Hyundai",
-   "resumen": "El ejecutivo José Muñoz cumple casi dos años como máximo responsable operativo del grupo surcoreano Hyundai, erigiéndose en el primer directivo extranjero en dirigir la automovilística. Muñoz lidera la reconversión estratégica de la compañía hacia el vehículo eléctrico y la robótica industrial avanzada en Norteamérica y Europa. Su trayectoria se sitúa entre las de mayor proyección internacional en la alta dirección empresarial española.",
-   "porQue": "Ejemplifica el papel de la alta dirección española en la transformación industrial y tecnológica del sector automotriz global.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "automóvil",
-    "hyundai",
-    "empresas",
-    "liderazgo"
-   ],
-   "importancia": 5,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/economia/20261206/11701795/espanol-conduce-hyundai.html",
-   "fecha": "2026-12-05T23:05:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "748adcf585df",
-   "titulo": "Los riesgos de los neobrókers para los inversores noveles",
-   "resumen": "El acceso a plataformas digitales de inversión sin comisiones mínimas está atrayendo a miles de ahorradores jóvenes con reducidos conocimientos financieros hacia activos volátiles. Expertos del mercado advierten de que la gamificación de la operativa bursátil puede multiplicar las pérdidas patrimoniales severas en periodos de corrección. Los reguladores europeos estudian nuevas exigencias de advertencia y transparencia para estas aplicaciones.",
-   "porQue": "La democratización técnica del acceso a la bolsa expone a millones de pequeños ahorradores a riesgos desmedidos sin la protección adecuada.",
-   "pilar": "economia",
-   "etiquetas": [
-    "neobrókers",
-    "finanzas",
-    "inversión",
-    "regulación"
-   ],
-   "importancia": 5,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/dinero/20261206/11701135/neobrokers-espana-invertir.html",
-   "fecha": "2026-12-05T23:05:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ebbf670845bd",
-   "titulo": "Las criptomonedas sufren ventas masivas ante los fallos de ciberseguridad",
-   "resumen": "El mercado de criptoactivos ha registrado intensas caídas en los últimos meses debido a la preocupación por la vulnerabilidad de protocolos descentralizados frente a herramientas avanzadas de IA. Analistas señalan que los robos de claves privadas y los fraudes automatizados han erosionado la confianza de los grandes fondos institucionales en estos activos. El sector afronta presiones para elevar sus estándares de protección criptográfica.",
-   "porQue": "Pone a prueba la supervivencia de las finanzas descentralizadas frente a la sofisticación de las ciberamenazas impulsadas por inteligencia artificial.",
-   "pilar": "economia",
-   "etiquetas": [
-    "criptomonedas",
-    "ciberseguridad",
-    "ia",
-    "bitcoin"
-   ],
-   "importancia": 5,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/dinero/20261206/11701196/criptobros-atrapados-sangria-bitcoin-caida-criptomonedas.html",
-   "fecha": "2026-12-05T23:05:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "2692b9e9266f",
-   "titulo": "La UE busca canalizar los ahorros familiares hacia la inversión empresarial",
-   "resumen": "La Comisión Europea prepara una ofensiva de medidas regulatorias para incentivar que los hogares europeos destinen parte de sus depósitos bancarios a financiar a empresas del continente. El objetivo es reducir la profunda brecha de desarrollo de los mercados de capitales respecto a Estados Unidos y financiar la doble transición verde y digital. La fragmentación fiscal entre los Veintisiete sigue siendo el principal obstáculo para culminar la Unión del Ahorro y la Inversión.",
-   "porQue": "Resulta clave para movilizar los billones de euros inmovilizados en Europa y evitar que las startups y firmas del continente dependan de capital estadounidense.",
-   "pilar": "economia",
-   "etiquetas": [
-    "unión europea",
-    "finanzas",
-    "empresas",
-    "ahorro"
-   ],
-   "importancia": 6,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/dinero/20261206/11701153/busca-inversor-particular.html",
-   "fecha": "2026-12-05T23:05:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8e8a63511ad3",
-   "titulo": "La patronal del metal de Barcelona defiende la cultura laboral en el sector",
-   "resumen": "Jaume Roura, presidente de la patronal UPM —que agrupa a 600 empresas del metal en la provincia de Barcelona—, reclamó un compromiso laboral firme durante las rondas de negociación de convenios colectivos. El metal es uno de los principales motores industriales y exportadores de Cataluña, con miles de puestos de trabajo directos e indirectos en juego. Las negociaciones buscan armonizar la productividad con el incremento de costes salariales y energéticos.",
-   "porQue": "El convenio del metal de Barcelona fija la pauta salarial y la estabilidad de la principal cuenca manufacturera de Cataluña.",
-   "pilar": "economia",
-   "etiquetas": [
-    "cataluña",
-    "barcelona",
-    "industria",
-    "empleo"
-   ],
-   "importancia": 5,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/dinero/20261206/11701218/jaume-roura-upm-gente-trabajar-aprovecharse.html",
-   "fecha": "2026-12-05T23:05:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "6b10f7df98cb",
-   "titulo": "La SEC acusa de fraude al presidente de la Federación de Ajedrez",
-   "resumen": "El supervisor del mercado de valores de Estados Unidos (SEC) presentó cargos formales por fraude financiero contra el multimillonario Timur Turlov, presidente de la FIDE. La investigación apunta a presuntas irregularidades operativas cometidas a través de su grupo financiero Freedom Holding. Turlov, de origen ruso y nacionalizado kazajo, defendió su inocencia y la de su conglomerado empresarial.",
-   "porQue": "Desata un terremoto ético e institucional en el ajedrez mundial y expone a un gran bróker de intermediación financiera internacional.",
-   "pilar": "economia",
-   "etiquetas": [
-    "sec",
-    "fraude",
-    "ajedrez",
-    "finanzas"
-   ],
-   "importancia": 5,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/ajedrez/actualidad/2026-12-05/el-supervisor-del-mercado-de-valores-de-eeuu-acusa-de-fraude-al-presidente-de-la-federacion-internacional-de-ajedrez.html",
-   "fecha": "2026-12-05T18:09:29.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a2c717856bf3",
-   "titulo": "La banca española refuerza sus ciberdefensas ante la amenaza cuántica y la IA",
-   "resumen": "Las grandes entidades financieras españolas están acelerando sus inversiones en escudos criptográficos cuánticos para blindar sus redes frente al desarrollo de la computación avanzada. Al mismo tiempo, el sector bancario encara con optimismo la estabilidad regulatoria prevista con el nuevo escenario político, previendo un alivio en gravámenes extraordinarios. Las entidades consideran la ciberseguridad su mayor riesgo operativo a medio plazo.",
-   "porQue": "La protección de las infraestructuras de pagos y cuentas corrientes es esencial para evitar el colapso del sistema financiero ante ataques de nueva generación.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "banca",
-    "ciberseguridad",
-    "ia",
-    "computación cuántica"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/opinion/2026-12-05/la-banca-y-el-nuevo-gobierno-del-impuesto-al-escudo-cuantico.html",
-   "fecha": "2026-12-05T04:40:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "6f3dfb7626d3",
-   "titulo": "El joven catalán detenido por el ICE en EE. UU. regresa a España",
-   "resumen": "Santi Almarcha, el ciudadano catalán arrestado por las autoridades migratorias de Estados Unidos (ICE), ha retornado a España tras permanecer 20 días recluido en un centro de detención. Las autoridades norteamericanas lo acusaban de un delito menor de hurto, lo que motivó su retención administrativa y orden de expulsión. La familia y el consulado español intermediaron para agilizar su puesta en libertad y regreso.",
-   "porQue": "Pone de relieve la rigidez y dureza del sistema de retenciones migratorias de Estados Unidos con viajeros extranjeros por infracciones leves.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "españa",
-    "cataluña",
-    "eeuu",
-    "migración"
-   ],
-   "importancia": 4,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España"
-   ],
-   "url": "https://elpais.com/us/migracion/2026-12-05/santi-almarcha-el-estudiante-catalan-detenido-por-el-ice-regresa-a-espana.html",
-   "fecha": "2026-12-05T15:19:39.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "9a8794c9c576",
-   "titulo": "Detenido y puesto en libertad el líder de Revuelta en Madrid-Barajas",
-   "resumen": "La Policía Nacional arrestó este viernes en el aeropuerto de Barajas a Pablo González Gasca, máximo dirigente de la plataforma juvenil Revuelta, vinculada a Vox. La detención se produjo a instancias de una orden de comparecencia dictada por un juzgado de Burgos. Tras prestar declaración ante los agentes policiales, el juzgado decretó su puesta en libertad sin medidas cautelares adicionales.",
-   "porQue": "Refleja el escrutinio judicial sobre las actividades de las agrupaciones radicales y plataformas de agitación política juvenil en España.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "españa",
-    "justicia",
-    "revuelta",
-    "vox"
-   ],
-   "importancia": 4,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "elDiario.es"
-   ],
-   "url": "https://elpais.com/espana/2026-12-05/detenido-en-el-aeropuerto-de-madrid-el-lider-de-revuelta-la-rama-juvenil-de-vox.html",
-   "fecha": "2026-12-05T23:14:18.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ca71c162d51b",
-   "titulo": "El Barça golea 4-1 al Celta y consolida su liderato en la Liga",
-   "resumen": "El FC Barcelona superó con contundencia al Celta de Vigo con tantos de Gavi, Gordon y un doblete de Raphinha, reafirmando el liderato del equipo de Hansi Flick. El técnico alemán dio descanso a varios titulares antes de su duelo de Champions ante el Manchester City, apostando por Adeyemi en el once. La afición azulgrana ovacionó a Gavi tras su actuación determinante y su respuesta a su nuevo rol en el equipo.",
-   "porQue": "Mantiene al conjunto barcelonista en la cima del campeonato español y refuerza la confianza de la plantilla de cara a la exigente semana europea.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "barça",
-    "fútbol",
-    "liga",
-    "flick"
-   ],
-   "importancia": 4,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/deportes/futbol/2026-12-05/los-meritorios-del-barca-se-reivindican-goleando-al-celta.html",
-   "fecha": "2026-12-05T22:55:44.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3d596383aa28",
-   "titulo": "El Chelsea golea al Liverpool con tantos de Caicedo y Barcola",
-   "resumen": "El Chelsea venció con autoridad al Liverpool en Stamford Bridge en un duelo clave de la Premier League que afloja la presión sobre su técnico. Un tanto inicial de Moisés Caicedo y la expulsión temprana de un delantero del Liverpool allanaron el triunfo local, rubricado por Barcola. La victoria frena la racha de los Reds y mantiene la lucha abierta en las posiciones de cabeza del fútbol inglés.",
-   "porQue": "Reconfigura la tabla alta de la liga más rica de Europa y da oxígeno al banquillo del Chelsea ante rivales directos.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "premier league",
-    "chelsea",
-    "liverpool",
-    "fútbol"
-   ],
-   "importancia": 4,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/deportes/futbol/2026-12-05/caicedo-y-barcola-alivian-el-tormento-de-alonso-en-el-chelsea.html",
-   "fecha": "2026-12-05T15:55:55.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8ba73acf8fa6",
-   "titulo": "Marc Márquez recibe un homenaje mundial en la gala FIM de Málaga",
-   "resumen": "El piloto español Marc Márquez fue el gran homenajeado durante la gala anual de los FIM Awards en Málaga, celebrada tras haber anunciado su retirada definitiva de MotoGP. En su discurso de despedida, el campeón enfatizó que la humildad y la perseverancia han sido las bases de su larga y exitosa carrera deportiva. El acto reunió a las principales figuras del motociclismo internacional para despedir a una de las mayores leyendas de la disciplina.",
-   "porQue": "Simboliza el adiós oficial del icono más laureado del motociclismo moderno y el inicio de una nueva era en el campeonato del mundo.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "motogp",
-    "márquez",
-    "motociclismo",
-    "deporte"
-   ],
-   "importancia": 4,
-   "fuente": "Mundo Deportivo",
-   "fuentes": [
-    "Mundo Deportivo"
-   ],
-   "url": "https://www.mundodeportivo.com/motor/motogp/20261206/1004259738/marc-marquez-gran-protagonista-gala-premios-fim-2026-malaga.html",
-   "fecha": "2026-12-05T23:28:56.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "7cc5be86bc3d",
-   "titulo": "Lluvias de meteoros y cometas marcarán los fenómenos celestes de este invierno",
-   "resumen": "Astrónomos y centros de divulgación han destacado cinco citas astronómicas relevantes para la temporada invernal, entre las que sobresalen lluvias de meteoros, superlunas y el paso de un cometa visible con prismáticos. Las condiciones meteorológicas favorables del invierno ofrecen momentos óptimos para la observación del cielo nocturno tanto para la comunidad científica como para aficionados. Las guías astronómicas recomiendan alejarse de la contaminación lumínica urbana para disfrutar de estos eventos.",
-   "porQue": "Ofrece una ventana de divulgación científica y apreciación del espacio en plena temporada de observación astronómica europea.",
-   "pilar": "global",
-   "etiquetas": [
-    "astronomía",
-    "ciencia",
-    "espacio",
-    "invierno"
-   ],
-   "importancia": 3,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente"
-   ],
-   "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-06T00:49:54.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "2aad2cfc46f2",
-   "titulo": "Israel mata al jefe del brazo armado de Hamás en un bombardeo en Gaza",
-   "resumen": "El ejército israelí abatió a Nafez Sabih, jefe del ala militar de Hamás, durante un ataque aéreo contra un edificio en el barrio de Al Sahaba de Gaza. En la operación murieron al menos otras cinco personas, entre ellas dos menores.",
-   "porQue": "La eliminación de mandos clave de Hamás altera los equilibrios sobre el terreno y endurece el escenario para cualquier negociación de tregua.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "gaza",
-    "israel",
-    "hamás",
-    "oriente medio"
-   ],
-   "importancia": 8,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es",
-    "DW Español"
-   ],
-   "url": "https://www.eldiario.es/internacional/israel-mata-lider-brazo-armado-hamas-ataque-edificio-norte-gaza_1_13719774.html",
-   "fecha": "2026-12-06T10:27:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "75da070224e8",
-   "titulo": "Rescatan a más de 500 migrantes en El Hierro y hallan dos muertos en el mar",
-   "resumen": "Salvamento Marítimo ha interceptado varios cayucos con medio millar de supervivientes en aguas canarias en las últimas horas. Los equipos de rescate han recuperado dos cadáveres y buscan a otros cinco náufragos que cayeron al mar cerca de Gran Canaria.",
-   "porQue": "Refleja la presión ininterrumpida de la ruta atlántica hacia España y el elevado coste humano en una de las vías migratorias más letales del mundo.",
-   "pilar": "global",
-   "etiquetas": [
-    "migración",
-    "canarias",
-    "españa",
-    "salvamento marítimo"
-   ],
-   "importancia": 7,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press"
-   ],
-   "url": "https://www.europapress.es/islas-canarias/noticia-rescatan-cuatro-cayucos-507-inmigrantes-aguas-hierro-continua-busqueda-desaparecidos-20261206103111.html",
-   "fecha": "2026-12-06T09:31:11.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f61f38c07d76",
-   "titulo": "Irán asegura haber capturado un dron naval militar de Estados Unidos",
-   "resumen": "Teherán ha difundido vídeos de una embarcación no tripulada estadounidense supuestamente confiscada en aguas del golfo. Según las autoridades iraníes, el dron participó en la operación de rescate del piloto de un caza F-16 derribado en la zona.",
-   "porQue": "El episodio añade una peligrosa chispa militar entre Washington y Teherán en un paso estratégico clave para el comercio petrolero mundial.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "irán",
-    "estados unidos",
-    "defensa",
-    "petróleo"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-   "fecha": "2026-12-06T10:23:58.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "de5fd96ce7d8",
-   "titulo": "Sánchez y Feijóo pactan reunirse para coordinar el traspaso de poderes",
-   "resumen": "Durante los actos del Día de la Constitución, el presidente en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, mantuvieron su primer intercambio tras los comicios del 29-N. Sánchez garantizó una transición ejemplar mientras el PP negocia con Vox para conformar el nuevo Gobierno.",
-   "porQue": "Inicia formalmente el relevo institucional en España y marca las condiciones políticas del arranque de la nueva legislatura.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "españa",
-    "política",
-    "pp",
-    "psoe"
-   ],
-   "importancia": 7,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press"
-   ],
-   "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-saludan-congreso-prometen-verse-traspaso-poderes-20261206131111.html",
-   "fecha": "2026-12-06T12:11:11.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b5f072444267",
-   "titulo": "Ucrania ataca con drones una planta química estratégica para misiles cerca de Moscú",
-   "resumen": "Drones ucranianos alcanzaron una factoría química en las inmediaciones de la capital rusa que produce componentes indispensables para fabricar combustible de misiles de crucero. Las autoridades rusas no han detallado la magnitud de los daños materiales.",
-   "porQue": "Subraya la capacidad militar de Kiev para golpear la cadena de suministro industrial de armamento pesado en territorio ruso.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ucrania",
-    "rusia",
-    "guerra",
-    "drones"
-   ],
-   "importancia": 6,
-   "fuente": "DW Español",
-   "fuentes": [
-    "DW Español"
-   ],
-   "url": "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-06T12:28:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "07407e4b3529",
-   "titulo": "Feijóo defiende pactar una coalición con Vox y Sánchez ofrece un traspaso ejemplar",
-   "resumen": "Durante los actos del Día de la Constitución, Alberto Núñez Feijóo apostó formalmente por un Gobierno de coalición con Vox bien acordado para garantizar estabilidad, esperando cerrarlo antes de Nochebuena. Por su parte, el presidente en funciones, Pedro Sánchez, garantizó una transición institucional impecable tras defender sus ocho años en el poder.",
-   "porQue": "Define el inicio formal del cambio de ciclo político en España y la configuración del próximo Ejecutivo.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "españa",
-    "gobierno",
-    "feijóo",
-    "vox"
-   ],
-   "importancia": 7,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/nacional/feijoo-apuesta-por-una-coalicion-con-vox-bien-acordada-que-estabilidad-ve-dificil-una-investidura-antes-reyes_7070353_0.html",
-   "fecha": "2026-12-06T12:38:19.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "859a57d09925",
-   "titulo": "Israel afirma haber matado al jefe de la rama militar de Hamás en Gaza",
-   "resumen": "Las Fuerzas de Defensa de Israel anunciaron la muerte de Nafez Sabih, comandante del brazo militar de Hamás, durante un bombardeo nocturno en la Franja. El ejército israelí aseguró que el ataque se llevó a cabo para neutralizar una amenaza directa a su seguridad.",
-   "porQue": "Golpea la estructura de mando operativo de la milicia palestina en un momento crítico de la ofensiva en el enclave.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "gaza",
-    "israel",
-    "hamás",
-    "oriente próximo"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-06T12:17:02.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "bf050da0f1a1",
-   "titulo": "La OMS advierte de que los ataques armados hacen casi imposible contener el ébola en la RDC",
-   "resumen": "El director de la Organización Mundial de la Salud alertó de una situación límite en la República Democrática del Congo tras el asesinato de dos chóferes que transportaban suministros médicos esenciales. La violencia de grupos armados impide el despliegue sanitario y el rastreo de contactos en las zonas afectadas por el brote.",
-   "porQue": "La imposibilidad de aislar el foco de contagio eleva drásticamente el riesgo de una crisis sanitaria a escala regional.",
-   "pilar": "global",
-   "etiquetas": [
-    "ébola",
-    "oms",
-    "congo",
-    "salud pública"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
-   "fecha": "2026-12-06T12:49:19.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
    "id": "4ed6ff9621c7",
-   "titulo": "Gadi Eisenkot anuncia que formará gobierno en Israel para apartar a Netanyahu",
-   "resumen": "El líder de la oposición israelí, Gadi Eisenkot, ha comunicado al presidente Isaac Herzog que ha alcanzado un acuerdo para formar un nuevo gobierno de emergencia y someterlo a votación en la Knéset, con el objetivo de desplazar a Benjamín Netanyahu del poder antes de que expirara el plazo límite.",
-   "porQue": "Representa un cambio político histórico en Oriente Medio tras décadas de liderazgo de Netanyahu, con profundas implicaciones para la estabilidad regional y las relaciones con Estados Unidos.",
+   "titulo": "Eisenkot anuncia que está preparado para formar gobierno en Israel",
+   "resumen": "El líder opositor Gadi Eisenkot ha comunicado al presidente Isaac Herzog que cuenta con los apoyos necesarios para formar un nuevo gobierno de emergencia y someterlo a votación en la Knéset.",
+   "porQue": "Apunta al fin de la era de Benjamin Netanyahu al frente de Israel tras un profundo giro político.",
    "pilar": "geopolitica",
    "etiquetas": [
     "israel",
     "netanyahu",
-    "eisenkot",
-    "oriente medio"
+    "oriente medio",
+    "politica"
    ],
    "importancia": 9,
    "fuente": "BBC Mundo",
@@ -1017,6 +30,432 @@
    "url": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-06T21:06:12.000Z",
    "ultimaHora": true,
+   "reaccion": "El primer ministro en funciones, Benjamin Netanyahu, ha pedido a los diputados contrarios que voten en contra de la investidura de Eisenkot mientras crecen los apoyos parlamentarios al nuevo bloque opositor."
+  },
+  {
+   "id": "01c581274e2e",
+   "titulo": "El encarecimiento del combustible por el conflicto de Oriente Medio amenaza a las aerolíneas",
+   "resumen": "Las compañías aéreas de bajo coste afrontan problemas financieros graves debido a una subida drástica y sostenida de los costes del combustible derivada de las tensiones bélicas en la región.",
+   "porQue": "Podría traducirse en quiebras en el sector y un encarecimiento generalizado de los billetes de avión para los consumidores.",
+   "pilar": "economia",
+   "etiquetas": [
+    "aerolineas",
+    "petroleo",
+    "economia",
+    "transporte"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-07T00:05:38.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c2be529a29b1",
+   "titulo": "EE. UU. admite que un caza F-16 fue derribado cerca de Ormuz por fuego amigo",
+   "resumen": "El Pentágono ha confirmado que el avión militar estadounidense estrellado el viernes en las inmediaciones del estrecho de Ormuz fue alcanzado por error por otra aeronave de sus propias fuerzas.",
+   "porQue": "Evidencia el riesgo extremo de errores de cálculo y fuego cruzado en plena escalada militar en el Golfo Pérsico.",
+   "pilar": "global",
+   "etiquetas": [
+    "eeuu",
+    "iran",
+    "ormuz",
+    "conflicto"
+   ],
+   "importancia": 9,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-07T00:45:21.000Z",
+   "ultimaHora": true,
+   "reaccion": "El mando militar estadounidense ha rebautizado oficialmente el suceso como un incidente de apuntamiento erróneo mientras los aliados vigilan con cautela la zona."
+  },
+  {
+   "id": "ce81ce9ce180",
+   "titulo": "Asesinadas unas 80 personas en el centro de Nigeria por el conflicto agrario",
+   "resumen": "Amnistía Internacional ha denunciado una nueva masacre en el centro de Nigeria fruto de los choques violentos entre agricultores y pastores, elevando la cifra de muertos según balances locales.",
+   "porQue": "Pone de relieve la grave crisis de seguridad humanitaria que sufre el país africano sin que el Gobierno logre frenarla.",
+   "pilar": "global",
+   "etiquetas": [
+    "nigeria",
+    "conflictos",
+    "derechos humanos",
+    "africa"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-06/decenas-de-personas-son-asesinadas-en-el-centro-de-nigeria-por-el-conflicto-entre-agricultores-y-pastores.html",
+   "fecha": "2026-12-06T19:14:19.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "03a9b6fd681e",
+   "titulo": "Le Pen y Meloni plantean una alianza de la extrema derecha en Europa",
+   "resumen": "Marine Le Pen y la primera ministra italiana, Giorgia Meloni, se han reunido en Roma para trazar una estrategia común de cara a formar una minoría de bloqueo en la Unión Europea.",
+   "porQue": "Amenaza con alterar profundamente el equilibrio político y legislativo en las próximas citas electorales comunitarias.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ue",
+    "extrema derecha",
+    "italia",
+    "francia"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-06/le-pen-se-acerca-a-meloni-y-plantea-una-alianza-de-la-extrema-derecha-en-europa-en-la-que-ya-incluye-a-espana.html",
+   "fecha": "2026-12-06T18:32:46.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "bcf08fc4d787",
+   "titulo": "El fallo contra el Manchester City acusa a directivos de ocultar irregularidades",
+   "resumen": "Una comisión independiente ha emitido un informe de casi mil páginas que detalla cómo los responsables del club inglés inflaron artificialmente sus ingresos financieros entre 2009 y 2018.",
+   "porQue": "Marca un precedente histórico en la regulación económica y el control financiero estricto de los grandes clubes de fútbol.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "manchester city",
+    "futbol",
+    "economia",
+    "premier league"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Deportes"
+   ],
+   "url": "https://elpais.com/deportes/futbol/2026-12-06/el-fallo-sobre-el-manchester-city-acusa-a-varios-directivos-de-ocultar-irregularidades-financieras.html",
+   "fecha": "2026-12-06T18:52:43.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c6a2fe4e85a5",
+   "titulo": "Charles Schumer, líder demócrata en el Senado de EE. UU., anuncia su retirada",
+   "resumen": "El veterano senador de 76 años ha confirmado que no buscará la reelección en 2028, impulsando un relevo generacional en la cúpula del Partido Demócrata estadounidense.",
+   "porQue": "Acelera la profunda renovación de los liderazgos históricos en la política nacional de Estados Unidos.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "democratas",
+    "senado",
+    "politica"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+   "fecha": "2026-12-06T17:02:50.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "2aad2cfc46f2",
+   "titulo": "Israel mata al líder del brazo armado de Hamás en el norte de Gaza",
+   "resumen": "Un ataque aéreo israelí contra un edificio en el barrio de Al Sahaba, en la ciudad de Gaza, acabó con la vida del alto cargo militar de Hamás y de otras cinco personas.",
+   "porQue": "Intensifica la espiral bélica en la Franja e imposibilita cualquier alto el fuego a corto plazo.",
+   "pilar": "global",
+   "etiquetas": [
+    "gaza",
+    "israel",
+    "hamas",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es",
+    "DW Español"
+   ],
+   "url": "https://www.eldiario.es/internacional/israel-mata-lider-brazo-armado-hamas-ataque-edificio-norte-gaza_1_13719774.html",
+   "fecha": "2026-12-06T10:27:00.000Z",
+   "ultimaHora": false,
+   "reaccion": "Las operaciones militares continúan agravando la catástrofe humanitaria mientras las organizaciones internacionales denuncian las precarias condiciones de los civiles."
+  },
+  {
+   "id": "d2528a7ffd49",
+   "titulo": "Grecia culmina una transición exprés para eliminar el carbón y volcarse en la solar",
+   "resumen": "El país heleno se aproxima al fin definitivo del lignito como fuente de electricidad, logrando que las energías renovables cubran cerca del 80% de su demanda energética.",
+   "porQue": "Demuestra la viabilidad de una descarbonización rápida en economías europeas tradicionalmente dependientes de combustibles fósiles.",
+   "pilar": "global",
+   "etiquetas": [
+    "grecia",
+    "renovables",
+    "cambio climatico",
+    "energia"
+   ],
+   "importancia": 7,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/negocios/2026-12-06/grecia-una-transicion-expres-del-carbon-al-sol.html",
+   "fecha": "2026-12-06T04:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "490c2efd7d75",
+   "titulo": "Nvidia aplaza su informe a la SEC y prolonga su desplome bursátil",
+   "resumen": "La tecnológica ha admitido que necesita más tiempo para completar su presentación financiera ante los reguladores estadounidenses debido a las investigaciones en curso sobre su consejero delegado, Jensen Huang.",
+   "porQue": "Aumenta la incertidumbre en los mercados sobre uno de los gigantes mundiales de la inteligencia artificial.",
+   "pilar": "economia",
+   "etiquetas": [
+    "nvidia",
+    "bolsa",
+    "ia",
+    "tecnologia"
+   ],
+   "importancia": 8,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+   "fecha": "2026-12-05T11:00:18.000Z",
+   "ultimaHora": false,
+   "reaccion": "La acción sigue acumulando pérdidas y prolonga la presión bajista mientras los inversores escrutan cada movimiento regulatorio sobre Jensen Huang."
+  },
+  {
+   "id": "2496486b0a10",
+   "titulo": "El bitcoin rebota por encima de los 46.000 dólares tras calmarse el pánico sobre la criptografía",
+   "resumen": "Los analistas apuntan a un rally de alivio a corto plazo en el mercado de criptomonedas tras las fuertes caídas provocadas por temores regulatorios y tecnológicos en torno a los laboratorios de IA.",
+   "porQue": "Refleja la extrema volatilidad de los activos digitales y su correlación con la seguridad tecnológica global.",
+   "pilar": "economia",
+   "etiquetas": [
+    "bitcoin",
+    "criptomonedas",
+    "mercados",
+    "economia"
+   ],
+   "importancia": 6,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+   "fecha": "2026-12-07T03:22:58.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "99618c404fd6",
+   "titulo": "Opositores mexicanos exigen a Sheinbaum una renovación independiente del INE para 2027",
+   "resumen": "Miles de ciudadanos se han manifestado en Ciudad de México y otros puntos del país en contra del Gobierno de Claudia Sheinbaum para reclamar garantías democráticas y un organismo electoral autónomo.",
+   "porQue": "Mide el pulso de la tensión institucional y social en torno a las reformas democráticas en México.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "mexico",
+    "sheinbaum",
+    "ine",
+    "protestas"
+   ],
+   "importancia": 6,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/video/20261207-manifestantes-opositores-exigen-a-sheinbaum-una-renovaci%C3%B3n-del-ine-para-las-elecciones-de-2027",
+   "fecha": "2026-12-07T02:49:44.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "82f24df9f2a0",
+   "titulo": "EE. UU. intercepta un petrolero que intentaba sortear el bloqueo a Irán",
+   "resumen": "Las fuerzas estadounidenses han inhabilitado una embarcación comercial que trataba de vulnerar el embargo en puertos iraníes en pleno estancamiento de las negociaciones de paz en el Golfo.",
+   "porQue": "Incrementa el riesgo de confrontación directa en las rutas marítimas clave para el suministro energético mundial.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "iran",
+    "petroleo",
+    "geopolitica"
+   ],
+   "importancia": 8,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+   "fecha": "2026-12-07T02:47:29.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "da1b6e9972c0",
+   "titulo": "Los hutíes atacan una emblemática torre y una planta eléctrica en Arabia Saudita",
+   "resumen": "La milicia yemení respaldada por Irán ha lanzado un ataque con drones y misiles contra la torre Al Faisaliah en Riad y una infraestructura energética en represalia por los bombardeos en Yemen.",
+   "porQue": "Rompe la frágil imagen de seguridad interior de Arabia Saudita y aviva la inestabilidad en Oriente Medio.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "arabia saudita",
+    "huties",
+    "yemen",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/los-hutíes-atacan-emblemática-torre-de-capital-de-arabia-saudita/a-80154238?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-07T01:47:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1e6468f138e9",
+   "titulo": "El reto multimillonario de la sucesión empresarial en la prosperidad común de China",
+   "resumen": "La primera generación de magnates privados de la China moderna afronta un complejo test de relevo generacional bajo la atenta mirada de Pekín y sus políticas de control económico.",
+   "porQue": "Condiciona el futuro y la estabilidad de los gigantes empresariales privados que sostienen buena parte del crecimiento asiático.",
+   "pilar": "economia",
+   "etiquetas": [
+    "china",
+    "empresas",
+    "economia",
+    "mercados"
+   ],
+   "importancia": 6,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "fecha": "2026-12-07T00:52:54.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "005b23983f14",
+   "titulo": "El jefe de la CIA lanza una dura advertencia a Cuba sobre una posible intervención",
+   "resumen": "John Ratcliffe ha avisado desde California a las autoridades de La Habana para que eviten un desenlace similar al ocurrido recientemente en Venezuela, en un mensaje de clara presión geopolítica.",
+   "porQue": "Eleva la tensión diplomática en el Caribe y marca la línea dura de Washington hacia los regímenes de la región.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "eeuu",
+    "cia",
+    "geopolitica"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/video/20261207-advertencia-o-propaganda-jefe-de-la-cia-amenaza-a-cuba-con-la-misma-operaci%C3%B3n-militar-en-venezuela",
+   "fecha": "2026-12-07T00:19:19.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "0f79ea91cd47",
+   "titulo": "Aíslan en Australia a un viajero procedente del Congo por un posible caso de Ébola",
+   "resumen": "Las autoridades sanitarias de Nueva Gales del Sur han trasladado a una instalación de biocontención a un pasajero con síntomas compatibles tras volar desde la República Democrática del Congo.",
+   "porQue": "Activa los protocolos globales de alerta epidemiológica para prevenir la propagación internacional de enfermedades mortales.",
+   "pilar": "global",
+   "etiquetas": [
+    "ebola",
+    "salud",
+    "congo",
+    "australia"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+   "fecha": "2026-12-06T23:53:31.000Z",
+   "ultimaHora": true,
+   "reaccion": "Los análisis preliminares buscan descartar la infección mientras la OMS mantiene el seguimiento de los rebrotes en África central."
+  },
+  {
+   "id": "4c57ae358346",
+   "titulo": "Trump presiona a la Reserva Federal para que aplique un recorte drástico de tipos",
+   "resumen": "El presidente estadounidense ha reclamado una bajada masiva de los tipos de interés para estimular a los consumidores y empresas, desatando de nuevo el debate sobre la inflación.",
+   "porQue": "Amenaza la independencia institucional de la Reserva Federal y genera incertidumbre sobre la política monetaria en EE. UU.",
+   "pilar": "economia",
+   "etiquetas": [
+    "fed",
+    "eeuu",
+    "inflacion",
+    "economia"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+   "fecha": "2026-12-06T23:28:36.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "9473b66e5bea",
+   "titulo": "Un histórico 5-6 entre Betis y Atlético en un partido de récord en la Liga",
+   "resumen": "El Real Betis se impuso al Atlético de Madrid en el Metropolitano en un encuentro loco y repleto de alternativas ofensivas que concluyó con once goles en el marcador.",
+   "porQue": "Deja una de las marcas anotadoras más insólitas y espectaculares de la historia reciente del campeonato español.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "betis",
+    "atletico de madrid",
+    "futbol",
+    "laliga"
+   ],
+   "importancia": 4,
+   "fuente": "Mundo Deportivo",
+   "fuentes": [
+    "Mundo Deportivo"
+   ],
+   "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261206/1004260032/betis-reina-atletico-noche-loca-caotica-surrealista-e-historica.html",
+   "fecha": "2026-12-06T22:22:22.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "69de655763bd",
+   "titulo": "El primer ministro de Catar defiende que la seguridad en Oriente Medio debe nacer en la región",
+   "resumen": "Sheikh Mohammed ha recalcado que la estabilidad duradera pasa obligatoriamente por restaurar los derechos de los palestinos y fomentar acuerdos desde el propio entorno regional.",
+   "porQue": "Aporta la visión de un actor diplomático clave en las mediaciones internacionales del conflicto palestino-israelí.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "catar",
+    "oriente medio",
+    "palestina",
+    "diplomacia"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+   "fecha": "2026-12-06T22:19:56.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   }
  ]

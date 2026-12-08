@@ -1,729 +1,689 @@
 {
- "generado": "2026-12-07T03:37:47.087Z",
- "actualizado": "2026-12-07T15:31:07.754Z",
+ "generado": "2026-12-08T05:05:58.386Z",
+ "actualizado": "2026-12-08T05:05:58.386Z",
  "modo": "ia",
  "top3": [
-  "4ed6ff9621c7",
-  "01c581274e2e",
-  "c2be529a29b1"
+  "04372bf4b5ee",
+  "4dc751719cee",
+  "9b6061cc7899"
  ],
  "noticias": [
   {
-   "id": "4ed6ff9621c7",
-   "titulo": "Eisenkot anuncia que está preparado para formar gobierno en Israel",
-   "resumen": "El líder opositor Gadi Eisenkot ha comunicado al presidente Isaac Herzog que cuenta con los apoyos necesarios para formar un nuevo gobierno de emergencia y someterlo a votación en la Knéset.",
-   "porQue": "Apunta al fin de la era de Benjamin Netanyahu al frente de Israel tras un profundo giro político.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "israel",
-    "netanyahu",
-    "oriente medio",
-    "politica"
-   ],
-   "importancia": 9,
-   "fuente": "BBC Mundo",
-   "fuentes": [
-    "BBC Mundo",
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-06T21:06:12.000Z",
-   "ultimaHora": false,
-   "reaccion": "El primer ministro en funciones, Benjamin Netanyahu, ha pedido a los diputados contrarios que voten en contra de la investidura de Eisenkot mientras crecen los apoyos parlamentarios al nuevo bloque opositor."
-  },
-  {
-   "id": "01c581274e2e",
-   "titulo": "El encarecimiento del combustible por el conflicto de Oriente Medio amenaza a las aerolíneas",
-   "resumen": "Las compañías aéreas de bajo coste afrontan problemas financieros graves debido a una subida drástica y sostenida de los costes del combustible derivada de las tensiones bélicas en la región.",
-   "porQue": "Podría traducirse en quiebras en el sector y un encarecimiento generalizado de los billetes de avión para los consumidores.",
+   "id": "04372bf4b5ee",
+   "titulo": "El Parlamento Europeo respalda el nombramiento de Hernández de Cos en el BCE",
+   "resumen": "La Comisión de Economía de la Eurocámara ha aprobado por amplia mayoría la candidatura del exgobernador del Banco de España, Pablo Hernández de Cos, para presidir el Banco Central Europeo en sustitución de Christine Lagarde.",
+   "porQue": "Supone la llegada de un perfil técnico español a la máxima institución monetaria de la eurozona en un momento clave para los tipos de interés.",
    "pilar": "economia",
    "etiquetas": [
-    "aerolineas",
-    "petroleo",
+    "bce",
+    "españa",
     "economia",
-    "transporte"
-   ],
-   "importancia": 8,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-07T00:05:38.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c2be529a29b1",
-   "titulo": "EE. UU. admite que un caza F-16 fue derribado cerca de Ormuz por fuego amigo",
-   "resumen": "El Pentágono ha confirmado que el avión militar estadounidense estrellado el viernes en las inmediaciones del estrecho de Ormuz fue alcanzado por error por otra aeronave de sus propias fuerzas.",
-   "porQue": "Evidencia el riesgo extremo de errores de cálculo y fuego cruzado en plena escalada militar en el Golfo Pérsico.",
-   "pilar": "global",
-   "etiquetas": [
-    "eeuu",
-    "iran",
-    "ormuz",
-    "conflicto"
-   ],
-   "importancia": 9,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-07T00:45:21.000Z",
-   "ultimaHora": false,
-   "reaccion": "El mando militar estadounidense ha rebautizado oficialmente el suceso como un incidente de apuntamiento erróneo mientras los aliados vigilan con cautela la zona."
-  },
-  {
-   "id": "ce81ce9ce180",
-   "titulo": "Asesinadas unas 80 personas en el centro de Nigeria por el conflicto agrario",
-   "resumen": "Amnistía Internacional ha denunciado una nueva masacre en el centro de Nigeria fruto de los choques violentos entre agricultores y pastores, elevando la cifra de muertos según balances locales.",
-   "porQue": "Pone de relieve la grave crisis de seguridad humanitaria que sufre el país africano sin que el Gobierno logre frenarla.",
-   "pilar": "global",
-   "etiquetas": [
-    "nigeria",
-    "conflictos",
-    "derechos humanos",
-    "africa"
+    "europa"
    ],
    "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-06/decenas-de-personas-son-asesinadas-en-el-centro-de-nigeria-por-el-conflicto-entre-agricultores-y-pastores.html",
-   "fecha": "2026-12-06T19:14:19.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "03a9b6fd681e",
-   "titulo": "Le Pen y Meloni plantean una alianza de la extrema derecha en Europa",
-   "resumen": "Marine Le Pen y la primera ministra italiana, Giorgia Meloni, se han reunido en Roma para trazar una estrategia común de cara a formar una minoría de bloqueo en la Unión Europea.",
-   "porQue": "Amenaza con alterar profundamente el equilibrio político y legislativo en las próximas citas electorales comunitarias.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ue",
-    "extrema derecha",
-    "italia",
-    "francia"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-06/le-pen-se-acerca-a-meloni-y-plantea-una-alianza-de-la-extrema-derecha-en-europa-en-la-que-ya-incluye-a-espana.html",
-   "fecha": "2026-12-06T18:32:46.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "bcf08fc4d787",
-   "titulo": "El fallo contra el Manchester City acusa a directivos de ocultar irregularidades",
-   "resumen": "Una comisión independiente ha emitido un informe de casi mil páginas que detalla cómo los responsables del club inglés inflaron artificialmente sus ingresos financieros entre 2009 y 2018.",
-   "porQue": "Marca un precedente histórico en la regulación económica y el control financiero estricto de los grandes clubes de fútbol.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "manchester city",
-    "futbol",
-    "economia",
-    "premier league"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/deportes/futbol/2026-12-06/el-fallo-sobre-el-manchester-city-acusa-a-varios-directivos-de-ocultar-irregularidades-financieras.html",
-   "fecha": "2026-12-06T18:52:43.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c6a2fe4e85a5",
-   "titulo": "Charles Schumer, líder demócrata en el Senado de EE. UU., anuncia su retirada",
-   "resumen": "El veterano senador de 76 años ha confirmado que no buscará la reelección en 2028, impulsando un relevo generacional en la cúpula del Partido Demócrata estadounidense.",
-   "porQue": "Acelera la profunda renovación de los liderazgos históricos en la política nacional de Estados Unidos.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "democratas",
-    "senado",
-    "politica"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
-   "fecha": "2026-12-06T17:02:50.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "2aad2cfc46f2",
-   "titulo": "Israel mata al líder del brazo armado de Hamás en el norte de Gaza",
-   "resumen": "Un ataque aéreo israelí contra un edificio en el barrio de Al Sahaba, en la ciudad de Gaza, acabó con la vida del alto cargo militar de Hamás y de otras cinco personas.",
-   "porQue": "Intensifica la espiral bélica en la Franja e imposibilita cualquier alto el fuego a corto plazo.",
-   "pilar": "global",
-   "etiquetas": [
-    "gaza",
-    "israel",
-    "hamas",
-    "guerra"
-   ],
-   "importancia": 8,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es",
-    "DW Español"
-   ],
-   "url": "https://www.eldiario.es/internacional/israel-mata-lider-brazo-armado-hamas-ataque-edificio-norte-gaza_1_13719774.html",
-   "fecha": "2026-12-06T10:27:00.000Z",
-   "ultimaHora": false,
-   "reaccion": "Las operaciones militares continúan agravando la catástrofe humanitaria mientras las organizaciones internacionales denuncian las precarias condiciones de los civiles."
-  },
-  {
-   "id": "d2528a7ffd49",
-   "titulo": "Grecia culmina una transición exprés para eliminar el carbón y volcarse en la solar",
-   "resumen": "El país heleno se aproxima al fin definitivo del lignito como fuente de electricidad, logrando que las energías renovables cubran cerca del 80% de su demanda energética.",
-   "porQue": "Demuestra la viabilidad de una descarbonización rápida en economías europeas tradicionalmente dependientes de combustibles fósiles.",
-   "pilar": "global",
-   "etiquetas": [
-    "grecia",
-    "renovables",
-    "cambio climatico",
-    "energia"
-   ],
-   "importancia": 7,
-   "fuente": "Cinco Días",
-   "fuentes": [
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://elpais.com/economia/negocios/2026-12-06/grecia-una-transicion-expres-del-carbon-al-sol.html",
-   "fecha": "2026-12-06T04:30:00.000Z",
+   "url": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
+   "fecha": "2026-12-07T18:28:17.000Z",
    "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "490c2efd7d75",
-   "titulo": "Nvidia aplaza su informe a la SEC y prolonga su desplome bursátil",
-   "resumen": "La tecnológica ha admitido que necesita más tiempo para completar su presentación financiera ante los reguladores estadounidenses debido a las investigaciones en curso sobre su consejero delegado, Jensen Huang.",
-   "porQue": "Aumenta la incertidumbre en los mercados sobre uno de los gigantes mundiales de la inteligencia artificial.",
-   "pilar": "economia",
-   "etiquetas": [
-    "nvidia",
-    "bolsa",
-    "ia",
-    "tecnologia"
-   ],
-   "importancia": 8,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
-   "fecha": "2026-12-05T11:00:18.000Z",
-   "ultimaHora": false,
-   "reaccion": "La acción sigue acumulando pérdidas y prolonga la presión bajista mientras los inversores escrutan cada movimiento regulatorio sobre Jensen Huang."
-  },
-  {
-   "id": "2496486b0a10",
-   "titulo": "El bitcoin rebota por encima de los 46.000 dólares tras calmarse el pánico sobre la criptografía",
-   "resumen": "Los analistas apuntan a un rally de alivio a corto plazo en el mercado de criptomonedas tras las fuertes caídas provocadas por temores regulatorios y tecnológicos en torno a los laboratorios de IA.",
-   "porQue": "Refleja la extrema volatilidad de los activos digitales y su correlación con la seguridad tecnológica global.",
-   "pilar": "economia",
-   "etiquetas": [
-    "bitcoin",
-    "criptomonedas",
-    "mercados",
-    "economia"
-   ],
-   "importancia": 6,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-   "fecha": "2026-12-07T03:22:58.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "99618c404fd6",
-   "titulo": "Opositores mexicanos exigen a Sheinbaum una renovación independiente del INE para 2027",
-   "resumen": "Miles de ciudadanos se han manifestado en Ciudad de México y otros puntos del país en contra del Gobierno de Claudia Sheinbaum para reclamar garantías democráticas y un organismo electoral autónomo.",
-   "porQue": "Mide el pulso de la tensión institucional y social en torno a las reformas democráticas en México.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "mexico",
-    "sheinbaum",
-    "ine",
-    "protestas"
-   ],
-   "importancia": 6,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/video/20261207-manifestantes-opositores-exigen-a-sheinbaum-una-renovaci%C3%B3n-del-ine-para-las-elecciones-de-2027",
-   "fecha": "2026-12-07T02:49:44.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "82f24df9f2a0",
-   "titulo": "EE. UU. intercepta un petrolero que intentaba sortear el bloqueo a Irán",
-   "resumen": "Las fuerzas estadounidenses han inhabilitado una embarcación comercial que trataba de vulnerar el embargo en puertos iraníes en pleno estancamiento de las negociaciones de paz en el Golfo.",
-   "porQue": "Incrementa el riesgo de confrontación directa en las rutas marítimas clave para el suministro energético mundial.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "iran",
-    "petroleo",
-    "geopolitica"
-   ],
-   "importancia": 8,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-   "fecha": "2026-12-07T02:47:29.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "da1b6e9972c0",
-   "titulo": "Los hutíes atacan una emblemática torre y una planta eléctrica en Arabia Saudita",
-   "resumen": "La milicia yemení respaldada por Irán ha lanzado un ataque con drones y misiles contra la torre Al Faisaliah en Riad y una infraestructura energética en represalia por los bombardeos en Yemen.",
-   "porQue": "Rompe la frágil imagen de seguridad interior de Arabia Saudita y aviva la inestabilidad en Oriente Medio.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "arabia saudita",
-    "huties",
-    "yemen",
-    "oriente medio"
-   ],
-   "importancia": 8,
-   "fuente": "DW Español",
-   "fuentes": [
-    "DW Español"
-   ],
-   "url": "https://www.dw.com/es/los-hutíes-atacan-emblemática-torre-de-capital-de-arabia-saudita/a-80154238?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-07T01:47:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1e6468f138e9",
-   "titulo": "El reto multimillonario de la sucesión empresarial en la prosperidad común de China",
-   "resumen": "La primera generación de magnates privados de la China moderna afronta un complejo test de relevo generacional bajo la atenta mirada de Pekín y sus políticas de control económico.",
-   "porQue": "Condiciona el futuro y la estabilidad de los gigantes empresariales privados que sostienen buena parte del crecimiento asiático.",
-   "pilar": "economia",
-   "etiquetas": [
-    "china",
-    "empresas",
-    "economia",
-    "mercados"
-   ],
-   "importancia": 6,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-   "fecha": "2026-12-07T00:52:54.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "005b23983f14",
-   "titulo": "El jefe de la CIA lanza una dura advertencia a Cuba sobre una posible intervención",
-   "resumen": "John Ratcliffe ha avisado desde California a las autoridades de La Habana para que eviten un desenlace similar al ocurrido recientemente en Venezuela, en un mensaje de clara presión geopolítica.",
-   "porQue": "Eleva la tensión diplomática en el Caribe y marca la línea dura de Washington hacia los regímenes de la región.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "cuba",
-    "eeuu",
-    "cia",
-    "geopolitica"
-   ],
-   "importancia": 7,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/video/20261207-advertencia-o-propaganda-jefe-de-la-cia-amenaza-a-cuba-con-la-misma-operaci%C3%B3n-militar-en-venezuela",
-   "fecha": "2026-12-07T00:19:19.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "0f79ea91cd47",
-   "titulo": "Aíslan en Australia a un viajero procedente del Congo por un posible caso de Ébola",
-   "resumen": "Las autoridades sanitarias de Nueva Gales del Sur han trasladado a una instalación de biocontención a un pasajero con síntomas compatibles tras volar desde la República Democrática del Congo.",
-   "porQue": "Activa los protocolos globales de alerta epidemiológica para prevenir la propagación internacional de enfermedades mortales.",
-   "pilar": "global",
-   "etiquetas": [
-    "ebola",
-    "salud",
-    "congo",
-    "australia"
-   ],
-   "importancia": 7,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-   "fecha": "2026-12-06T23:53:31.000Z",
-   "ultimaHora": false,
-   "reaccion": "Los análisis preliminares buscan descartar la infección mientras la OMS mantiene el seguimiento de los rebrotes en África central."
-  },
-  {
-   "id": "4c57ae358346",
-   "titulo": "Trump presiona a la Reserva Federal para que aplique un recorte drástico de tipos",
-   "resumen": "El presidente estadounidense ha reclamado una bajada masiva de los tipos de interés para estimular a los consumidores y empresas, desatando de nuevo el debate sobre la inflación.",
-   "porQue": "Amenaza la independencia institucional de la Reserva Federal y genera incertidumbre sobre la política monetaria en EE. UU.",
-   "pilar": "economia",
-   "etiquetas": [
-    "fed",
-    "eeuu",
-    "inflacion",
-    "economia"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-   "fecha": "2026-12-06T23:28:36.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "9473b66e5bea",
-   "titulo": "Un histórico 5-6 entre Betis y Atlético en un partido de récord en la Liga",
-   "resumen": "El Real Betis se impuso al Atlético de Madrid en el Metropolitano en un encuentro loco y repleto de alternativas ofensivas que concluyó con once goles en el marcador.",
-   "porQue": "Deja una de las marcas anotadoras más insólitas y espectaculares de la historia reciente del campeonato español.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "betis",
-    "atletico de madrid",
-    "futbol",
-    "laliga"
-   ],
-   "importancia": 4,
-   "fuente": "Mundo Deportivo",
-   "fuentes": [
-    "Mundo Deportivo"
-   ],
-   "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261206/1004260032/betis-reina-atletico-noche-loca-caotica-surrealista-e-historica.html",
-   "fecha": "2026-12-06T22:22:22.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "69de655763bd",
-   "titulo": "El primer ministro de Catar defiende que la seguridad en Oriente Medio debe nacer en la región",
-   "resumen": "Sheikh Mohammed ha recalcado que la estabilidad duradera pasa obligatoriamente por restaurar los derechos de los palestinos y fomentar acuerdos desde el propio entorno regional.",
-   "porQue": "Aporta la visión de un actor diplomático clave en las mediaciones internacionales del conflicto palestino-israelí.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "catar",
-    "oriente medio",
-    "palestina",
-    "diplomacia"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-   "fecha": "2026-12-06T22:19:56.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "Los mercados han recibido positivamente su comparecencia sin sobresaltos y los grupos políticos le han otorgado un amplio respaldo inicial en la Eurocámara."
   },
   {
    "id": "4dc751719cee",
-   "titulo": "SpaceX y Tesla abortan su fusión tras desacuerdos sobre la valoración",
-   "resumen": "El acuerdo entre SpaceX y Tesla, impulsado por Elon Musk, se cancela después de que las partes no pudieron acordar los términos financieros. La acción de Tesla cayó bruscamente en la apertura de Wall Street tras el anuncio.",
-   "porQue": "Impacta al sector tecnológico y financiero global, y modifica la estrategia de Musk en dos de sus mayores empresas.",
-   "pilar": "ultima",
+   "titulo": "Tesla y SpaceX cancelan su fusión por desacuerdos en la valoración",
+   "resumen": "Elon Musk ha tenido que abortar la operación para unir a las dos grandes compañías tras discrepancias insalvables sobre el valor de cada una de ellas, lo que ha provocado desplomes en bolsa.",
+   "porQue": "Trataba de ser una de las mayores operaciones corporativas de la historia tecnológica y espacial.",
+   "pilar": "economia",
    "etiquetas": [
-    "tecnología",
-    "fusion",
-    "acciones",
-    "elonmusk"
+    "tesla",
+    "spacex",
+    "elon musk",
+    "wall street"
    ],
-   "importancia": 7,
-   "fuente": "El País",
+   "importancia": 9,
+   "fuente": "Cinco Días",
    "fuentes": [
-    "El País",
     "Cinco Días",
     "El País Economía",
     "El Español Invertia"
    ],
    "url": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
    "fecha": "2026-12-07T14:54:28.000Z",
+   "ultimaHora": false,
+   "reaccion": "Las acciones de Tesla se han desplomado con fuerza en Wall Street tras confirmarse la ruptura definitiva de las negociaciones."
+  },
+  {
+   "id": "9b6061cc7899",
+   "titulo": "Nvidia aplaza su informe financiero tras detectar debilidades internas",
+   "resumen": "La compañía tecnológica ha retrasado la presentación de sus cuentas a la SEC tras hallar debilidades en sus controles internos ligadas a una investigación sobre una relación personal de su consejero delegado, Jensen Huang.",
+   "porQue": "Pone en entredicho la gobernanza de la empresa más cotizada del sector de la inteligencia artificial y agita la volatilidad bursátil.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "nvidia",
+    "ia",
+    "wall street",
+    "bolsa"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-07T21:16:30.000Z",
+   "ultimaHora": false,
+   "reaccion": "Las acciones de Nvidia continúan cayendo en los mercados mientras los inversores digieren el retraso en la presentación de cuentas y las dudas sobre sus controles internos."
+  },
+  {
+   "id": "b6be6c52dd3b",
+   "titulo": "Audi planea recortar 12.500 empleos adicionales en Alemania",
+   "resumen": "El fabricante automovilístico alemán ampliará su plan de ajuste con la supresión de miles de puestos de trabajo y rebajas salariales para hacer frente a la crisis del sector.",
+   "porQue": "Evidencia la profunda crisis que atraviesa la potente industria automovilística alemana ante la competencia internacional y la transición al vehículo eléctrico.",
+   "pilar": "economia",
+   "etiquetas": [
+    "audi",
+    "alemania",
+    "automocion",
+    "empleo"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-07/audi-planea-eliminar-otros-12500-puestos-de-trabajo-en-alemania.html",
+   "fecha": "2026-12-07T18:41:39.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "a99fcd20948e",
+   "titulo": "Reino Unido prohibirá el uso de redes sociales a menores de 16 años",
+   "resumen": "El Gobierno británico implementará a partir de mayo de 2027 una estricta prohibición, amenazando a las plataformas con multas de hasta el 10% de su facturación global si incumplen la norma.",
+   "porQue": "Marca un precedente radical en la regulación de la tecnología y la protección de los menores en el entorno digital a nivel europeo.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "reino unido",
+    "redes sociales",
+    "regulacion",
+    "menores"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera",
+    "BBC Business"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+   "fecha": "2026-12-08T03:26:32.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "f6c88555b81e",
-   "titulo": "Marlaska renuncia a su acta de diputado y se incorpora al Tribunal Supremo",
-   "resumen": "El ministro del Interior en funciones, Fernando Grande-Marlaska, ha anunciado que no recogerá su acta de diputado por Madrid tras los comicios del 29 de N y regresará a la carrera judicial en el Tribunal Supremo. Marlaska ocupaba la cartera de Interior desde la llegada de Pedro Sánchez a la Moncloa en 2018.",
-   "porQue": "Supone la salida de uno de los pesos pesados del Ejecutivo socialista hacia la cúpula judicial tras el reciente ciclo electoral.",
-   "pilar": "ultima",
+   "id": "503c197f1118",
+   "titulo": "Advierten de que miles de hogares ingleses están indefensos ante inundaciones",
+   "resumen": "Grupos ecologistas denuncian que el nuevo plan de resiliencia climática del Gobierno británico es insuficiente, dado que una de cada cuatro propiedades será vulnerable a inundaciones o erosión en 2050.",
+   "porQue": "Ilustra la falta de preparación de las infraestructuras europeas ante los riesgos crecientes del cambio climático a largo plazo.",
+   "pilar": "global",
    "etiquetas": [
-    "españa",
-    "politica",
-    "marlaska",
-    "tribunal supremo"
+    "clima",
+    "reino unido",
+    "inundaciones",
+    "medio ambiente"
+   ],
+   "importancia": 6,
+   "fuente": "The Guardian Clima",
+   "fuentes": [
+    "The Guardian Clima",
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+   "fecha": "2026-12-08T00:01:44.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "4a0284f0555c",
+   "titulo": "La NASA publica las primeras imágenes del telescopio 'Nancy Grace Roman'",
+   "resumen": "El nuevo observatorio espacial ha abierto su ventana al cosmos para cartografiar más de mil millones de galaxias y desentrañar los misterios de la materia y la energía oscura.",
+   "porQue": "Abre una nueva era en la astronomía moderna para comprender la aceleración y la estructura fundamental del universo.",
+   "pilar": "global",
+   "etiquetas": [
+    "nasa",
+    "espacio",
+    "astronomia",
+    "ciencia"
    ],
    "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "La Vanguardia"
+   ],
+   "url": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html",
+   "fecha": "2026-12-07T23:43:04.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "9f1f60d0851d",
+   "titulo": "Trump amenaza con retirar tropas de Europa si hay bloqueo presupuestario",
+   "resumen": "El expresidente estadounidense ha advertido con reducir la presencia militar en Europa y la ayuda a Ucrania si los demócratas fuerzan un cierre de la Administración federal.",
+   "porQue": "Amenaza directamente la estabilidad geopolítica y la seguridad del flanco europeo y de Ucrania en plena guerra.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "trump",
+    "eeuu",
+    "ucrania",
+    "otan"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/us/2026-12-07/trump-amenaza-con-retirar-las-tropas-de-europa-y-reducir-la-ayuda-a-ucrania-si-los-democratas-fuerzan-el-cierre-del-gobierno.html",
+   "fecha": "2026-12-07T18:56:31.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "3d920ec685ec",
+   "titulo": "La extrema derecha alemana aspira a formar su primer gobierno regional",
+   "resumen": "El partido Alternativa para Alemania (AfD) somete a votación la investidura de su candidato en Sajonia-Anhalt ante la erosión progresiva del cordón sanitario tradicional.",
+   "porQue": "Rompe un tabú histórico en la política alemana de postguerra con la llegada potencial de la ultraderecha al poder regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "alemania",
+    "afd",
+    "ultraderecha",
+    "politica"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
+   "fecha": "2026-12-07T18:18:09.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e09fc7895b17",
+   "titulo": "El Tribunal Penal Internacional apuesta por la diplomacia frente a sanciones",
+   "resumen": "Los 125 Estados miembros del TPI han decidido crear un grupo de contacto para dialogar con Estados Unidos e intentar frenar los castigos económicos impuestos a la institución.",
+   "porQue": "Condiciona el futuro de la justicia internacional ante las presiones de potencias globales que rechazan su jurisdicción.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "tpi",
+    "eeuu",
+    "diplomacia",
+    "justicia internacional"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-07/los-125-estados-miembros-del-tribunal-penal-internacional-optan-por-la-diplomacia-frente-a-las-sanciones-impuestas-por-ee-uu.html",
+   "fecha": "2026-12-07T18:14:45.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f7921c15114d",
+   "titulo": "La película española 'La Bola Negra' logra siete nominaciones a los Globos de Oro",
+   "resumen": "La producción dirigida por Javier Ambrossi y Javier Calvo ha roto récords históricos para el cine español al conseguir siete candidaturas en los prestigiosos premios estadounidenses.",
+   "porQue": "Consolida el momento de expansión internacional y el reconocimiento global de la industria audiovisual española.",
+   "pilar": "global",
+   "etiquetas": [
+    "cine",
+    "españa",
+    "globos de oro",
+    "cultura"
+   ],
+   "importancia": 6,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES",
+    "DW Español"
+   ],
+   "url": "https://www.france24.com/es/cultura/20261207-la-bola-negra-hace-historia-con-siete-nominaciones-a-los-globos-de-oro",
+   "fecha": "2026-12-07T17:45:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "dc3e87ac7b91",
+   "titulo": "The New York Times compra la plataforma de cine Letterboxd por 300 millones",
+   "resumen": "El diario neoyorquino ha cerrado la adquisición de la popular red social para cinéfilos con el objetivo de impulsar su base de suscriptores digitales hacia los 15 millones.",
+   "porQue": "Muestra la estrategia de los grandes medios tradicionales de diversificar su negocio con comunidades digitales de nicho altamente fidelizadas.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "the new york times",
+    "letterboxd",
+    "adquisicion",
+    "medios"
+   ],
+   "importancia": 6,
    "fuente": "La Vanguardia",
    "fuentes": [
     "La Vanguardia",
-    "elDiario.es",
-    "20minutos"
+    "El Español Invertia"
    ],
-   "url": "https://www.lavanguardia.com/politica/20261207/11702704/marlaska-renuncia-acta-diputado-incorporara-tribunal-supremo.html",
-   "fecha": "2026-12-07T12:10:10.000Z",
-   "ultimaHora": true,
+   "url": "https://www.lavanguardia.com/dinero/20261207/11702895/the-new-york-times-compra-aplicacion-cinefilos-letterboxd-mas-300-millones.html",
+   "fecha": "2026-12-07T17:31:08.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "68f7c16e71a5",
-   "titulo": "La ONU alerta de que más de 900 millones de personas sufren escasez de agua",
-   "resumen": "Un informe de Naciones Unidas advierte de que la presión sobre los recursos hídricos globales afecta ya a más de 900 millones de personas. El problema se ve agravado por la creciente demanda energética de los centros de datos de inteligencia artificial, la intensificación de los fenómenos meteorológicos extremos y los ataques a infraestructuras críticas.",
-   "porQue": "Muestra cómo la colisión entre la crisis climática y el auge tecnológico pone en jaque un recurso vital básico para cientos de millones de personas.",
-   "pilar": "global",
+   "id": "41f2827811c7",
+   "titulo": "OpenAI señala que el Gobierno de EE. UU. busca mayor control de seguridad en la IA",
+   "resumen": "Los máximos responsables de OpenAI y Anthropic han indicado que la Casa Blanca presiona para estrechar lazos ante los fallos críticos de seguridad detectados en sus modelos avanzados.",
+   "porQue": "Refleja el creciente intervencionismo estatal sobre los gigantes tecnológicos ante los riesgos existenciales de la inteligencia artificial.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "agua",
-    "onu",
-    "cambio climatico",
-    "ia"
-   ],
-   "importancia": 9,
-   "fuente": "El País Clima",
-   "fuentes": [
-    "El País Clima",
-    "El País"
-   ],
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-07/la-onu-estima-que-mas-de-900-millones-de-personas-tienen-problemas-para-obtener-agua.html",
-   "fecha": "2026-12-07T11:16:53.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "2c4c9eb94588",
-   "titulo": "El gasto militar global marca récord con Europa a la cabeza",
-   "resumen": "El gasto armamentístico mundial ha alcanzado máximos históricos, impulsado fundamentalmente por el rearme europeo y la integración de tecnologías de inteligencia artificial en aplicaciones bélicas. Aunque las empresas de defensa estadounidenses copan casi la mitad del mercado total, el incremento más acusado procede de los aliados europeos.",
-   "porQue": "Evidencia la acelerada militarización de las potencias occidentales ante un escenario geopolítico global cada vez más inestable.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "defensa",
-    "gasto militar",
-    "europa",
-    "geopolitica"
-   ],
-   "importancia": 8,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/internacional/mundo-se-rearma-con-europa-cabeza-gasto-militar-marca-record-un-mercado-que-crece-ia-para-fines-belicos_7070490_0.html",
-   "fecha": "2026-12-07T12:55:25.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "cca118908cad",
-   "titulo": "Nigeria es declarada oficialmente libre de ébola tras 42 días sin casos",
-   "resumen": "Las autoridades sanitarias internacionales han confirmado que Nigeria ha superado con éxito el periodo de vigilancia de 42 días sin registrar nuevos contagios. La alerta se activó a raíz de un único caso importado detectado en una ciudadana ugandesa que viajaba junto a su esposo diplomático.",
-   "porQue": "Evita una crisis sanitaria de gran escala en una de las regiones más pobladas del continente africano gracias a la rápida contención.",
-   "pilar": "global",
-   "etiquetas": [
-    "salud",
-    "ebola",
-    "nigeria",
-    "africa"
+    "openai",
+    "ia",
+    "eeuu",
+    "ciberseguridad"
    ],
    "importancia": 7,
    "fuente": "BBC World",
    "fuentes": [
-    "BBC World"
+    "BBC World",
+    "BBC Business"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-07T11:52:50.000Z",
+   "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-07T10:47:52.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "ad7b6af8ae7d",
+   "titulo": "Los gigantes del armamento disparan sus ingresos globales a máximos históricos",
+   "resumen": "Un informe del instituto Sipri revela que las 100 mayores empresas armamentísticas del mundo ganaron conjuntamente 724.000 millones de euros el año pasado impulsadas por los conflictos abiertos.",
+   "porQue": "Mide el impacto económico directo de la escalada bélica mundial y el rearme generalizado de los Estados.",
+   "pilar": "economia",
+   "etiquetas": [
+    "defensa",
+    "armas",
+    "sipri",
+    "economia"
+   ],
+   "importancia": 8,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-07/los-gigantes-del-mercado-de-armas-disparan-sus-ingresos-en-plena-escalada-belica.html",
+   "fecha": "2026-12-07T04:45:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "5faadd9a13cc",
+   "titulo": "Alerta por el riesgo financiero de los 'neoclouds' volcados en la IA",
+   "resumen": "Empresas como CoreWeave o Nebius acumulan una elevada deuda para alquilar capacidad masiva de computación, heredando en muchos casos infraestructuras de la minería de criptomonedas.",
+   "porQue": "Identifica uno de los mayores focos de riesgo sistémico y burbuja especulativa dentro del actual ecosistema de la inteligencia artificial.",
+   "pilar": "economia",
+   "etiquetas": [
+    "ia",
+    "computacion",
+    "inversión",
+    "burbuja"
+   ],
+   "importancia": 7,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/los-neoclouds-se-convierten-en-el-epitome-del-riesgo-extremo-de-la-inversion-en-ia.html",
+   "fecha": "2026-12-07T04:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "4ed6ff9621c7",
+   "titulo": "Gadi Eisenkot anuncia que aspira a formar gobierno en Israel",
+   "resumen": "El político opositor ha comunicado que cuenta con los apoyos necesarios en la Knéset para disputar el liderazgo y presentar una alternativa al mandato de Benjamín Netanyahu.",
+   "porQue": "Podría alterar radicalmente el rumbo político de Israel y el desarrollo de los conflictos abiertos en Oriente Medio.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "netanyahu",
+    "eisenkot",
+    "oriente medio"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo",
+    "El País Internacional"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-06T21:06:12.000Z",
+   "ultimaHora": false,
+   "reaccion": "Eisenkot mantiene abierto su proceso de contactos políticos en Israel para asegurar los apoyos necesarios en la Knéset frente a las reticencias de sectores ultraortodoxos."
+  },
+  {
+   "id": "8cd5fe081ec7",
+   "titulo": "Exgenerales israelíes protegen a palestinos en Cisjordania ante ataques de colonos",
+   "resumen": "Un grupo de excomandantes del ejército israelí actúa como voluntario para frenar la violencia contra campesinos palestinos durante la recolección de aceitunas ante la pasividad oficial.",
+   "porQue": "Evidencia la profunda fractura social interna en Israel respecto a la escalada de tensiones en los territorios ocupados.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "cisjordania",
+    "palestina",
+    "violencia"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-08T04:51:40.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "83fe4bdf04b8",
+   "titulo": "Un ataque aéreo pakistaní mata a tres soldados afganos en la frontera",
+   "resumen": "El bombardeo registrado en la provincia de Nimroz agrava de manera crítica las tensiones diplomáticas y militares entre Kabul e Islamabad.",
+   "porQue": "Amenaza con desatar un conflicto armado abierto en una región fronteriza ya de por sí altamente inestable.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "pakistan",
+    "afganistan",
+    "frontera",
+    "conflictos"
+   ],
+   "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+   "fecha": "2026-12-08T04:43:57.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "a7509e10e775",
-   "titulo": "SpaceX y Tesla abortan conversaciones de fusión por desacuerdo de valoración",
-   "resumen": "Tras fallar el acuerdo entre sus comités especiales, SpaceX y Tesla deciden terminar las negociaciones para una posible mega‑fusión. La diferencia en la valoración de ambas compañías fue el principal obstáculo.",
-   "porQue": "El colapso afecta expectativas de consolidación en sectores clave como transporte espacial y vehículos eléctricos.",
-   "pilar": "ultima",
+   "id": "bc283c77dc8a",
+   "titulo": "Polonia y Finlandia reactivan la compra masiva de minas antipersona",
+   "resumen": "Ambos países europeos aceleran la adquisición de millones de unidades defensivas en un año en que las víctimas globales por minas han alcanzado su nivel más alto desde 2020.",
+   "porQue": "Simboliza el desmantelamiento de los tratados históricos de control de armamento ante el temor a una agresión rusa en el flanco este.",
+   "pilar": "geopolitica",
    "etiquetas": [
-    "tecnología",
-    "fusion",
-    "mercado"
+    "polonia",
+    "finlandia",
+    "rusia",
+    "defensa"
+   ],
+   "importancia": 7,
+   "fuente": "El País Internacional",
+   "fuentes": [
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-08/las-minas-vuelven-a-las-guerras-y-a-las-fronteras-de-europa.html",
+   "fecha": "2026-12-08T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "ea827ddca307",
+   "titulo": "Woolworths paraliza sus compras online en Australia tras un ciberataque",
+   "resumen": "La cadena de supermercados ha tenido que suspender sus servicios digitales en Australia y Nueva Zelanda tras sufrir una segunda brecha de seguridad en pocos días.",
+   "porQue": "Demuestra la vulnerabilidad crítica de las cadenas de suministro minoristas frente a ciberataques masivos continuados.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "australia",
+    "supermercados",
+    "ciberataque"
+   ],
+   "importancia": 6,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+   "fecha": "2026-12-08T04:27:25.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6c596c1fdd3f",
+   "titulo": "Las importaciones de China registran su mayor crecimiento en cinco años",
+   "resumen": "El gigante asiático ha reportado un repunte histórico en sus compras al exterior durante el mes de noviembre, superando con creces el ritmo de sus exportaciones.",
+   "porQue": "Ofrece pistas clave sobre la evolución de la demanda interna en China y su impacto en la recuperación del comercio global.",
+   "pilar": "economia",
+   "etiquetas": [
+    "china",
+    "comercio",
+    "importaciones",
+    "economia"
+   ],
+   "importancia": 6,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+   "fecha": "2026-12-08T04:22:53.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f6eb203dd115",
+   "titulo": "EE. UU. amenaza con represalias a operadores europeos de satélites",
+   "resumen": "Washington prepara nuevas barreras regulatorias contra firmas espaciales de la UE y Reino Unido en respuesta al blindaje de frecuencias adoptado en Bruselas frente a Starlink.",
+   "porQue": "Escala la guerra comercial regulatoria y tecnológica entre Estados Unidos y la Unión Europea en el sector aeroespacial.",
+   "pilar": "economia",
+   "etiquetas": [
+    "eeuu",
+    "ue",
+    "satelites",
+    "starlink"
+   ],
+   "importancia": 7,
+   "fuente": "El País Economía",
+   "fuentes": [
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-08/ee-uu-amenaza-con-restricciones-en-respuesta-al-blindaje-de-la-ue-de-sus-satelites.html",
+   "fecha": "2026-12-08T04:15:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "368e043a1687",
+   "titulo": "Las tecnológicas piden que la transformación digital sea política de Estado",
+   "resumen": "El sector reclama al nuevo Gobierno español simplificar regulaciones, potenciar la financiación de startups y resolver la crisis crítica de los centros de datos.",
+   "porQue": "Marca las prioridades empresariales imprescindibles para mantener la competitividad económica de España en la era digital.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "tecnologia",
+    "startups",
+    "españa",
+    "digitalizacion"
+   ],
+   "importancia": 6,
+   "fuente": "El País Economía",
+   "fuentes": [
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-08/las-tecnologicas-reclaman-que-la-transformacion-digital-sea-una-politica-de-estado.html",
+   "fecha": "2026-12-08T04:15:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "1116e329272e",
+   "titulo": "Detienen en Sídney a un contable acusado de espiar para China",
+   "resumen": "Las autoridades australianas han arrestado a un ciudadano acusado de contratar a investigadores privados para elaborar dossieres sobre disidentes hongkoneses en el país.",
+   "porQue": "Expone las operaciones encubiertas de espionaje e injerencia estatal de Pekín en democracias occidentales.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "espionaje",
+    "china",
+    "australia",
+    "seguridad"
+   ],
+   "importancia": 6,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+   "fecha": "2026-12-08T04:06:58.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2ed5320865d8",
+   "titulo": "Descubren el bosque marino tropical más grande del mundo frente a Brasil",
+   "resumen": "Un equipo de científicos ha cartografiado con éxito una enorme extensión de bosque marino tropical sumergido en aguas de la costa brasileña.",
+   "porQue": "Aporta un descubrimiento ecológico fundamental para la biodiversidad marina y la mitigación del cambio climático.",
+   "pilar": "global",
+   "etiquetas": [
+    "oceanos",
+    "brasil",
+    "biodiversidad",
+    "ciencia"
+   ],
+   "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+   "fecha": "2026-12-08T04:00:16.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "3fd1187d29c9",
+   "titulo": "Una startup crea una plataforma SaaS con IA para el turismo rural en España",
+   "resumen": "Una nueva infraestructura tecnológica basada en agentes autónomos busca cerrar la brecha digital de pequeños productores y alojamientos rurales integrándose directamente con WhatsApp.",
+   "porQue": "Ejemplifica la aplicación práctica de la inteligencia artificial para generar impacto económico en la España vaciada.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "startups",
+    "ia",
+    "emprendimiento",
+    "españa"
+   ],
+   "importancia": 5,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/invertia/disruptores/ecosistema-startup/startups/20261208/inteligencia-artificial-empodera-pequenos-negocios-rurales-riqueza-revierta-territorio/1003744486026_0.html",
+   "fecha": "2026-12-08T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "7d4038d40e2e",
+   "titulo": "Los hutíes atacan una torre emblemática en Riad y una planta eléctrica saudí",
+   "resumen": "La milicia yemení respaldada por Irán ha golpeado la torre Al Faisaliah en la capital saudí y una infraestructura energética en una isla turística del mar Rojo.",
+   "porQue": "Reaviva de forma peligrosa el conflicto regional en Oriente Medio y amenaza la estabilidad energética global.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "arabia saudi",
+    "yemen",
+    "hutíes",
+    "energia"
+   ],
+   "importancia": 8,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+   "fecha": "2026-12-08T02:59:17.000Z",
+   "ultimaHora": true,
+   "reaccion": "Los hutíes intensifican sus acciones ofensivas contra infraestructuras clave en Arabia Saudí como respuesta directa a los bombardeos previos en Yemen."
+  },
+  {
+   "id": "0d35d7656a2b",
+   "titulo": "Piratean y clausuran temporalmente el sistema de pagos del Departamento de Estado",
+   "resumen": "Un ciberataque ha obligado a suspender el sistema informático que gestiona los pagos en el extranjero para los diplomáticos estadounidenses.",
+   "porQue": "Revela vulnerabilidades críticas en la infraestructura digital y de seguridad exterior de la diplomacia de EE. UU.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberataque",
+    "eeuu",
+    "ciberseguridad",
+    "diplomacia"
    ],
    "importancia": 7,
    "fuente": "CNBC",
    "fuentes": [
     "CNBC"
    ],
-   "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-   "fecha": "2026-12-07T14:01:40.000Z",
+   "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+   "fecha": "2026-12-08T02:33:29.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "25d512e40284",
-   "titulo": "Crisis alimentaria en el Líbano se agrava por la guerra en Israel",
-   "resumen": "El conflicto en Israel y la mala gestión gubernamental del Líbano hacen que 1 de cada 4 personas enfrente inseguridad alimentaria. El aumento de precios y la escasez de suministros amenazan la nutrición de la población.",
-   "porQue": "Aumenta el riesgo de una crisis humanitaria que podría requerir intervención internacional.",
+   "id": "7de8e772fd26",
+   "titulo": "Binance mueve 15.000 millones en bitcoin por temor al avance de la computación cuántica",
+   "resumen": "La plataforma de criptomonedas ha trasladado fondos masivos a nuevos monederos para proteger direcciones antiguas ante la amenaza futura de la computación cuántica.",
+   "porQue": "Pone de relieve cómo la industria cripto empieza a tomar medidas preventivas reales frente al fin de la criptografía clásica.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "bitcoin",
+    "binance",
+    "criptomonedas",
+    "computacion cuantica"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+   "fecha": "2026-12-08T02:14:58.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b48982d7db75",
+   "titulo": "Reportan un centenar de muertos en intensos combates en el sur de Somalia",
+   "resumen": "La violencia se ha disparado drásticamente en el suroeste somalí en el marco de los enfrentamientos entre las fuerzas del Gobierno central y facciones regionales opositoras.",
+   "porQue": "Agrava la crisis humanitaria y la inestabilidad crónica en el Cuerno de África.",
    "pilar": "global",
    "etiquetas": [
-    "hambruna",
-    "líbano",
-    "conflicto",
-    "seguridadalimentaria"
+    "somalia",
+    "africa",
+    "conflictos",
+    "crisis humanitaria"
    ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "Al Jazeera",
    "fuentes": [
     "Al Jazeera"
    ],
-   "url": "https://www.aljazeera.com/features/2026/12/7/israels-war-and-economic-crisis-worsen-food-insecurity-in-lebanon?traffic_source=rss",
-   "fecha": "2026-12-07T13:33:19.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "5b7ca63d523e",
-   "titulo": "Se inicia la negociación de valores en EE. UU. las 24 horas del día",
-   "resumen": "Los mercados de Wall Street abrirán una nueva sesión de 23 horas diarias, permitiendo a inversores de Asia operar acciones estadounidenses durante su jornada laboral. La medida busca alinear horarios y aumentar liquidez.",
-   "porQue": "Amplía el acceso a los mercados estadounidenses y puede cambiar la dinámica de inversión global.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "mercados",
-    "acciones",
-    "eeuu"
-   ],
-   "importancia": 6,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-07T11:56:44.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "e5bccf01439f",
-   "titulo": "Operación contra el narcotráfico de Sito Miñanco se extiende a los Balcanes",
-   "resumen": "Policía española detuvo a varios traficantes de los Balcanes en una red que ya no solo enlaza con Colombia, sino que amplía el suministro de cocaína en Europa. La operación forma parte de la investigación contra Sito Miñanco.",
-   "porQue": "Indica la expansión de rutas de cocaína que afecta la seguridad y salud pública europea.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "narcotráfico",
-    "balcanes",
-    "cocaína",
-    "europa"
-   ],
-   "importancia": 5,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/nacional/red-sito-minanco-ya-no-apunta-solo-colombia-detenidos-varios-traficantes-balcanicos-operacion-contra-narco_7070545_0.html",
-   "fecha": "2026-12-07T13:40:21.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "b93d9b5e7371",
-   "titulo": "Zelensky advierte sobre posibles ataques rusos a sistemas financieros europeos",
-   "resumen": "El presidente ucraniano Volodímir Zelenskyy, en una reunión con el primer ministro británico Andy Burnham en Londres, alertó que Rusia planea atacar infraestructuras financieras de Europa, especialmente del Reino Unido, para desestabilizar la economía del bloque.",
-   "porQue": "Un ciberataque o sabotaje financiero podría generar turbulencias en los mercados y afectar la estabilidad económica de la zona euro.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "rusia",
-    "ciberseguridad",
-    "finanzas",
-    "uk"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
-   "fecha": "2026-12-07T15:05:55.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "c26ddb7dca2e",
-   "titulo": "Reinician la búsqueda del vuelo MH370 desaparecido en 2014",
-   "resumen": "La Armada española ha retomado la operación de búsqueda del Boeing 777 MH370 en el océano Índico, utilizando el buque Armada 86‑05. El avión desapareció con 239 personas a bordo y su hallazgo sigue sin resolverse.",
-   "porQue": "Renueva la esperanza de esclarecer uno de los mayores misterios de la aviación, con repercusión internacional.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "aviación",
-    "mh370",
-    "búsqueda",
-    "indonesia"
-   ],
-   "importancia": 6,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/video/20261207-reanudan-la-b%C3%BAsqueda-del-vuelo-mh370-desaparecido-en-2014",
-   "fecha": "2026-12-07T15:15:24.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "1f898f0adc20",
-   "titulo": "Tesla y SpaceX ponen fin a las conversaciones de fusión",
-   "resumen": "Las compañías de Elon Musk anunciaron que sus comités especiales no lograron un acuerdo sobre la valoración y otras condiciones, cancelando así las negociaciones para una posible fusión entre Tesla y SpaceX.",
-   "porQue": "La ruptura elimina la expectativa de una gran consolidación tecnológica que podría haber transformado los mercados de automoción y aeroespacial.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "tesla",
-    "spacex",
-    "fusiones",
-    "tecnología"
-   ],
-   "importancia": 6,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/tecnologia/tesla-spacex-dan-terminadas-conversaciones-posible-fusion_1_13721417.html",
-   "fecha": "2026-12-07T14:39:45.000Z",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+   "fecha": "2026-12-08T02:14:29.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

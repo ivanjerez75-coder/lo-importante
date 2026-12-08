@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-08T05:05:58.386Z",
- "actualizado": "2026-12-08T14:18:12.898Z",
+ "actualizado": "2026-12-08T14:57:05.215Z",
  "modo": "ia",
  "top3": [
   "04372bf4b5ee",
@@ -689,16 +689,17 @@
   },
   {
    "id": "0d3193104931",
-   "titulo": "AfD llega al poder en Sajonia-Anhalt, primera victoria de extrema derecha en Alemania desde 1945",
-   "resumen": "El partido AfD ha ganado la presidencia del Land de Sajonia-Anhalt, con Ulrich Siegmund como candidato. La victoria se produce tras el fracaso de los partidos tradicionales para bloquear su acceso al gobierno.",
-   "porQue": "Marca un cambio político significativo en Europa, con posibles repercusiones en la política de la UE y la estabilidad interna alemana.",
-   "pilar": "ultima",
+   "titulo": "La extrema derecha de AfD llega al poder en un Estado alemán por primera vez",
+   "resumen": "El candidato radical Ulrich Siegmund formará gobierno en Sajonia-Anhalt al fallar el cordón sanitario del resto de partidos. Es la primera vez que la ultraderecha lidera un ejecutivo regional en Alemania desde 1945.",
+   "porQue": "Representa un punto de inflexión histórico y político en el corazón de la Unión Europea.",
+   "pilar": "geopolitica",
    "etiquetas": [
     "alemania",
-    "extrema derecha",
-    "politica"
+    "extrema-derecha",
+    "politica",
+    "europa"
    ],
-   "importancia": 8,
+   "importancia": 9,
    "fuente": "El País",
    "fuentes": [
     "El País",
@@ -706,20 +707,21 @@
     "El País Internacional"
    ],
    "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
-   "fecha": "2026-12-08T13:25:06.000Z",
+   "fecha": "2026-12-08T14:15:42.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "44d9c69c3c51",
-   "titulo": "UE impone normas más estrictas a los servicios cloud de Microsoft y Amazon",
-   "resumen": "La Comisión Europea ha anunciado nuevas regulaciones para evitar abusos de mercado por parte de Microsoft y Amazon en sus plataformas de nube. Las normas buscan garantizar la competencia y proteger a los usuarios europeos.",
-   "porQue": "Podría redefinir el panorama de la tecnología y la competencia digital en el mercado europeo.",
-   "pilar": "ultima",
+   "titulo": "Bruselas impone reglas estrictas a los servicios en nube de Microsoft y Amazon",
+   "resumen": "La Comisión Europea exige un cumplimiento normativo más riguroso a ambas tecnológicas para evitar abusos de posición dominante en el mercado del cloud computing.",
+   "porQue": "Afecta directamente a la competencia de infraestructuras digitales críticas en Europa.",
+   "pilar": "economia",
    "etiquetas": [
-    "eu",
-    "cloud",
-    "regulación"
+    "microsoft",
+    "amazon",
+    "union-europea",
+    "competencia"
    ],
    "importancia": 7,
    "fuente": "El País",
@@ -772,6 +774,72 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
    "fecha": "2026-12-08T13:41:23.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9632d7239bc4",
+   "titulo": "La vacuna española contra la tuberculosis se probará en 26.000 voluntarios",
+   "resumen": "Las primeras dosis de esta vacuna desarrollada en España se administrarán en India a principios de 2027, con vistas a obtener resultados definitivos en 2031.",
+   "porQue": "Es un avance sanitario clave en la lucha global contra una de las enfermedades infecciosas más mortales.",
+   "pilar": "global",
+   "etiquetas": [
+    "salud",
+    "ciencia",
+    "vacuna",
+    "investigacion"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/salud/vacuna-espanola-contra-tuberculosis-se-probara-mas-26-000-voluntarios-mundo-no-puede-esperar-otra-decada_7070813_0.html",
+   "fecha": "2026-12-08T14:36:42.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "617072be546f",
+   "titulo": "Alexandria Ocasio-Cortez descarta la Casa Blanca y competirá por el Senado en 2028",
+   "resumen": "La congresista demócrata ha anunciado que se presentará al escaño por Nueva York que dejará vacante el histórico líder Chuck Schumer, apartándose de la carrera presidencial.",
+   "porQue": "Rediseña el tablero de liderazgo del Partido Demócrata estadounidense a medio plazo.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "democratas",
+    "elecciones",
+    "congreso"
+   ],
+   "importancia": 7,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/alexandra-ocasio-cortez-descarta-presentarse-casa-blanca-anuncia-su-candidatura-senado-eeuu_7070802_0.html",
+   "fecha": "2026-12-08T13:54:29.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f98326710509",
+   "titulo": "Corte total en la AP-7 en Sils por el vuelco de dos camiones y un vertido de gasoil",
+   "resumen": "Un aparatoso accidente con dos camiones implicados y pérdida de combustible complica notablemente el tráfico de regreso hacia el área metropolitana de Barcelona en plena operación retorno.",
+   "porQue": "Impacta directamente en la movilidad y el tráfico de miles de conductores catalanes.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "catalunya",
+    "trafico",
+    "barcelona",
+    "carreteras"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/sucesos/20261208/11703256/corte-ap-7-altura-sils-dos-camiones-volcados-vertido-gasoil.html",
+   "fecha": "2026-12-08T13:40:10.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

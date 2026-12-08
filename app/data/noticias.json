@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-08T05:05:58.386Z",
- "actualizado": "2026-12-08T14:57:05.215Z",
+ "actualizado": "2026-12-08T18:33:30.427Z",
  "modo": "ia",
  "top3": [
   "04372bf4b5ee",
@@ -732,7 +732,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
    "fecha": "2026-12-08T12:19:20.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -840,6 +840,121 @@
    ],
    "url": "https://www.lavanguardia.com/sucesos/20261208/11703256/corte-ap-7-altura-sils-dos-camiones-volcados-vertido-gasoil.html",
    "fecha": "2026-12-08T13:40:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "89ba919a5d2b",
+   "titulo": "La ultraderecha de AfD asume el poder en un estado alemán por primera vez desde la II Guerra",
+   "resumen": "Ulrich Siegmund ha sido investido líder del estado de Sajonia-Anhalt, convirtiendo a Alternativa para Alemania en el primer partido de extrema derecha en gobernar una región tras 1945. El canciller Friedrich Merz ha calificado el suceso de punto de inflexión histórico y catástrofe institucional.",
+   "porQue": "Rompe el cordón sanitario tradicional en la mayor economía europea y abre una era de alta incertidumbre en la estabilidad territorial alemana.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "alemania",
+    "afd",
+    "ultraderecha",
+    "europa"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-08T16:56:50.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1f960f12143a",
+   "titulo": "El Gobierno francés aprueba los presupuestos por decreto y arriesga su supervivencia",
+   "resumen": "El primer ministro francés recurrió al polémico mecanismo constitucional para aprobar las cuentas públicas sin votación en la Asamblea. La oposición de izquierdas ya ha anunciado una moción de censura que podría derribar al Ejecutivo si la extrema derecha de Le Pen la secunda.",
+   "porQue": "Amenaza con sumir de nuevo a Francia en un vacío de poder y paralizar la gobernabilidad del país en plena crisis fiscal europea.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "francia",
+    "presupuestos",
+    "crisis política"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
+   "fecha": "2026-12-08T16:51:08.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "bbc82080d61d",
+   "titulo": "EE. UU. imputa a un directivo por desviar chips de Nvidia a China de forma clandestina",
+   "resumen": "El Departamento de Justicia estadounidense presentó cargos penales contra ejecutivos vinculados a la firma singapurense Megaspeed por burlar los controles de exportación tecnológica. Se trata del primer caso judicial federal de gran calado por el desvío irregular de procesadores avanzados de IA hacia Pekín.",
+   "porQue": "Intensifica la guerra tecnológica entre Washington y Pekín y eleva el escrutinio sobre las cadenas de distribución global de semiconductores.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "nvidia",
+    "ia",
+    "china",
+    "eeuu"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-08T17:54:28.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4904b6c2b0b1",
+   "titulo": "Microsoft advierte de que la humanidad pierde el control de la IA y exige leyes urgentes",
+   "resumen": "El presidente de Microsoft, Brad Smith, alertó en Washington de que el avance desregulado de la inteligencia artificial sitúa al mundo ante riesgos potencialmente catastróficos. Instó al Congreso estadounidense a aprobar una ley de seguridad vinculante y bipartidista antes de 2027.",
+   "porQue": "Supone un endurecimiento inusual en el tono de una de las mayores tecnológicas inversoras en IA sobre la necesidad de límites gubernamentales.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "microsoft",
+    "regulación",
+    "seguridad"
+   ],
+   "importancia": 7,
+   "fuente": "The Verge",
+   "fuentes": [
+    "The Verge"
+   ],
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "fecha": "2026-12-08T18:21:20.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "058e2327d72b",
+   "titulo": "Muere a los 69 años Frank Miller, el revolucionario dibujante de ‘Sin City’ y ‘Batman’",
+   "resumen": "El guionista y dibujante de cómics estadounidense falleció a causa de una dolencia cardiovascular en Nueva York. Reconocido internacionalmente por obras capitales como 'El regreso del caballero oscuro', '300' y 'Sin City', redefinió el noveno arte y el cine moderno.",
+   "porQue": "Desaparece una figura fundamental de la cultura contemporánea cuya estética oscura y narrativa transformaron para siempre la industria audiovisual.",
+   "pilar": "global",
+   "etiquetas": [
+    "cultura",
+    "cómics",
+    "cine",
+    "obituario"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press",
+    "elDiario.es",
+    "20minutos"
+   ],
+   "url": "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html",
+   "fecha": "2026-12-08T16:54:35.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

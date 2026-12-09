@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-09T04:51:16.356Z",
- "actualizado": "2026-12-09T16:29:55.133Z",
+ "actualizado": "2026-12-09T17:27:40.239Z",
  "modo": "ia",
  "top3": [
   "aa82ab6a7e6b",
@@ -798,15 +798,15 @@
   },
   {
    "id": "995bfa205621",
-   "titulo": "Ataque de los hutíes contra la Kingdom Tower de Riad deja al menos 13 heridos",
-   "resumen": "Los rebeldes hutíes de Yemen han reivindicado un ataque con proyectiles contra la icónica Kingdom Tower en la capital de Arabia Saudita, que ha dejado al menos 13 personas heridas. El impacto en el centro financiero saudí encendió las alarmas de defensa aérea y generó escenas de pánico en la ciudad.",
-   "porQue": "Vuelve a escalar el conflicto regional en el golfo Pérsico al vulnerar las defensas de la capital saudí e impactar directamente en su corazón financiero.",
-   "pilar": "geopolitica",
+   "titulo": "Los hutíes atacan la Kingdom Tower en Riad y causan al menos 13 heridos",
+   "resumen": "Los rebeldes hutíes de Yemen han reivindicado un ataque con impacto directo contra la emblemática Kingdom Tower en la capital de Arabia Saudí. La agresión ha provocado al menos 13 heridos y daños en el corazón financiero de Riad.",
+   "porQue": "Supone una peligrosa escalada bélica al golpear infraestructuras civiles estratégicas en el centro neurálgico saudí.",
+   "pilar": "ultima",
    "etiquetas": [
-    "arabia saudí",
     "yemen",
-    "hutíes",
-    "oriente medio"
+    "arabia saudí",
+    "oriente medio",
+    "seguridad"
    ],
    "importancia": 8,
    "fuente": "France 24 ES",
@@ -885,6 +885,71 @@
    ],
    "url": "https://elpais.com/sociedad/2026-12-09/el-supremo-confirma-la-absolucion-de-dani-alves-de-un-delito-de-agresion-sexual.html",
    "fecha": "2026-12-09T14:42:51.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "ff7f94e59c54",
+   "titulo": "Eisenkot pacta con los ultraortodoxos y cerca la caída de Netanyahu",
+   "resumen": "El exjefe del Estado Mayor israelí Gadi Eisenkot ha cerrado un pacto con un partido ultraortodoxo que le aseguraría la mayoría simple necesaria en la votación del Parlamento. La Knéset ha derogado además una pieza central de la controvertida reforma judicial.",
+   "porQue": "Abre la puerta al relevo inmediato de Benjamin Netanyahu y a un giro crucial en el rumbo bélico y político de Israel.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "netanyahu",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
+   "fecha": "2026-12-09T17:11:01.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "094080d0fbbf",
+   "titulo": "Irán confina oficinas y colegios por escasez crítica de combustible y gripe",
+   "resumen": "El Gobierno iraní ha decretado el cierre general de centros educativos y dependencias oficiales en todo el país. Las autoridades admiten que afrontan un invierno crítico debido al colapso de infraestructuras de gas tras bombardeos de Estados Unidos.",
+   "porQue": "Pone al descubierto la asfixia del sistema energético iraní y agrava la vulnerabilidad civil y económica del país.",
+   "pilar": "global",
+   "etiquetas": [
+    "irán",
+    "crisis energética",
+    "oriente medio"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/c6wy92e1v297o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T17:09:08.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c3a006564a1c",
+   "titulo": "Audi planea recortar 20.000 empleos en Alemania y bajar un 20% los sueldos",
+   "resumen": "La compañía automovilística alemana propone ampliar drásticamente sus ajustes y prescindir de hasta 20.000 trabajadores hasta 2029, sumando 12.500 despidos adicionales a los ya pactados. El plan también contempla una rebaja salarial del 20% al resto de la plantilla.",
+   "porQue": "Confirma el deterioro industrial sin precedentes del motor en Europa ante la presión china y la ralentización del vehículo eléctrico.",
+   "pilar": "economia",
+   "etiquetas": [
+    "automóvil",
+    "alemania",
+    "empleo",
+    "audi"
+   ],
+   "importancia": 7,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/movilidad/audi-quiere-despedir-a-20-000-empleados-alemania-bajar-salario-20-a-que-se-queden",
+   "fecha": "2026-12-09T16:28:00.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

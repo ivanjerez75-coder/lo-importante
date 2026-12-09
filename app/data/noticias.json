@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-09T04:51:16.356Z",
- "actualizado": "2026-12-09T17:27:40.239Z",
+ "actualizado": "2026-12-09T21:07:21.027Z",
  "modo": "ia",
  "top3": [
   "aa82ab6a7e6b",
@@ -840,7 +840,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
    "fecha": "2026-12-09T13:59:48.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -885,7 +885,7 @@
    ],
    "url": "https://elpais.com/sociedad/2026-12-09/el-supremo-confirma-la-absolucion-de-dani-alves-de-un-delito-de-agresion-sexual.html",
    "fecha": "2026-12-09T14:42:51.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -950,6 +950,98 @@
    ],
    "url": "https://www.xataka.com/movilidad/audi-quiere-despedir-a-20-000-empleados-alemania-bajar-salario-20-a-que-se-queden",
    "fecha": "2026-12-09T16:28:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "04bf27a6901b",
+   "titulo": "La Reserva Federal sube los tipos un cuarto de punto desafiando a Donald Trump",
+   "resumen": "El banco central estadounidense ha elevado el precio del dinero en 0,25 puntos porcentuales por unanimidad y anticipa más incrementos para 2027. La decisión se produce a pesar de las presiones públicas de la Casa Blanca para imponer rebajas.",
+   "porQue": "Reafirma la independencia monetaria de la Fed frente al poder político y tensiona los costes de endeudamiento a escala mundial.",
+   "pilar": "economia",
+   "etiquetas": [
+    "fed",
+    "tipos de interés",
+    "eeuu",
+    "trump"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html",
+   "fecha": "2026-12-09T19:00:19.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2d112071146a",
+   "titulo": "El BCE fija en 3.000 euros el límite máximo de tenencia del futuro euro digital",
+   "resumen": "Christine Lagarde ha anunciado que los ciudadanos tendrán un tope de 3.000 euros en tenencias de la futura divisa comunitaria digital. La presidenta del BCE sostiene que este límite evitará una fuga masiva de depósitos de las entidades comerciales.",
+   "porQue": "Protege la estabilidad del sistema bancario tradicional ante la llegada inminente de la moneda digital soberana de la eurozona.",
+   "pilar": "economia",
+   "etiquetas": [
+    "bce",
+    "euro digital",
+    "lagarde",
+    "banca"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/criptoactivos/2026-12-09/christine-lagarde-situa-en-3000-euros-el-limite-maximo-de-tenencia-del-euro-digital-por-persona.html",
+   "fecha": "2026-12-09T19:43:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1cd39c7e84ac",
+   "titulo": "Transportes autoriza viajes en pruebas en el corredor de alta velocidad a Andalucía",
+   "resumen": "Renfe, Iryo y Ouigo han obtenido autorización para iniciar circulaciones técnicas de validación en la línea Madrid-Andalucía. El Ministerio de Transportes prevé reanudar el tráfico comercial antes de Navidad, con billetes ya a la venta para el 17 de diciembre.",
+   "porQue": "Desbloquea una arteria de transporte fundamental en España a tiempo para evitar el colapso de movilidad durante las fiestas.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "trenes",
+    "alta velocidad",
+    "españa",
+    "transporte"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
+   "fecha": "2026-12-09T18:38:12.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6d6355fb378f",
+   "titulo": "Un brote del virus Nipah deja al menos cinco fallecidos en el sur de la India",
+   "resumen": "Las autoridades sanitarias indias han confirmado cinco víctimas mortales en el sur del país a causa de una infección por virus Nipah. Las pesquisas apuntan al consumo de bebidas contaminadas durante una reunión como foco primario del brote.",
+   "porQue": "Se trata de un patógeno zoonótico de alta letalidad catalogado como riesgo prioritario de alerta biológica por la OMS.",
+   "pilar": "global",
+   "etiquetas": [
+    "salud",
+    "nipah",
+    "pandemias",
+    "india"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+   "fecha": "2026-12-09T19:48:54.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

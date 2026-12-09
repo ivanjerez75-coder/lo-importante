@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-09T04:51:16.356Z",
- "actualizado": "2026-12-09T04:51:16.356Z",
+ "actualizado": "2026-12-09T16:29:55.133Z",
  "modo": "ia",
  "top3": [
   "aa82ab6a7e6b",
@@ -50,7 +50,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/un-ataque-iconico-rascacielos-kingdom-center-riad-deja-menos-13-heridos-tras-amenaza-los-huties_7070933_0.html",
    "fecha": "2026-12-09T04:24:48.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Es el tercer impacto contra un rascacielos de Riad en una semana, lo que intensifica el temor en los mercados energéticos a una reactivación bélica directa en el Golfo."
   },
   {
@@ -794,6 +794,98 @@
    "url": "https://www.dw.com/es/multitudinaria-marcha-en-siria-en-el-aniversario-de-la-caída-de-asad/a-80174251?maca=spa-rss-sp-all-1122-rdf",
    "fecha": "2026-12-09T03:21:00.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "995bfa205621",
+   "titulo": "Ataque de los hutíes contra la Kingdom Tower de Riad deja al menos 13 heridos",
+   "resumen": "Los rebeldes hutíes de Yemen han reivindicado un ataque con proyectiles contra la icónica Kingdom Tower en la capital de Arabia Saudita, que ha dejado al menos 13 personas heridas. El impacto en el centro financiero saudí encendió las alarmas de defensa aérea y generó escenas de pánico en la ciudad.",
+   "porQue": "Vuelve a escalar el conflicto regional en el golfo Pérsico al vulnerar las defensas de la capital saudí e impactar directamente en su corazón financiero.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "arabia saudí",
+    "yemen",
+    "hutíes",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES",
+    "El País Internacional"
+   ],
+   "url": "https://www.france24.com/es/video/20261209-ataque-de-los-hut%C3%ADes-contra-la-emblem%C3%A1tica-kingdom-tower-de-riad-deja-al-menos-13-heridos",
+   "fecha": "2026-12-09T16:12:54.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "0d2af8fba938",
+   "titulo": "La Comisión Europea presenta medidas para frenar la avalancha comercial de China",
+   "resumen": "Bruselas ha dado a conocer un paquete de instrumentos comerciales para proteger la industria europea ante la sobrecapacidad y las subvenciones del gigante asiático. La propuesta busca recortar la dependencia de suministros críticos y dotar a la UE de mecanismos más rápidos para responder a distorsiones de mercado y guerras arancelarias.",
+   "porQue": "Supone un giro proteccionista formal de la Unión Europea que amenaza con recrudecer las disputas comerciales y geopolíticas con Pekín.",
+   "pilar": "economia",
+   "etiquetas": [
+    "unión europea",
+    "china",
+    "comercio",
+    "aranceles"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
+   "fecha": "2026-12-09T13:59:48.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a5eacf5163ec",
+   "titulo": "La ultraderecha de AfD asume el poder en Sajonia-Anhalt y sacude el tablero alemán",
+   "resumen": "El partido ultraderechista Alternativa para Alemania (AfD) ha ganado la votación para presidir el estado oriental de Sajonia-Anhalt, presumiblemente con apoyo de diputados rebeldes conservadores. El canciller Friedrich Merz ha recibido una oleada de críticas de la oposición por la ruptura de facto del cordón sanitario democrático.",
+   "porQue": "Es la primera vez desde la Segunda Guerra Mundial que la extrema derecha lidera el gobierno de un land en Alemania, lo que redefine los equilibrios políticos de la Unión Europea.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "alemania",
+    "afd",
+    "unión europea",
+    "política"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-09T15:45:58.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "0f19043a81fa",
+   "titulo": "El Tribunal Supremo confirma la absolución de Dani Alves por falta de pruebas",
+   "resumen": "El Tribunal Supremo ha ratificado la resolución del Tribunal Superior de Justicia de Cataluña que anuló la condena de cuatro años y medio de cárcel al exfutbolista por agresión sexual en una discoteca de Barcelona en 2022. La Sala de lo Penal concluye que no existen pruebas suficientes para destruir la presunción de inocencia.",
+   "porQue": "Cierra de forma definitiva por la vía judicial uno de los casos de mayor impacto social y mediático de los últimos años en España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "justicia",
+    "tribunal supremo",
+    "barcelona",
+    "dani alves"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press"
+   ],
+   "url": "https://elpais.com/sociedad/2026-12-09/el-supremo-confirma-la-absolucion-de-dani-alves-de-un-delito-de-agresion-sexual.html",
+   "fecha": "2026-12-09T14:42:51.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

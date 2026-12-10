@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-10T10:33:24.229Z",
- "actualizado": "2026-12-10T18:01:16.295Z",
+ "actualizado": "2026-12-10T18:59:36.715Z",
  "modo": "ia",
  "top3": [
   "ae1f2a80d64b",
@@ -804,17 +804,17 @@
   },
   {
    "id": "c67092453dd8",
-   "titulo": "Dario Amodei, consejero delegado de Anthropic, Persona del Año 2026 de Time",
-   "resumen": "La revista Time ha reconocido al empresario por su contribución histórica al desarrollo de la inteligencia artificial y su papel central en el debate ético y de seguridad sobre las consecuencias de esta revolución tecnológica.",
-   "porQue": "Marca el pulso cultural e industrial de la era de la inteligencia artificial a nivel global.",
+   "titulo": "Dario Amodei, consejero delegado de Anthropic, Persona del Hábito 2026 de Time",
+   "resumen": "La revista Time ha reconocido al cofundador y consejero delegado de Anthropic como Persona del Año 2026. La publicación destaca su contribución crucial al desarrollo de la inteligencia artificial y su papel moderador en el debate ético global.",
+   "porQue": "Refleja el peso central que la inteligencia artificial y sus líderes han adquirido en la sociedad y la geopolítica actual.",
    "pilar": "ultima",
    "etiquetas": [
     "ia",
     "anthropic",
-    "tecnologia",
-    "eeuu"
+    "tecnología",
+    "time"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "La Vanguardia",
    "fuentes": [
     "La Vanguardia",
@@ -890,6 +890,73 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html",
    "fecha": "2026-12-10T15:52:19.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "eceef3c89dc0",
+   "titulo": "Inés Fernández-Ordóñez, primera mujer en dirigir la RAE en tres siglos",
+   "resumen": "La filóloga Inés Fernández-Ordóñez ha sido elegida nueva directora de la Real Academia Española (RAE). Se convierte así en la primera mujer en asumir el cargo en los más de tres siglos de historia de la institución, tras imponerse a Juan Luis Cebrián.",
+   "porQue": "Marca un hito histórico al romper una barrera secular de género en una de las instituciones culturales más relevantes del mundo hispanohablante.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "rae",
+    "cultura",
+    "españa",
+    "lengua"
+   ],
+   "importancia": 6,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press",
+    "elDiario.es"
+   ],
+   "url": "https://www.europapress.es/cultura/noticia-ines-fernandez-ordonez-primera-mujer-dirigir-rae-mas-tres-siglos-historia-20261210192210.html",
+   "fecha": "2026-12-10T18:24:56.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "fbba762faa80",
+   "titulo": "Maldivas declara el estado de desastre por dos ciclones 'gemelos' en el Índico",
+   "resumen": "Dos ciclones formados simultáneamente a ambos lados del ecuador en el océano Índico amenazan gravemente a las Maldivas. Las autoridades locales han declarado el estado de desastre ante la previsión de daños catastróficos para la población.",
+   "porQue": "Ilustra el impacto cada vez más extremo y anómalo de los fenómenos meteorológicos asociados al cambio climático en pequeños estados insulares.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "clima",
+    "maldivas",
+    "catástrofe",
+    "ciclones"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/dos-ciclones-gemelos-inusualmente-cercanos-se-forman-ambos-lados-ecuador-indico-maldivas-declara-estado-desastre_7071917_0.html",
+   "fecha": "2026-12-10T18:08:20.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e4cd2933a223",
+   "titulo": "El Senado de EE.UU. votaró 'in extremis' una prórroga para evitar el cierre del Gobierno",
+   "resumen": "El líder de la mayoría republicana en el Senado estadounidense, John Thune, ha cedido y aceptado llevar a votación una ley de fondos temporales para evitar el bloqueo administrativo federal justo antes del ultimátum.",
+   "porQue": "Evita temporalmente una parálisis institucional en la primera potencia mundial que habria afectado a millones de trabajadores y servicios esenciales.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "eeuu",
+    "congreso",
+    "economia",
+    "politica"
+   ],
+   "importancia": 8,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261210/11705261/senado-ee-uu-votara-manana-evitar-in-extremis-cierre-gobierno.html",
+   "fecha": "2026-12-10T17:56:49.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

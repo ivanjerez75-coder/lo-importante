@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-11T05:55:26.362Z",
- "actualizado": "2026-12-11T19:25:01.742Z",
+ "actualizado": "2026-12-11T20:11:51.458Z",
  "modo": "ia",
  "top3": [
   "3b4374a4cbda",
@@ -845,17 +845,16 @@
   },
   {
    "id": "93f460654dcd",
-   "titulo": "Una brecha digital global expone los pasaportes de líderes y empresarios",
-   "resumen": "Un joven pirata informático ha accedido a las solicitudes de visados en sistemas de inmigración de seis países —incluyendo Nigeria, Etiopía y Fiyi—, exponiendo datos de personalidades como Emmanuel Macron, Narendra Modi y Bill Gates.",
-   "porQue": "Pone en evidencia las graves vulnerabilidades de ciberseguridad en las infraestructuras de datos de gobiernos de todo el mundo.",
+   "titulo": "Un fallo de seguridad expone pasaportes de mandatarios y magnates internacionales",
+   "resumen": "Una brecha digital en las plataformas de visados de seis países permitió acceder a copias de pasaportes de figuras como Emmanuel Macron, Narendra Modi, Bill Gates y Sam Altman. El autor del acceso afirmó que lo hizo para advertir de las vulnerabilidades en los sistemas consulares de dichos países.",
+   "porQue": "Muestra la fragilidad de las plataformas de visados estatales y el riesgo latente de espionaje y robo de identidad a escala diplomática.",
    "pilar": "tecnologia",
    "etiquetas": [
     "ciberseguridad",
-    "brecha",
-    "datos",
-    "politica"
+    "privacidad",
+    "geopolítica"
    ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "El País",
    "fuentes": [
     "El País",
@@ -885,6 +884,72 @@
    ],
    "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
    "fecha": "2026-12-11T18:49:39.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "57a1dbf869c5",
+   "titulo": "Trump anuncia un pacto con Putin para un alto el fuego navideño en Ucrania",
+   "resumen": "Donald Trump afirmó que Vladímir Putin aceptó una tregua temporal en Ucrania entre el 31 de diciembre y el 8 de enero, dividida en dos etapas. El anuncio coincide con intensos bombardeos rusos en varias regiones y todavía no ha recibido el respaldo explícito de Volodímir Zelenski.",
+   "porQue": "Representa el primer intento formal de pausa en el frente promovido por Washington, aunque la falta de consenso con Kiev siembra dudas sobre su aplicación sobre el terreno.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "eeuu",
+    "trump"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+   "fecha": "2026-12-11T18:18:11.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8446b7d66932",
+   "titulo": "Puigdemont anuncia que regresa este sábado a Cataluña tras nueve años en Bélgica",
+   "resumen": "Carles Puigdemont ha dejado de forma definitiva su residencia en Waterloo y tiene previsto aterrizar en Barcelona este sábado antes de las 10:00. El líder de Junts pone fin a casi una década en el extranjero en pleno debate sobre la aplicación de la ley de amnistía.",
+   "porQue": "Su retorno inmediato eleva la tensión judicial ante una posible detención y condiciona el tablero político catalán y la gobernabilidad en España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cataluña",
+    "españa",
+    "puigdemont",
+    "justicia"
+   ],
+   "importancia": 7,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/puigdemont-deja-definitivamente-su-casa-waterloo-para-regresar-este-sabado-cataluna_7072503_0.html",
+   "fecha": "2026-12-11T19:43:58.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "b981da76d36a",
+   "titulo": "OpenAI lanza GPT-6.3 Astra con capacidad nativa para procesar vídeo y audio",
+   "resumen": "OpenAI ha presentado GPT-6.3 Astra, su nuevo modelo insignia capaz de percibir vídeo y sonido de forma directa sin necesidad de herramientas intermedias de fragmentación. El lanzamiento busca corregir las críticas y el rendimiento discreto de su iteración anterior, optimizando el consumo de cómputo.",
+   "porQue": "Avanza hacia una multimodalidad nativa más veloz y económica para las aplicaciones comerciales de inteligencia artificial.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "openai",
+    "tecnología"
+   ],
+   "importancia": 7,
+   "fuente": "The Verge",
+   "fuentes": [
+    "The Verge"
+   ],
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "fecha": "2026-12-11T19:11:01.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

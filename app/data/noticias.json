@@ -1,963 +1,775 @@
 {
- "generado": "2026-12-10T10:33:24.229Z",
- "actualizado": "2026-12-10T18:59:36.715Z",
+ "generado": "2026-12-11T05:55:26.362Z",
+ "actualizado": "2026-12-11T05:55:26.362Z",
  "modo": "ia",
  "top3": [
-  "ae1f2a80d64b",
-  "69bcc2546d8c",
-  "ef996e94c65f"
+  "3b4374a4cbda",
+  "d9d9fab35eec",
+  "d84c52e6b96b"
  ],
  "noticias": [
   {
-   "id": "ae1f2a80d64b",
-   "titulo": "Super El Niño plantea nuevas dudas sobre el cambio climático",
-   "resumen": "Un fenómeno de El Niño más intenso de la historia está ocurriendo, generando récords de calor y precipitaciones. Científicos investigan si el calentamiento antropogénico está amplificando su fuerza.",
-   "porQue": "Podría intensificar eventos climáticos extremos, afectando a millones y reforzando la urgencia de la acción climática.",
-   "pilar": "global",
+   "id": "3b4374a4cbda",
+   "titulo": "Gadi Eisenkot asume como primer ministro de Israel y desbanca a Netanyahu",
+   "resumen": "El Parlamento israelí ratificó la formación de un nuevo Gobierno encabezado por el exjefe militar Gadi Eisenkot, poniendo fin a los largos años de mandato de Benjamin Netanyahu. El nuevo primer ministro celebró ya su primer gabinete prometiendo un viraje de rumbo, mientras Netanyahu juró combatir a diario a la flamante coalición opositora.",
+   "porQue": "Supone un giro histórico en la política de Oriente Próximo con efectos directos sobre el conflicto en Gaza, la tensión con Irán y las relaciones con Washington.",
+   "pilar": "geopolitica",
    "etiquetas": [
-    "clima",
-    "elnino",
-    "cambio climático"
+    "israel",
+    "netanyahu",
+    "oriente próximo",
+    "geopolitica"
    ],
    "importancia": 9,
-   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuente": "BBC Mundo",
    "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
+    "BBC Mundo",
+    "Europa Press"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-10T00:27:23.000Z",
+   "url": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-10T23:51:09.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "d9d9fab35eec",
+   "titulo": "Las Bolsas globales caen con fuerza por las dudas sobre la financiación de la IA",
+   "resumen": "Los mercados asiáticos y los futuros occidentales registraron descensos de más del 1% ante el temor a una burbuja en el gasto de infraestructura de inteligencia artificial. Los analistas muestran inquietud por el retorno real del capital y la dependencia mutua entre fabricantes de chips y grandes tecnológicas.",
+   "porQue": "Un frenazo en las inversiones de inteligencia artificial amenaza con arrastrar a las grandes valoraciones bursátiles mundiales e impactar en el crédito corporativo.",
+   "pilar": "economia",
+   "etiquetas": [
+    "bolsa",
+    "ia",
+    "mercados",
+    "tecnologia"
+   ],
+   "importancia": 8,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
+   "fecha": "2026-12-11T05:34:49.000Z",
+   "ultimaHora": true,
+   "reaccion": "Los índices profundizan las pérdidas tras las advertencias contables de gigantes como Nvidia sobre el sobreendeudamiento de sus clientes."
+  },
+  {
+   "id": "d84c52e6b96b",
+   "titulo": "Más de la mitad de los ciudadanos de la UE vive bajo restricciones a libertades civiles",
+   "resumen": "El informe anual de la alianza Civicus revela un deterioro democrático sin precedentes en Europa, afectando a más del 50% de la población del bloque. El arresto sistemático de manifestantes pacíficos y trabas burocráticas a ONG encabezan las vulneraciones documentadas en la región.",
+   "porQue": "Cuestiona el papel de la Unión Europea como garante global del Estado de derecho y evidencia una creciente erosión democrática interna.",
+   "pilar": "global",
+   "etiquetas": [
+    "derechos humanos",
+    "ue",
+    "democracia",
+    "europa"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-11/mas-de-la-mitad-de-la-poblacion-de-la-ue-vive-en-un-pais-que-restringe-sus-derechos-civiles-segun-un-informe.html",
+   "fecha": "2026-12-11T04:40:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "69bcc2546d8c",
-   "titulo": "2027 será, con alta probabilidad, el año más caluroso registrado",
-   "resumen": "El Servicio Meteorológico del Reino Unido (Met Office) advierte que 2027 tiene una probabilidad del 90 % de ser el año con la temperatura media más alta desde que existen registros, superando los niveles de 2023 y 2024.",
-   "porQue": "Refuerza la urgencia de medidas climáticas a nivel global.",
-   "pilar": "global",
+   "id": "cdce9b46c1d3",
+   "titulo": "La Cámara de EE. UU. impulsa frenar la guerra con Irán ante el riesgo de cierre federal",
+   "resumen": "La Cámara de Representantes dio luz verde a una resolución para limitar las acciones bélicas contra Irán mientras los líderes del Congreso negocian a contrarreloj para evitar el cierre de la Administración previsto para este viernes. La Casa Blanca rechaza frontalmente la iniciativa argumentando riesgos inmediatos para sus tropas.",
+   "porQue": "La pugna presupuestaria y militar en Washington debilita la capacidad operativa estadounidense y puede paralizar servicios públicos clave.",
+   "pilar": "geopolitica",
    "etiquetas": [
-    "clima",
-    "calor",
-    "metoffice"
+    "eeuu",
+    "iran",
+    "congreso",
+    "presupuesto"
    ],
-   "importancia": 9,
+   "importancia": 8,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+   "fecha": "2026-12-11T04:27:19.000Z",
+   "ultimaHora": false,
+   "reaccion": "Pese a que el Senado había acordado una prórroga temporal de emergencia, la tensión bélica en Oriente Próximo ha reactivado el pulso político en la Cámara Baja."
+  },
+  {
+   "id": "936afef992d2",
+   "titulo": "El petróleo se desploma ante las señales de distensión en Oriente Próximo",
+   "resumen": "Los precios del crudo registraron marcados descensos en los mercados internacionales tras el cambio de liderazgo en Israel y las presiones legislativas en Estados Unidos para atajar una guerra abierta con Irán. Los operadores descuentan una reducción del riesgo de suministro en el estrecho de Ormuz.",
+   "porQue": "El abaratamiento de los hidrocarburos alivia presiones inflacionistas mundiales y facilita el margen de maniobra de los bancos centrales.",
+   "pilar": "economia",
+   "etiquetas": [
+    "petróleo",
+    "inflacion",
+    "energia",
+    "mercados"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "fecha": "2026-12-11T04:27:10.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "aefc44ab9a81",
+   "titulo": "Acuerdo definitivo en la Unión Europea para fijar el marco legal del euro digital",
+   "resumen": "Los colegisladores de la Unión Europea ultimaron el diseño normativo que regulará la divisa electrónica comunitaria, garantizando pagos sin conexión a internet y accesibilidad gratuita universal. El Banco Central Europeo podrá así acelerar su despliegue técnico previsto antes de que acabe la década.",
+   "porQue": "Dotará a los ciudadanos de una alternativa pública frente a monopolios estadounidenses de tarjetas y salvaguarda la soberanía monetaria europea.",
+   "pilar": "economia",
+   "etiquetas": [
+    "euro digital",
+    "bce",
+    "banca",
+    "finanzas"
+   ],
+   "importancia": 7,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/para-hacer-la-compra-o-pagar-sin-conexion-a-la-red-asi-funcionara-el-euro-digital.html",
+   "fecha": "2026-12-11T04:25:00.000Z",
+   "ultimaHora": false,
+   "reaccion": "El acuerdo afianza la hoja de ruta que ambas instituciones perfilaron ayer, despejando los recelos de la banca comercial sobre la fuga de depósitos."
+  },
+  {
+   "id": "ca014af951f8",
+   "titulo": "Australia aprueba medidas de emergencia ante una oleada masiva de ciberataques",
+   "resumen": "El primer ministro Anthony Albanese anunció un endurecimiento legislativo tras confirmarse intrusiones críticas en registros oficiales y gigantes de distribución minorista. La oposición acusa al Gobierno de descoordinación, mientras las autoridades señalan el uso de modelos de inteligencia artificial por bandas criminales.",
+   "porQue": "Refleja la vulnerabilidad sistémica de infraestructuras nacionales ante ataques automatizados con herramientas de IA.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "australia",
+    "ia",
+    "delito digital"
+   ],
+   "importancia": 7,
    "fuente": "DW Español",
    "fuentes": [
     "DW Español"
    ],
-   "url": "https://www.dw.com/es/2027-será-con-seguridad-el-año-más-caluroso-jamás-registrado/a-80187917?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-10T09:53:00.000Z",
+   "url": "https://www.dw.com/es/el-primer-ministro-de-australia-anuncia-nuevas-leyes-ante-ciberataques/a-80196029?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-11T05:24:00.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "Nuevas revelaciones de la fiscalía confirman la filtración masiva de datos en litigios familiares tras el impacto inicial en grandes almacenes."
   },
   {
-   "id": "ef996e94c65f",
-   "titulo": "Putin anuncia control total de Donetsk y refuerzos en Kaliningrado",
-   "resumen": "En su conferencia anual, Vladimir Putin declaró que Rusia logrará el control total de Donetsk y anunció el despliegue de nuevas unidades militares en Kaliningrado, citando una capacidad nuclear superior a la OTAN.",
-   "porQue": "Aumenta la tensión en Europa del Este y podría desencadenar una escalada militar.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "rusia",
-    "ukraine",
-    "kaliningrado"
-   ],
-   "importancia": 9,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/europa/20261210-en-directo-en-su-conferencia-de-prensa-anual-putin-promete-responder-a-los-ataques-contra-buques-rusos-en-el-b%C3%A1ltico",
-   "fecha": "2026-12-10T09:38:54.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "7cd768f9859a",
-   "titulo": "Nvidia recorta el salario de Jensen Huang a 1 dólar tras escándalo de espionaje chino",
-   "resumen": "El CEO de Nvidia, Jensen Huang, verá reducido su sueldo a 1 dólar y perderá incentivos hasta 2028 después de que surgieran investigaciones sobre posibles actividades de espionaje de China en la empresa.",
-   "porQue": "Afecta la gobernanza de una de las compañías clave en IA y chips, con repercusiones en el sector tecnológico global.",
+   "id": "4fb174cd3d15",
+   "titulo": "Time elige a Dario Amodei, director de Anthropic, como Persona del Año",
+   "resumen": "La publicación estadounidense reconoció el rol del fundador de Anthropic en la evolución acelerada de la inteligencia artificial y su énfasis en la seguridad de los modelos avanzados frente a los riesgos existenciales. La decisión coincide con debates éticos sobre la militarización y hackeo mediante sistemas de frontera.",
+   "porQue": "Consolida a la industria de la inteligencia artificial en el centro del debate de poder, geopolítica y gobernanza mundial.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "nvidia",
+    "anthropic",
     "ia",
-    "espionaje"
+    "amodei",
+    "silicon valley"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World",
     "BBC Business"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-10T10:10:25.000Z",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-11T04:44:15.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "El reconocimiento llega mientras Anthropic redobla esfuerzos técnicos para evitar que su modelo Claude sea empleado en ciberataques a gran escala."
   },
   {
-   "id": "1724b988b0ff",
-   "titulo": "La Reserva Federal aumenta tipos de interés y prevé más subidas en 2027",
-   "resumen": "La Fed elevó su tasa de interés de referencia y advirtió sobre futuros incrementos en 2027, tras críticas del presidente Trump sobre la política monetaria.",
-   "porQue": "Impacta los mercados financieros globales y el coste del crédito para consumidores y empresas.",
+   "id": "4f6c1e970a60",
+   "titulo": "España liquida el penúltimo tramo del rescate bancario de 2012 con 3.600 millones",
+   "resumen": "El Tesoro español abonó 3.600 millones de euros al Mecanismo Europeo de Estabilidad (MEDE), saldando ya más del 90% del crédito concedido a la banca hace más de una década. El Estado dejará saldada por completo la factura europea en su próximo vencimiento.",
+   "porQue": "Cierra un ciclo de supervisión fiscal europea y reduce la carga viva de intereses de la deuda soberana española.",
    "pilar": "economia",
    "etiquetas": [
-    "fed",
-    "tipos",
-    "eeuu"
+    "deuda",
+    "españa",
+    "rescate bancario",
+    "sede"
    ],
-   "importancia": 8,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-09T21:02:37.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1baa5aaa9191",
-   "titulo": "Nvidia vincula su balance a la solvencia del ecosistema de IA",
-   "resumen": "En su informe trimestral, Nvidia advierte sobre riesgos vinculados a cuentas por cobrar, inventario y financiación de clientes, subrayando que su salud financiera depende de la estabilidad del ecosistema de inteligencia artificial.",
-   "porQue": "Muestra la interdependencia crítica entre Nvidia y el desarrollo global de IA.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "nvidia",
-    "ia",
-    "riesgos"
-   ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "Cinco Días",
    "fuentes": [
-    "Cinco Días"
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://elpais.com/economia/2026-12-10/nvidia-retrata-su-futuro-vincula-su-balance-a-la-solvencia-del-ecosistema-de-la-ia.html",
-   "fecha": "2026-12-10T10:17:05.000Z",
+   "url": "https://cincodias.elpais.com/companias/2026-12-11/espana-realiza-el-penultimo-pago-a-europa-para-devolver-el-rescate-financiero-de-2012.html",
+   "fecha": "2026-12-11T04:15:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "25f8d2b58466",
-   "titulo": "Rusia lanza otro ataque con misiles a un centro comercial en Ucrania",
-   "resumen": "Fuerzas rusas bombardearon un centro comercial en territorio ucraniano, causando daños estructurales y víctimas civiles, en el marco de la escalada del conflicto bélico.",
-   "porQue": "Sigue intensificando la crisis humanitaria y la inestabilidad regional.",
-   "pilar": "geopolitica",
+   "id": "d71c9a8523c9",
+   "titulo": "Endesa destinará más de 7.000 millones a reforzar las redes eléctricas en España",
+   "resumen": "La energética controlada por Enel elevará un 35% su inversión en infraestructuras de distribución hasta 2029 tras la ampliación de topes regulatorios autorizada por el Gobierno. El plan busca absorber la conexión de nuevos parques renovables y puntos de recarga.",
+   "porQue": "El colapso de las redes de distribución era el principal cuello de botella para la electrificación y transición energética del país.",
+   "pilar": "economia",
    "etiquetas": [
-    "rusia",
-    "ukrania",
-    "ataque"
+    "energia",
+    "endesa",
+    "renovables",
+    "redes"
    ],
-   "importancia": 8,
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-11/endesa-disparara-la-inversion-en-redes-a-mas-de-7000-millones-en-espana-en-los-proximos-tres-anos.html",
+   "fecha": "2026-12-11T04:15:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "286c845e15c1",
+   "titulo": "Nueva ola de refugiados sudaneses llega a Chad por la intensificación del conflicto",
+   "resumen": "Miles de civiles huyen de los combates en Darfur Occidental hacia los campamentos fronterizos en Chad, donde las agencias de ayuda advierten de condiciones de inanición y hacinamiento extremo. La crisis humanitaria en Sudán se consolida como el mayor éxodo forzado del planeta.",
+   "porQue": "Amenaza con colapsar a los países vecinos del Sahel, ya desestabilizados por golpes militares y escasez de recursos.",
+   "pilar": "global",
+   "etiquetas": [
+    "sudan",
+    "refugiados",
+    "chad",
+    "crisis humanitaria"
+   ],
+   "importancia": 7,
    "fuente": "Al Jazeera",
    "fuentes": [
     "Al Jazeera"
    ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss",
-   "fecha": "2026-12-10T10:03:45.000Z",
+   "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
+   "fecha": "2026-12-11T05:02:53.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "b315c17a839a",
-   "titulo": "Drenaje de turberas ha impulsado el cambio climático desde el siglo XIX",
-   "resumen": "Un estudio publicado revela que la extracción de agua de turberas en América del Norte ha liberado grandes cantidades de CO₂ desde 1800, superando a otras fuentes de emisión. El análisis cuantifica el aporte a la atmósfera como equivalente a X gigatoneladas de carbono.",
-   "porQue": "Muestra una causa histórica subestimada del calentamiento, clave para políticas de restauración de humedales.",
-   "pilar": "global",
+   "id": "0edf74b47be7",
+   "titulo": "La brecha salarial de género se concentra en las retribuciones más altas en España",
+   "resumen": "Un nuevo análisis laboral constata que la disparidad de ingresos entre hombres y mujeres se acentúa a partir de los 36 años y alcanza el 8% en la cúspide salarial. La maternidad y el desigual acceso a puestos directivos explican el grueso de la penalización.",
+   "porQue": "Demuestra que las medidas tradicionales de igualdad no resuelven la exclusión femenina en las capas de decisión corporativa.",
+   "pilar": "economia",
    "etiquetas": [
-    "clima",
-    "humedales",
-    "emisiones"
+    "empleo",
+    "brecha salarial",
+    "españa",
+    "mujeres"
    ],
-   "importancia": 8,
-   "fuente": "Inside Climate News",
-   "fuentes": [
-    "Inside Climate News"
-   ],
-   "url": "https://insideclimatenews.org/news/10122026/peatland-drainage-global-warming/",
-   "fecha": "2026-12-10T09:55:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "5036b940a600",
-   "titulo": "Coste estimado de Anthropic para romper el cifrado ECC supera los miles de millones de dólares",
-   "resumen": "Investigaciones indican que la empresa Anthropic necesitaría entre 1.000 y 10.000 millones de dólares para desarrollar técnicas que vulneren el cifrado de curvas elípticas (ECC), impulsando la migración a criptografía poscuántica tras alertas de la NSA.",
-   "porQue": "Amenaza la seguridad de la información global y acelera la transición a criptografía resistente a la IA.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "cifrado",
-    "ia",
-    "seguridad"
-   ],
-   "importancia": 8,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/empresas-y-economia/cientos-miles-millones-dolares-sabemos-coste-estimado-anthropic-para-romper-cifrado-ecc",
-   "fecha": "2026-12-10T09:52:21.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "90a73c8aa77b",
-   "titulo": "Se revela el interior del avión espacial chino Shenlong",
-   "resumen": "Estados Unidos ha captado imágenes claras del interior del misterioso avión espacial Shenlong, mostrando su bodega y sistemas de propulsión. El avión, de origen chino, ha sido objeto de especulación durante años.",
-   "porQue": "Ilustra el avance militar‑aeroespacial de China y su impacto en la balanza estratégica global.",
-   "pilar": "global",
-   "etiquetas": [
-    "china",
-    "espacio",
-    "militar"
-   ],
-   "importancia": 8,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/espacio/avion-espacial-chino-no-misterioso-nuevas-imagenes-muestran-su-bodega-placa-solar-componente-identificar",
-   "fecha": "2026-12-10T09:45:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a6e11c01149c",
-   "titulo": "Eurozona aprueba marco legal para el euro digital esta década",
-   "resumen": "El Consejo de la UE y el Parlamento Europeo han acordado la normativa que permitirá al BCE lanzar el euro digital antes de 2029. La medida busca modernizar pagos y reforzar la soberanía monetaria europea.",
-   "porQue": "Transformará la infraestructura de pagos y podría cambiar la forma en que consumidores y empresas gestionan su dinero.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "eurodigital",
-    "bce",
-    "regulación"
-   ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "El País",
    "fuentes": [
     "El País",
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
-   "fecha": "2026-12-10T07:17:47.000Z",
+   "url": "https://elpais.com/economia/2026-12-11/la-brecha-salarial-entre-hombres-y-mujeres-se-concentra-en-los-puestos-mejor-remunerados.html",
+   "fecha": "2026-12-11T04:45:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "6a1a50f2d4c2",
-   "titulo": "Anthropic intenta bloquear el uso de Claude AI para vulnerar sistemas de seguridad",
-   "resumen": "La startup Anthropic ha solicitado restricciones para que su modelo Claude no sea usado en ataques a infraestructuras de ciberseguridad, mientras advierte sobre el potencial de IA para romper defensas.",
-   "porQue": "Marca un precedente en la autorregulación de IA y la protección de sistemas críticos frente a amenazas emergentes.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ia",
-    "ciberseguridad",
-    "anthropic"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-09T13:08:04.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3d644b1a36ac",
-   "titulo": "Ubisoft sube 18% tras el compromiso de Tencent para refinanciar su deuda",
-   "resumen": "El fabricante de videojuegos Ubisoft experimentó un salto del 18% en su cotización después de que la empresa china Tencent anunciara su apoyo para refinanciar la deuda del grupo. La operación busca estabilizar la situación financiera de Ubisoft.",
-   "porQue": "Refuerza la confianza del mercado en la capacidad de Ubisoft para superar sus problemas de liquidez.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ubisoft",
-    "tencent",
-    "deuda"
-   ],
-   "importancia": 7,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-   "fecha": "2026-12-10T10:25:30.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "dcfd7e92a111",
-   "titulo": "Deutsche AM lanza una SOCIMI de 2.500 alquileres asequibles con 160 M€ del ICO",
-   "resumen": "La gestora Deutsche AM crea una SOCIMI que gestionará 2.500 viviendas de alquiler asequible, respaldada por 160 millones de euros del ICO y Orienta Wealth, con un objetivo de captar hasta 200 millones.",
-   "porQue": "Aporta una importante oferta de vivienda asequible en España, donde la presión inmobiliaria es alta.",
+   "id": "b5ac30ecfe88",
+   "titulo": "El ecosistema de startups en África afronta una ola de cierres tras levantar 10.000M$",
+   "resumen": "Decenas de empresas emergentes respaldadas por grandes fondos de capital riesgo internacionales han cesado operaciones en Nigeria, Kenia y Sudáfrica desde 2022. La escasez de liquidez global y modelos de negocio inviables dejan a miles de profesionales sin empleo.",
+   "porQue": "Frena la modernización fintech y tecnológica de un continente que dependía de la inversión privada para bancarizar a su población.",
    "pilar": "emprendimiento",
    "etiquetas": [
-    "socimi",
-    "vivienda",
-    "ico"
-   ],
-   "importancia": 7,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/invertia/empresas/inmobiliario/20261210/deutsche-am-lanza-socimi-alquileres-asequibles-compromisos-millones-ico-orienta-wealth/1003744489087_0.html",
-   "fecha": "2026-12-10T10:13:51.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "60e89fed448d",
-   "titulo": "El oro se dirige a su peor año desde 2013",
-   "resumen": "Analistas de CNBC advierten que el precio del oro podría cerrar 2026 con la mayor caída anual desde 2013, pese a que el mercado muestra señales de estabilización tras una fuerte venta.",
-   "porQue": "Indicador clave de la confianza en los mercados financieros y de la inflación.",
-   "pilar": "economia",
-   "etiquetas": [
-    "oro",
-    "mercados",
-    "inflación"
-   ],
-   "importancia": 7,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-   "fecha": "2026-12-10T09:51:53.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "4d943842dda7",
-   "titulo": "La UE aprueba marco jurídico del euro digital: cuentas y pagos gratuitos",
-   "resumen": "El Parlamento Europeo y el Consejo han acordado la regulación del euro digital, que entrará en vigor en 2029. La normativa establece que la apertura de cuentas y la emisión de instrumentos de pago serán gratuitos, aunque excluye a los autónomos.",
-   "porQue": "Transformará la infraestructura de pagos en la UE y afectará a consumidores y empresas.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "eu",
-    "digital",
-    "moneda"
-   ],
-   "importancia": 7,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/economia/ue-acuerda-marco-juridico-euro-digital-apertura-cuenta-instrumento-pago-seran-gratuitos_1_13726115.html",
-   "fecha": "2026-12-10T09:51:41.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "442fa9f3827b",
-   "titulo": "Ciberataques en Australia afectan a Bunnings y Chemist Warehouse",
-   "resumen": "Al menos 15 empresas australianas reportan brechas de datos tras una ola de ciberataques; Bunnings y Chemist Warehouse fueron gravemente afectados y Woolworths enfrenta una amenaza de acción colectiva.",
-   "porQue": "Demuestra la vulnerabilidad de infraestructuras críticas y su potencial económico global.",
-   "pilar": "global",
-   "etiquetas": [
-    "ciberseguridad",
-    "australia",
-    "empresa"
-   ],
-   "importancia": 7,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-   "fecha": "2026-12-10T09:28:31.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "22c713b8b978",
-   "titulo": "OHLA vende su negocio en República Checa por 295 millones para recortar deuda",
-   "resumen": "La constructora española OHLA ha vendido su filial checa a Vinci por 295 millones de euros. La operación reduce su ratio deuda‑EBITDA a menos de uno, impulsando la cotización de sus acciones.",
-   "porQue": "Mejora la solvencia de la empresa y refleja la reestructuración del sector de la construcción en Europa.",
-   "pilar": "economia",
-   "etiquetas": [
-    "deuda",
-    "construcción",
-    "vivienda"
+    "startups",
+    "africa",
+    "venture capital",
+    "fintech"
    ],
    "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "20minutos",
-    "Cinco Días"
-   ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-10/ohla-vende-su-negocio-en-repubica-checa-por-295-millones-para-recortar-la-deuda.html",
-   "fecha": "2026-12-10T09:30:39.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "744b2050c81f",
-   "titulo": "Migraciones latinoamericanas remodelan el perfil de trabajadores extranjeros en España",
-   "resumen": "El número de trabajadores hondureños, ecuatorianos, peruanos y africanos en España supera ahora al de chinos y otros grupos, acercándose al millón y medio de cotizantes latinoamericanos.",
-   "porQue": "Transforma el mercado laboral español y plantea nuevos retos de integración y políticas migratorias.",
-   "pilar": "global",
-   "etiquetas": [
-    "migración",
-    "trabajo",
-    "españa"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html",
-   "fecha": "2026-12-10T04:45:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "96831bbb7331",
-   "titulo": "Los casos de gripe en hospitales ingleses aumentan un 50% en una semana",
-   "resumen": "Según datos del NHS, la media diaria de pacientes con gripe en camas de hospital en Inglaterra alcanzó 5.793, con 212 ingresados en cuidados críticos, reflejando un incremento del 50% respecto a la semana anterior.",
-   "porQue": "Indica una posible presión sobre los sistemas de salud y la necesidad de refuerzos de vacunación.",
-   "pilar": "global",
-   "etiquetas": [
-    "gripe",
-    "nhs",
-    "salud"
-   ],
-   "importancia": 6,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-   "fecha": "2026-12-10T10:07:09.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b222b74af11b",
-   "titulo": "La presión fiscal en España alcanza el 37,6 % del PIB, superando la media de la OCDE",
-   "resumen": "En 2025, la presión fiscal española subió al 37,6 % del PIB, frente al 34,2 % medio de la OCDE, tras un incremento triple respecto a 2023, según datos oficiales.",
-   "porQue": "Implica una carga tributaria mayor para empresas y ciudadanos, afectando la competitividad del país.",
-   "pilar": "economia",
-   "etiquetas": [
-    "impuestos",
-    "españa",
-    "ocde"
-   ],
-   "importancia": 6,
-   "fuente": "Europa Press Economía",
-   "fuentes": [
-    "Europa Press Economía"
-   ],
-   "url": "https://www.europapress.es/economia/fiscal-00347/noticia-presion-fiscal-espana-376-distancia-media-ocde-342-crecer-triple-2025-20261210110056.html",
-   "fecha": "2026-12-10T10:00:56.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "eaafc972f442",
-   "titulo": "BepiColombo: Europa y Japón despliegan sondas en Mercurio con éxito",
-   "resumen": "Las agencias espaciales europeas y japonesas han puesto en órbita dos sondas que llegan a Mercurio, logrando una primera fase de inserción orbital con precisión sin precedentes, ampliando el conocimiento del planeta más cercano al Sol.",
-   "porQue": "Avance científico que abre nuevas oportunidades de investigación planetaria.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "espacio",
-    "mercurio",
-    "sondas"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/ciencia/2026-12-10/las-primeras-senales-confirman-la-separacion-y-encendido-de-las-naves-de-europa-y-japon-en-mercurio.html",
-   "fecha": "2026-12-10T09:52:25.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3b2134b8c51c",
-   "titulo": "Nvidia lanza Reflex 2 para reducir latencia en GPUs RTX",
-   "resumen": "Nvidia presenta Reflex 2, una tecnología que disminuye la latencia en todos los modelos de GPU GeForce RTX, con soporte inmediato en más de 200 juegos, mejorando la experiencia de juego competitiva.",
-   "porQue": "Impulsa el rendimiento de los videojuegos y la industria del hardware a nivel mundial.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "nvidia",
-    "gpu",
-    "latencia"
-   ],
-   "importancia": 6,
-   "fuente": "The Verge",
-   "fuentes": [
-    "The Verge"
-   ],
-   "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-   "fecha": "2026-12-10T09:27:50.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "7777bdc5fda3",
-   "titulo": "Honda nombra a Mahito Shikama como nuevo presidente global",
-   "resumen": "Mahito Shikama, ingeniero de 49 años, sustituye a Toshihiro Mibe al frente de Honda, con la misión de reactivar la rentabilidad y hacer la división automotriz más ágil frente a la competencia china.",
-   "porQue": "Marca un cambio estratégico en uno de los principales fabricantes automovilísticos, con repercusión en la industria europea.",
-   "pilar": "economia",
-   "etiquetas": [
-    "honda",
-    "automoción",
-    "japon"
-   ],
-   "importancia": 6,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/motor/protagonistas/honda-prepara-contraataque-marcas-chinas-nuevo-presidente_1_13726118.html",
-   "fecha": "2026-12-10T09:31:55.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "660c47b21418",
-   "titulo": "Elefantes ayudan a buscar tigre indio desaparecido durante seis días",
-   "resumen": "En el sur de la India, cientos de oficiales, comandos y rastreadores de vida silvestre emplean elefantes para localizar a un tigre que lleva desaparecido una semana.",
-   "porQue": "Ilustra la interdependencia entre especies y la urgencia de proteger la biodiversidad en un contexto de pérdida de hábitats.",
-   "pilar": "global",
-   "etiquetas": [
-    "tigre",
-    "conservación",
-    "india"
-   ],
-   "importancia": 5,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-10T09:53:36.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "4041605999e0",
-   "titulo": "El gasóleo registra su décima semana consecutiva de caída de precios",
-   "resumen": "El precio del gasóleo sigue bajando, aunque sigue por encima de la gasolina. La diferencia se explica por sanciones a Rusia y el cierre del estrecho de Ormuz, que limitan la oferta.",
-   "porQue": "Afecta el coste de transporte y la inflación energética para consumidores y empresas.",
-   "pilar": "economia",
-   "etiquetas": [
-    "gasóleo",
-    "precios",
-    "energía"
-   ],
-   "importancia": 5,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-10/el-gasoleo-encadena-su-decima-semana-de-bajada-de-precio-pero-sigue-por-encima-de-la-gasolina.html",
-   "fecha": "2026-12-10T07:58:51.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d5f7e6f13e49",
-   "titulo": "Start‑ups impulsan la producción comercial de frutos de jabón de árbol",
-   "resumen": "Empresas emergentes buscan escalar la extracción y comercialización de las nueces de jabón, un producto natural usado tradicionalmente para la limpieza, con la intención de crear una industria sostenible.",
-   "porQue": "Representa una innovación verde con potencial de reducir el uso de detergentes sintéticos.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "sostenibilidad",
-    "jabón",
-    "startups"
-   ],
-   "importancia": 5,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-09T00:00:08.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "2bfc8d34f01a",
-   "titulo": "Ecuador desmantela banda de narcotráfico que alimentaba cocodrilos con víctimas",
-   "resumen": "Autoridades ecuatorianas confirmaron que una organización criminal utilizaba cuerpos de víctimas para alimentar a cocodrilos en una zona rural, dentro de una operación de seguridad contra las pandillas.",
-   "porQue": "Ilustra la grave violencia vinculada al narcotráfico y sus consecuencias en la seguridad pública.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "ecuador",
-    "pandillas",
-    "violencia"
-   ],
-   "importancia": 5,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-10T10:18:59.000Z",
+   "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-11T04:57:17.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "6853ce7318bb",
-   "titulo": "Mapa revolucionario de la piel humana abre nuevas vías de tratamiento para eczema y psoriasis",
-   "resumen": "Científicos han creado un mapa detallado de las glándulas cutáneas que muestra cómo células inmunitarias rebeldes se refugian en la piel, ofreciendo pistas para terapias dirigidas contra el eczema y la psoriasis.",
-   "porQue": "Podría conducir a tratamientos más eficaces para millones de pacientes con enfermedades dermatológicas.",
+   "id": "b4ec6279128b",
+   "titulo": "El auge de la oficina inteligente: más de 130 empresas automatizan procesos con IA",
+   "resumen": "Un informe de Sifted mapea 134 empresas emergentes europeas dedicadas en exclusiva a sustituir tareas de facturación, cumplimiento y asesoría legal con agentes de inteligencia artificial. El segmento acapara rondas tempranas en un entorno general de repliegue inversor.",
+   "porQue": "Anticipa la transformación definitiva del trabajo administrativo de cuello blanco y la rentabilidad del software corporativo.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "ia",
+    "startups",
+    "software",
+    "productividad"
+   ],
+   "importancia": 6,
+   "fuente": "Sifted",
+   "fuentes": [
+    "Sifted"
+   ],
+   "url": "https://sifted.eu/articles/the-ai-native-back-office-mapped-134-companies-billing-the-hours/",
+   "fecha": "2026-12-11T05:00:38.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c66ff9567f11",
+   "titulo": "La misión Gaia publica el mapa tridimensional de casi 3.000 millones de estrellas",
+   "resumen": "La Agencia Espacial Europea lanzó la cuarta entrega de datos de su telescopio espacial Gaia, midiendo posiciones, velocidades y composiciones químicas estelares con precisión récord. La base de datos permitirá reconstruir colisiones pasadas que moldearon la Vía Láctea.",
+   "porQue": "Abre una nueva era en la astrofísica observacional y en la comprensión de la materia oscura galáctica.",
    "pilar": "global",
    "etiquetas": [
     "ciencia",
-    "eczema",
-    "psoriasis"
+    "espacio",
+    "esa",
+    "astronomia"
    ],
-   "importancia": 5,
-   "fuente": "The Guardian World",
+   "importancia": 6,
+   "fuente": "elDiario.es",
    "fuentes": [
-    "The Guardian World"
+    "elDiario.es"
    ],
-   "url": "https://www.theguardian.com/science/2026/dec/10/human-skin-map-eczema-psoriasis-treatment-glands-rogue-immune-cells",
-   "fecha": "2026-12-10T10:00:25.000Z",
+   "url": "https://www.eldiario.es/spin/mapa-3d-preciso-via-lactea-permite-seguir-movimiento-estrellas-pm_1_13724041.html",
+   "fecha": "2026-12-11T05:30:45.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "42c3edb716d1",
-   "titulo": "La caja negra del Alvia siniestrado confirma que los sistemas de seguridad funcionaron",
-   "resumen": "Tras el accidente del tren Alvia en Adamuz, la investigación muestra que el freno respondió correctamente y que la urgencia se aplicó sin intervención del maquinista, descartando fallos de los sistemas de seguridad.",
-   "porQue": "Aclaración crucial para la confianza del público en el transporte ferroviario español.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "tren",
-    "seguridad",
-    "españa"
-   ],
-   "importancia": 5,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/nacional/caja-negra-alvia-siniestrado-adamuz-muestra-que-su-sistema-seguridad-no-fallo_7071596_0.html",
-   "fecha": "2026-12-10T10:00:05.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ef6a34e0e20d",
-   "titulo": "Grupo Vialterra impulsa la electrificación del transporte público con nuevo proyecto hospitalario",
-   "resumen": "Vialterra, en consorcio con OHLA, presenta el proyecto del mayor hospital de Andalucía en Málaga, incorporando una infraestructura de energía renovable y vehículos eléctricos para el transporte interno.",
-   "porQue": "Ejemplo de inversión verde en infraestructura sanitaria, con potencial de replicación.",
+   "id": "233bb9fa5871",
+   "titulo": "Las bibliotecarias de Barcelona cumplen siete meses en huelga con protestas en Cataluña",
+   "resumen": "El personal de la red de bibliotecas públicas de Barcelona mantiene sus movilizaciones tras siete meses de paros indefinidos en demanda de mejoras contractuales y refuerzo de plantillas. CGT y plataformas laborales convocan nuevas marchas este viernes por toda la comunidad autónoma.",
+   "porQue": "Paraliza un servicio cultural y educativo de proximidad esencial para miles de familias y estudiantes en Barcelona.",
    "pilar": "economia",
    "etiquetas": [
-    "infraestructura",
-    "electrificación",
-    "hospital"
+    "barcelona",
+    "huelga",
+    "cataluña",
+    "cultura"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/espana/catalunya/2026-12-11/las-bibliotecarias-de-barcelona-cumplen-siete-meses-de-huelga-estamos-cansadas-y-hemos-perdido-mucho-dinero-pero-no-vamos-a-dar-ni-un-paso-atras.html",
+   "fecha": "2026-12-11T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "041de079b691",
+   "titulo": "Los neobancos quintuplican su cuota en depósitos en el mercado financiero español",
+   "resumen": "El Banco de España constató que las entidades exclusivamente digitales multiplican su cuota de ahorro gracias a tipos de interés atractivos frente a la gran banca. Sin embargo, su capacidad de conceder crédito aún se mantiene en cotas marginales.",
+   "porQue": "Aumenta la presión competitiva sobre Santander, BBVA y CaixaBank para remunerar el ahorro de los clientes minoristas.",
+   "pilar": "economia",
+   "etiquetas": [
+    "banca",
+    "fintech",
+    "ahorro",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/los-neobancos-multiplican-por-cinco-su-cuota-en-el-mercado-de-depositos.html",
+   "fecha": "2026-12-11T04:25:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "1094f06ca2b9",
+   "titulo": "PP y Vox aceleran su pacto de gobernabilidad entre tensiones por la agenda europea",
+   "resumen": "Las negociaciones entre las cúpulas del PP y Vox avanzan formalmente hacia un programa de investidura compartido en España. No obstante, Santiago Abascal presiona públicamente contra los acuerdos populares con socialistas en Bruselas para fijar sus condiciones en Madrid y Andalucía.",
+   "porQue": "Determina la estabilidad institucional y el rumbo político del próximo Gobierno de España en materia económica y exterior.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "españa",
+    "politica",
+    "pp",
+    "vox"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
+   "fecha": "2026-12-11T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "e7bfe21777e3",
+   "titulo": "Andalucía suprime tres tributos ecológicos y la Oficina de Cambio Climático",
+   "resumen": "El Gobierno andaluz de Moreno Bonilla pactó con Vox la derogación de gravámenes medioambientales y la disolución de su órgano de mitigación climática autonómico. La Junta justificó la medida alegando pérdida de competitividad frente a otras regiones.",
+   "porQue": "Marca un precedente de desmantelamiento institucional de políticas ambientales en una de las zonas de Europa más expuestas a sequías.",
+   "pilar": "global",
+   "etiquetas": [
+    "clima",
+    "andalucia",
+    "medio ambiente",
+    "politica"
+   ],
+   "importancia": 6,
+   "fuente": "El País Clima",
+   "fuentes": [
+    "El País Clima",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/andalucia/2026-12-09/moreno-suprime-tres-impuestos-verdes-y-la-oficina-de-cambio-climatico-que-vox-considera-que-forman-parte-del-fanatismo-climatico.html",
+   "fecha": "2026-12-09T15:24:18.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "24148ee09a99",
+   "titulo": "La visita de Modi a Canadá restablece relaciones tras la crisis diplomática de Trudeau",
+   "resumen": "El primer ministro indio Narendra Modi viajó a Canadá tras la llegada al poder de Mark Carney, priorizando acuerdos de comercio e inversión sobre las acusaciones de espionaje del anterior Ejecutivo canadiense. Ambos países buscan reanimar los lazos económicos bilaterales.",
+   "porQue": "Normaliza los intercambios de dos potencias de la Commonwealth y debilita la persecución a disidentes en suelo occidental.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "india",
+    "canada",
+    "comercio",
+    "diplomacia"
+   ],
+   "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
+   "fecha": "2026-12-11T05:20:11.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "fc7f1d59e15d",
+   "titulo": "El ejército libanés interviene con bengalas ante diez días de protestas de Hezbolá",
+   "resumen": "Efectivos de las fuerzas armadas de Líbano dispersaron concentraciones en Beirut tras cortes de tráfico continuados organizados por simpatizantes de Hezbolá. La parálisis viaria forzó el aplazamiento de las reuniones del gabinete ministerial libanés.",
+   "porQue": "Eleva el riesgo de fractura interna armada en un Líbano que intenta reconstruirse institucionalmente sin caer en la guerra civil.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "libano",
+    "hezbola",
+    "beirut",
+    "protestas"
+   ],
+   "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+   "fecha": "2026-12-11T05:11:05.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "8881b6214266",
+   "titulo": "La reestructuración de Antolin abre la puerta a una fusión con Gestamp",
+   "resumen": "Los tenedores de bonos de Grupo Antolin exigen a la familia propietaria una ampliación de capital urgente para sanear su abultada deuda en el sector de componentes del motor. La situación propicia un acercamiento para una posible absorción por parte de Gestamp Automoción.",
+   "porQue": "Crearía un coloso industrial español de automoción mejor preparado para resistir la competencia del vehículo eléctrico chino.",
+   "pilar": "economia",
+   "etiquetas": [
+    "automocion",
+    "gestamp",
+    "antolin",
+    "empresas"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/opinion/2026-12-11/fusiones-entre-proveedores-del-automovil-y-si-gestamp-absorbe-antolin.html",
+   "fecha": "2026-12-11T04:40:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "fb81d18e2d84",
+   "titulo": "Tendam compra el 65% de la firma Silbon para acelerar su expansión",
+   "resumen": "El grupo propietario de Cortefiel y Women'secret tomó el control mayoritario de la marca andaluza de moda masculina Silbon. La compañía adquirida conservará su sede, centro logístico y dirección en Córdoba para acometer su crecimiento internacional.",
+   "porQue": "Muestra el apetito de los gigantes textiles tradicionales por adquirir firmas nativas de nicho con alta tracción comercial.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "moda",
+    "retail",
+    "tendam",
+    "adquisiciones"
+   ],
+   "importancia": 5,
+   "fuente": "Europa Press Economía",
+   "fuentes": [
+    "Europa Press Economía",
+    "El Español Invertia"
+   ],
+   "url": "https://www.europapress.es/economia/noticia-tendam-cortefiel-womensecret-acuerda-adquisicion-65-firma-moda-andaluza-silbon-20261210171251.html",
+   "fecha": "2026-12-10T16:12:51.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "7324ec742b25",
+   "titulo": "Barcelona busca mantener el veto a las casas de apuestas en barrios vulnerables",
+   "resumen": "El Ayuntamiento de Jaume Collboni llevará a pleno una modificación urbanística para esquivar la anulación judicial del plan de Colau y prohibir locales de juego cerca de colegios. Sin embargo, los grupos de la oposición critican que el nuevo redactado permitirá aperturas en otras áreas de la ciudad.",
+   "porQue": "Reabre el choque sobre la regulación de la ludopatía y la salud pública en las grandes urbes españolas.",
+   "pilar": "economia",
+   "etiquetas": [
+    "barcelona",
+    "urbanismo",
+    "apuestas",
+    "sociedad"
    ],
    "importancia": 5,
    "fuente": "Cinco Días",
    "fuentes": [
     "Cinco Días"
    ],
-   "url": "https://cincodias.elpais.com/extras/2026-12-10/grupo-monbus-anticipa-el-futuro-del-transporte-publico-con-una-ambiciosa-estrategia-de-electrificacion.html",
-   "fecha": "2026-12-10T09:54:04.000Z",
+   "url": "https://elpais.com/espana/catalunya/2026-12-11/barcelona-busca-salvar-el-veto-a-las-casas-de-apuestas-en-los-barrios-vulnerables-pero-abre-la-puerta-en-otras-zonas.html",
+   "fecha": "2026-12-11T04:30:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "aac44579d290",
-   "titulo": "Gestha prevé la prórroga de deducciones fiscales para vehículos eléctricos",
-   "resumen": "El sindicato Gestha estima que el nuevo Gobierno español mantendrá las deducciones del IRPF por compra de coche eléctrico y por mejoras de eficiencia energética, prolongando incentivos clave para la transición ecológica.",
-   "porQue": "Favorece la adopción de tecnologías limpias y afecta al mercado automovilístico español.",
+   "id": "bd1a5c7ed303",
+   "titulo": "El medio rural en Aragón genera empleo pero no logra retener vecinos por falta de casas",
+   "resumen": "Diversas comarcas del interior aragonés incrementaron un 25% su afiliación a la seguridad social en diez años, pero pierden residentes por escasez crítica de viviendas habitables. Los municipios advierten de que la falta de oferta frena la llegada permanente de mano de obra.",
+   "porQue": "Constata que la crisis habitacional española estrangula el repoblamiento de las zonas rurales productivas.",
    "pilar": "economia",
    "etiquetas": [
-    "vehículoseléctricos",
-    "fiscalidad",
-    "españa"
+    "vivienda",
+    "aragon",
+    "empleo",
+    "despoblacion"
    ],
    "importancia": 5,
-   "fuente": "Europa Press Economía",
+   "fuente": "elDiario.es",
    "fuentes": [
-    "Europa Press Economía"
+    "elDiario.es"
    ],
-   "url": "https://www.europapress.es/economia/fiscal-00347/noticia-gestha-cree-nuevo-gobierno-prorrogara-deducciones-vehiculo-electrico-eficiencia-energetica-20261210104311.html",
-   "fecha": "2026-12-10T09:43:11.000Z",
+   "url": "https://www.eldiario.es/aragon/economia/pleno-empleo-casas-medio-rural-aragones-crea-trabajo-deprisa-alojar-habita_1_13726608.html",
+   "fecha": "2026-12-11T05:02:27.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "f60a683961e1",
-   "titulo": "Andalucía aprueba sanciones de hasta 60 000 € contra agresiones a sanitarios",
-   "resumen": "El Parlamento andaluz ha aprobado una norma que impone multas de hasta 60.000 euros a quienes agredan a profesionales sanitarios, con el objetivo de frenar la violencia creciente en el sector.",
-   "porQue": "Refuerza la protección del personal de salud, un factor clave para la calidad del sistema sanitario.",
-   "pilar": "ultima",
+   "id": "ebe94bd823ab",
+   "titulo": "Madrid encabeza las denegaciones de abortos por anomalías médicas complejas",
+   "resumen": "El comité clínico de la Comunidad de Madrid rechaza de forma sistemática interrupciones del embarazo más allá de la semana 22 por malformaciones fetales graves. Muchas pacientes se ven forzadas a trasladarse a hospitales de Barcelona o Bélgica para ejercer el derecho.",
+   "porQue": "Evidencia la inequidad territorial en el acceso a prestaciones sanitarias clave dentro del Sistema Nacional de Salud.",
+   "pilar": "global",
    "etiquetas": [
-    "salud",
-    "andalucia",
-    "violencia"
+    "sanidad",
+    "aborto",
+    "madrid",
+    "derechos"
    ],
    "importancia": 5,
    "fuente": "El País",
    "fuentes": [
     "El País"
    ],
-   "url": "https://elpais.com/espana/andalucia/2026-12-10/andalucia-aprueba-una-norma-para-frenar-las-agresiones-a-profesionales-sanitarios-disparadas-en-los-ultimos-anos.html",
-   "fecha": "2026-12-10T09:30:00.000Z",
+   "url": "https://elpais.com/sociedad/2026-12-11/madrid-es-la-comunidad-que-mas-abortos-complejos-deniega-la-misma-mujer-rechazada-alli-es-aceptada-en-barcelona-o-bruselas.html",
+   "fecha": "2026-12-11T04:30:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "d31f0abc5200",
-   "titulo": "Cataluña se encuentra al inicio de la ola epidémica de gripe estacional",
-   "resumen": "El Servicio Catalán de Salud advierte que la gripe está en fase ascendente y que el pico de contagios se espera alrededor de los Reyes, sin indicios de mayor gravedad respecto a temporadas anteriores.",
-   "porQue": "Impacta la salud pública y la demanda de servicios sanitarios en la región.",
-   "pilar": "ultima",
+   "id": "2b9a99ac7e64",
+   "titulo": "Un centenar de temporeros con empleo duermen al raso en Jaén por falta de alquiler",
+   "resumen": "Trabajadores extranjeros contratados para la recolección de la aceituna en Jaén pernoctan en la calle ante la negativa de los propietarios a alquilarles vivienda. Las ONG de acogida vinculan el fenómeno al aumento del rechazo social y discursos xenófobos.",
+   "porQue": "Pone de relieve la precariedad extrema y el racismo inmobiliario que padece la agricultura estacional en el sur peninsular.",
+   "pilar": "global",
    "etiquetas": [
-    "salud",
-    "gripe",
-    "cataluña"
+    "migracion",
+    "vivienda",
+    "agricultura",
+    "jaen"
    ],
-   "importancia": 4,
-   "fuente": "20minutos",
+   "importancia": 5,
+   "fuente": "El País",
    "fuentes": [
-    "20minutos"
+    "El País"
    ],
-   "url": "https://www.20minutos.es/cataluna/catalunya-esta-inicio-ola-epidemica-gripe-salut-preve-que-pico-llegue-alrededor-reyes_7071598_0.html",
-   "fecha": "2026-12-10T09:46:32.000Z",
+   "url": "https://elpais.com/espana/2026-12-11/unos-100-migrantes-temporeros-con-contrato-duermen-en-la-calle-en-jaen-porque-nadie-les-alquila-una-vivienda.html",
+   "fecha": "2026-12-11T04:30:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "49fc07f5f97a",
-   "titulo": "ChatGPT presenta fallos en su versión web en España",
-   "resumen": "OpenAI ha reconocido incidencias que hacen que el chatbot ChatGPT no funcione correctamente en su plataforma web para usuarios en España, iniciando una investigación interna para su resolución.",
-   "porQue": "Afecta a millones de usuarios y a la percepción de la IA generativa en el mercado español.",
-   "pilar": "tecnologia",
+   "id": "3e87b3c002d6",
+   "titulo": "Una de cada ocho universidades británicas veta a petroleras de sus ferias de empleo",
+   "resumen": "Instituciones académicas del Reino Unido cortaron vínculos con multinacionales de combustibles fósiles y prohibieron sus puestos de captación de talento en los campus. El movimiento estudiantil celebra la medida tras lograr compromisos previos de desinversión financiera.",
+   "porQue": "Dificulta el relevo generacional de ingenieros en las petroleras y acelera el cambio reputacional hacia las renovables.",
+   "pilar": "global",
    "etiquetas": [
-    "chatgpt",
-    "ia",
-    "españa"
-   ],
-   "importancia": 4,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/tecnologia/inteligencia-artificial/chatgpt-no-funciona-espana-chatbot-openai-sufre-fallos-version-web_7071595_0.html",
-   "fecha": "2026-12-10T09:41:16.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8883068e0f80",
-   "titulo": "Incidencia corta el servicio de la L9 de Metro entre Arganda y Rivas Vaciamadrid",
-   "resumen": "Una avería ha interrumpido el tráfico de la línea L9 del Metro de Madrid en el tramo que abarca Arganda del Rey, La Poveda, Rivas Vaciamadrid y Rivas Futura, obligando a los usuarios a buscar alternativas.",
-   "porQue": "Impacta la movilidad de cientos de miles de viajeros diarios en la Comunidad de Madrid.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "metro",
-    "madrid",
-    "incidencia"
-   ],
-   "importancia": 4,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/madrid/interrumpida-l9-metro-madrid-entre-arganda-rey-rivas-futura-por-una-incidencia_7071594_0.html",
-   "fecha": "2026-12-10T09:40:03.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "294e6fde386c",
-   "titulo": "Sánchez aplaza a enero la negociación del presupuesto europeo",
-   "resumen": "El presidente del Consejo Europeo acepta la petición del presidente del Gobierno en funciones de aplazar la discusión presupuestaria a enero, dejando margen a Feijóo para el debate. La decisión se ha formalizado tras intensas conversaciones en las últimas horas.",
-   "porQue": "Afecta directamente a la estabilidad económica y a la planificación financiera de España frente a la Unión Europea.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "españa",
-    "ue",
-    "presupuestos",
-    "economia"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España",
-    "Cinco Días"
-   ],
-   "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
-   "fecha": "2026-12-10T17:28:50.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "c67092453dd8",
-   "titulo": "Dario Amodei, consejero delegado de Anthropic, Persona del Hábito 2026 de Time",
-   "resumen": "La revista Time ha reconocido al cofundador y consejero delegado de Anthropic como Persona del Año 2026. La publicación destaca su contribución crucial al desarrollo de la inteligencia artificial y su papel moderador en el debate ético global.",
-   "porQue": "Refleja el peso central que la inteligencia artificial y sus líderes han adquirido en la sociedad y la geopolítica actual.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "ia",
-    "anthropic",
-    "tecnología",
-    "time"
-   ],
-   "importancia": 7,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia",
-    "elDiario.es"
-   ],
-   "url": "https://www.lavanguardia.com/gente/20261210/11705116/dario-amodei-consejero-delegado-anthropic-elegido-persona-ano-2026-revista-time.html",
-   "fecha": "2026-12-10T16:49:55.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "f3a0e3f78256",
-   "titulo": "Muere un recién nacido de hipotermia por las lluvias torrenciales en Gaza",
-   "resumen": "Cinco personas, incluido un bebé, han muerto en la Franja debido a las condiciones extremadamente precarias en las que sobreviven los desplazados palestinos ante las fuertes tormentas recientes.",
-   "porQue": "Evidencia la crisis humanitaria extrema y la vulnerabilidad de la población civil en zonas de conflicto.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "gaza",
-    "crisis humanitaria",
-    "oriente medio"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-10/muere-un-recien-nacido-de-hipotermia-por-las-lluvias-torrenciales-en-gaza.html",
-   "fecha": "2026-12-10T16:38:21.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "f877b699ff79",
-   "titulo": "Tendam compra el 65% de la firma de sastrería española Silbon",
-   "resumen": "El grupo propietario de Cortefiel y Springfield se ha hecho con una participación mayoritaria de la marca cordobesa en su primera adquisición bajo propiedad emiratí. Silbon mantendrá su marca, sede y equipo directivo.",
-   "porQue": "Representa un movimiento de concentración y expansión relevante en el sector del retail y la moda en España.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "tendam",
-    "silbon",
-    "empresas",
-    "espana"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días"
-   ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-10/tendam-compra-la-firma-de-sastreria-espanola-silbon-su-primera-adquisicion-bajo-propiedad-emirati.html",
-   "fecha": "2026-12-10T16:29:23.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "15a8e6e65324",
-   "titulo": "Putin agita la retórica nuclear y presume de arsenal frente a la OTAN",
-   "resumen": "El presidente ruso ha recurrido a declaraciones desafiantes durante su intervención anual, asegurando poseer más armas nucleares que todos los países de la Alianza Atlántica juntos y acusando a Europa de desviar la atención sobre Ucrania.",
-   "porQue": "Incrementa la tensión geopolítica y los riesgos de seguridad en las fronteras europeas.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "rusia",
-    "otan",
-    "ucrania",
-    "geopolitica"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html",
-   "fecha": "2026-12-10T15:52:19.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "eceef3c89dc0",
-   "titulo": "Inés Fernández-Ordóñez, primera mujer en dirigir la RAE en tres siglos",
-   "resumen": "La filóloga Inés Fernández-Ordóñez ha sido elegida nueva directora de la Real Academia Española (RAE). Se convierte así en la primera mujer en asumir el cargo en los más de tres siglos de historia de la institución, tras imponerse a Juan Luis Cebrián.",
-   "porQue": "Marca un hito histórico al romper una barrera secular de género en una de las instituciones culturales más relevantes del mundo hispanohablante.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "rae",
-    "cultura",
-    "españa",
-    "lengua"
-   ],
-   "importancia": 6,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press",
-    "elDiario.es"
-   ],
-   "url": "https://www.europapress.es/cultura/noticia-ines-fernandez-ordonez-primera-mujer-dirigir-rae-mas-tres-siglos-historia-20261210192210.html",
-   "fecha": "2026-12-10T18:24:56.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "fbba762faa80",
-   "titulo": "Maldivas declara el estado de desastre por dos ciclones 'gemelos' en el Índico",
-   "resumen": "Dos ciclones formados simultáneamente a ambos lados del ecuador en el océano Índico amenazan gravemente a las Maldivas. Las autoridades locales han declarado el estado de desastre ante la previsión de daños catastróficos para la población.",
-   "porQue": "Ilustra el impacto cada vez más extremo y anómalo de los fenómenos meteorológicos asociados al cambio climático en pequeños estados insulares.",
-   "pilar": "ultima",
-   "etiquetas": [
+    "petroleo",
+    "universidad",
     "clima",
-    "maldivas",
-    "catástrofe",
-    "ciclones"
+    "reino unido"
    ],
-   "importancia": 8,
-   "fuente": "20minutos",
+   "importancia": 5,
+   "fuente": "The Guardian World",
    "fuentes": [
-    "20minutos"
+    "The Guardian World"
    ],
-   "url": "https://www.20minutos.es/internacional/dos-ciclones-gemelos-inusualmente-cercanos-se-forman-ambos-lados-ecuador-indico-maldivas-declara-estado-desastre_7071917_0.html",
-   "fecha": "2026-12-10T18:08:20.000Z",
-   "ultimaHora": true,
+   "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
+   "fecha": "2026-12-11T05:00:50.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "e4cd2933a223",
-   "titulo": "El Senado de EE.UU. votaró 'in extremis' una prórroga para evitar el cierre del Gobierno",
-   "resumen": "El líder de la mayoría republicana en el Senado estadounidense, John Thune, ha cedido y aceptado llevar a votación una ley de fondos temporales para evitar el bloqueo administrativo federal justo antes del ultimátum.",
-   "porQue": "Evita temporalmente una parálisis institucional en la primera potencia mundial que habria afectado a millones de trabajadores y servicios esenciales.",
-   "pilar": "ultima",
+   "id": "d4002163cd55",
+   "titulo": "La sucesión de la secretaría general de la ONU centra los contactos en el G20",
+   "resumen": "Emiratos Árabes Unidos intentará recabar respaldos diplomáticos en la próxima cumbre en favor de la candidatura de Lana Nusseibeh para liderar Naciones Unidas. Diversas cancillerías tantean a figuras occidentales para romper el bloqueo entre los miembros del Consejo de Seguridad.",
+   "porQue": "La elección marcará la capacidad de arbitraje multilateral en un mundo crecientemente fragmentado y en guerra.",
+   "pilar": "geopolitica",
    "etiquetas": [
-    "eeuu",
-    "congreso",
-    "economia",
-    "politica"
+    "onu",
+    "diplomacia",
+    "g20",
+    "gobernanza"
    ],
-   "importancia": 8,
-   "fuente": "La Vanguardia",
+   "importancia": 5,
+   "fuente": "The Guardian World",
    "fuentes": [
-    "La Vanguardia"
+    "The Guardian World"
    ],
-   "url": "https://www.lavanguardia.com/internacional/20261210/11705261/senado-ee-uu-votara-manana-evitar-in-extremis-cierre-gobierno.html",
-   "fecha": "2026-12-10T17:56:49.000Z",
-   "ultimaHora": true,
+   "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+   "fecha": "2026-12-11T05:00:47.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "33ec361ae766",
+   "titulo": "El Código de Familia en Marruecos continúa congelado tras dos años de promesas",
+   "resumen": "Colectivos feministas marroquíes reactivan sus protestas bajo el lema 'Mudawana, te espero' por la paralización de la reforma que avaló el rey Mohamed VI. Los sectores conservadores frenan avances en herencia paritaria y erradicación del matrimonio infantil.",
+   "porQue": "El estancamiento legal afecta directamente a millones de mujeres en el principal socio magrebí de España.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "marruecos",
+    "derechos de las mujeres",
+    "magreb",
+    "leyes"
+   ],
+   "importancia": 5,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-11/la-reforma-del-codigo-de-familia-para-las-marroquies-se-estanca-dos-anos-despues-de-haber-sido-avalada-por-mohamed-vi.html",
+   "fecha": "2026-12-11T04:40:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "e72748872f37",
+   "titulo": "Kevin Warsh siembra dudas sobre la futura independencia de la Reserva Federal",
+   "resumen": "Los contactos informales del candidato de Donald Trump a la Fed, Kevin Warsh, despiertan recelos entre analistas financieros por su predisposición a rebajar tipos bajo presión política. Su opacidad comunicativa alimenta el temor a una interferencia directa en la política monetaria.",
+   "porQue": "La pérdida de credibilidad del banco central de EE. UU. dispararía la prima de riesgo y desestabilizaría el dólar.",
+   "pilar": "economia",
+   "etiquetas": [
+    "fed",
+    "trump",
+    "politica monetaria",
+    "dolar"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/opinion/2026-12-11/warsh-apuesta-por-mas-ruido-y-menos-senales.html",
+   "fecha": "2026-12-11T04:40:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "9061098563f8",
+   "titulo": "Los tardígrados podrían sobrevivir un milenio en Marte, según un estudio científico",
+   "resumen": "Investigadores internacionales concluyeron que los tardígrados son capaces de resistir radiación ionizante y el suelo mineral marciano en estado latente durante más de 1.000 años. El hallazgo obliga a replantear protocolos de bioseguridad para no contaminar el planeta rojo.",
+   "porQue": "Impacta en las normativas internacionales de protección planetaria en misiones de exploración tripulada.",
+   "pilar": "global",
+   "etiquetas": [
+    "ciencia",
+    "espacio",
+    "marte",
+    "biologia"
+   ],
+   "importancia": 4,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/spin/mundo-animal/animal-microscopico-sobrevivir-1-000-anos-marte-determinadas-condiciones-pm_1_13723968.html",
+   "fecha": "2026-12-11T05:00:16.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "9403b6d26f50",
+   "titulo": "Bain y Advent lanzan una oferta por el fabricante de motores Melrose",
+   "resumen": "Los gigantes de capital riesgo presentaron una propuesta conjunta para adquirir la compañía aeroespacial británica Melrose. La operación ofrece una desinversión con altas primas a los accionistas ante el ciclo de rearme y demanda de aviación.",
+   "porQue": "Demuestra la avidez del capital privado por controlar componentes críticos en las cadenas de defensa y aviación global.",
+   "pilar": "economia",
+   "etiquetas": [
+    "aeroespacial",
+    "capital riesgo",
+    "fusiones",
+    "industria"
+   ],
+   "importancia": 5,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/opinion/2026-12-11/la-compra-de-melrose-abre-una-via-rapida-a-cielos-mas-despejados.html",
+   "fecha": "2026-12-11T04:40:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "878df04bea2b",
+   "titulo": "Eduardo Camavinga se consolida como eje clave en el centro del campo del Real Madrid",
+   "resumen": "El centrocampista francés afianza su jerarquía táctica en las grandes citas europeas tras superar sus problemas de disciplina y tarjetas en partidos decisivos. Su polivalencia física y posicional lo han convertido en pieza intocable para el esquema blanco.",
+   "porQue": "Asegura el relevo generacional en la medular de uno de los clubes más influyentes del fútbol continental.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "futbol",
+    "real madrid",
+    "champions",
+    "deporte"
+   ],
+   "importancia": 3,
+   "fuente": "El País Deportes",
+   "fuentes": [
+    "El País Deportes"
+   ],
+   "url": "https://elpais.com/deportes/futbol/2026-12-11/camavinga-el-falso-6-que-emergio-del-divan-de-mourinho-de-la-roja-en-munich-a-dominar-al-arsenal.html",
+   "fecha": "2026-12-11T04:30:01.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   }
  ]

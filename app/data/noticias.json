@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-11T05:55:26.362Z",
- "actualizado": "2026-12-11T20:11:51.458Z",
+ "actualizado": "2026-12-11T23:35:19.734Z",
  "modo": "ia",
  "top3": [
   "3b4374a4cbda",
@@ -840,7 +840,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-11/la-ue-sube-los-impuestos-minimos-al-tabaco-y-obliga-a-gravar-los-derivados-de-la-nicotina.html",
    "fecha": "2026-12-11T17:32:46.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -950,6 +950,94 @@
    ],
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
    "fecha": "2026-12-11T19:11:01.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e8b5b48c6257",
+   "titulo": "Ucrania y Rusia apoyan la propuesta de tregua navideña impulsada por Trump",
+   "resumen": "Vladímir Putin y Volodímir Zelenski mantuvieron llamadas independientes con el presidente electo estadounidense Donald Trump para abordar un intercambio de prisioneros. Ambos mandatarios mostraron su respaldo inicial a la propuesta de un alto el fuego temporal durante las festividades de Navidad y Año Nuevo.",
+   "porQue": "Representa el primer indicio formal en meses de una pausa en los combates y abre una vía para negociaciones más amplias.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "eeuu",
+    "tregua"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-11T22:08:16.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7050cc2b7c46",
+   "titulo": "Gadi Eisenkot asume como primer ministro de Israel tras la salida de Netanyahu",
+   "resumen": "Gadi Eisenkot comenzó su mandato como nuevo primer ministro de Israel tras la renuncia de Benjamin Netanyahu al poder. Su primer día en el cargo estuvo marcado por la continuidad de los bombardeos sobre la Franja de Gaza, donde murieron al menos diez civiles.",
+   "porQue": "Supone un relevo histórico en el liderazgo israelí en pleno conflicto regional y redefine la correlación de fuerzas políticas en el país.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "gaza",
+    "netanyahu",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+   "fecha": "2026-12-11T21:41:24.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "ad75139eb30f",
+   "titulo": "Dos muertos en un tiroteo supremacista contra un centro islámico de Milwaukee",
+   "resumen": "Un hombre armado con chaleco táctico e insignias con esvásticas abrió fuego en el Islamic Da'wa Center de Milwaukee, en el estado de Wisconsin. El ataque dejó un fiel fallecido y un herido, mientras que el atacante resultó abatido por otra persona que se encontraba armada en el recinto.",
+   "porQue": "Evidencia un grave repunte de la violencia extremista armada y de delitos de odio religioso en Estados Unidos.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "eeuu",
+    "tiroteo",
+    "crimen de odio",
+    "seguridad"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html",
+   "fecha": "2026-12-11T21:42:47.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "454aea80dd63",
+   "titulo": "Una brecha de seguridad expone millones de pasaportes y visados en seis países",
+   "resumen": "Un investigador de ciberseguridad identificó vulnerabilidades críticas en los sistemas informáticos de inmigración de seis naciones. El fallo dejó al descubierto copias de pasaportes y trámites consulares de millones de ciudadanos, incluidos mandatarios mundiales como Emmanuel Macron y altos ejecutivos tecnológicos.",
+   "porQue": "Compromete gravemente la infraestructura fronteriza digital y expone información sensible a redes de ciberdelincuencia y espionaje internacional.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "privacidad",
+    "hackeo",
+    "geopolitica"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/ciencia-y-tecnolog%C3%ADas/20261211-una-brecha-peligrosa-c%C3%B3mo-terminaron-expuestos-los-pasaportes-de-harry-meghan-macron-y-millones-m%C3%A1s",
+   "fecha": "2026-12-11T21:53:38.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

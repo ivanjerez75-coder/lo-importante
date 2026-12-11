@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-11T05:55:26.362Z",
- "actualizado": "2026-12-11T05:55:26.362Z",
+ "actualizado": "2026-12-11T19:25:01.742Z",
  "modo": "ia",
  "top3": [
   "3b4374a4cbda",
@@ -28,7 +28,7 @@
    ],
    "url": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-10T23:51:09.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -50,7 +50,7 @@
    ],
    "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
    "fecha": "2026-12-11T05:34:49.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Los índices profundizan las pérdidas tras las advertencias contables de gigantes como Nvidia sobre el sobreendeudamiento de sus clientes."
   },
   {
@@ -770,6 +770,122 @@
    "url": "https://elpais.com/deportes/futbol/2026-12-11/camavinga-el-falso-6-que-emergio-del-divan-de-mourinho-de-la-roja-en-munich-a-dominar-al-arsenal.html",
    "fecha": "2026-12-11T04:30:01.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d763712368fc",
+   "titulo": "Trump anuncia un acuerdo con Putin para un alto el fuego navideño en Ucrania",
+   "resumen": "El presidente de EE UU, Donald Trump, ha anunciado un acuerdo con su homólogo ruso, Vladimir Putin, para establecer un alto el fuego en Ucrania dividido en dos etapas: del 31 de diciembre al 2 de enero y del 6 al 8 de enero, acompañado de un intercambio de prisioneros.",
+   "porQue": "Un alto el fuego, aunque sea temporal y limitado a fechas navideñas, supone un raro respiro en una guerra de desgaste con devastador coste humano.",
+   "pilar": "global",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "eeuu",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press",
+    "20minutos"
+   ],
+   "url": "https://www.europapress.es/internacional/noticia-trump-acuerda-putin-alto-fuego-navideno-ucrania-20261211182156.html",
+   "fecha": "2026-12-11T17:38:53.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cfc1e1ccba27",
+   "titulo": "Nvidia sufre una fuerte caída en bolsa y toca mínimos de más de año y medio",
+   "resumen": "Las acciones del gigante tecnológico han llegado a cotizar a 123,88 dólares, borrando las ganancias del año y coincidiendo con las comparecencias de Jensen Huang ante el Congreso de EE UU.",
+   "porQue": "Refleja el nerviosismo de los inversores ante el pinchazo de las valoraciones de la inteligencia artificial y las dudas sobre la sostenibilidad del gasto en la nube.",
+   "pilar": "economia",
+   "etiquetas": [
+    "nvidia",
+    "bolsa",
+    "ia",
+    "tecnologia"
+   ],
+   "importancia": 7,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos",
+    "Europa Press Economía",
+    "El Español Invertia"
+   ],
+   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/nvidia-borra-rally-por-retorno-jensen-huang-llega-tocar-minimos-mas-ano-medio_7072483_0.html",
+   "fecha": "2026-12-11T18:44:33.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "035e25f21239",
+   "titulo": "La UE sube los impuestos mínimos al tabaco y grava los vapeadores",
+   "resumen": "El Consejo de la Unión Europea ha aprobado una revisión fiscal que eleva los gravámenes al tabaco tradicional y obliga por primera vez a tasar los nuevos productos derivados de la nicotina.",
+   "porQue": "Busca unificar criterios fiscales en los Veintisiete y desincentivar el consumo de vapeadores entre los jóvenes mediante la subida de precios.",
+   "pilar": "global",
+   "etiquetas": [
+    "ue",
+    "salud",
+    "impuestos",
+    "tabaco"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-11/la-ue-sube-los-impuestos-minimos-al-tabaco-y-obliga-a-gravar-los-derivados-de-la-nicotina.html",
+   "fecha": "2026-12-11T17:32:46.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "93f460654dcd",
+   "titulo": "Una brecha digital global expone los pasaportes de líderes y empresarios",
+   "resumen": "Un joven pirata informático ha accedido a las solicitudes de visados en sistemas de inmigración de seis países —incluyendo Nigeria, Etiopía y Fiyi—, exponiendo datos de personalidades como Emmanuel Macron, Narendra Modi y Bill Gates.",
+   "porQue": "Pone en evidencia las graves vulnerabilidades de ciberseguridad en las infraestructuras de datos de gobiernos de todo el mundo.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "brecha",
+    "datos",
+    "politica"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-11/una-brecha-digital-en-seis-paises-expone-los-pasaportes-de-lideres-mundiales-miembros-de-la-realeza-europea-y-empresarios-de-ee-uu.html",
+   "fecha": "2026-12-11T17:40:47.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1a92ad393680",
+   "titulo": "Netflix arrebata a sus rivales los derechos de transmisión de los Mundiales de 2030 y 2034",
+   "resumen": "La plataforma de 'streaming' ha cerrado un acuerdo de entre 3.500 y 4.000 millones de dólares para emitir en exclusiva en Estados Unidos los próximos dos Mundiales de fútbol masculino.",
+   "porQue": "Marca un punto de inflexión histórico en la guerra por los derechos deportivos, consolidando la entrada de las grandes tecnológicas en el fútbol en directo.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "netflix",
+    "futbol",
+    "mundial",
+    "negocios"
+   ],
+   "importancia": 7,
+   "fuente": "The Verge",
+   "fuentes": [
+    "The Verge"
+   ],
+   "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
+   "fecha": "2026-12-11T18:49:39.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

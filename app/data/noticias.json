@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-12T14:53:57.050Z",
- "actualizado": "2026-12-12T14:53:57.050Z",
+ "actualizado": "2026-12-12T18:02:16.495Z",
  "modo": "ia",
  "top3": [
   "da40d0efaaea",
@@ -32,15 +32,14 @@
   },
   {
    "id": "73d03c4997c0",
-   "titulo": "Explosiones en una fábrica militar en Serbia dejan 11 muertos y 1.600 heridos",
-   "resumen": "Una serie de fuertes detonaciones destruyó gran parte del complejo industrial de explosivos Prva Iskra, cerca de Belgrado. Los servicios de emergencia confirmaron al menos 11 fallecidos y más de 1.600 heridos por la onda expansiva y el derrumbe de viviendas cercanas. El Gobierno serbio ha evacuado las inmediaciones y no descarta la hipótesis de un sabotaje.",
-   "porQue": "Supone uno de los peores desastres industriales recientes en Europa y tensa la seguridad de la cadena de suministro de armamento.",
+   "titulo": "Al menos 11 muertos y más de 1.600 heridos por explosiones en Serbia",
+   "resumen": "Múltiples detonaciones masivas en una fábrica estatal de explosivos y municiones en Serbia han dejado al menos 11 personas muertas y cerca de 1.700 heridas. Los servicios de emergencia continúan trabajando en la zona afectada y el Gobierno ha señalado que no descarta un sabotaje.",
+   "porQue": "La magnitud del desastre y la hipótesis de sabotaje disparan la alerta de seguridad e inestabilidad en los Balcanes.",
    "pilar": "ultima",
    "etiquetas": [
     "serbia",
-    "explosión",
-    "defensa",
-    "seguridad"
+    "sucesos",
+    "defensa"
    ],
    "importancia": 8,
    "fuente": "El País",
@@ -49,7 +48,7 @@
     "El País Internacional"
    ],
    "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
-   "fecha": "2026-12-12T14:05:06.000Z",
+   "fecha": "2026-12-12T16:37:35.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -149,25 +148,24 @@
   },
   {
    "id": "928f03a7918c",
-   "titulo": "Dimite el primer ministro belga tras encallar el pacto presupuestario",
-   "resumen": "El primer ministro de Bélgica presentó su dimisión ante el rey Felipe después de que fracasaran definitivamente las conversaciones para acordar las cuentas públicas del Estado. La falta de consenso entre las formaciones de la coalición sobre los recortes del déficit ha obligado a prorrogar el presupuesto vigente. El Ejecutivo permanecerá en funciones mientras se abre una nueva ronda de consultas políticas.",
-   "porQue": "Abre un periodo de parálisis institucional en el corazón político de la Unión Europea bajo la presión de las reglas de disciplina fiscal.",
+   "titulo": "El primer ministro belga dimite tras fracasar el pacto presupuestario",
+   "resumen": "El primer ministro de Bélgica, Bart De Wever, ha presentado su dimisión y la de su Gobierno de coalición tras encallar las negociaciones para aprobar un plan de ajuste fiscal de 13.000 millones de euros. El rey ha aceptado la renuncia del Ejecutivo, que continuará en funciones con cuentas prorrogadas.",
+   "porQue": "Abre un periodo de parálisis política e incertidumbre económica en la sede institucional de la Unión Europea.",
    "pilar": "geopolitica",
    "etiquetas": [
     "bélgica",
-    "ue",
-    "presupuesto",
-    "gobierno"
+    "unión europea",
+    "presupuestos"
    ],
-   "importancia": 6,
+   "importancia": 7,
    "fuente": "El País",
    "fuentes": [
     "El País",
     "El País Internacional"
    ],
    "url": "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html",
-   "fecha": "2026-12-12T14:37:08.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-12T15:01:55.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -734,6 +732,49 @@
    "url": "https://www.lavanguardia.com/vida/20261212/11706764/muere-117-anos-persona-mas-vieja-mundo.html",
    "fecha": "2026-12-12T10:20:05.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "2379255af727",
+   "titulo": "Puigdemont reaparece en Cataluña con un acto en el Parlament",
+   "resumen": "El expresidente de la Generalitat Carles Puigdemont ha vuelto a Cataluña casi una década después y ha sido arropado por dirigentes independentistas en el auditorio de la Cámara catalana. La oposición, encabezada por el PP y Vox, ha criticado duramente el regreso y acusa al Gobierno de Sánchez de degradar las instituciones con la Ley de Amnistía.",
+   "porQue": "Marca un punto de inflexión político en Cataluña que tensiona la gobernabilidad autonómica y la estabilidad de la legislatura española.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cataluña",
+    "españa",
+    "puigdemont",
+    "amnistía"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/catalunya/reacciones-vuelta-puigdemont-criticas-golpismo-agradecer-vuelta-normalidad-politica_1_13732257.html",
+   "fecha": "2026-12-12T16:16:47.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6e42f9e2ab14",
+   "titulo": "Al menos 57 muertos en un bombardeo contra una prisión en Yemen",
+   "resumen": "Equipos de rescate han recuperado 16 cadáveres adicionales en un centro de detención de Saada administrado por los hutíes, elevando la cifra de víctimas mortales a 57. Los insurgentes responsabilizan del ataque a la coalición liderada por Arabia Saudí en plena escalada bélica regional.",
+   "porQue": "Empeora la grave crisis humanitaria en el país y aleja cualquier opción de tregua en el conflicto yemení.",
+   "pilar": "global",
+   "etiquetas": [
+    "yemen",
+    "derechos humanos",
+    "oriente medio"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/medio-oriente/20261212-en-directo-hut%C3%ADes-elevan-a-57-los-muertos-por-ataque-atribuido-a-arabia-saudita-en-una-prisi%C3%B3n-en-yemen",
+   "fecha": "2026-12-12T16:34:36.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

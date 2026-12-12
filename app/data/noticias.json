@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-12T14:53:57.050Z",
- "actualizado": "2026-12-12T18:02:16.495Z",
+ "actualizado": "2026-12-12T18:58:34.754Z",
  "modo": "ia",
  "top3": [
   "da40d0efaaea",
@@ -32,23 +32,24 @@
   },
   {
    "id": "73d03c4997c0",
-   "titulo": "Al menos 11 muertos y más de 1.600 heridos por explosiones en Serbia",
-   "resumen": "Múltiples detonaciones masivas en una fábrica estatal de explosivos y municiones en Serbia han dejado al menos 11 personas muertas y cerca de 1.700 heridas. Los servicios de emergencia continúan trabajando en la zona afectada y el Gobierno ha señalado que no descarta un sabotaje.",
-   "porQue": "La magnitud del desastre y la hipótesis de sabotaje disparan la alerta de seguridad e inestabilidad en los Balcanes.",
+   "titulo": "Al menos 11 muertos y más de 1.600 heridos tras explotar una fábrica militar en Serbia",
+   "resumen": "Una serie de detonaciones masivas ha destruido las instalaciones de la empresa estatal Prva Iskra en Baric, cerca de Belgrado. Las autoridades han evacuado a las poblaciones cercanas y el Gobierno serbio investiga las causas sin descartar un posible sabotaje.",
+   "porQue": "Supone uno de los peores desastres industriales recientes en Europa del Este y compromete la infraestructura de suministros de defensa serbia.",
    "pilar": "ultima",
    "etiquetas": [
     "serbia",
-    "sucesos",
-    "defensa"
+    "defensa",
+    "seguridad"
    ],
    "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "El País Internacional"
+    "El País Internacional",
+    "DW Español"
    ],
    "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
-   "fecha": "2026-12-12T16:37:35.000Z",
+   "fecha": "2026-12-12T18:30:37.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -76,14 +77,13 @@
   },
   {
    "id": "a448e0f7a134",
-   "titulo": "El expresidente catalán Pasqual Maragall se encuentra en estado grave",
-   "resumen": "La familia del exalcalde de Barcelona y expresidente de la Generalitat comunicó que su estado de salud ha empeorado sensiblemente en las últimas horas. Maragall, de 85 años y diagnosticado de alzhéimer desde hace casi dos décadas, permanece en su domicilio rodeado de sus allegados, quienes han pedido respeto a su intimidad. Diversas figuras políticas de todo el arco parlamentario han transmitido su apoyo.",
-   "porQue": "Afecta a la figura política clave de la transformación de Barcelona para los Juegos Olímpicos de 1992 y del autogobierno catalán moderno.",
+   "titulo": "El expresidente de la Generalitat Pasqual Maragall, en estado grave",
+   "resumen": "La familia del histórico alcalde de Barcelona y expresidente catalán ha informado de un empeoramiento crítico en su estado de salud. Maragall permanece en su domicilio, tranquilo y acompañado, mientras su entorno ha solicitado el máximo respeto a su intimidad.",
+   "porQue": "Afecta a la figura política clave de los Juegos de 1992 y del autogobierno catalán contemporáneo, con un profundo impacto social e institucional en Cataluña.",
    "pilar": "ultima",
    "etiquetas": [
-    "barcelona",
     "cataluña",
-    "salud",
+    "barcelona",
     "política"
    ],
    "importancia": 7,
@@ -91,26 +91,24 @@
    "fuentes": [
     "El País",
     "Europa Press",
-    "La Vanguardia",
     "elDiario.es",
     "Mundo Deportivo"
    ],
    "url": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html",
-   "fecha": "2026-12-12T13:22:05.000Z",
+   "fecha": "2026-12-12T17:48:52.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "f267dc567549",
-   "titulo": "El Senado de EE. UU. aprueba el presupuesto y esquiva el cierre del Gobierno",
-   "resumen": "La Cámara Alta estadounidense dio luz verde al paquete de gasto público previamente avalado por los representantes, remitiendo el texto a la firma presidencial. La medida garantiza fondos temporales para el funcionamiento ordinario de las agencias federales y congela las disputas partidistas más urgentes. El acuerdo aleja el temido bloqueo administrativo a pocos días de que expire el plazo legal.",
-   "porQue": "Previene un colapso en los servicios públicos estadounidenses y aporta estabilidad operativa a corto plazo a la mayor economía mundial.",
+   "titulo": "El Senado de EE.UU. aprueba los fondos necesarios para evitar el cierre del Gobierno",
+   "resumen": "La Cámara Alta estadounidense ha aprobado in extremis el proyecto de ley presupuestario para mantener operativa la Administración federal. El presidente Trump ha confirmado públicamente la ratificación del texto legislativo, despejando la amenaza inminente de un 'shutdown'.",
+   "porQue": "Evita la paralización de servicios públicos clave, la suspensión de nóminas a funcionarios y la consiguiente volatilidad en los mercados financieros globales.",
    "pilar": "economia",
    "etiquetas": [
     "eeuu",
     "presupuesto",
-    "congreso",
-    "dólar"
+    "trump"
    ],
    "importancia": 7,
    "fuente": "BBC World",
@@ -119,9 +117,9 @@
     "CNBC"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-12T03:54:14.000Z",
-   "ultimaHora": false,
-   "reaccion": "El visto bueno legislativo despeja la incertidumbre fiscal inmediata en Washington, calmando a los mercados ante una eventual parálisis de servicios federales."
+   "fecha": "2026-12-12T18:35:31.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
   },
   {
    "id": "ed0a4b39c060",
@@ -774,6 +772,27 @@
    ],
    "url": "https://www.france24.com/es/medio-oriente/20261212-en-directo-hut%C3%ADes-elevan-a-57-los-muertos-por-ataque-atribuido-a-arabia-saudita-en-una-prisi%C3%B3n-en-yemen",
    "fecha": "2026-12-12T16:34:36.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "25915474f09c",
+   "titulo": "Cae el Gobierno de Bélgica tras la dimisión del primer ministro Bart De Wever",
+   "resumen": "El mandatario flamenco ha presentado su renuncia ante el rey Felipe tras fracasar las negociaciones del presupuesto entre los partidos de la coalición. La falta de consenso sobre los recortes del gasto público ha hecho insostenible el pacto tras meses de tensiones.",
+   "porQue": "Abre un nuevo periodo de parálisis política e inestabilidad institucional en el corazón de la Unión Europea ante la dificultad de articular mayorías.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "bélgica",
+    "unión europea",
+    "política"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/europa/20261212-colapsa-el-gobierno-en-b%C3%A9lgica-el-primer-ministro-dimite-por-falta-de-acuerdo-presupuestario",
+   "fecha": "2026-12-12T18:43:31.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

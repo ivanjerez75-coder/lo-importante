@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-13T06:29:11.050Z",
- "actualizado": "2026-12-13T06:29:11.050Z",
+ "actualizado": "2026-12-13T17:30:03.247Z",
  "modo": "ia",
  "top3": [
   "c0c10bf194a7",
@@ -51,7 +51,7 @@
    ],
    "url": "https://www.europapress.es/catalunya/noticia-expresidente-exalcalde-pasqual-maragall-estado-grave-20261212140848.html",
    "fecha": "2026-12-12T23:58:01.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "La confirmación médica de su gravedad ha movilizado a los líderes de todas las fuerzas políticas e instituciones catalanas."
   },
   {
@@ -774,6 +774,96 @@
    "url": "https://cincodias.elpais.com/opinion/2026-12-13/las-claves-ing-y-caixabank-no-tenian-prisa-por-llegar-a-un-acuerdo-por-cetelem.html",
    "fecha": "2026-12-13T04:40:00.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "518263f1ac90",
+   "titulo": "Israel restablece relaciones diplomáticas con España y reabre su embajada en Irlanda",
+   "resumen": "El nuevo ministro de Asuntos Exteriores israelí, Yair Lapid, anunció el regreso de su embajadora a Madrid y la reapertura de la delegación en Dublín. Pese a la normalización de contactos, Lapid afirmó que no tienen intención de pedir disculpas por sus acciones defensivas.",
+   "porQue": "Reconduce la profunda crisis diplomática abierta con España e Irlanda tras el reconocimiento coordinado del Estado de Palestina.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "españa",
+    "diplomacia"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "elDiario.es",
+    "DW Español"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html",
+   "fecha": "2026-12-13T17:07:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "121400823857",
+   "titulo": "Cinco petroleros sufren daños por minas en el estrecho de Ormuz pese a la escolta de EEUU",
+   "resumen": "Al menos cinco buques cisterna han colisionado con minas marinas en el paso estratégico del estrecho de Ormuz a pesar de la protección naval estadounidense. La oficina británica UKMTO cifra ya en once los ataques a la navegación comercial en la zona en lo que va de diciembre.",
+   "porQue": "Pone en jaque el tránsito del 20% del crudo global y eleva drásticamente el riesgo de un estrangulamiento energético internacional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "petróleo",
+    "oriente medio",
+    "estrecho de ormuz",
+    "comercio"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/cinco-petroleros-chocan-con-minas-estrecho-ormuz-pese-contar-con-escolta-estadounidense_7072850_0.html",
+   "fecha": "2026-12-13T16:33:47.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7c060879e12c",
+   "titulo": "Corea del Norte fija como objetivos prioritarios las bases de misiles de Japón",
+   "resumen": "Pyongyang ha catalogado formalmente como blancos principales de sus armas estratégicas las bases militares niponas situadas en la isla de Hokkaido. El régimen norcoreano responde así, junto a las protestas de Moscú y Pekín, al reciente despliegue de defensas antimisiles por parte de Tokio.",
+   "porQue": "Aumenta la tensión militar en el noreste de Asia y pone a territorio japonés bajo amenaza nuclear directa ante cualquier choque regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "corea del norte",
+    "japón",
+    "defensa",
+    "misiles"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "20minutos",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-13/corea-del-norte-designa-objetivos-principales-de-sus-armas-estrategicas-las-bases-japonesas-de-misiles-de-largo-alcance.html",
+   "fecha": "2026-12-13T17:15:48.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a3466090441f",
+   "titulo": "Serbia investiga un posible sabotaje tras la explosión con 13 muertos y 1.800 heridos",
+   "resumen": "Las autoridades de Belgrado no descartan ninguna hipótesis tras la masiva deflagración en una planta de explosivos en Barič, que ha dejado 13 víctimas mortales y más de 1.800 heridos. El país ha decretado tres días de luto nacional mientras cientos de personas continúan hospitalizadas.",
+   "porQue": "Es una de las catástrofes industriales más graves de la región en décadas y abre sospechas de vulnerabilidad o ataques a la industria de defensa.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "serbia",
+    "seguridad",
+    "defensa"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/internacional/theguardian/serbia-no-descarta-sabotaje-explosion-masiva-13-muertos-1-800-heridos-complejo-industrial_1_13733354.html",
+   "fecha": "2026-12-13T15:59:51.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

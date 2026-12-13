@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-13T06:29:11.050Z",
- "actualizado": "2026-12-13T18:30:43.594Z",
+ "actualizado": "2026-12-13T23:51:03.694Z",
  "modo": "ia",
  "top3": [
   "c0c10bf194a7",
@@ -797,7 +797,7 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html",
    "fecha": "2026-12-13T17:07:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -819,7 +819,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/cinco-petroleros-chocan-con-minas-estrecho-ormuz-pese-contar-con-escolta-estadounidense_7072850_0.html",
    "fecha": "2026-12-13T16:33:47.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -843,7 +843,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-13/corea-del-norte-designa-objetivos-principales-de-sus-armas-estrategicas-las-bases-japonesas-de-misiles-de-largo-alcance.html",
    "fecha": "2026-12-13T17:15:48.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -864,6 +864,95 @@
    ],
    "url": "https://www.eldiario.es/internacional/theguardian/serbia-no-descarta-sabotaje-explosion-masiva-13-muertos-1-800-heridos-complejo-industrial_1_13733354.html",
    "fecha": "2026-12-13T15:59:51.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f2026f444552",
+   "titulo": "Muere Pasqual Maragall, expresidente catalán y artífice de la Barcelona olímpica",
+   "resumen": "Pasqual Maragall ha fallecido este domingo a los 85 años tras casi dos décadas conviviendo con el alzhéimer. El político socialista lideró la transformación de la capital catalana como alcalde entre 1982 y 1997 con los Juegos de 1992 y presidió la Generalitat de 2003 a 2006, periodo en el que impulsó la reforma del Estatut.",
+   "porQue": "Despide a una figura capital de la política catalana y española que redefinió el modelo urbano de Barcelona y el debate territorial.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "barcelona",
+    "cataluña",
+    "política",
+    "obituario"
+   ],
+   "importancia": 8,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "Mundo Deportivo"
+   ],
+   "url": "https://www.lavanguardia.com/politica/20261213/11544272/muere-pasqual-maragall-adios-rebelde.html",
+   "fecha": "2026-12-13T21:48:11.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "0a8b75cb1ddc",
+   "titulo": "EE.UU. niega las acusaciones de Irán sobre daños a petroleros en el estrecho de Ormuz",
+   "resumen": "La Guardia Revolucionaria de Irán afirmó que varios petroleros sufrieron daños e incendios tras chocar contra minas en el estrecho de Ormuz a pesar de contar con escolta estadounidense. El Gobierno de Estados Unidos ha desmentido con rotundidad las declaraciones de Teherán y niega cualquier incidente de este tipo en el paso marítimo.",
+   "porQue": "Cualquier reporte de sabotaje o escalada militar en este cuello de botella amenaza de inmediato la estabilidad de los precios del crudo a escala global.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "petróleo",
+    "irán",
+    "eeuu",
+    "energía"
+   ],
+   "importancia": 7,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/ee-uu-niega-que-petroleros-chocaran-contra-minas-en-ormuz/a-80214184?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-13T22:21:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "17e58f033d78",
+   "titulo": "Arranca la cumbre del G20 de Trump en Miami marcada por vetos y tensiones",
+   "resumen": "Líderes de más de 30 países han comenzado a aterrizar en Miami para la cumbre del G20 organizada bajo la presidencia de Donald Trump. La cita estará marcada por la intervención remota de Vladímir Putin, una reunión bilateral con el mandatario chino Xi Jinping y la ausencia expresa de Volodímir Zelenski, que no fue invitado.",
+   "porQue": "El formato y las exclusiones diseñadas por la Casa Blanca evidencian un giro en los consensos multilaterales y en la gestión de las guerras activas.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "g20",
+    "trump",
+    "geopolítica",
+    "diplomacia"
+   ],
+   "importancia": 8,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261213-el-g20-de-trump-putin-participa-por-zoom-habr%C3%A1-cena-con-xi-y-zelenski-no-est%C3%A1-invitado",
+   "fecha": "2026-12-13T21:26:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "51306408cd0e",
+   "titulo": "El nuevo Gobierno de Israel inicia un giro diplomático para recomponer lazos con Europa",
+   "resumen": "Tras la salida del poder de Benjamin Netanyahu, el nuevo Ejecutivo israelí encabezado por Gadi Eisenkot ha comenzado maniobras diplomáticas para restablecer puentes con la Unión Europea. La presidenta de la Comisión Europea ha celebrado esta nueva disposición al diálogo, en vísperas de que Eisenkot viaje a Washington para coordinarse con Donald Trump.",
+   "porQue": "Supone una reconfiguración de la diplomacia israelí tras meses de aislamiento y tensiones con los aliados occidentales.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "unión europea",
+    "diplomacia",
+    "oriente próximo"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/video/20261213-el-nuevo-gobierno-de-israel-inicia-un-giro-diplom%C3%A1tico-para-recomponer-relaciones-con-europa",
+   "fecha": "2026-12-13T22:31:10.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

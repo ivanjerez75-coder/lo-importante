@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-13T06:29:11.050Z",
- "actualizado": "2026-12-13T17:30:03.247Z",
+ "actualizado": "2026-12-13T18:30:43.594Z",
  "modo": "ia",
  "top3": [
   "c0c10bf194a7",
@@ -778,16 +778,17 @@
   },
   {
    "id": "518263f1ac90",
-   "titulo": "Israel restablece relaciones diplomáticas con España y reabre su embajada en Irlanda",
-   "resumen": "El nuevo ministro de Asuntos Exteriores israelí, Yair Lapid, anunció el regreso de su embajadora a Madrid y la reapertura de la delegación en Dublín. Pese a la normalización de contactos, Lapid afirmó que no tienen intención de pedir disculpas por sus acciones defensivas.",
-   "porQue": "Reconduce la profunda crisis diplomática abierta con España e Irlanda tras el reconocimiento coordinado del Estado de Palestina.",
+   "titulo": "Israel enviará de regreso a su embajadora a España y reabrirá su misión en Irlanda",
+   "resumen": "El nuevo ministro de Asuntos Exteriores israelí, Yair Lapid, ha ordenado restituir la misión diplomática en Madrid y reanudar la operativa de la embajada en Dublín. Lapid puntualizó no obstante que su gabinete no tiene intención de pedir disculpas por sus acciones defensivas.",
+   "porQue": "Inicia la normalización de las relaciones diplomáticas bilaterales tras meses de grave crisis institucional con España.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "israel",
     "españa",
-    "diplomacia"
+    "israel",
+    "diplomacia",
+    "palestina"
    ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "La Vanguardia",
    "fuentes": [
     "La Vanguardia",
@@ -801,15 +802,15 @@
   },
   {
    "id": "121400823857",
-   "titulo": "Cinco petroleros sufren daños por minas en el estrecho de Ormuz pese a la escolta de EEUU",
-   "resumen": "Al menos cinco buques cisterna han colisionado con minas marinas en el paso estratégico del estrecho de Ormuz a pesar de la protección naval estadounidense. La oficina británica UKMTO cifra ya en once los ataques a la navegación comercial en la zona en lo que va de diciembre.",
-   "porQue": "Pone en jaque el tránsito del 20% del crudo global y eleva drásticamente el riesgo de un estrangulamiento energético internacional.",
+   "titulo": "Cinco petroleros sufren daños por minas en el estrecho de Ormuz",
+   "resumen": "Al menos cinco buques petroleros han impactado contra minas en el estrecho de Ormuz a pesar de contar con la escolta naval de Estados Unidos. Las autoridades marítimas británicas alertan de que los incidentes contra el tráfico marítimo en las rutas de la zona se han acelerado este mes.",
+   "porQue": "Pone en riesgo inminente el tránsito por el principal cuello de botella energético del planeta e incrementa la presión militar en la región.",
    "pilar": "geopolitica",
    "etiquetas": [
     "petróleo",
-    "oriente medio",
     "estrecho de ormuz",
-    "comercio"
+    "oriente medio",
+    "eeuu"
    ],
    "importancia": 8,
    "fuente": "20minutos",
@@ -823,9 +824,9 @@
   },
   {
    "id": "7c060879e12c",
-   "titulo": "Corea del Norte fija como objetivos prioritarios las bases de misiles de Japón",
-   "resumen": "Pyongyang ha catalogado formalmente como blancos principales de sus armas estratégicas las bases militares niponas situadas en la isla de Hokkaido. El régimen norcoreano responde así, junto a las protestas de Moscú y Pekín, al reciente despliegue de defensas antimisiles por parte de Tokio.",
-   "porQue": "Aumenta la tensión militar en el noreste de Asia y pone a territorio japonés bajo amenaza nuclear directa ante cualquier choque regional.",
+   "titulo": "Corea del Norte declara como objetivo prioritario las bases de misiles japonesas",
+   "resumen": "Pyongyang ha advertido a Tokio de que rozará una línea roja tras el despliegue de sistemas defensivos en la isla de Hokkaido. El régimen norcoreano ha sumado su protesta a las de Rusia y China, designando estas posiciones niponas como blancos prioritarios de su arsenal estratégico.",
+   "porQue": "Aumenta la tensión bélica en Asia Oriental y agrava el pulso de disuasión militar entre Tokio y sus vecinos.",
    "pilar": "geopolitica",
    "etiquetas": [
     "corea del norte",

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-14T14:18:21.241Z",
- "actualizado": "2026-12-14T14:18:21.241Z",
+ "actualizado": "2026-12-14T19:00:09.244Z",
  "modo": "ia",
  "top3": [
   "43d2bf28115d",
@@ -95,46 +95,50 @@
   },
   {
    "id": "dfc3c1e1bf1d",
-   "titulo": "BP acuerda vender su negocio del Mar del Norte por 3.600 millones de dólares",
-   "resumen": "La petrolera británica BP vende su operación en el Mar del Norte a Serica Energy en una transacción de hasta 3.600 millones de dólares, poniendo fin a 60 años de extracción en la zona.",
-   "porQue": "Marca un giro significativo en la estrategia energética del Reino Unido y afecta la oferta de petróleo y gas en Europa.",
+   "titulo": "BP acuerda salir del mar del Norte por 3.600 millones tras seis décadas",
+   "resumen": "La energética británica BP ha sellado un acuerdo para traspasar sus activos en el mar del Norte por unos 3.600 millones de dólares. El movimiento consuma la salida de la petrolera de los yacimientos británicos tras sesenta años continuados de explotación. La empresa busca concentrar su capital en activos con menores costes operativos y mayor rentabilidad.",
+   "porQue": "Simboliza el declive definitivo de las cuencas petroleras tradicionales en Europa occidental y reabre el debate sobre la soberanía energética del continente.",
    "pilar": "economia",
    "etiquetas": [
-    "bp",
-    "energia",
-    "petroleo"
+    "petróleo",
+    "energía",
+    "reino unido",
+    "empresas"
    ],
    "importancia": 7,
    "fuente": "BBC Business",
    "fuentes": [
     "BBC Business",
-    "CNBC"
+    "CNBC",
+    "The Guardian World"
    ],
    "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-14T12:31:22.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-14T18:19:50.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "22a6fce6075a",
-   "titulo": "El nuevo gabinete israelí aprueba la investigación del ataque del 7 de octubre de 2023",
-   "resumen": "El gabinete de Israel autoriza una comisión para investigar los fallos que permitieron el ataque de Hamas, marcando la primera investigación oficial de este tipo.",
-   "porQue": "Puede generar cambios en la seguridad y política interna de Israel y afectar la dinámica del conflicto regional.",
+   "titulo": "El Gobierno de Israel aprueba investigar los fallos del ataque del 7 de octubre",
+   "resumen": "El nuevo gabinete israelí ha autorizado la apertura de una investigación formal sobre las vulnerabilidades de seguridad que permitieron la ofensiva de Hamás en 2023. Supone la primera indagación estatal impulsada por el Ejecutivo tras meses de resistencia política. El proceso examinará las decisiones de mandos militares, servicios de inteligencia y líderes políticos.",
+   "porQue": "Obligará a asumir responsabilidades de Estado y reconfigurará la política interna israelí en plena posguerra.",
    "pilar": "geopolitica",
    "etiquetas": [
     "israel",
-    "investigacion",
-    "seguridad"
+    "gaza",
+    "oriente medio",
+    "defensa"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World",
-    "Al Jazeera"
+    "Al Jazeera",
+    "The Guardian World"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-14T11:05:12.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-14T16:03:02.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -281,7 +285,7 @@
    ],
    "url": "https://www.20minutos.es/tecnologia/ciberseguridad/microsoft-sufre-caida-mundial-que-ha-pasado-con-azure_7073172_0.html",
    "fecha": "2026-12-14T12:51:28.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -774,6 +778,76 @@
    ],
    "url": "https://www.mundodeportivo.com/futbol/serie-a/20261214/1004262936/oficial-yildiz-juventus.html",
    "fecha": "2026-12-14T13:30:18.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "55fec62b5eb9",
+   "titulo": "El BCE avala el nombramiento de Pablo Hernández de Cos como presidente",
+   "resumen": "El Consejo de Gobierno del Banco Central Europeo ha emitido un dictamen favorable a la candidatura del exgobernador del Banco de España para liderar el organismo. La decisión despeja los trámites institucionales necesarios para consumar el relevo en la cúpula comunitaria. Su llegada situará por primera vez a un español al frente de la máxima autoridad monetaria del continente.",
+   "porQue": "Marcará el rumbo de la política monetaria y el control de los tipos de interés en la eurozona para los próximos años.",
+   "pilar": "economia",
+   "etiquetas": [
+    "bce",
+    "españa",
+    "banca",
+    "tipos de interés"
+   ],
+   "importancia": 8,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press",
+    "20minutos",
+    "Europa Press Economía"
+   ],
+   "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-respalda-nombramiento-pablo-hernandez-cos-presidente-institucion-20261214164758.html",
+   "fecha": "2026-12-14T16:44:38.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a7b772272eb5",
+   "titulo": "Putin condiciona la paz en Ucrania a la legitimidad de Kiev ante el G20",
+   "resumen": "El presidente ruso intervino por vía telemática en la cumbre del G20 en Florida para rechazar que sus tropas mantengan una invasión y exigir elecciones en Ucrania antes de firmar cualquier tratado. Vladímir Putin valoró los contactos con el equipo de Donald Trump, pero mantuvo sus condiciones de máximos para cesar las hostilidades. Varios líderes occidentales exigieron el cese inmediato de los ataques sobre la población civil.",
+   "porQue": "Fija las líneas rojas del Kremlin en un momento crítico de presión diplomática internacional para forzar una tregua.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "rusia",
+    "ucrania",
+    "g20",
+    "geopolítica"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/putin-niega-invasion-ucrania-ante-g20-condiciona-firma-paz-que-kiev-acredite-su-legitimidad_7073395_0.html",
+   "fecha": "2026-12-14T18:45:34.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "79ffb14590d2",
+   "titulo": "Los maquinistas dan el visto bueno a los arreglos del AVE Madrid-Sevilla",
+   "resumen": "El sindicato de maquinistas Semaf ha validado las reparaciones de infraestructura efectuadas por Adif tras verificar que los tramos con limitación de velocidad se han reducido notablemente. Las pruebas técnicas sin pasaje completaron las mediciones de seguridad en el corredor andaluz. La empresa gestora ultima el calendario definitivo para restaurar los servicios habituales de alta velocidad.",
+   "porQue": "Permite reactivar con plenas garantías de servicio y seguridad un corredor crítico para la movilidad de viajeros en toda España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "trenes",
+    "ave",
+    "transporte",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-14/el-sindicato-de-maquinistas-da-por-buenos-los-arreglos-en-la-linea-de-alta-velocidad-madrid-sevilla-antes-de-su-reapertura.html",
+   "fecha": "2026-12-14T16:17:32.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

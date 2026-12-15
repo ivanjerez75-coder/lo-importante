@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-15T11:34:42.785Z",
- "actualizado": "2026-12-15T11:34:42.785Z",
+ "actualizado": "2026-12-15T22:58:00.145Z",
  "modo": "ia",
  "top3": [
   "4d676b64588b",
@@ -28,7 +28,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
    "fecha": "2026-12-15T11:04:20.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -74,7 +74,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-15T04:05:57.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -146,7 +146,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-15/detenido-un-concejal-del-pp-en-ribeira-en-una-nueva-fase-de-la-operacion-de-narcotrafico-de-sito-minanco.html",
    "fecha": "2026-12-15T09:24:39.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -215,7 +215,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-15/adif-reabrira-la-linea-madrid-sevilla-de-alta-velocidad-el-jueves-17-de-diciembre.html",
    "fecha": "2026-12-15T09:20:20.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -261,7 +261,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-15/corea-del-norte-anuncia-un-nuevo-refuerzo-de-su-capacidad-nuclear-ante-las-politicas-militares-hostiles-de-estados-unidos-seul-y-japon.html",
    "fecha": "2026-12-15T08:04:55.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -284,7 +284,7 @@
    ],
    "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-15T04:52:15.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -374,7 +374,7 @@
    ],
    "url": "https://cincodias.elpais.com/companias/2026-12-15/nuek-indra-sufre-un-ciberataque-en-su-plataforma-de-pagos-que-afecta-a-varios-de-sus-clientes.html",
    "fecha": "2026-12-15T11:19:44.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -440,7 +440,7 @@
    ],
    "url": "https://www.eldiario.es/aragon/politica/guardia-civil-entra-instituto-aragones-gestion-ambiental-dia-despues-detener-exdirector_1_13737290.html",
    "fecha": "2026-12-15T11:10:52.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -506,7 +506,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
    "fecha": "2026-12-15T11:02:09.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -594,7 +594,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
    "fecha": "2026-12-15T10:53:25.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -705,6 +705,73 @@
    "url": "https://www.eldiario.es/comunitat-valenciana/europa-suspende-ley-educativa-pp-vox-limitar-ensenanza-valenciano-no-cumplir-compromisos-internacionales_1_13737166.html",
    "fecha": "2026-12-15T10:40:47.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b3385468a2e1",
+   "titulo": "Rusia y Ucrania inician el mayor intercambio de prisioneros de la guerra",
+   "resumen": "Moscú y Kiev han comenzado en Bielorrusia el canje de prisioneros más numeroso desde el inicio de la invasión, fruto de las negociaciones facilitadas por Abu Dabi. La primera fase del intercambio se ha completado este martes tras meses de estancamiento.",
+   "porQue": "Representa el mayor avance humanitario y el primer gesto tangible de distensión entre ambas naciones en meses.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "diplomacia",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-15T21:32:38.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1f8a09de448b",
+   "titulo": "El G20 concluye en EE. UU. con una declaración que elude la guerra en Ucrania",
+   "resumen": "La Casa Blanca ha difundido la declaración final de la cumbre de líderes celebrada en Florida sin incluir ninguna mención al conflicto ucraniano. El texto omite la invasión tras las fricciones generadas entre Washington y sus socios europeos por los contactos con la delegación rusa.",
+   "porQue": "Evidencia la fractura transatlántica y el distanciamiento de la administración estadounidense frente a la posición de sus aliados occidentales.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "g20",
+    "eeuu",
+    "trump",
+    "ucrania"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+   "fecha": "2026-12-15T21:00:08.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "acb7e70e2287",
+   "titulo": "La ONU denuncia casi 300 muertos en una operación policial contra bandas en Haití",
+   "resumen": "El Alto Comisionado de la ONU para los Derechos Humanos ha condenado una batida masiva de las fuerzas de seguridad en Haití que causó cerca de 300 víctimas mortales. La organización internacional ha exigido una investigación urgente sobre la legalidad y la desproporción de las tácticas empleadas.",
+   "porQue": "Agrava la crisis institucional y humanitaria extrema que vive Haití al situar la respuesta armada del Estado bajo sospecha internacional.",
+   "pilar": "global",
+   "etiquetas": [
+    "haití",
+    "onu",
+    "derechos humanos",
+    "seguridad"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-15T21:08:35.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

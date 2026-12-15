@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-15T11:34:42.785Z",
- "actualizado": "2026-12-15T22:58:00.145Z",
+ "actualizado": "2026-12-15T23:55:51.448Z",
  "modo": "ia",
  "top3": [
   "4d676b64588b",
@@ -710,20 +710,19 @@
   {
    "id": "b3385468a2e1",
    "titulo": "Rusia y Ucrania inician el mayor intercambio de prisioneros de la guerra",
-   "resumen": "Moscú y Kiev han comenzado en Bielorrusia el canje de prisioneros más numeroso desde el inicio de la invasión, fruto de las negociaciones facilitadas por Abu Dabi. La primera fase del intercambio se ha completado este martes tras meses de estancamiento.",
-   "porQue": "Representa el mayor avance humanitario y el primer gesto tangible de distensión entre ambas naciones en meses.",
+   "resumen": "Moscú y Kiev han comenzado en Bielorrusia la primera fase del mayor canje de prisioneros desde el inicio del conflicto, pactado previamente en Abu Dabi. La operación incluye a cientos de soldados de ambos bandos tras semanas de discretas gestiones diplomáticas.",
+   "porQue": "Supone el avance diplomático humanitario más significativo entre ambas partes en meses y abre una pequeña vía de interlocución directa.",
    "pilar": "geopolitica",
    "etiquetas": [
     "ucrania",
     "rusia",
-    "diplomacia",
-    "guerra"
+    "guerra",
+    "diplomacia"
    ],
    "importancia": 8,
    "fuente": "BBC World",
    "fuentes": [
-    "BBC World",
-    "Al Jazeera"
+    "BBC World"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-15T21:32:38.000Z",
@@ -754,9 +753,9 @@
   },
   {
    "id": "acb7e70e2287",
-   "titulo": "La ONU denuncia casi 300 muertos en una operación policial contra bandas en Haití",
-   "resumen": "El Alto Comisionado de la ONU para los Derechos Humanos ha condenado una batida masiva de las fuerzas de seguridad en Haití que causó cerca de 300 víctimas mortales. La organización internacional ha exigido una investigación urgente sobre la legalidad y la desproporción de las tácticas empleadas.",
-   "porQue": "Agrava la crisis institucional y humanitaria extrema que vive Haití al situar la respuesta armada del Estado bajo sospecha internacional.",
+   "titulo": "La ONU condena una operación contra bandas en Haití con cerca de 300 muertos",
+   "resumen": "El Alto Comisionado de la ONU para los Derechos Humanos exigió una investigación sobre las tácticas policiales en Haití tras un operativo a gran escala que dejó casi tres centenares de fallecidos. Naciones Unidas denunció excesos graves pese a reconocer la violencia extrema de las bandas.",
+   "porQue": "Alerta sobre el descontrol absoluto y el colapso del estado de derecho en el país caribeño ante intervenciones que derivan en masacres.",
    "pilar": "global",
    "etiquetas": [
     "haití",
@@ -771,6 +770,72 @@
    ],
    "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-15T21:08:35.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4cc6ac67421f",
+   "titulo": "El Congreso de EE. UU. bloquea la ley de gasto en defensa de 1,14 billones",
+   "resumen": "Una división interna en el Partido Republicano ha impedido la aprobación del colosal presupuesto militar en la Cámara de Representantes. El bloqueo pone en riesgo por primera vez en 65 años la aprobación de una legislación clave para la seguridad nacional.",
+   "porQue": "Paraliza los fondos de la mayor maquinaria bélica del mundo y exhibe la debilidad del liderazgo legislativo conservador en Washington.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "congreso",
+    "defensa",
+    "presupuesto"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+   "fecha": "2026-12-15T23:23:42.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f9042e025da8",
+   "titulo": "La UE busca prohibir el uso de IA para despedir o sancionar trabajadores",
+   "resumen": "Las instituciones comunitarias han puesto sobre la mesa una propuesta para vetar que las empresas utilicen herramientas de inteligencia artificial para disciplinar o cesar a sus empleados. La iniciativa legislativa incluye además la consagración europea del derecho a la desconexión.",
+   "porQue": "Fija un precedente regulatorio pionero sobre los límites éticos de la automatización en el ámbito laboral frente al poder corporativo.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ue",
+    "ia",
+    "empleo",
+    "regulación"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+   "fecha": "2026-12-15T23:29:56.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "244b9197c2f1",
+   "titulo": "Allstate confirma que su apagón tecnológico fue causado por ciberataques con IA",
+   "resumen": "La aseguradora estadounidense admitió finalmente que la caída masiva de sus servicios fue fruto de una ofensiva cibernética ejecutada mediante sistemas de inteligencia artificial. La empresa sigue investigando el alcance real de la intrusión aunque descarta pérdidas financieras críticas.",
+   "porQue": "Confirma el salto operativo hacia ciberataques sofisticados dirigidos por IA contra infraestructuras del sector financiero corporativo.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "ia",
+    "empresas",
+    "seguros"
+   ],
+   "importancia": 6,
+   "fuente": "TechCrunch",
+   "fuentes": [
+    "TechCrunch"
+   ],
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "fecha": "2026-12-15T23:48:41.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

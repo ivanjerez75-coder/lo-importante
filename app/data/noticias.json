@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-16T06:00:27.196Z",
- "actualizado": "2026-12-16T15:01:18.981Z",
+ "actualizado": "2026-12-16T17:20:26.418Z",
  "modo": "ia",
  "top3": [
   "bfeb3d0e77ae",
@@ -863,6 +863,99 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-16/el-reino-unido-fija-una-tasa-universal-de-180-euros-al-ano-para-financiar-la-bbc.html",
    "fecha": "2026-12-16T14:28:12.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "b0cc7d9c9e9f",
+   "titulo": "Israel mata a dos cascos azules de la ONU en un ataque en el sur de Siria",
+   "resumen": "Un bombardeo de artillería israelí ha alcanzado un puesto de la misión de paz de la ONU (UNDOF) en el sur de Siria, provocando la muerte de dos militares nepalíes y heridas a otros doce. El ejército israelí ha atribuido el ataque a un error durante un operativo en el territorio.",
+   "porQue": "Eleva de forma crítica la tensión internacional sobre la zona de seguridad de facto impuesta por Israel en territorio sirio tras la caída de Asad.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "siria",
+    "onu",
+    "oriente próximo"
+   ],
+   "importancia": 8,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "elDiario.es"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261216/11710261/israel-mata-error-dos-cascos-azules-onu-operativo-siria-ocupa.html",
+   "fecha": "2026-12-16T16:01:23.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "123c53213510",
+   "titulo": "La Fiscalía Europea pide levantar la inmunidad de Buxadé por presunto fraude",
+   "resumen": "El organismo judicial europeo ha remitido una petición formal a la Eurocámara para retirar la inmunidad al eurodiputado de Vox Jorge Buxadé. La investigación indaga supuestos delitos de malversación y fraude de fondos públicos comunitarios en la actividad del grupo parlamentario.",
+   "porQue": "Abre la puerta a una causa penal directa en Europa contra una de las figuras de mayor peso orgánico en Vox.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "vox",
+    "justicia",
+    "parlamento europeo",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+   "fecha": "2026-12-16T16:36:04.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e9debde44203",
+   "titulo": "La banca pide renovar medio millón de tarjetas por la brecha en Redsys",
+   "resumen": "Las entidades bancarias españolas han comenzado a reclamar a los usuarios afectados que renueven sus tarjetas tras la filtración de datos de 500.000 clientes ocurrida durante el Black Friday. El sector asegura haber contenido el impacto del fallo de seguridad en la plataforma Redsys.",
+   "porQue": "Busca blindar el sistema de pagos nacional ante el riesgo de fraudes masivos y suplantaciones a gran escala.",
+   "pilar": "economia",
+   "etiquetas": [
+    "ciberseguridad",
+    "banca",
+    "redsys",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/economia/2026-12-16/la-banca-recomienda-a-los-clientes-afectados-por-el-ciberataque-que-renueven-sus-tarjetas.html",
+   "fecha": "2026-12-16T16:36:21.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f1f82a8a2f79",
+   "titulo": "El Supremo de EE. UU. revisará el recurso de Trump por el caso Carroll",
+   "resumen": "El Tribunal Supremo estadounidense ha acordado tramitar la apelación de Donald Trump contra la sentencia que le obliga a pagar 83 millones de dólares por difamar a la escritora E. Jean Carroll. La corte analizará si sus declaraciones de 2019 estaban protegidas por inmunidad presidencial.",
+   "porQue": "Fijará los límites jurídicos de la protección institucional de los presidentes frente a litigios civiles por difamación.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "trump",
+    "justicia",
+    "supremo"
+   ],
+   "importancia": 6,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "CNBC"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-16T17:04:36.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-16T06:00:27.196Z",
- "actualizado": "2026-12-16T14:19:11.838Z",
+ "actualizado": "2026-12-16T15:01:18.981Z",
  "modo": "ia",
  "top3": [
   "bfeb3d0e77ae",
@@ -775,6 +775,94 @@
    ],
    "url": "https://www.lavanguardia.com/economia/20261216/11710126/inditex-destrona-lvmh-bolsa-decada.html",
    "fecha": "2026-12-16T13:21:48.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "09926e652ab2",
+   "titulo": "EE.UU. y aliados intercambian más de 2.000 prisioneros entre Rusia y Ucrania",
+   "resumen": "Los enviados estadounidenses Kushner y Witkoff asistieron al mayor intercambio de prisioneros de la guerra, con más de 2.000 combatientes liberados en Bielorrusia entre el martes y miércoles. Es el mayor canje desde el inicio del conflicto en 2022.",
+   "porQue": "Reduce la presión humanitaria y abre una posible vía de negociación en la contienda.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "ukrania",
+    "rusia",
+    "prisioneros",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-16T14:22:58.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6a14378bce86",
+   "titulo": "El Constitucional amnistía a Puigdemont, Comín y Puig tras perdón del Supremo",
+   "resumen": "El Tribunal Constitucional ha declarado amnistiados a Carles Puigdemont, Jordi Comín y Joaquim Puig, tras la aplicación del perdón legal por parte del Tribunal Supremo. Los tres habían sido procesados por rebelión durante nueve años sin llegar a ser detenidos.",
+   "porQue": "Marca un cambio decisivo en la política catalana y abre precedentes legales para futuros casos de rebelión.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cataluña",
+    "justicia",
+    "política"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/2026-12-16/el-constitucional-da-por-amnistiados-a-puigdemont-comin-y-puig-despues-de-que-el-supremo-les-aplicara-el-perdon-legal.html",
+   "fecha": "2026-12-16T13:38:25.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "104371314a09",
+   "titulo": "Erdogan afirma que crece la voluntad política para reincorporar a Turquía el programa F‑35",
+   "resumen": "El presidente turco anunció que hay un impulso político creciente para que Turquía vuelva a participar del programa de cazas furtivos F‑35, tras su exclusión en 2019. La declaración se produce mientras EE. UU. y sus aliados discuten la expansión del programa en Europa.",
+   "porQue": "Podría alterar el equilibrio militar en la región y afectar a la industria de defensa global.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "turquía",
+    "f-35",
+    "defensa",
+    "geopolítica"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+   "fecha": "2026-12-16T14:16:44.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4e40ce0c8b7f",
+   "titulo": "Reino Unido fija tasa universal de 180 € al año para financiar la BBC",
+   "resumen": "El Gobierno británico ha anunciado una tasa anual de 180 euros para todos los hogares, sustituyendo el antiguo canon televisivo. La medida busca garantizar la sostenibilidad financiera de la BBC ante la caída de los ingresos publicitarios.",
+   "porQue": "Podría servir de modelo para la financiación de medios públicos en Europa y afecta a la independencia informativa.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "reino unido",
+    "bbc",
+    "financiación"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-16/el-reino-unido-fija-una-tasa-universal-de-180-euros-al-ano-para-financiar-la-bbc.html",
+   "fecha": "2026-12-16T14:28:12.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

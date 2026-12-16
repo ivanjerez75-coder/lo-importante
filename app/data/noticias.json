@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-16T06:00:27.196Z",
- "actualizado": "2026-12-16T06:00:27.196Z",
+ "actualizado": "2026-12-16T14:19:11.838Z",
  "modo": "ia",
  "top3": [
   "bfeb3d0e77ae",
@@ -29,7 +29,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-16/repsol-recibe-petroleo-de-venezuela-al-mayor-ritmo-en-25-anos-en-plena-ofensiva-de-feijoo-contra-delcy-rodriguez.html",
    "fecha": "2026-12-16T04:45:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -351,7 +351,7 @@
    ],
    "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-16T01:17:25.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "El gobierno interino consolida su estrategia de distensión interna tras relanzar los suministros petroleros hacia Occidente."
   },
   {
@@ -396,7 +396,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-16T05:53:15.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -683,6 +683,99 @@
    "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html",
    "fecha": "2026-12-16T04:07:30.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "36a2ed01bc6a",
+   "titulo": "Los transportistas aplazan la huelga de Navidad a un paro indefinido el 15 de enero",
+   "resumen": "CCOO ha cancelado el paro navideño previsto tras la primera reunión de la comisión de evaluación sobre los coeficientes reductores de jubilación, pero el sector mantiene una huelga indefinida a partir del 15 de enero.",
+   "porQue": "Afecta directamente a la cadena de suministro y al transporte de mercancías en fechas clave y de cara al inicio de año.",
+   "pilar": "economia",
+   "etiquetas": [
+    "transporte",
+    "huelga",
+    "economia",
+    "empleo"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+   "fecha": "2026-12-16T12:03:11.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e5eff95f6c12",
+   "titulo": "Bruselas lleva a España ante la justicia europea por la temporalidad pública",
+   "resumen": "La Comisión Europea ha decidido llevar a España ante el Tribunal de Justicia de la UE por considerar que su normativa sobre el trabajo de duración determinada en el sector público incumple las directrices comunitarias.",
+   "porQue": "Supone un toque de atención jurídico e institucional de gran calado para el Estado sobre la precariedad laboral en las administraciones.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ue",
+    "empleo",
+    "espana",
+    "justicia"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press",
+    "elDiario.es",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/economia/2026-12-16/bruselas-lleva-a-espana-ante-la-justicia-europea-por-el-abuso-de-temporalidad-en-el-sector-publico.html",
+   "fecha": "2026-12-16T13:10:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "14809ebff02b",
+   "titulo": "Cuatro estados de EE UU demandan a gigantes de la IA por riesgos de seguridad",
+   "resumen": "Los fiscales generales de Kentucky, Nuevo México, Nuevo Hampshire y Rhode Island han presentado una demanda conjunta contra OpenAI, Anthropic, Google, Meta y SpaceX para frenar desarrollos de IA considerados peligrosos.",
+   "porQue": "Abre un nuevo frente judicial y regulatorio de gran envergadura contra el sector tecnológico por la seguridad de sus modelos avanzados.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "regulacion",
+    "eeuu",
+    "seguridad"
+   ],
+   "importancia": 8,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "fecha": "2026-12-16T13:53:45.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4a73a34d296f",
+   "titulo": "Inditex destrona a LVMH y se corona como la mayor empresa de moda en Bolsa en Europa",
+   "resumen": "El gigante textil español ha superado la capitalización bursátil de la firma de lujo francesa tras casi una década de dominio de LVMH en los mercados europeos.",
+   "porQue": "Marca un hito histórico para la economía española al aupar a su mayor empresa al primer puesto del sector textil a nivel europeo.",
+   "pilar": "economia",
+   "etiquetas": [
+    "inditex",
+    "bolsa",
+    "economia",
+    "espana"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/economia/20261216/11710126/inditex-destrona-lvmh-bolsa-decada.html",
+   "fecha": "2026-12-16T13:21:48.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

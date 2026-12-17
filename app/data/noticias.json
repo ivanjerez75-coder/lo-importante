@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-17T05:57:33.945Z",
- "actualizado": "2026-12-17T10:36:13.970Z",
+ "actualizado": "2026-12-17T13:14:34.506Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
@@ -120,7 +120,7 @@
    ],
    "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
    "fecha": "2026-12-17T05:24:42.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -141,7 +141,7 @@
    ],
    "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
    "fecha": "2026-12-17T05:38:40.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -392,7 +392,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo.html",
    "fecha": "2026-12-17T05:49:57.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -883,7 +883,7 @@
    ],
    "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-subira-tipos-interes-275-reunion-jueves-analistas-20261217081116.html",
    "fecha": "2026-12-17T07:11:16.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -973,6 +973,118 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-17T09:33:39.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "27427c827bd2",
+   "titulo": "La UE multa a TikTok con 1.900 millones de euros por el diseño adictivo de su plataforma",
+   "resumen": "La Comisión Europea ha impuesto una sanción récord de 1.910 millones de euros a TikTok bajo la Ley de Servicios Digitales. Bruselas concluye que la red social no evaluó ni mitigó los perjuicios sobre la salud física y mental de los usuarios, en especial de los menores. La matriz china de la aplicación ha anunciado que recurrirá la decisión ante los tribunales comunitarios.",
+   "porQue": "Marca un precedente global histórico al penalizar económicamente los algoritmos de retención adictiva de las grandes tecnológicas.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "tiktok",
+    "unión europea",
+    "regulación",
+    "redes sociales"
+   ],
+   "importancia": 8,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es",
+    "Mundo Deportivo"
+   ],
+   "url": "https://www.eldiario.es/tecnologia/bruselas-impone-multa-record-1-900-millones-tiktok-impacto-perjudicial-diseno-adictivo_1_13741506.html",
+   "fecha": "2026-12-17T12:11:53.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f1f1e2df6723",
+   "titulo": "El TPI dicta órdenes de arresto contra dos altos mandos militares de Venezuela",
+   "resumen": "La Corte Penal Internacional emitió sus dos primeras órdenes de captura contra los mandos militares Iván Hernández Dala y Alexander Granko Arteaga por presuntos crímenes de lesa humanidad. Los jueces consideran que ambos formaron parte del aparato estatal de contrainteligencia destinado a reprimir y neutralizar a la oposición política. Es la primera medida penal individualizada del tribunal de La Haya contra la cúpula de seguridad venezolana.",
+   "porQue": "Sitúa por primera vez a la cúpula operativa del aparato de seguridad venezolano bajo busca y captura penal internacional vinculante.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "venezuela",
+    "tpi",
+    "derechos humanos",
+    "justicia"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
+   "fecha": "2026-12-17T11:01:29.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "ab0a144e5ac1",
+   "titulo": "Bruselas autoriza 21.322 millones para España pero congela 1.555 millones por incumplimientos",
+   "resumen": "La Comisión Europea dio luz verde a la mayor parte del nuevo tramo de fondos de recuperación para España, pero suspendió 1.555 millones de euros por siete hitos pendientes. Entre los compromisos no alcanzados figuran la tramitación de la ley de lobbies y mejoras en la contratación de pulseras antimaltrato. El Ejecutivo español dispone de dos meses para subsanar las objeciones antes de la pérdida definitiva de los fondos.",
+   "porQue": "Condiciona una suma sustancial de inversión pública a la capacidad del Gobierno para sacar adelante reformas legislativas atascadas.",
+   "pilar": "economia",
+   "etiquetas": [
+    "fondos europeos",
+    "españa",
+    "economía"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html",
+   "fecha": "2026-12-17T12:49:49.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cbc031ab0601",
+   "titulo": "El Senado de Filipinas destituye e inhabilita a la vicepresidenta Sara Duterte",
+   "resumen": "La Cámara alta filipina, constituida en tribunal de juicio político, aprobó la destitución de Sara Duterte tras declararla culpable de fraude y enriquecimiento ilícito. La sentencia la veta de por vida para el ejercicio de cualquier cargo público, cerrando su aspiración a la presidencia en 2028. La resolución consuma la fractura absoluta entre la dinastía Duterte y el clan del actual mandatario Ferdinand Marcos Júnior.",
+   "porQue": "Reordena el tablero de poder en un enclave estratégico del Indopacífico al liquidar a la principal líder de la oposición institucional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "filipinas",
+    "sara duterte",
+    "geopolítica"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional",
+    "DW Español"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html",
+   "fecha": "2026-12-17T12:28:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8882a8beef50",
+   "titulo": "Trump veta a última hora la ley para desclasificar los archivos del caso Epstein",
+   "resumen": "Donald Trump ejerció su derecho de veto minutos antes de que expirara el plazo de promulgación de la ley que obligaba a publicar todos los registros federales sobre Jeffrey Epstein. El mandatario justificó la decisión alegando vicios de inconstitucionalidad en el texto. La Cámara de Representantes y el Senado tienen previsto votar este mismo jueves para intentar invalidar el veto mediante una mayoría de dos tercios.",
+   "porQue": "Desata un enfrentamiento institucional inmediato entre la Casa Blanca y el Congreso por el control de información altamente sensible sobre las élites del país.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "estados unidos",
+    "trump",
+    "congreso"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
+   "fecha": "2026-12-17T11:32:34.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

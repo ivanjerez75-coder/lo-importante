@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-16T06:00:27.196Z",
- "actualizado": "2026-12-16T17:20:26.418Z",
+ "actualizado": "2026-12-17T00:09:27.564Z",
  "modo": "ia",
  "top3": [
   "bfeb3d0e77ae",
@@ -706,7 +706,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
    "fecha": "2026-12-16T12:03:11.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -731,7 +731,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-16/bruselas-lleva-a-espana-ante-la-justicia-europea-por-el-abuso-de-temporalidad-en-el-sector-publico.html",
    "fecha": "2026-12-16T13:10:10.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -753,7 +753,7 @@
    ],
    "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
    "fecha": "2026-12-16T13:53:45.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -775,7 +775,7 @@
    ],
    "url": "https://www.lavanguardia.com/economia/20261216/11710126/inditex-destrona-lvmh-bolsa-decada.html",
    "fecha": "2026-12-16T13:21:48.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -797,7 +797,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-16T14:22:58.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -819,7 +819,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-16/el-constitucional-da-por-amnistiados-a-puigdemont-comin-y-puig-despues-de-que-el-supremo-les-aplicara-el-perdon-legal.html",
    "fecha": "2026-12-16T13:38:25.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -841,7 +841,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
    "fecha": "2026-12-16T14:16:44.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -863,7 +863,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-16/el-reino-unido-fija-una-tasa-universal-de-180-euros-al-ano-para-financiar-la-bbc.html",
    "fecha": "2026-12-16T14:28:12.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -886,7 +886,7 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261216/11710261/israel-mata-error-dos-cascos-azules-onu-operativo-siria-ocupa.html",
    "fecha": "2026-12-16T16:01:23.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -910,7 +910,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
    "fecha": "2026-12-16T16:36:04.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -933,7 +933,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-16/la-banca-recomienda-a-los-clientes-afectados-por-el-ciberataque-que-renueven-sus-tarjetas.html",
    "fecha": "2026-12-16T16:36:21.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -956,6 +956,120 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-16T17:04:36.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "08c23a4e1074",
+   "titulo": "La UE ratifica a Hernández de Cos como próximo presidente del BCE",
+   "resumen": "El Consejo Europeo ha formalizado el nombramiento del exgobernador del Banco de España, Pablo Hernández de Cos, como próximo presidente del Banco Central Europeo (BCE). Recontratado para suceder a Christine Lagarde a partir del próximo mes de febrero.",
+   "porQue": "Sitúa a un español al frente de la máxima autoridad monetaria de la zona euro en un momento económico clave.",
+   "pilar": "economia",
+   "etiquetas": [
+    "bce",
+    "economia",
+    "europa",
+    "espana"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
+   "fecha": "2026-12-16T21:47:27.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c9c142a42ed5",
+   "titulo": "El Consejo Europeo respalda a Ucrania tras el distanciamiento de EE UU",
+   "resumen": "Los líderes de la Unión Europea han mostrado un apoyo inquebrantable a Ucrania en una cumbre en Bruselas con Volodímir Zelenski. El encuentro llega marcado por las tensiones geopolíticas y la reciente postura de la administración estadounidense.",
+   "porQue": "Mantiene el compromiso europeo con la defensa ucraniana ante la incertidumbre sobre el papel de Estados Unidos.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "ue",
+    "bruselas",
+    "zelenski"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-16/el-consejo-europeo-despliega-su-apoyo-total-a-ucrania-tras-el-desplante-de-trump-en-miami.html",
+   "fecha": "2026-12-16T23:36:11.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9b9fdc252d54",
+   "titulo": "Dos cascos azules mueren en un ataque israelí en los Altos del Golán",
+   "resumen": "Dos soldados de la ONU de nacionalidad nepalí han fallecido tras un ataque israelí contra una posición en los Altos del Golán. Israel ha calificado el suceso de involuntario y ha anunciado una investigación oficial.",
+   "porQue": "Agrava las tensiones internacionales y expone la vulnerabilidad de las misiones de paz de la ONU en zonas de conflicto.",
+   "pilar": "global",
+   "etiquetas": [
+    "onu",
+    "israel",
+    "golán",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "ONU Noticias",
+   "fuentes": [
+    "ONU Noticias",
+    "BBC Mundo"
+   ],
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542307",
+   "fecha": "2026-12-16T23:28:39.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7d8e6263ba28",
+   "titulo": "El Senado de EE UU aprueba vetar los fabricantes de coches chinos",
+   "resumen": "La Cámara alta estadounidense ha aprobado un proyecto de ley para restringir drásticamente los vehículos conectados y la tecnología vinculada a China y otros adversarios extranjeros.",
+   "porQue": "Intensifica la guerra comercial tecnológica entre las dos grandes potencias globales.",
+   "pilar": "economia",
+   "etiquetas": [
+    "eeuu",
+    "china",
+    "automocion",
+    "tecnologia"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "fecha": "2026-12-16T23:54:43.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "dad2b631019f",
+   "titulo": "El Congreso argentino aprueba la controvertida reforma electoral de Milei",
+   "resumen": "La Cámara de Diputados de Argentina ha dado luz verde al nuevo régimen electoral impulsado por Javier Milei con 139 votos a favor y 113 en contra. La normativa suspende las primarias y permite la financiación privada en las campañas.",
+   "porQue": "Modifica profundamente las reglas del juego político argentino a menos de un año de los próximos comicios.",
+   "pilar": "global",
+   "etiquetas": [
+    "argentina",
+    "milei",
+    "politica",
+    "elecciones"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html",
+   "fecha": "2026-12-16T22:11:05.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

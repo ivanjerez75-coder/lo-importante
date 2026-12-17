@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-17T05:57:33.945Z",
- "actualizado": "2026-12-17T09:45:25.868Z",
+ "actualizado": "2026-12-17T10:36:13.970Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
@@ -231,7 +231,7 @@
    ],
    "url": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-17T04:20:45.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -820,17 +820,17 @@
   },
   {
    "id": "9a607be66635",
-   "titulo": "La Fiscalía Europea entra en la sede de Vox por presunto fraude",
-   "resumen": "La Fiscalía Europea, con el apoyo de la Policía Nacional y la UDEF, ha registrado la sede de Vox en busca de documentación. La investigación indaga si el eurodiputado Jorge Buxadé cometió delitos de fraude, malversación y falsedad documental con los fondos de asistentes en el Parlamento Europeo.",
-   "porQue": "Afecta directamente a la financiación y la legalidad de un partido político con representación clave en el panorama nacional.",
-   "pilar": "economia",
+   "titulo": "La Fiscalía Europea registra la sede de Vox por presunto desvío de fondos",
+   "resumen": "Agentes de la Policía Nacional han entrado en la sede central de Vox en Madrid a petición de la Fiscalía Europea para recabar documentación societaria y laboral. La investigación examina posibles irregularidades en contratos vinculados al eurodiputado Jorge Buxadé.",
+   "porQue": "Supone un golpe judicial e institucional de alcance comunitario para la formación de cara a la fiscalización del uso de fondos europeos.",
+   "pilar": "ultima",
    "etiquetas": [
     "vox",
-    "corrupción",
-    "ue",
-    "españa"
+    "fiscalía europea",
+    "españa",
+    "justicia"
    ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "El País",
    "fuentes": [
     "El País",
@@ -883,6 +883,96 @@
    ],
    "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-subira-tipos-interes-275-reunion-jueves-analistas-20261217081116.html",
    "fecha": "2026-12-17T07:11:16.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "0da7d58ef7eb",
+   "titulo": "Trump veta la ley que obligaba a desclasificar los archivos del caso Epstein",
+   "resumen": "Donald Trump ha vetado in extremis la iniciativa aprobada por el Congreso que exigía al Gobierno estadounidense publicar más expedientes vinculados a Jeffrey Epstein. La legislación contaba con un amplio respaldo bipartidista en ambas cámaras.",
+   "porQue": "Abre una confrontación directa entre el Ejecutivo y el Capitolio, que ahora deberá someter a votación si reúne los dos tercios necesarios para anular el veto.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "trump",
+    "epstein",
+    "congreso"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo",
+    "France 24 ES"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-17T09:21:36.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "29a0ed34d898",
+   "titulo": "Rusia y Países Bajos abren una crisis diplomática por un presunto sabotaje",
+   "resumen": "Moscú ha amenazado con graves consecuencias a Países Bajos tras la publicación de informaciones que apuntan a una operación encubierta con otros cinco países. El Ejecutivo neerlandés ha contestado públicamente que no se dejará intimidar por el Kremlin.",
+   "porQue": "Escala la tensión y la confrontación de guerra híbrida entre Rusia y socios clave de la OTAN en territorio europeo.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "rusia",
+    "países bajos",
+    "otan",
+    "seguridad"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-17/una-supuesta-operacion-de-pirateo-digital-contra-rusia-desata-una-crisis-entre-el-kremlin-y-el-gobierno-de-paises-bajos.html",
+   "fecha": "2026-12-17T10:05:36.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "dd38460de827",
+   "titulo": "El Senado de Filipinas destituye a la vicepresidenta Sara Duterte en un juicio político",
+   "resumen": "La Cámara alta filipina ha condenado a la vicepresidenta Sara Duterte por enriquecimiento injustificado con 14 votos a favor de los 20 legisladores presentes. La resolución aparta del cargo a la dirigente tras meses de hostilidades abiertas con el presidente Ferdinand Marcos Jr.",
+   "porQue": "Inhabilita a la principal referente de la oposición para concurrir a las elecciones de 2028 y sacude la estabilidad política del archipiélago.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "filipinas",
+    "duterte",
+    "marcos",
+    "juicio político"
+   ],
+   "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+   "fecha": "2026-12-17T09:35:43.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "520f6c06212c",
+   "titulo": "Un colapso total de la red eléctrica deja a Nigeria en un apagón nacional",
+   "resumen": "El sistema interconectado de transmisión eléctrica de Nigeria ha sufrido una caída generalizada, provocando cortes masivos de suministro en las mayores ciudades del país. Los operadores trabajan para reactivar las turbinas en medio de dificultades técnicas en la red troncal.",
+   "porQue": "Interrumpe la actividad económica crítica y los suministros básicos del país más poblado de África, evidenciando la fragilidad de su infraestructura.",
+   "pilar": "global",
+   "etiquetas": [
+    "nigeria",
+    "energía",
+    "crisis",
+    "infraestructura"
+   ],
+   "importancia": 6,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-17T09:33:39.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

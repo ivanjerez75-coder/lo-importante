@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-17T05:57:33.945Z",
- "actualizado": "2026-12-17T19:05:14.046Z",
+ "actualizado": "2026-12-17T23:42:07.633Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
@@ -888,25 +888,27 @@
   },
   {
    "id": "0da7d58ef7eb",
-   "titulo": "Trump veta la ley que obligaba a desclasificar los archivos del caso Epstein",
-   "resumen": "Donald Trump ha vetado in extremis la iniciativa aprobada por el Congreso que exigía al Gobierno estadounidense publicar más expedientes vinculados a Jeffrey Epstein. La legislación contaba con un amplio respaldo bipartidista en ambas cámaras.",
-   "porQue": "Abre una confrontación directa entre el Ejecutivo y el Capitolio, que ahora deberá someter a votación si reúne los dos tercios necesarios para anular el veto.",
+   "titulo": "El Congreso de EE. UU. anula el veto de Trump y obliga a publicar los archivos de Epstein",
+   "resumen": "La Cámara de Representantes y el Senado superaron por amplias mayorías bipartidistas el veto de Donald Trump a la ley sobre el caso Epstein. La medida entra en vigor de forma inmediata y forzará al Departamento de Justicia a desclasificar miles de documentos sobre la red del magnate.",
+   "porQue": "Supone una rotunda derrota política para Trump a manos de su propio partido y abrirá al escrutinio judicial y público a figuras de alto nivel.",
    "pilar": "geopolitica",
    "etiquetas": [
     "eeuu",
     "trump",
     "epstein",
-    "congreso"
+    "justicia"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "BBC Mundo",
    "fuentes": [
     "BBC Mundo",
-    "France 24 ES"
+    "El País",
+    "France 24 ES",
+    "DW Español"
    ],
    "url": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-17T09:21:36.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-17T20:40:00.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -1132,7 +1134,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
    "fecha": "2026-12-17T17:19:16.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1176,6 +1178,72 @@
    ],
    "url": "https://www.france24.com/es/video/20261217-congreso-de-argentina-suspende-las-primarias-de-2027-en-una-reforma-electoral-impulsada-por-milei",
    "fecha": "2026-12-17T17:55:32.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "79686bb36987",
+   "titulo": "La Policía registra la sede de Vox por orden de la Fiscalía Europea por presunto fraude",
+   "resumen": "Efectivos de la UDEF permanecieron más de diez horas en la sede nacional del partido en Madrid recabando información sobre presuntas irregularidades en fondos europeos. Los dirigentes de Vox atribuyen el requerimiento documental a una maniobra para interferir en las negociaciones de gobierno con el PP.",
+   "porQue": "Impacta de lleno en la política nacional española y condiciona la gobernabilidad y los pactos autonómicos entre el bloque conservador.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "vox",
+    "justicia",
+    "corrupción"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-17T22:13:02.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6e037fee46f1",
+   "titulo": "Netflix compra los derechos de los Mundiales de fútbol de 2030 y 2034 en EE. UU.",
+   "resumen": "La FIFA formalizó un acuerdo para que la plataforma de streaming emita en exclusiva los torneos masculinos de 2030 y 2034 en Estados Unidos, tanto en inglés como en español. El contrato excluye a la televisión tradicional en el mercado más lucrativo del deporte.",
+   "porQue": "Consolida el traspaso definitivo de los mayores espectáculos deportivos globales de las cadenas lineales a las plataformas digitales de pago.",
+   "pilar": "economia",
+   "etiquetas": [
+    "netflix",
+    "fifa",
+    "fútbol",
+    "streaming"
+   ],
+   "importancia": 7,
+   "fuente": "The Verge",
+   "fuentes": [
+    "The Verge"
+   ],
+   "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+   "fecha": "2026-12-17T23:04:20.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "40c3cf6b0ec3",
+   "titulo": "El Senado de EE. UU. cerca a Lutnick por la fuga de chips de IA de Nvidia hacia China",
+   "resumen": "El secretario de Comercio, Howard Lutnick, protagonizó una tensa audiencia en la que senadores republicanos y demócratas le reprocharon la inacción de su departamento ante el contrabando de microprocesadores avanzados a Pekín. Varios miembros del comité reclamaron su dimisión por negligencia en la seguridad nacional.",
+   "porQue": "Muestra las debilidades del bloqueo tecnológico estadounidense y augura un endurecimiento de controles sobre el suministro de semiconductores para inteligencia artificial.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "nvidia",
+    "eeuu",
+    "china"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-17T23:22:33.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

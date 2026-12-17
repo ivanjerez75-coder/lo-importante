@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-17T05:57:33.945Z",
- "actualizado": "2026-12-17T05:57:33.945Z",
+ "actualizado": "2026-12-17T09:45:25.868Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
@@ -28,7 +28,7 @@
    ],
    "url": "https://news.un.org/feed/view/es/story/2026/12/1542307",
    "fecha": "2026-12-16T23:28:39.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -259,9 +259,9 @@
   },
   {
    "id": "10ec5b10369a",
-   "titulo": "Donald Trump veta 'in extremis' la ley de desclasificación del caso Epstein",
-   "resumen": "A minutos de cumplirse el plazo legal, el mandatario estadounidense vetó la ley bipartidista que forzaba al Departamento de Justicia a hacer públicos miles de documentos confidenciales vinculados al magnate Jeffrey Epstein.",
-   "porQue": "Frena un proceso de transparencia esperado desde hace años y reabre sospechas sobre las implicaciones de figuras de la élite de poder.",
+   "titulo": "Trump veta la ley que exigía divulgar archivos sobre Epstein",
+   "resumen": "El presidente de EE UU ha vetado el proyecto de ley que obligaba a la administración a desclasificar nuevos documentos sobre Jeffrey Epstein minutos antes de que expirara el plazo. La medida aún podría aprobarse si el Congreso vota para anular el veto presidencial.",
+   "porQue": "Bloquea la transparencia sobre uno de los mayores escándalos de abusos y redes de poder de las últimas décadas.",
    "pilar": "geopolitica",
    "etiquetas": [
     "eeuu",
@@ -269,14 +269,14 @@
     "epstein",
     "justicia"
    ],
-   "importancia": 6,
+   "importancia": 8,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World",
     "Al Jazeera"
    ],
    "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-17T05:09:15.000Z",
+   "fecha": "2026-12-17T09:31:08.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -816,6 +816,74 @@
    "url": "https://elpais.com/deportes/baloncesto/2026-12-17/pedro-martinez-y-xavi-albert-el-reencuentro-entre-el-maestro-y-el-ultimo-de-sus-grandes-alumnos.html",
    "fecha": "2026-12-17T04:30:01.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "9a607be66635",
+   "titulo": "La Fiscalía Europea entra en la sede de Vox por presunto fraude",
+   "resumen": "La Fiscalía Europea, con el apoyo de la Policía Nacional y la UDEF, ha registrado la sede de Vox en busca de documentación. La investigación indaga si el eurodiputado Jorge Buxadé cometió delitos de fraude, malversación y falsedad documental con los fondos de asistentes en el Parlamento Europeo.",
+   "porQue": "Afecta directamente a la financiación y la legalidad de un partido político con representación clave en el panorama nacional.",
+   "pilar": "economia",
+   "etiquetas": [
+    "vox",
+    "corrupción",
+    "ue",
+    "españa"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
+   "fecha": "2026-12-17T08:44:51.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "3205ee512036",
+   "titulo": "El Senado filipino condena a Sara Duterte y frena su carrera",
+   "resumen": "Los senadores filipinos han hallado culpable a la vicepresidenta Sara Duterte de acumular riqueza sin explicación, inhabilitándola y poniendo fin a sus aspiraciones presidenciales para 2028 en medio de un fuerte despliegue policial.",
+   "porQue": "Altera profundamente el tablero político en Filipinas y debilita a una de las dinastías más poderosas del país asiático.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "filipinas",
+    "corrupción",
+    "política",
+    "asia"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+   "fecha": "2026-12-17T09:29:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8b221668521e",
+   "titulo": "El BCE subirá los tipos de interés hasta el 2,75% según analistas",
+   "resumen": "El consenso del mercado anticipa de forma mayoritaria que el Banco Central Europeo endurecerá su política monetaria este jueves con un incremento de 25 puntos básicos, situando los tipos en el 2,75%.",
+   "porQue": "Condiciona de forma directa el coste de las hipotecas, los préstamos bancarios y la evolución de la economía en la eurozona.",
+   "pilar": "economia",
+   "etiquetas": [
+    "bce",
+    "tipos de interés",
+    "banca",
+    "inflación"
+   ],
+   "importancia": 8,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press",
+    "Europa Press Economía"
+   ],
+   "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-subira-tipos-interes-275-reunion-jueves-analistas-20261217081116.html",
+   "fecha": "2026-12-17T07:11:16.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-17T05:57:33.945Z",
- "actualizado": "2026-12-17T13:14:34.506Z",
+ "actualizado": "2026-12-17T19:05:14.046Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
@@ -277,7 +277,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-17T09:31:08.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -838,7 +838,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
    "fecha": "2026-12-17T08:44:51.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -860,7 +860,7 @@
    ],
    "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
    "fecha": "2026-12-17T09:29:10.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -906,7 +906,7 @@
    ],
    "url": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-17T09:21:36.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -929,7 +929,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-17/una-supuesta-operacion-de-pirateo-digital-contra-rusia-desata-una-crisis-entre-el-kremlin-y-el-gobierno-de-paises-bajos.html",
    "fecha": "2026-12-17T10:05:36.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -951,28 +951,28 @@
    ],
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
    "fecha": "2026-12-17T09:35:43.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "520f6c06212c",
-   "titulo": "Un colapso total de la red eléctrica deja a Nigeria en un apagón nacional",
-   "resumen": "El sistema interconectado de transmisión eléctrica de Nigeria ha sufrido una caída generalizada, provocando cortes masivos de suministro en las mayores ciudades del país. Los operadores trabajan para reactivar las turbinas en medio de dificultades técnicas en la red troncal.",
-   "porQue": "Interrumpe la actividad económica crítica y los suministros básicos del país más poblado de África, evidenciando la fragilidad de su infraestructura.",
-   "pilar": "global",
+   "titulo": "Un doble colapso del sistema eléctrico deja a Nigeria en un apagón nacional",
+   "resumen": "Dos fallos consecutivos en la red eléctrica en apenas 48 horas han provocado un apagón generalizado en todo el país africano, evidenciando la fragilidad crónica de sus infraestructuras.",
+   "porQue": "Deja a millones de personas sin suministro básico y paraliza la actividad económica en una de las mayores economías del continente.",
+   "pilar": "ultima",
    "etiquetas": [
     "nigeria",
-    "energía",
-    "crisis",
-    "infraestructura"
+    "energia",
+    "apagand",
+    "africa"
    ],
-   "importancia": 6,
+   "importancia": 7,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-17T09:33:39.000Z",
+   "fecha": "2026-12-17T17:46:04.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -996,7 +996,7 @@
    ],
    "url": "https://www.eldiario.es/tecnologia/bruselas-impone-multa-record-1-900-millones-tiktok-impacto-perjudicial-diseno-adictivo_1_13741506.html",
    "fecha": "2026-12-17T12:11:53.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1019,7 +1019,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
    "fecha": "2026-12-17T11:01:29.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1040,7 +1040,7 @@
    ],
    "url": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html",
    "fecha": "2026-12-17T12:49:49.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1063,7 +1063,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html",
    "fecha": "2026-12-17T12:28:10.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1085,6 +1085,97 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
    "fecha": "2026-12-17T11:32:34.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "3d71975176b0",
+   "titulo": "El Congreso de EE UU anula el veto de Trump a la publicación de archivos de Epstein",
+   "resumen": "La Cámara de Representantes y el Senado han votado abrumadoramente para anular el veto del presidente Donald Trump a la ley que obliga a desclasificar millones de folios adicionales de la red de abusos de Jeffrey Epstein.",
+   "porQue": "Supone un grave revés político para Trump al desafiar su blindaje sobre los documentos de Epstein en un pulso histórico entre el Congreso y la Casa Blanca.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "eeuu",
+    "trump",
+    "epstein",
+    "congreso"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera",
+    "The Guardian World"
+   ],
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+   "fecha": "2026-12-17T18:29:32.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2ef1a11be521",
+   "titulo": "La Agencia Tributaria alerta de un acceso masivo y robos de datos de contribuyentes",
+   "resumen": "Hacienda ha detectado consultas masivas no autorizadas entre el 4 y el 9 de diciembre en su sede electrónica, comprometiendo la identidad de los contribuyentes mediante el uso del NIF.",
+   "porQue": "Abre la puerta a una oleada masiva de estafas digitales y suplantaciones de identidad dirigidas a ciudadanos en plena campaña navideña.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "hacienda",
+    "ciberseguridad",
+    "estafas",
+    "españa"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+   "fecha": "2026-12-17T17:19:16.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "31d6cf965263",
+   "titulo": "Multan a TikTok con 2.000 millones de euros por infringir la ley de servicios digitales de la UE",
+   "resumen": "La Comisión Europea ha impuesto una sanción récord de 2.000 millones de euros a TikTok bajo el paraguas de la Ley de Servicios Digitales (DSA), una decisión que la plataforma ya ha anunciado que recurrirá.",
+   "porQue": "Marca la mayor sanción económica hasta la fecha impuesta por Bruselas a una gran tecnológica para frenar abusos de privacidad y menores.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "tiktok",
+    "ue",
+    "multa",
+    "tecnologia"
+   ],
+   "importancia": 8,
+   "fuente": "Ars Technica",
+   "fuentes": [
+    "Ars Technica"
+   ],
+   "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+   "fecha": "2026-12-17T18:46:25.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a92bf964a36d",
+   "titulo": "El Congreso de Argentina suspende por ley las primarias electorales de 2027",
+   "resumen": "A propuesta del presidente Javier Milei, el Parlamento argentino ha aprobado una reforma electoral que elimina las primarias (PASO) previstas para 2027 y habilita su candidatura directa a la reelección.",
+   "porQue": "Modifica de forma sustancial el tablero político argentino y las reglas del juego democrático de cara a las próximas presidenciales.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "argentina",
+    "milei",
+    "elecciones",
+    "politica"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/video/20261217-congreso-de-argentina-suspende-las-primarias-de-2027-en-una-reforma-electoral-impulsada-por-milei",
+   "fecha": "2026-12-17T17:55:32.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

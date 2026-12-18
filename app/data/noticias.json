@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-18T05:28:58.311Z",
- "actualizado": "2026-12-18T10:06:36.519Z",
+ "actualizado": "2026-12-18T12:53:19.369Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
@@ -824,6 +824,123 @@
    ],
    "url": "https://www.europapress.es/internacional/noticia-bundestag-aprueba-ley-impone-ejercicios-militares-obligatorios-reservistas-alemanes-20261218020419.html",
    "fecha": "2026-12-18T09:24:35.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "ff6f3e682ffa",
+   "titulo": "Alemania da el primer paso hacia la posible ilegalización del partido ultra AfD",
+   "resumen": "La Cámara Alta alemana ha aprobado crear un grupo de trabajo junto al Ejecutivo para evaluar si existen bases jurídicas para ilegalizar a Alternativa para Alemania. La iniciativa parte del consenso de varios estados federados y el caso solo podría resolverse en el Tribunal Constitucional.",
+   "porQue": "Supone un movimiento institucional sin precedentes en la República Federal contra una fuerza con alta representación política.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "alemania",
+    "afd",
+    "extrema derecha",
+    "europa"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+   "fecha": "2026-12-18T11:37:31.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2b57fa1d284f",
+   "titulo": "Un nuevo bombardeo ucraniano corta temporalmente el tren en el puente de Crimea",
+   "resumen": "Las autoridades rusas han denunciado un nuevo ataque contra la estratégica infraestructura que conecta la península ocupada con Rusia. El impacto forzó la suspensión del tráfico ferroviario durante varias horas, apenas un mes después de que otra ofensiva dañara el tramo de vehículos.",
+   "porQue": "Golpea de nuevo la principal arteria logística para el suministro de las fuerzas militares rusas en el sur ucraniano.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "crimea"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html",
+   "fecha": "2026-12-18T12:01:58.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e53ffe2366d7",
+   "titulo": "El Congreso de EE. UU. revoca el veto de Trump a la ley sobre los archivos de Epstein",
+   "resumen": "El Capitolio ha votado por amplia mayoría bipartidista para anular el veto del presidente estadounidense a la desclasificación de los documentos del caso Jeffrey Epstein. Donald Trump alegaba riesgos para la privacidad de víctimas e indefensión jurídica para funcionarios implicados.",
+   "porQue": "Representa una infrecuente y contundente derrota política para el mandatario propiciada por su propio partido.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "trump",
+    "epstein",
+    "congreso"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-18T12:23:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "efb2209edb65",
+   "titulo": "Transportes activa un plan de choque con 26 medidas para el ferrocarril en España",
+   "resumen": "El Ministerio de Transportes ha asumido el informe de urgencia de su comité técnico para auditar y reforzar el mantenimiento de la red ferroviaria. El paquete incluye 26 actuaciones prioritarias sobre infraestructuras, sistemas de seguridad y protocolos tras los incidentes de los últimos meses.",
+   "porQue": "Busca mitigar la crisis operativa y las continuas averías que afectan al servicio diario de alta velocidad y cercanías.",
+   "pilar": "economia",
+   "etiquetas": [
+    "trenes",
+    "transporte",
+    "españa",
+    "infraestructuras"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
+   "fecha": "2026-12-18T11:56:23.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "56003f92c76f",
+   "titulo": "Detenidos tres empresarios por la presunta financiación ilegal de Alvise Pérez",
+   "resumen": "La Policía Nacional ha arrestado a tres empresarios en el marco de la causa abierta en el Tribunal Supremo sobre irregularidades financieras de Se Acabó La Fiesta. Los atestados policiales sitúan bajo sospecha más de 180.000 euros presuntamente desviados para sufragar su campaña electoral.",
+   "porQue": "Acorrala judicialmente al eurodiputado e intensifica la investigación sobre los fondos opacos de su formación.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "justicia",
+    "alvise pérez",
+    "corrupción"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España",
+    "elDiario.es"
+   ],
+   "url": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html",
+   "fecha": "2026-12-18T11:20:29.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

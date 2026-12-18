@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-18T05:28:58.311Z",
- "actualizado": "2026-12-18T18:58:53.524Z",
+ "actualizado": "2026-12-18T23:45:14.499Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
@@ -987,28 +987,95 @@
    ],
    "url": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
    "fecha": "2026-12-18T17:11:44.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "a23ede57b57a",
-   "titulo": "Ucrania ataca un puente ruso hacia Crimea",
-   "resumen": "Fuerzas ucranianas han atacado un puente estratégico ruso hacia Crimea, lo que obligó a suspender temporalmente los servicios ferroviarios según informó el Ministerio de Transporte ruso. Por el momento se desconoce la magnitud exacta de los daños materiales en la infraestructura.",
-   "porQue": "Supone una acción directa sobre las rutas de suministro rusas en un territorio clave para el desarrollo militar de la guerra.",
+   "titulo": "Ucrania ataca el puente de Crimea y obliga a suspender el tráfico ferroviario",
+   "resumen": "Fuerzas ucranianas han atacado de nuevo la infraestructura clave del estrecho de Kerch que conecta Rusia con la península ocupada de Crimea. El Ministerio de Transporte ruso confirmó la interrupción provisional de los convoyes de trenes mientras se evalúa el alcance del daño.",
+   "porQue": "Vuelve a comprometer la principal línea logística del Kremlin para el suministro militar y civil a las tropas desplegadas en el frente sur.",
    "pilar": "geopolitica",
    "etiquetas": [
     "ucrania",
     "rusia",
-    "crimea",
-    "guerra"
+    "guerra",
+    "crimea"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T18:22:59.000Z",
+   "fecha": "2026-12-18T21:45:15.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "42c1413f0d21",
+   "titulo": "Condenan a Luigi Mangione a 35 años de prisión por asesinar al CEO de UnitedHealthcare",
+   "resumen": "Un tribunal federal de Nueva York ha sentenciado a Luigi Mangione a más de 35 años de cárcel por el asesinato premeditado de Brian Thompson, jefe de la mayor aseguradora médica estadounidense. Mangione, que pidió perdón durante la vista, aún debe afrontar un juicio estatal.",
+   "porQue": "Cierra el primer capítulo judicial de un crimen de enorme repercusión que avivó la tensión social sobre el sistema de salud privado en EE. UU.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "estados unidos",
+    "justicia",
+    "salud"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo",
+    "France 24 ES",
+    "20minutos"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-18T22:39:19.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "d4cc6854dd50",
+   "titulo": "La ONU aprueba la retirada de la misión de paz en el Líbano tras casi 50 años",
+   "resumen": "El Consejo de Seguridad de Naciones Unidas ha dado luz verde a la resolución que establece la salida progresiva de los cascos azules de la FINUL en el sur de Líbano. La misión se desplegó originalmente en 1978 para vigilar la línea de separación con Israel.",
+   "porQue": "Deja sin amortiguador internacional la frontera líbano-israelí en un momento de máxima volatilidad militar en Oriente Medio.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "líbano",
+    "onu",
+    "oriente medio",
+    "seguridad"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+   "fecha": "2026-12-18T21:34:12.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "aa13c639fbac",
+   "titulo": "El Congreso de EE. UU. anula el veto de Trump a los archivos de Epstein",
+   "resumen": "El poder legislativo estadounidense ha revocado el veto presidencial impuesto por Donald Trump al proyecto de ley que ordena hacer públicos nuevos expedientes sobre Jeffrey Epstein. Tras la anulación, respaldada por ambos partidos, Trump ha declarado públicamente que no tiene nada que ocultar.",
+   "porQue": "Supone una inusual derrota política para Trump propiciada por miembros de su propio partido y despeja el camino a revelaciones judiciales comprometedoras.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "estados unidos",
+    "trump",
+    "congreso",
+    "justicia"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-18T20:57:40.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-18T05:28:58.311Z",
- "actualizado": "2026-12-18T12:53:19.369Z",
+ "actualizado": "2026-12-18T18:58:53.524Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
@@ -689,7 +689,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
    "fecha": "2026-12-18T08:17:06.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -711,7 +711,7 @@
    ],
    "url": "https://www.europapress.es/internacional/noticia-iran-asegura-tres-buques-incluidos-dos-petroleros-chocaron-minas-navales-estrecho-ormuz-20261218090346.html",
    "fecha": "2026-12-18T08:03:46.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -733,7 +733,7 @@
    ],
    "url": "https://elpais.com/espana/catalunya/2026-12-18/carles-puigdemont-renuncia-a-su-acta-de-diputado-necesito-mas-calle-que-escano.html",
    "fecha": "2026-12-18T08:52:06.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -755,7 +755,7 @@
    ],
    "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html",
    "fecha": "2026-12-18T08:56:47.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -778,7 +778,7 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
    "fecha": "2026-12-18T08:56:47.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -801,7 +801,7 @@
    ],
    "url": "https://elpais.com/espana/catalunya/2026-12-18/barcelona-suspende-la-concesion-de-licencias-para-instalar-centros-de-datos.html",
    "fecha": "2026-12-18T09:32:14.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -824,7 +824,7 @@
    ],
    "url": "https://www.europapress.es/internacional/noticia-bundestag-aprueba-ley-impone-ejercicios-militares-obligatorios-reservistas-alemanes-20261218020419.html",
    "fecha": "2026-12-18T09:24:35.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -847,7 +847,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
    "fecha": "2026-12-18T11:37:31.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -870,7 +870,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html",
    "fecha": "2026-12-18T12:01:58.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -893,7 +893,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-18T12:23:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -917,7 +917,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
    "fecha": "2026-12-18T11:56:23.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -941,6 +941,74 @@
    ],
    "url": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html",
    "fecha": "2026-12-18T11:20:29.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c5a1baa644e8",
+   "titulo": "Quince muertos en un naufragio en Lampedusa, la peor tragedia del año",
+   "resumen": "Quince personas, entre ellas siete menores, han muerto en el peor naufragio de migrantes registrado este año frente a la isla italiana de Lampedusa. Las ONG denuncian que las muertes en el Mediterráneo superan las 1.180 este año, marcando la tasa más alta del lustro en un contexto de acoso a las naves de rescate.",
+   "porQue": "Evidencia la crisis humanitaria persistente en el Mediterráneo y el coste mortal de las políticas migratorias restrictivas en Europa.",
+   "pilar": "global",
+   "etiquetas": [
+    "migracion",
+    "mediterraneo",
+    "lampedusa",
+    "ong"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-18/mas-de-una-decena-de-muertos-seis-de-ellos-menores-en-el-peor-naufragio-de-migrantes-del-ano-en-lampedusa.html",
+   "fecha": "2026-12-18T17:47:32.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "20aee9f9c5bf",
+   "titulo": "Renfe sufre un ciberataque con robo de datos de usuarios",
+   "resumen": "Renfe confirmó haber sufrido un ciberataque el pasado viernes 11 de diciembre que fue detectado el lunes, comprometiendo datos personales de los usuarios registrados como teléfonos y correos. La compañía asegura que no se han filtrado datos bancarios ni DNI de los clientes.",
+   "porQue": "Afecta a la seguridad digital y la privacidad de un volumen masivo de ciudadanos usuarios del principal operador ferroviario de España.",
+   "pilar": "economia",
+   "etiquetas": [
+    "ciberseguridad",
+    "renfe",
+    "datos",
+    "espana"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
+   "fecha": "2026-12-18T17:11:44.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a23ede57b57a",
+   "titulo": "Ucrania ataca un puente ruso hacia Crimea",
+   "resumen": "Fuerzas ucranianas han atacado un puente estratégico ruso hacia Crimea, lo que obligó a suspender temporalmente los servicios ferroviarios según informó el Ministerio de Transporte ruso. Por el momento se desconoce la magnitud exacta de los daños materiales en la infraestructura.",
+   "porQue": "Supone una acción directa sobre las rutas de suministro rusas en un territorio clave para el desarrollo militar de la guerra.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "crimea",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-18T18:22:59.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-18T05:28:58.311Z",
- "actualizado": "2026-12-18T09:28:21.120Z",
+ "actualizado": "2026-12-18T10:06:36.519Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
@@ -664,30 +664,31 @@
    ],
    "url": "https://www.20minutos.es/nacional/aemet-alerta-un-temporal-por-borrasca-diane-olas-diez-metros-fuertes-vientos-nieve-desde-los-1-000-metros_7075019_0.html",
    "fecha": "2026-12-18T04:00:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "d65f44d62bfa",
-   "titulo": "El Banco de Japón eleva los tipos al 1,5%, su cota más alta en más de tres décadas",
-   "resumen": "El banco central japonés ha subido el precio del dinero en 25 puntos básicos, alcanzando niveles no vistos en 31 años. Se trata del tercer incremento en 2026 para frenar las presiones inflacionarias derivadas de la energía y el auge tecnológico.",
-   "porQue": "Acelera el repliegue del 'carry trade' del yen y encarece la liquidez en los mercados financieros internacionales.",
+   "titulo": "El Banco de Japón sube los tipos al 1,5%, su nivel más alto en más de tres décadas",
+   "resumen": "El Banco de Japón ha elevado el precio del dinero en 25 puntos básicos, situando la tasa rectora en el 1,5%. Es la tercera subida acordada este año por la entidad para contener las presiones inflacionarias derivadas de la energía y el auge tecnológico.",
+   "porQue": "El endurecimiento monetario nipón altera los flujos financieros globales y amenaza con desmantelar operaciones masivas de inversión apalancada en yenes.",
    "pilar": "economia",
    "etiquetas": [
-    "japón",
-    "bancos centrales",
+    "banco de japón",
     "tipos de interés",
+    "macroeconomía",
     "yen"
    ],
    "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
+    "La Vanguardia",
     "Cinco Días",
     "Europa Press Economía"
    ],
    "url": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
-   "fecha": "2026-12-18T08:05:21.000Z",
+   "fecha": "2026-12-18T08:17:06.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -715,15 +716,15 @@
   },
   {
    "id": "7325404f7af4",
-   "titulo": "Carles Puigdemont renuncia a su acta de diputado tras volver al Parlament",
-   "resumen": "El líder de Junts ha anunciado la renuncia a su escaño este viernes, en la primera sesión plenaria a la que acudía de forma presencial desde 2017. Puigdemont renuncia formalmente a ejercer la jefatura de la oposición y afirma buscar un rol fuera de las instituciones.",
-   "porQue": "Abre una reconfiguración interna en Junts y modifica la correlación de fuerzas de la oposición ante el Govern catalán.",
+   "titulo": "Carles Puigdemont renuncia a su acta de diputado en el Parlament de Cataluña",
+   "resumen": "El expresidente catalán ha formalizado este viernes su renuncia al escaño poco después de acudir a la cámara autonómica. Puigdemont argumentó su decisión señalando que en el momento político actual considera prioritaria la movilización política y social frente a la actividad parlamentaria.",
+   "porQue": "Reordena el liderazgo parlamentario de Junts y marca el rumbo estratégico de la formación ante la gobernabilidad de Cataluña.",
    "pilar": "ultima",
    "etiquetas": [
     "cataluña",
-    "junts",
     "parlament",
-    "política"
+    "puigdemont",
+    "junts"
    ],
    "importancia": 7,
    "fuente": "El País",
@@ -754,6 +755,75 @@
    ],
    "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html",
    "fecha": "2026-12-18T08:56:47.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4ad41542f8c7",
+   "titulo": "Un nuevo ataque ucraniano contra el puente de Crimea paraliza el tráfico ferroviario",
+   "resumen": "Las fuerzas ucranianas han atacado nuevamente el puente sobre el estrecho de Kerch, infraestructura neurálgica que une Rusia con la península anexionada. Las autoridades de ocupación rusas suspendieron de urgencia el tránsito de trenes y activaron los servicios de emergencia.",
+   "porQue": "Golpea la principal arteria logística para el reabastecimiento militar de las tropas rusas en el frente sur de Ucrania.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "crimea",
+    "rusia",
+    "guerra"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "elDiario.es"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
+   "fecha": "2026-12-18T08:56:47.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4aa5039fd444",
+   "titulo": "Barcelona decreta una moratoria de un año a las licencias para centros de datos",
+   "resumen": "El Ayuntamiento de Barcelona ha aprobado suspender durante un año la concesión de licencias para instalar centros de procesamiento de datos en la ciudad. La moratoria busca regular el impacto urbanístico y energético del sector, aunque excluye a equipamientos de investigación como el Barcelona Supercomputing Center.",
+   "porQue": "Limita temporalmente el aterrizaje de nuevas infraestructuras tecnológicas en la capital catalana para priorizar la sostenibilidad de la red eléctrica y el suelo municipal.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "barcelona",
+    "centros de datos",
+    "tecnología",
+    "urbanismo"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "20minutos"
+   ],
+   "url": "https://elpais.com/espana/catalunya/2026-12-18/barcelona-suspende-la-concesion-de-licencias-para-instalar-centros-de-datos.html",
+   "fecha": "2026-12-18T09:32:14.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "b6391593d1a0",
+   "titulo": "Alemania aprueba entrenamientos militares obligatorios para sus reservistas",
+   "resumen": "El Bundestag ha aprobado una reforma legal para reforzar la capacidad operativa de las Fuerzas Armadas alemanas ante el aumento de tensiones en Europa. La legislación obliga a los miembros de la reserva militar a someterse periódicamente a maniobras y ejercicios de preparación.",
+   "porQue": "Avanza en la militarización y preparación de la defensa alemana para posibilitar una movilización rápida de efectivos en caso de crisis bélica continental.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "alemania",
+    "defensa",
+    "bundestag",
+    "seguridad"
+   ],
+   "importancia": 6,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press",
+    "20minutos"
+   ],
+   "url": "https://www.europapress.es/internacional/noticia-bundestag-aprueba-ley-impone-ejercicios-militares-obligatorios-reservistas-alemanes-20261218020419.html",
+   "fecha": "2026-12-18T09:24:35.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

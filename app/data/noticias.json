@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-18T05:28:58.311Z",
- "actualizado": "2026-12-18T05:28:58.311Z",
+ "actualizado": "2026-12-18T09:28:21.120Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
@@ -194,7 +194,7 @@
    ],
    "url": "https://www.europapress.es/economia/fiscal-00347/noticia-agencia-tributaria-detecta-consultas-masivas-no-autorizadas-nombres-apellidos-sede-electronica-20261217185057.html",
    "fecha": "2026-12-17T18:11:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -332,7 +332,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-17T20:51:07.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -664,6 +664,96 @@
    ],
    "url": "https://www.20minutos.es/nacional/aemet-alerta-un-temporal-por-borrasca-diane-olas-diez-metros-fuertes-vientos-nieve-desde-los-1-000-metros_7075019_0.html",
    "fecha": "2026-12-18T04:00:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "d65f44d62bfa",
+   "titulo": "El Banco de Japón eleva los tipos al 1,5%, su cota más alta en más de tres décadas",
+   "resumen": "El banco central japonés ha subido el precio del dinero en 25 puntos básicos, alcanzando niveles no vistos en 31 años. Se trata del tercer incremento en 2026 para frenar las presiones inflacionarias derivadas de la energía y el auge tecnológico.",
+   "porQue": "Acelera el repliegue del 'carry trade' del yen y encarece la liquidez en los mercados financieros internacionales.",
+   "pilar": "economia",
+   "etiquetas": [
+    "japón",
+    "bancos centrales",
+    "tipos de interés",
+    "yen"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "Europa Press Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
+   "fecha": "2026-12-18T08:05:21.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a859c9c9840d",
+   "titulo": "Irán asegura que dos petroleros y otro buque chocaron con minas en el estrecho de Ormuz",
+   "resumen": "La Guardia Revolucionaria iraní ha informado de explosiones e incendios en tres embarcaciones tras topar con minas navales al navegar por el estrecho de Ormuz. El paso marítimo es el canal de distribución energética más crítico del planeta.",
+   "porQue": "Eleva el riesgo bélico sobre una ruta estratégica por la que circula la quinta parte del petróleo mundial.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "irán",
+    "estrecho de ormuz",
+    "petróleo",
+    "energía"
+   ],
+   "importancia": 8,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/internacional/noticia-iran-asegura-tres-buques-incluidos-dos-petroleros-chocaron-minas-navales-estrecho-ormuz-20261218090346.html",
+   "fecha": "2026-12-18T08:03:46.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7325404f7af4",
+   "titulo": "Carles Puigdemont renuncia a su acta de diputado tras volver al Parlament",
+   "resumen": "El líder de Junts ha anunciado la renuncia a su escaño este viernes, en la primera sesión plenaria a la que acudía de forma presencial desde 2017. Puigdemont renuncia formalmente a ejercer la jefatura de la oposición y afirma buscar un rol fuera de las instituciones.",
+   "porQue": "Abre una reconfiguración interna en Junts y modifica la correlación de fuerzas de la oposición ante el Govern catalán.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cataluña",
+    "junts",
+    "parlament",
+    "política"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/espana/catalunya/2026-12-18/carles-puigdemont-renuncia-a-su-acta-de-diputado-necesito-mas-calle-que-escano.html",
+   "fecha": "2026-12-18T08:52:06.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "89aba3bda738",
+   "titulo": "Ucrania ataca de nuevo el puente que conecta Rusia con la península de Crimea",
+   "resumen": "Las fuerzas ucranianas han atacado de madrugada la infraestructura estratégica sobre el estrecho de Kerch por cuarta vez desde noviembre. Las autoridades prorrusas locales confirmaron la suspensión temporal del tráfico vial y ferroviario para verificar el impacto.",
+   "porQue": "Golpea el eje logístico indispensable para el suministro militar ruso desplegado en los frentes meridionales.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "crimea",
+    "guerra"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/internacional/ucrania-vuelve-atacar-puente-conecta-rusia-crimea_1_13745676.html",
+   "fecha": "2026-12-18T08:56:47.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

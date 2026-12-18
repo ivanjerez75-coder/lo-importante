@@ -1,23 +1,23 @@
 {
- "generado": "2026-12-17T05:57:33.945Z",
- "actualizado": "2026-12-17T23:42:07.633Z",
+ "generado": "2026-12-18T05:28:58.311Z",
+ "actualizado": "2026-12-18T05:28:58.311Z",
  "modo": "ia",
  "top3": [
   "9b9fdc252d54",
-  "6acb6f465ddc",
-  "68550c4d4e74"
+  "0cb638aaecaa",
+  "a8cde5b0fd0c"
  ],
  "noticias": [
   {
    "id": "9b9fdc252d54",
-   "titulo": "Mueren cascos azules de la ONU por fuego de artillería israelí en el Golán",
-   "resumen": "Al menos dos cascos azules nepalíes fallecieron y una decena resultaron heridos tras un ataque del ejército israelí contra una posición de la FINUL en los Altos del Golán. Israel reconoció el impacto asegurando que se trató de un hecho involuntario y prometió una investigación.",
-   "porQue": "Supone una grave escalada diplomática y de seguridad que vulnera el derecho internacional humanitario y compromete las misiones de paz de Naciones Unidas.",
+   "titulo": "Dos cascos azules muertos en un ataque israelí en el Golán",
+   "resumen": "Dos soldados de la ONU de nacionalidad nepalí murieron y otros doce resultaron heridos en un ataque de artillería israelí contra una posición en los Altos del Golán. Israel reconoció los disparos pero los calificó de involuntarios y prometió una investigación.",
+   "porQue": "La muerte de personal de paz de la ONU en activo por fuego militar directo eleva drásticamente la tensión regional e internacional.",
    "pilar": "global",
    "etiquetas": [
-    "onu",
     "israel",
-    "golan",
+    "onu",
+    "golán",
     "oriente medio"
    ],
    "importancia": 9,
@@ -29,42 +29,19 @@
    "url": "https://news.un.org/feed/view/es/story/2026/12/1542307",
    "fecha": "2026-12-16T23:28:39.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "La condena internacional se multiplica tras confirmarse la muerte de los cascos azules nepalíes, mientras la ONU exige garantías de protección a Israel y reclama una investigación independiente inmediata."
   },
   {
-   "id": "6acb6f465ddc",
-   "titulo": "2026 se perfila como el año más cálido jamás registrado, advierte el Met Office",
-   "resumen": "La agencia meteorológica británica proyecta una temperatura media sin precedentes de 10,25 °C para 2026, pulverizando el récord del año pasado. La comunidad científica alerta sobre la aceleración del calentamiento global antropogénico y el aumento de eventos extremos.",
-   "porQue": "Confirma la tendencia crítica de superación constante de límites térmicos y la urgencia de recortar emisiones globales.",
-   "pilar": "global",
-   "etiquetas": [
-    "clima",
-    "calentamiento global",
-    "ciencia"
-   ],
-   "importancia": 8,
-   "fuente": "The Guardian Clima",
-   "fuentes": [
-    "The Guardian Clima",
-    "BBC Ciencia y Medio Ambiente",
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
-   "fecha": "2026-12-17T00:51:09.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "68550c4d4e74",
-   "titulo": "Los líderes de la UE ratifican al español Hernández de Cos al frente del BCE",
-   "resumen": "El Consejo Europeo formalizó este miércoles la designación del exgobernador del Banco de España como próximo presidente del Banco Central Europeo a partir de febrero, en relevo de Christine Lagarde.",
-   "porQue": "Coloca a un técnico español en el timón de la política monetaria europea en un contexto de inflación persistente y bajo crecimiento.",
+   "id": "0cb638aaecaa",
+   "titulo": "El BCE eleva la tasa de depósito al 2,75% en su tercera subida de año",
+   "resumen": "El Banco Central Europeo subió los tipos de interés en 25 puntos básicos, situando la tasa de depósito en el 2,75% ante la persistencia de las presiones inflacionistas en la eurozona.",
+   "porQue": "Este endurecimiento monetario encarece directamente las hipotecas y la financiación de hogares y empresas europeas.",
    "pilar": "economia",
    "etiquetas": [
     "bce",
-    "españa",
-    "union europea",
-    "tipos de interes"
+    "tipos de interés",
+    "inflación",
+    "banca"
    ],
    "importancia": 8,
    "fuente": "Europa Press",
@@ -72,1178 +49,621 @@
     "Europa Press",
     "Europa Press Economía"
    ],
-   "url": "https://www.europapress.es/internacional/noticia-lideres-ue-completan-nombramiento-cos-relevara-febrero-lagarde-frente-bce-20261216225910.html",
-   "fecha": "2026-12-16T21:59:10.000Z",
+   "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-eleva-tasa-deposito-275-tercera-subida-tipos-va-ano-20261217141821.html",
+   "fecha": "2026-12-17T13:18:21.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "Los mercados financieros asimilan la tercera subida consecutiva de tipos del BCE, anticipando un encarecimiento prolongado de las hipotecas y un escrutinio férreo sobre el mandato del próximo presidente, José Luis Hernández de Cos."
   },
   {
-   "id": "a3da0b72cc05",
-   "titulo": "El petróleo tocaría un pico histórico en 2027 antes de desplomarse a 50 dólares",
-   "resumen": "Informes energéticos prevén que el barril de crudo pueda escalar hasta los 150 dólares por la tensión bélica en torno a Irán, para luego hundirse drásticamente ante un exceso estructural de oferta global.",
-   "porQue": "La volatilidad del crudo condiciona las presiones inflacionistas mundiales y acelera las decisiones estratégicas de descarbonización.",
-   "pilar": "economia",
+   "id": "a8cde5b0fd0c",
+   "titulo": "Bruselas multa a TikTok con 1.900 millones por funciones adictivas",
+   "resumen": "La Comisión Europea sancionó a TikTok con 1.900 millones de euros bajo la Ley de Servicios Digitales y le exigió eliminar características diseñadas para generar adicción en los usuarios, especialmente menores.",
+   "porQue": "Marca un precedente histórico en la regulación y el castigo financiero a las grandes tecnológicas por la protección de la salud mental.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "petróleo",
-    "iran",
-    "energia",
-    "inflacion"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/opinion/2026-12-17/el-petroleo-alcanzara-su-maximo-en-2027-y-despues-se-desplomara.html",
-   "fecha": "2026-12-17T04:40:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "6387a03f2d73",
-   "titulo": "La Cámara de EE. UU. rechaza el presupuesto militar de 1,15 billones por la guerra de Irán",
-   "resumen": "El Congreso estadounidense bloqueó por primera vez desde 1961 la ley de autorización de defensa nacional (NDAA), ante la oposición combinada de demócratas y republicanos escépticos con el gasto bélico en Oriente Próximo.",
-   "porQue": "Paraliza fondos cruciales para el Pentágono y evidencia la fractura política interna de Washington frente a la intervención exterior.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "defensa",
-    "iran",
-    "congreso"
-   ],
-   "importancia": 8,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
-   "fecha": "2026-12-17T05:24:42.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d214c2197c8f",
-   "titulo": "Australia sufre graves ciberataques que desatan compras de pánico en supermercados",
-   "resumen": "Una oleada masiva de hackeos contra agencias gubernamentales y grandes distribuidores de alimentos como Woolworths colapsó cadenas de suministro en Australia. El Gobierno ha pedido calma y evitar el acaparamiento.",
-   "porQue": "Demuestra la extrema fragilidad de la infraestructura crítica civil y el suministro alimentario ante agresiones digitales.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ciberseguridad",
-    "australia",
-    "ciberataque"
-   ],
-   "importancia": 7,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-   "fecha": "2026-12-17T05:38:40.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e3d13ea0cb6a",
-   "titulo": "La destrucción de una fábrica serbia de munición frena suministros a Ucrania",
-   "resumen": "La explosión que destruyó una estratégica planta militar en Serbia cortó exportaciones clave hacia Ucrania y reabrió la sospecha sobre la injerencia del Kremlin en los Balcanes. La embajada rusa calificó las acusaciones de indignantes.",
-   "porQue": "Agudiza el estrangulamiento en la cadena de suministros militares en Europa y debilita la capacidad de defensa ucraniana.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "serbia",
-    "ucrania",
-    "rusia",
-    "defensa"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-17/la-destruccion-de-la-fabrica-serbia-de-explosivos-reaviva-el-debate-sobre-la-influencia-de-putin-en-los-balcanes.html",
-   "fecha": "2026-12-17T04:40:00.000Z",
-   "ultimaHora": false,
-   "reaccion": "Moscú niega cualquier sabotaje mientras los servicios de inteligencia aliados evalúan el agujero operativo que deja la planta para reponer obuses en el frente."
-  },
-  {
-   "id": "20be679f7972",
-   "titulo": "La Fiscalía prevé no pedir prisión inmediata para Fernández Díaz tras la sentencia",
-   "resumen": "Anticorrupción sopesa esperar a que la condena de 12 años a Fernández Díaz sea firme para exigir su ingreso en la cárcel, dado que la pena individual más alta es de cuatro años por malversación.",
-   "porQue": "Aplaza la entrada en prisión del exministro mientras se gestionan las consecuencias jurídicas y políticas del mayor escándalo de espionaje político reciente en España.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "kitchen",
-    "corrupcion",
-    "justicia",
-    "espana"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España"
-   ],
-   "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
-   "fecha": "2026-12-17T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": "La defensa de las partes personadas debate los recursos al Supremo, mientras crecen los reproches sobre la ausencia de otros exaltos cargos del Gobierno de Rajoy en el fallo."
-  },
-  {
-   "id": "317632e50d40",
-   "titulo": "Naturgy teme perder su contrato de gas ruso de 11.000 millones por vetos de la UE",
-   "resumen": "La gasista española reconoció ante los inversores que carece de garantías para acogerse a exenciones comunitarias y poder redirigir fuera de la UE el gas de Yamal LNG, contratado hasta 2041.",
-   "porQue": "Abre un millonario riesgo patrimonial y reconfigura los balances energéticos y de aprovisionamiento de gas en España.",
-   "pilar": "economia",
-   "etiquetas": [
-    "naturgy",
-    "gas",
-    "rusia",
-    "energia"
-   ],
-   "importancia": 7,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días"
-   ],
-   "url": "https://elpais.com/economia/2026-12-17/naturgy-alerta-a-sus-inversores-de-que-puede-perder-su-contrato-de-11000-millones-de-gas-ruso-por-el-veto-de-la-ue.html",
-   "fecha": "2026-12-17T04:15:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "9e3e590499e3",
-   "titulo": "Estallan choques armados en Líbano por los planes gubernamentales de desarmar a Hezbolá",
-   "resumen": "Graves enfrentamientos sacudieron diversas zonas de Líbano tras la iniciativa oficial de poner bajo control estatal el arsenal de las milicias proiraníes. La disputa histórica sobre el monopolio de las armas amenaza con romper el frágil equilibrio interno.",
-   "porQue": "Puede arrastrar al país a una nueva guerra civil y desestabilizar por completo el tablero militar de Oriente Próximo.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "libano",
-    "hezbola",
-    "oriente medio",
-    "conflicto"
-   ],
-   "importancia": 7,
-   "fuente": "BBC Mundo",
-   "fuentes": [
-    "BBC Mundo"
-   ],
-   "url": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-17T04:20:45.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "13c11414749d",
-   "titulo": "Comuneros peruanos demandan a una energética alemana por el deshielo de glaciares",
-   "resumen": "Cuatro ciudadanos de Huaraz iniciaron un nuevo litigio climático contra gigantes fósiles en Alemania, reclamando indemnizaciones por los costes de protección frente a los aludes de lagunas glaciares en riesgo de colapso.",
-   "porQue": "Sienta doctrina jurídica sobre la responsabilidad civil transfronteriza de las multinacionales contaminantes respecto a los impactos del cambio climático.",
-   "pilar": "global",
-   "etiquetas": [
-    "clima",
-    "litigio",
-    "glaciares",
-    "medio ambiente"
-   ],
-   "importancia": 6,
-   "fuente": "The Guardian Clima",
-   "fuentes": [
-    "The Guardian Clima",
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-   "fecha": "2026-12-17T05:00:05.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "10ec5b10369a",
-   "titulo": "Trump veta la ley que exigía divulgar archivos sobre Epstein",
-   "resumen": "El presidente de EE UU ha vetado el proyecto de ley que obligaba a la administración a desclasificar nuevos documentos sobre Jeffrey Epstein minutos antes de que expirara el plazo. La medida aún podría aprobarse si el Congreso vota para anular el veto presidencial.",
-   "porQue": "Bloquea la transparencia sobre uno de los mayores escándalos de abusos y redes de poder de las últimas décadas.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "trump",
-    "epstein",
-    "justicia"
+    "tiktok",
+    "unión europea",
+    "multa",
+    "salud mental"
    ],
    "importancia": 8,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World",
-    "Al Jazeera"
+    "BBC Business"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-17T09:31:08.000Z",
+   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-17T14:03:48.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "La compañía ha ratificado su intención de apelar una sanción récord que pone de relieve la mano dura de la Comisión Europea contra los patrones oscuros y el diseño adictivo de las redes sociales."
   },
   {
-   "id": "80d496685446",
-   "titulo": "Taiwán acusa a Pekín de distorsionar la postura de EE. UU. tras la cita Trump-Xi",
-   "resumen": "El Gobierno de Taipéi denunció que Pekín tergiversa deliberadamente la política de Washington tras afirmar China que Trump no respalda a las autoridades taiwanesas.",
-   "porQue": "La pugna diplomática en torno a Taiwán marca el principal punto de fricción de la hegemonía militar y tecnológica mundial.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "taiwan",
-    "china",
-    "eeuu",
-    "geopolitica"
-   ],
-   "importancia": 7,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-   "fecha": "2026-12-17T04:40:14.000Z",
-   "ultimaHora": false,
-   "reaccion": "Taipéi busca garantías formales de Washington ante el temor de que la nueva administración estadounidense use la isla como moneda de cambio comercial."
-  },
-  {
-   "id": "36c492e8a406",
-   "titulo": "Bruselas denuncia a España ante el TJUE por el abuso de la temporalidad pública",
-   "resumen": "La Comisión Europea remitió formalmente a España ante la justicia comunitaria al estimar que las reformas acometidas no han protegido con suficiente contundencia al personal interino contra los abusos laborales.",
-   "porQue": "Expone al Estado español a sanciones millonarias y obliga a redefinir el régimen funcionarial de cientos de miles de trabajadores.",
-   "pilar": "economia",
-   "etiquetas": [
-    "ue",
-    "espana",
-    "empleo",
-    "tjue"
-   ],
-   "importancia": 7,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press",
-    "Europa Press Economía"
-   ],
-   "url": "https://www.europapress.es/economia/laboral-00346/noticia-bruselas-denuncia-espana-tjue-temporalidad-sector-publico-20261216133247.html",
-   "fecha": "2026-12-16T12:32:47.000Z",
-   "ultimaHora": false,
-   "reaccion": "Sindicatos de empleados públicos redoblan la presión para que se reconozca la fijeza automática tras el paso dado por la Comisión."
-  },
-  {
-   "id": "93f6084287da",
-   "titulo": "Telefónica vende su filial en México por 422 millones de euros",
-   "resumen": "La multinacional española de telecomunicaciones acordó la desinversión de sus activos en México dentro del plan estratégico impulsado por Marc Murtra para concentrar capital en mercados estratégicos y reducir endeudamiento.",
-   "porQue": "Avanza en la retirada de Telefónica de Hispanoamérica para centrarse en Europa y Brasil y reforzar su balance.",
-   "pilar": "economia",
-   "etiquetas": [
-    "telefonica",
-    "mexico",
-    "telecomunicaciones",
-    "empresas"
-   ],
-   "importancia": 6,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos",
-    "Cinco Días",
-    "El País Economía",
-    "Europa Press Economía"
-   ],
-   "url": "https://www.20minutos.es/lainformacion/empresas/telefonica-cierra-venta-su-filial-mexico-por-422-millones-euros_7074543_0.html",
-   "fecha": "2026-12-16T22:04:45.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c355b68fcb4a",
-   "titulo": "Los bancos de la UE deberán indemnizar por estafas de suplantación de identidad",
-   "resumen": "La nueva directiva europea de servicios de pago exigirá a las entidades reembolsar las cantidades defraudadas cuando los estafadores simulen ser el propio banco, obligando a las entidades a probar la negligencia grave del usuario.",
-   "porQue": "Blinda los derechos de millones de usuarios frente a la epidemia de estafas digitales y fuerza a la banca a elevar sus barreras antifraude.",
+   "id": "88072e69b408",
+   "titulo": "Bruselas plantea un fondo de garantía de depósitos común para la banca",
+   "resumen": "La Comisión Europea propone reutilizar la junta de resolución y su fondo existente para articular un blindaje paneuropeo exclusivo para los bancos más grandes del bloque.",
+   "porQue": "Busca completar la unión bancaria europea y evitar contagios sistémicos ante futuras crisis financieras transfronterizas.",
    "pilar": "economia",
    "etiquetas": [
     "banca",
-    "fraude",
-    "ue",
-    "consumo"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-17/el-banco-tendra-que-probar-que-la-culpa-fue-del-cliente-las-claves-de-la-nueva-norma-europea-contra-el-fraude.html",
-   "fecha": "2026-12-17T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b1f7706f8131",
-   "titulo": "Reanudan el servicio del AVE entre Madrid y Andalucía tras el descarrilamiento de Urda",
-   "resumen": "Renfe, Iryo y Ouigo comenzaron la reapertura gradual del tráfico de alta velocidad tras el accidente de Toledo, previendo alcanzar el 100% de la capacidad operativa en dos meses.",
-   "porQue": "Alivia el grave corte de comunicaciones ferroviarias entre el sur peninsular y la capital tras días de colapso logístico.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "trenes",
-    "ave",
-    "renfe",
-    "espana"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días"
-   ],
-   "url": "https://elpais.com/economia/2026-12-17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo.html",
-   "fecha": "2026-12-17T05:49:57.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f6719821aaad",
-   "titulo": "Inditex supera en Bolsa a LVMH impulsada por el auge del consumo práctico",
-   "resumen": "La matriz de Zara consolida su adelanto bursátil sobre el gigante del lujo LVMH, apoyada en el giro del consumidor global desde los artículos suntuarios hacia la moda funcional y las experiencias de ocio.",
-   "porQue": "Ratifica el cambio de ciclo de consumo y consolida a la firma gallega como referente corporativo más valioso de Europa.",
-   "pilar": "economia",
-   "etiquetas": [
-    "inditex",
-    "lvmh",
-    "bolsa",
-    "retail"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/opinion/2026-12-17/las-claves-inditex-adelanta-a-lvmh-mientras-el-lujo-se-traslada-de-lo-material-a-las-experiencias.html",
-   "fecha": "2026-12-17T04:40:00.000Z",
-   "ultimaHora": false,
-   "reaccion": "Los analistas premian la rotación de inventarios y los márgenes de Inditex mientras el sector del lujo sigue estancado por la menor demanda en China."
-  },
-  {
-   "id": "731a0f5c9121",
-   "titulo": "El Gobierno sopesa prorrogar solo un mes el paquete de ayudas energéticas",
-   "resumen": "PSOE y PP negocian en las mesas de transición si extienden de forma transitoria los descuentos fiscales en combustibles y energía para transportistas a la espera de formar nuevo gabinete.",
-   "porQue": "Impacta directamente en la estructura de costes de los autónomos y el transporte por carretera a las puertas del nuevo año.",
-   "pilar": "economia",
-   "etiquetas": [
-    "energia",
-    "transportes",
-    "fiscalidad",
-    "espana"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
-   "fecha": "2026-12-17T04:45:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "cb82238cc82f",
-   "titulo": "Los opositores indultados en Venezuela reclaman justicia y critican la represión",
-   "resumen": "Perkins Rocha, abogado de María Corina Machado, exigió conocer su estatus procesal tras ser liberado en la tanda de más de mil indultos decretados por el régimen, afirmando que los presos políticos nunca cometieron delitos.",
-   "porQue": "Mide la profundidad real de la apertura política venezolana tras el cambio de guardia en Caracas.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "venezuela",
-    "presos politicos",
-    "oposicion"
-   ],
-   "importancia": 6,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/internacional/abogado-maria-corina-machado-cuestiona-los-indultos-delcy-rodriguez-tras-recuperar-libertad-no-somos-delincuentes_7074560_0.html",
-   "fecha": "2026-12-17T05:36:38.000Z",
-   "ultimaHora": false,
-   "reaccion": "Organizaciones humanitarias señalan que la amnistía es parcial y denuncian que persisten restricciones y medidas cautelares sobre los excarcelados."
-  },
-  {
-   "id": "79156c1bbf2a",
-   "titulo": "El BCE se encamina a subir tipos en la penúltima cita de Lagarde",
-   "resumen": "El organismo monetario prepara sus estimaciones macroeconómicas para 2027 afrontando una inflación de la eurozona estancada por encima del 3,5% combinada con un crecimiento económico plano.",
-   "porQue": "Encarecerá las hipotecas y el crédito en Europa antes del relevo en la cúpula del banco central.",
-   "pilar": "economia",
-   "etiquetas": [
-    "bce",
-    "tipos de interes",
-    "inflacion",
-    "eurozona"
+    "unión europea",
+    "economía",
+    "bruselas"
    ],
    "importancia": 7,
-   "fuente": "Cinco Días",
+   "fuente": "El País",
    "fuentes": [
+    "El País",
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html",
-   "fecha": "2026-12-17T04:30:01.000Z",
+   "url": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html",
+   "fecha": "2026-12-18T04:30:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "e5c4f0aa5bf6",
-   "titulo": "Corea del Sur lanza 'AI for All', una plataforma gratuita de agentes de IA",
-   "resumen": "El gobierno surcoreano desplegó agentes de inteligencia artificial para toda la población capaces de gestionar trámites administrativos, reservar billetes y realizar llamadas telefónicas automatizadas.",
-   "porQue": "Es el primer despliegue a escala de agentes de IA soberanos gestionados por el sector público para sustituir servicios comerciales.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ia",
-    "corea del sur",
-    "innovacion",
-    "agentes"
-   ],
-   "importancia": 6,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
-   "fecha": "2026-12-17T04:29:46.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a0a8d242f167",
-   "titulo": "La startup europea de agentes de IA Viktor alcanza una valoración de 2.000 millones",
-   "resumen": "La compañía Viktor, especializada en automatización empresarial mediante agentes inteligentes, completó su rescate financiero y alcanzó categoría de unicornio compitiendo contra gigantes de Silicon Valley.",
-   "porQue": "Confirma la capacidad del ecosistema emprendedor europeo para retener liderazgo en aplicaciones industriales de IA generativa.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "startups",
-    "ia",
-    "unicornio",
-    "venture capital"
-   ],
-   "importancia": 6,
-   "fuente": "Sifted",
-   "fuentes": [
-    "Sifted"
-   ],
-   "url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/",
-   "fecha": "2026-12-17T05:00:05.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b205eb893fd2",
-   "titulo": "El sector público español dispara su gasto en IA hasta 148 millones en 2026",
-   "resumen": "Casi setecientos organismos públicos de España han adquirido licencias y soluciones de inteligencia artificial este año, siendo las tecnologías derivadas de ChatGPT las que acaparan el mayor volumen contractual.",
-   "porQue": "Muestra la rápida penetración del software de IA generativa en la gestión pública cotidiana y el servicio al ciudadano.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ia",
-    "espana",
-    "administracion",
-    "chatgpt"
-   ],
-   "importancia": 5,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-17/las-administraciones-publicas-espanolas-disparan-la-compra-de-ia-y-alcanzan-los-148-millones-este-ano.html",
-   "fecha": "2026-12-17T04:15:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "9f350dc20889",
-   "titulo": "La policía de California recupera 200 millones en chips Nvidia tras una persecución",
-   "resumen": "Fuerzas de seguridad estadounidenses interceptaron cargamentos robados de semiconductores avanzados de inteligencia artificial tras una persecución en autopista, investigando una trama organizada de tráfico ilegal.",
-   "porQue": "Ilustra el inmenso valor estratégico y monetario alcanzado por el hardware de cómputo para centros de datos en el mercado negro.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "nvidia",
-    "chips",
-    "ia",
-    "hardware"
-   ],
-   "importancia": 5,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
-   "fecha": "2026-12-17T05:01:19.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c85370f797ed",
-   "titulo": "La computación cuántica empuja a las empresas a implantar la agilidad criptográfica",
-   "resumen": "Expertos en ciberseguridad urgen a renovar protocolos ante ataques del tipo 'guardar ahora, descifrar después', donde adversarios almacenan datos cifrados esperando a que ordenadores cuánticos rompan las claves.",
-   "porQue": "Amenaza la vigencia de toda la seguridad bancaria y corporativa global en el corto y medio plazo.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "cuantica",
-    "ciberseguridad",
-    "criptografia"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/opinion/2026-12-17/si-quieres-evitar-sustos-con-la-computacion-cuantica-aprende-este-concepto-agilidad-criptografica.html",
-   "fecha": "2026-12-17T04:40:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "68149b77e8fd",
-   "titulo": "El 92% de los europeos reclama frenar la IA para exigir blindaje social y laboral",
-   "resumen": "Un sondeo de IE University revela que una abrumadora mayoría ciudadana en Europa es partidaria de ralentizar la implantación de la IA ante el riesgo de pérdida masiva de empleo y desinformación.",
-   "porQue": "Presiona a los reguladores comunitarios a endurecer las restricciones y supervisión del ecosistema tecnológico.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ia",
-    "europa",
-    "regulacion",
-    "sociedad"
-   ],
-   "importancia": 5,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días"
-   ],
-   "url": "https://elpais.com/economia/2026-12-17/los-europeos-recelan-de-la-ia-piden-frenar-su-desarrollo-advierten-del-riesgo-de-burbuja-y-dudan-de-su-valor.html",
-   "fecha": "2026-12-17T04:45:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1d5afa08b0fa",
-   "titulo": "El mapa del capital riesgo europeo se polariza en 2026 entre Londres y París",
-   "resumen": "El informe anual de Sifted constata una concentración acelerada de inversiones de riesgo en Reino Unido y Francia en detrimento de polos medianos, aunque la captación global resistió mejor de lo esperado.",
-   "porQue": "Condiciona las opciones de levantamiento de rondas para startups en ecosistemas secundarios como el sur de Europa.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "startups",
-    "venture capital",
-    "europa"
-   ],
-   "importancia": 5,
-   "fuente": "Sifted",
-   "fuentes": [
-    "Sifted"
-   ],
-   "url": "https://sifted.eu/articles/european-hubs-that-won-in-2026/",
-   "fecha": "2026-12-17T05:00:56.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1602d01abd2f",
-   "titulo": "La startup Higgsfield acelera su crecimiento desafiando a los gigantes de vídeo con IA",
-   "resumen": "La compañía fundada para generación cinemática de vídeo mediante inteligencia artificial sumó tracción récord y acuerdos con marcas, recortando distancias con plataformas dominantes.",
-   "porQue": "Ejemplifica cómo las herramientas de vídeo generativo están transformando la producción publicitaria y de contenidos.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "startups",
-    "ia",
-    "video",
-    "negocios"
-   ],
-   "importancia": 5,
-   "fuente": "TechCrunch",
-   "fuentes": [
-    "TechCrunch"
-   ],
-   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "fecha": "2026-12-17T04:53:24.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e5198463e2cf",
-   "titulo": "La plataforma barcelonesa Deale supera los cinco millones de ingresos en compraventa de pymes",
-   "resumen": "La fintech barcelonesa fundada por Gerard García celebra un lustro en beneficios conectando fondos e inversores con pequeñas y medianas empresas familiares que buscan relevo generacional.",
-   "porQue": "Dinamiza el mercado de transacciones corporativas y la liquidez para el tejido empresarial en España.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "barcelona",
-    "fintech",
-    "pymes",
-    "startups"
-   ],
-   "importancia": 5,
-   "fuente": "El País Economía",
-   "fuentes": [
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/negocios/2026-12-17/gerard-garcia-el-emprendedor-con-vertigo-que-quiere-ser-empresario.html",
-   "fecha": "2026-12-17T04:30:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "00eac29a4b35",
-   "titulo": "La catalana Hausum triplica negocio detectando vicios ocultos inmobiliarios",
-   "resumen": "La startup barcelonesa supera las 300 auditorías técnicas residenciales mensuales antes de la formalización de hipotecas y compraventas, anticipando fallos estructurales para los compradores.",
-   "porQue": "Aporta transparencia a un mercado inmobiliario tensionado donde la compra de segunda mano entraña crecientes riesgos patrimoniales.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "proptech",
-    "vivienda",
-    "barcelona",
-    "startups"
-   ],
-   "importancia": 4,
-   "fuente": "El País Economía",
-   "fuentes": [
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/negocios/2026-12-17/hausum-la-start-up-que-destapa-vicios-ocultos-de-una-vivienda-antes-de-comprarla.html",
-   "fecha": "2026-12-17T04:30:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "2034f1c6e042",
-   "titulo": "Indra gana un contrato de 100 millones para la torre digital del aeropuerto de Singapur",
-   "resumen": "La tecnológica española se impuso en el concurso para suministrar el sistema avanzado de control aéreo digital en uno de los centros de conexiones de tráfico más transitados del mundo.",
-   "porQue": "Consolida la posición de la multinacional española de defensa y tecnología en la aviación comercial internacional.",
+   "id": "d881f7701f5a",
+   "titulo": "El Gobierno prorroga el escudo antiopas en el Consejo de Ministros",
+   "resumen": "El Ejecutivo español se dispone a extender este blindaje estratégico que protege a las principales compañías nacionales de inversiones extranjeras no deseadas, aunque deja flecos pendientes.",
+   "porQue": "Mantiene el control estatal sobre sectores económicos considerados críticos para la seguridad nacional.",
    "pilar": "economia",
    "etiquetas": [
-    "indra",
-    "singapur",
-    "aviacion",
-    "tecnologia"
+    "gobierno",
+    "inversión",
+    "españa",
+    "economia"
    ],
-   "importancia": 5,
-   "fuente": "Cinco Días",
+   "importancia": 6,
+   "fuente": "El País",
    "fuentes": [
+    "El País",
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-17/indra-logra-un-contrato-millonario-para-impulsar-su-negocio-de-control-de-trafico-aereo.html",
-   "fecha": "2026-12-17T04:15:00.000Z",
+   "url": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
+   "fecha": "2026-12-18T04:30:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "021a98b37f89",
-   "titulo": "Feijóo perfila el organigrama de Moncloa a la espera de despejar la entrada de Vox",
-   "resumen": "El líder del Partido Popular sopesa nombrar a Marta Varela y Alma Ezcurra en Presidencia y ultima ministerios con perfiles económicos y técnicos procedentes de la etapa de gestión de Rajoy.",
-   "porQue": "Define la orientación programática y los equilibrios del próximo Ejecutivo si prospera su investidura en las Cortes.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "pp",
-    "vox",
-    "gobierno",
-    "espana"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España"
-   ],
-   "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
-   "fecha": "2026-12-17T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "387908f7cbf8",
-   "titulo": "La Fiscalía Europea investiga la contratación de asesores de Vox con fondos comunitarios",
-   "resumen": "El organismo judicial de la UE abrió pesquisas sobre la nómina de 29 asistentes pagados por el Parlamento Europeo a Vox, sospechando que realizaban labores para el aparato nacional del partido.",
-   "porQue": "Puede acarrear sanciones económicas a la formación y alterar su posición política durante las negociaciones de investidura en España.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "vox",
-    "fiscalia europea",
-    "bruselas",
-    "politica"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España"
-   ],
-   "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-pone-bajo-lupa-a-los-asistentes-de-vox-que-paga-el-parlamento-europeo.html",
-   "fecha": "2026-12-17T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3ebb18b1e2dd",
-   "titulo": "El Consejo de Europa avisa de que la 'prioridad nacional' puede violar derechos humanos",
-   "resumen": "El secretario general Alain Berset alertó contra las propuestas de vetar subsidios y vivienda a inmigrantes, recordando que cualquier legislación debe someterse al Convenio Europeo de Derechos Humanos.",
-   "porQue": "Marca los límites legales que enfrentarán los gobiernos europeos tentados por el discurso identitario y antiinmigración.",
+   "id": "5ac1a2e244f9",
+   "titulo": "La baja movilidad social perpetúa la pobreza y riqueza en España",
+   "resumen": "Un estudio revela que el 60% de los hogares más ricos y la mitad de los más humildes en 2017 mantenían exactamente la misma posición ocho años después, muy por debajo de la media europea.",
+   "porQue": "Evidencia las rigideces estructurales del ascensor social y la desigualdad persistente en el mercado laboral y fiscal español.",
    "pilar": "global",
    "etiquetas": [
-    "migraciones",
-    "derechos humanos",
-    "europa",
-    "legal"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-17/alain-berset-secretario-general-del-consejo-de-europa-la-prioridad-nacional-plantea-riesgos-de-discriminacion-pero-hay-que-juzgar-caso-por-caso.html",
-   "fecha": "2026-12-17T04:40:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "5ab006ced6d5",
-   "titulo": "Pedro Martínez y Xavi Albert se retan en el Real Madrid contra Valencia de Euroliga",
-   "resumen": "El banquillo del clásico de la Euroliga enfrenta al histórico preparador catalán contra el joven técnico valenciano, su último discípulo consolidado en la élite del baloncesto español.",
-   "porQue": "Duelo clave para las aspiraciones españolas en el torneo continental de clubes más importante de Europa.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "baloncesto",
-    "euroliga",
-    "acb"
-   ],
-   "importancia": 4,
-   "fuente": "El País Deportes",
-   "fuentes": [
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/deportes/baloncesto/2026-12-17/pedro-martinez-y-xavi-albert-el-reencuentro-entre-el-maestro-y-el-ultimo-de-sus-grandes-alumnos.html",
-   "fecha": "2026-12-17T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "9a607be66635",
-   "titulo": "La Fiscalía Europea registra la sede de Vox por presunto desvío de fondos",
-   "resumen": "Agentes de la Policía Nacional han entrado en la sede central de Vox en Madrid a petición de la Fiscalía Europea para recabar documentación societaria y laboral. La investigación examina posibles irregularidades en contratos vinculados al eurodiputado Jorge Buxadé.",
-   "porQue": "Supone un golpe judicial e institucional de alcance comunitario para la formación de cara a la fiscalización del uso de fondos europeos.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "vox",
-    "fiscalía europea",
+    "desigualdad",
     "españa",
-    "justicia"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España"
-   ],
-   "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
-   "fecha": "2026-12-17T08:44:51.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3205ee512036",
-   "titulo": "El Senado filipino condena a Sara Duterte y frena su carrera",
-   "resumen": "Los senadores filipinos han hallado culpable a la vicepresidenta Sara Duterte de acumular riqueza sin explicación, inhabilitándola y poniendo fin a sus aspiraciones presidenciales para 2028 en medio de un fuerte despliegue policial.",
-   "porQue": "Altera profundamente el tablero político en Filipinas y debilita a una de las dinastías más poderosas del país asiático.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "filipinas",
-    "corrupción",
-    "política",
-    "asia"
+    "pobreza",
+    "sociedad"
    ],
    "importancia": 7,
-   "fuente": "The Guardian World",
+   "fuente": "El País",
    "fuentes": [
-    "The Guardian World"
+    "El País",
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-   "fecha": "2026-12-17T09:29:10.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8b221668521e",
-   "titulo": "El BCE subirá los tipos de interés hasta el 2,75% según analistas",
-   "resumen": "El consenso del mercado anticipa de forma mayoritaria que el Banco Central Europeo endurecerá su política monetaria este jueves con un incremento de 25 puntos básicos, situando los tipos en el 2,75%.",
-   "porQue": "Condiciona de forma directa el coste de las hipotecas, los préstamos bancarios y la evolución de la economía en la eurozona.",
-   "pilar": "economia",
-   "etiquetas": [
-    "bce",
-    "tipos de interés",
-    "banca",
-    "inflación"
-   ],
-   "importancia": 8,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press",
-    "Europa Press Economía"
-   ],
-   "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-subira-tipos-interes-275-reunion-jueves-analistas-20261217081116.html",
-   "fecha": "2026-12-17T07:11:16.000Z",
+   "url": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
+   "fecha": "2026-12-18T04:30:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "0da7d58ef7eb",
-   "titulo": "El Congreso de EE. UU. anula el veto de Trump y obliga a publicar los archivos de Epstein",
-   "resumen": "La Cámara de Representantes y el Senado superaron por amplias mayorías bipartidistas el veto de Donald Trump a la ley sobre el caso Epstein. La medida entra en vigor de forma inmediata y forzará al Departamento de Justicia a desclasificar miles de documentos sobre la red del magnate.",
-   "porQue": "Supone una rotunda derrota política para Trump a manos de su propio partido y abrirá al escrutinio judicial y público a figuras de alto nivel.",
+   "titulo": "El Congreso de EE.UU. anula el veto de Trump y publica el caso Epstein",
+   "resumen": "Ambas cámaras del Congreso superaron por amplia mayoría el veto del presidente Donald Trump a una ley que obliga al gobierno a divulgar nuevos archivos oficiales sobre el delincuente sexual Jeffrey Epstein.",
+   "porQue": "Representa una inusual derrota legislativa al presidente estadounidense y desbloquea información judicial largamente reclamada.",
    "pilar": "geopolitica",
    "etiquetas": [
     "eeuu",
-    "trump",
+    "congreso",
     "epstein",
-    "justicia"
+    "trump"
    ],
    "importancia": 8,
    "fuente": "BBC Mundo",
    "fuentes": [
     "BBC Mundo",
-    "El País",
     "France 24 ES",
     "DW Español"
    ],
    "url": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-17T20:40:00.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "29a0ed34d898",
-   "titulo": "Rusia y Países Bajos abren una crisis diplomática por un presunto sabotaje",
-   "resumen": "Moscú ha amenazado con graves consecuencias a Países Bajos tras la publicación de informaciones que apuntan a una operación encubierta con otros cinco países. El Ejecutivo neerlandés ha contestado públicamente que no se dejará intimidar por el Kremlin.",
-   "porQue": "Escala la tensión y la confrontación de guerra híbrida entre Rusia y socios clave de la OTAN en territorio europeo.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "rusia",
-    "países bajos",
-    "otan",
-    "seguridad"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-17/una-supuesta-operacion-de-pirateo-digital-contra-rusia-desata-una-crisis-entre-el-kremlin-y-el-gobierno-de-paises-bajos.html",
-   "fecha": "2026-12-17T10:05:36.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "Tras la abrumadora anulación del veto bipartidista en el Capitolio, la administración estadounidense se encamina a desclasificar de forma inminente los registros vinculados a la red de Epstein."
   },
   {
-   "id": "dd38460de827",
-   "titulo": "El Senado de Filipinas destituye a la vicepresidenta Sara Duterte en un juicio político",
-   "resumen": "La Cámara alta filipina ha condenado a la vicepresidenta Sara Duterte por enriquecimiento injustificado con 14 votos a favor de los 20 legisladores presentes. La resolución aparta del cargo a la dirigente tras meses de hostilidades abiertas con el presidente Ferdinand Marcos Jr.",
-   "porQue": "Inhabilita a la principal referente de la oposición para concurrir a las elecciones de 2028 y sacude la estabilidad política del archipiélago.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "filipinas",
-    "duterte",
-    "marcos",
-    "juicio político"
-   ],
-   "importancia": 6,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
-   "fecha": "2026-12-17T09:35:43.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "520f6c06212c",
-   "titulo": "Un doble colapso del sistema eléctrico deja a Nigeria en un apagón nacional",
-   "resumen": "Dos fallos consecutivos en la red eléctrica en apenas 48 horas han provocado un apagón generalizado en todo el país africano, evidenciando la fragilidad crónica de sus infraestructuras.",
-   "porQue": "Deja a millones de personas sin suministro básico y paraliza la actividad económica en una de las mayores economías del continente.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "nigeria",
-    "energia",
-    "apagand",
-    "africa"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-17T17:46:04.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "27427c827bd2",
-   "titulo": "La UE multa a TikTok con 1.900 millones de euros por el diseño adictivo de su plataforma",
-   "resumen": "La Comisión Europea ha impuesto una sanción récord de 1.910 millones de euros a TikTok bajo la Ley de Servicios Digitales. Bruselas concluye que la red social no evaluó ni mitigó los perjuicios sobre la salud física y mental de los usuarios, en especial de los menores. La matriz china de la aplicación ha anunciado que recurrirá la decisión ante los tribunales comunitarios.",
-   "porQue": "Marca un precedente global histórico al penalizar económicamente los algoritmos de retención adictiva de las grandes tecnológicas.",
+   "id": "47bea33e90ce",
+   "titulo": "La Agencia Tributaria detecta consultas masivas no autorizadas de NIF",
+   "resumen": "Hacienda ha informado de accesos irregulares masivos a nombres y apellidos de contribuyentes a partir de su Número de Identificación Fiscal en su sede electrónica.",
+   "porQue": "Pone en riesgo la privacidad de los datos fiscales de los ciudadanos y cuestiona la ciberseguridad de las administraciones públicas.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "tiktok",
-    "unión europea",
-    "regulación",
-    "redes sociales"
-   ],
-   "importancia": 8,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es",
-    "Mundo Deportivo"
-   ],
-   "url": "https://www.eldiario.es/tecnologia/bruselas-impone-multa-record-1-900-millones-tiktok-impacto-perjudicial-diseno-adictivo_1_13741506.html",
-   "fecha": "2026-12-17T12:11:53.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f1f1e2df6723",
-   "titulo": "El TPI dicta órdenes de arresto contra dos altos mandos militares de Venezuela",
-   "resumen": "La Corte Penal Internacional emitió sus dos primeras órdenes de captura contra los mandos militares Iván Hernández Dala y Alexander Granko Arteaga por presuntos crímenes de lesa humanidad. Los jueces consideran que ambos formaron parte del aparato estatal de contrainteligencia destinado a reprimir y neutralizar a la oposición política. Es la primera medida penal individualizada del tribunal de La Haya contra la cúpula de seguridad venezolana.",
-   "porQue": "Sitúa por primera vez a la cúpula operativa del aparato de seguridad venezolano bajo busca y captura penal internacional vinculante.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "venezuela",
-    "tpi",
-    "derechos humanos",
-    "justicia"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
-   "fecha": "2026-12-17T11:01:29.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ab0a144e5ac1",
-   "titulo": "Bruselas autoriza 21.322 millones para España pero congela 1.555 millones por incumplimientos",
-   "resumen": "La Comisión Europea dio luz verde a la mayor parte del nuevo tramo de fondos de recuperación para España, pero suspendió 1.555 millones de euros por siete hitos pendientes. Entre los compromisos no alcanzados figuran la tramitación de la ley de lobbies y mejoras en la contratación de pulseras antimaltrato. El Ejecutivo español dispone de dos meses para subsanar las objeciones antes de la pérdida definitiva de los fondos.",
-   "porQue": "Condiciona una suma sustancial de inversión pública a la capacidad del Gobierno para sacar adelante reformas legislativas atascadas.",
-   "pilar": "economia",
-   "etiquetas": [
-    "fondos europeos",
-    "españa",
-    "economía"
+    "ciberseguridad",
+    "hacienda",
+    "datos",
+    "españa"
    ],
    "importancia": 7,
-   "fuente": "elDiario.es",
+   "fuente": "Europa Press",
    "fuentes": [
-    "elDiario.es"
+    "Europa Press",
+    "Europa Press Economía",
+    "Xataka"
    ],
-   "url": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html",
-   "fecha": "2026-12-17T12:49:49.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "cbc031ab0601",
-   "titulo": "El Senado de Filipinas destituye e inhabilita a la vicepresidenta Sara Duterte",
-   "resumen": "La Cámara alta filipina, constituida en tribunal de juicio político, aprobó la destitución de Sara Duterte tras declararla culpable de fraude y enriquecimiento ilícito. La sentencia la veta de por vida para el ejercicio de cualquier cargo público, cerrando su aspiración a la presidencia en 2028. La resolución consuma la fractura absoluta entre la dinastía Duterte y el clan del actual mandatario Ferdinand Marcos Júnior.",
-   "porQue": "Reordena el tablero de poder en un enclave estratégico del Indopacífico al liquidar a la principal líder de la oposición institucional.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "filipinas",
-    "sara duterte",
-    "geopolítica"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional",
-    "DW Español"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-17/el-senado-de-filipinas-destituye-a-sara-duterte-como-vicepresidenta-y-no-se-podra-presentar-a-las-elecciones-de-2028.html",
-   "fecha": "2026-12-17T12:28:10.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8882a8beef50",
-   "titulo": "Trump veta a última hora la ley para desclasificar los archivos del caso Epstein",
-   "resumen": "Donald Trump ejerció su derecho de veto minutos antes de que expirara el plazo de promulgación de la ley que obligaba a publicar todos los registros federales sobre Jeffrey Epstein. El mandatario justificó la decisión alegando vicios de inconstitucionalidad en el texto. La Cámara de Representantes y el Senado tienen previsto votar este mismo jueves para intentar invalidar el veto mediante una mayoría de dos tercios.",
-   "porQue": "Desata un enfrentamiento institucional inmediato entre la Casa Blanca y el Congreso por el control de información altamente sensible sobre las élites del país.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "estados unidos",
-    "trump",
-    "congreso"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html",
-   "fecha": "2026-12-17T11:32:34.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3d71975176b0",
-   "titulo": "El Congreso de EE UU anula el veto de Trump a la publicación de archivos de Epstein",
-   "resumen": "La Cámara de Representantes y el Senado han votado abrumadoramente para anular el veto del presidente Donald Trump a la ley que obliga a desclasificar millones de folios adicionales de la red de abusos de Jeffrey Epstein.",
-   "porQue": "Supone un grave revés político para Trump al desafiar su blindaje sobre los documentos de Epstein en un pulso histórico entre el Congreso y la Casa Blanca.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "eeuu",
-    "trump",
-    "epstein",
-    "congreso"
-   ],
-   "importancia": 8,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera",
-    "The Guardian World"
-   ],
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
-   "fecha": "2026-12-17T18:29:32.000Z",
+   "url": "https://www.europapress.es/economia/fiscal-00347/noticia-agencia-tributaria-detecta-consultas-masivas-no-autorizadas-nombres-apellidos-sede-electronica-20261217185057.html",
+   "fecha": "2026-12-17T18:11:00.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "2ef1a11be521",
-   "titulo": "La Agencia Tributaria alerta de un acceso masivo y robos de datos de contribuyentes",
-   "resumen": "Hacienda ha detectado consultas masivas no autorizadas entre el 4 y el 9 de diciembre en su sede electrónica, comprometiendo la identidad de los contribuyentes mediante el uso del NIF.",
-   "porQue": "Abre la puerta a una oleada masiva de estafas digitales y suplantaciones de identidad dirigidas a ciudadanos en plena campaña navideña.",
+   "id": "cae15505da1a",
+   "titulo": "Las tarifas aéreas en Europa podrían subir hasta un 20% en 2027",
+   "resumen": "Informes sectoriales alertan de un encarecimiento drástico de los billetes de avión en Europa para el próximo año, impulsado por costes operativos y medioambientales, con riesgo de frenar la demanda.",
+   "porQue": "Afecta directamente al turismo masivo, la movilidad de los ciudadanos y la competitividad de las aerolíneas.",
+   "pilar": "economia",
+   "etiquetas": [
+    "aviación",
+    "turismo",
+    "inflación",
+    "europa"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/opinion/2026-12-18/los-billetes-de-avion-subiran-a-la-estratosfera.html",
+   "fecha": "2026-12-18T04:40:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "e976589cd45f",
+   "titulo": "La deuda pública española roza la cifra del sector privado",
+   "resumen": "Las administraciones públicas acumulan pasivos por 1,77 billones de euros frente a los 1,8 billones del sector privado, tensionando los márgenes para futuros alivios fiscales.",
+   "porQue": "Limita el margen de maniobra presupuestario del Estado ante posibles shocks económicos y encarece el servicio de la deuda.",
+   "pilar": "economia",
+   "etiquetas": [
+    "deuda pública",
+    "españa",
+    "hacienda",
+    "presupuestos"
+   ],
+   "importancia": 7,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/opinion/2026-12-18/la-deuda-publica-se-dispara-y-casi-supera-a-la-de-empresas-y-familias.html",
+   "fecha": "2026-12-18T04:40:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "09d079c1ca54",
+   "titulo": "La UDEF registra la sede de Vox por posible desvío de fondos europeos",
+   "resumen": "Agentes policiales registraron durante más de 10 horas la sede nacional de Vox en el marco de una investigación judicial, iniciada hace un año, sobre el presunto uso irregular de fondos de la Eurocámara.",
+   "porQue": "Salpica directamente a la cúpula de una formación política con representación parlamentaria clave por corrupción y fraude comunitario.",
    "pilar": "ultima",
    "etiquetas": [
-    "hacienda",
-    "ciberseguridad",
-    "estafas",
+    "vox",
+    "corrupción",
+    "parlamento europeo",
     "españa"
    ],
    "importancia": 7,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "Cinco Días",
-    "El País Economía"
+    "El País España"
    ],
-   "url": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
-   "fecha": "2026-12-17T17:19:16.000Z",
+   "url": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html",
+   "fecha": "2026-12-18T04:30:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "31d6cf965263",
-   "titulo": "Multan a TikTok con 2.000 millones de euros por infringir la ley de servicios digitales de la UE",
-   "resumen": "La Comisión Europea ha impuesto una sanción récord de 2.000 millones de euros a TikTok bajo el paraguas de la Ley de Servicios Digitales (DSA), una decisión que la plataforma ya ha anunciado que recurrirá.",
-   "porQue": "Marca la mayor sanción económica hasta la fecha impuesta por Bruselas a una gran tecnológica para frenar abusos de privacidad y menores.",
-   "pilar": "ultima",
+   "id": "fc5c80a49d86",
+   "titulo": "El traspaso en el BCE apunta a una inflación persistente hasta 2029",
+   "resumen": "Las previsiones internas que hereda Hernández de Cos estiman que el objetivo del 2% de inflación no se consolidará hasta 2029, lastrado por la carestía energética.",
+   "porQue": "Condiciona las decisiones monetarias a medio plazo y augura tipos de interés elevados durante más tiempo del previsto.",
+   "pilar": "economia",
    "etiquetas": [
-    "tiktok",
-    "ue",
-    "multa",
-    "tecnologia"
-   ],
-   "importancia": 8,
-   "fuente": "Ars Technica",
-   "fuentes": [
-    "Ars Technica"
-   ],
-   "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-   "fecha": "2026-12-17T18:46:25.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "a92bf964a36d",
-   "titulo": "El Congreso de Argentina suspende por ley las primarias electorales de 2027",
-   "resumen": "A propuesta del presidente Javier Milei, el Parlamento argentino ha aprobado una reforma electoral que elimina las primarias (PASO) previstas para 2027 y habilita su candidatura directa a la reelección.",
-   "porQue": "Modifica de forma sustancial el tablero político argentino y las reglas del juego democrático de cara a las próximas presidenciales.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "argentina",
-    "milei",
-    "elecciones",
-    "politica"
+    "bce",
+    "inflación",
+    "hernández de cos",
+    "europa"
    ],
    "importancia": 7,
-   "fuente": "France 24 ES",
+   "fuente": "Cinco Días",
    "fuentes": [
-    "France 24 ES"
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://www.france24.com/es/video/20261217-congreso-de-argentina-suspende-las-primarias-de-2027-en-una-reforma-electoral-impulsada-por-milei",
-   "fecha": "2026-12-17T17:55:32.000Z",
-   "ultimaHora": true,
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/el-traspaso-de-poderes-de-lagarde-a-cos-energia-cara-efectos-de-segunda-ronda-y-nubarrones-de-incertidumbre.html",
+   "fecha": "2026-12-18T04:30:01.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "79686bb36987",
-   "titulo": "La Policía registra la sede de Vox por orden de la Fiscalía Europea por presunto fraude",
-   "resumen": "Efectivos de la UDEF permanecieron más de diez horas en la sede nacional del partido en Madrid recabando información sobre presuntas irregularidades en fondos europeos. Los dirigentes de Vox atribuyen el requerimiento documental a una maniobra para interferir en las negociaciones de gobierno con el PP.",
-   "porQue": "Impacta de lleno en la política nacional española y condiciona la gobernabilidad y los pactos autonómicos entre el bloque conservador.",
-   "pilar": "ultima",
+   "id": "f860cf4db07c",
+   "titulo": "Acuerdo para entrenar a una nueva fuerza policial civil en Gaza",
+   "resumen": "La iniciativa de la Junta de Paz y El Cairo contempla la formación en Egipto de efectivos locales destinados a asumir gradualmente el gobierno civil de la Franja bajo un plan de transición sin Hamás.",
+   "porQue": "Supone un movimiento estratégico clave para planificar la gobernanza y la seguridad en la posguerra de Gaza.",
+   "pilar": "global",
    "etiquetas": [
-    "españa",
-    "vox",
-    "justicia",
-    "corrupción"
+    "gaza",
+    "egipto",
+    "oriente medio",
+    "seguridad"
    ],
    "importancia": 7,
    "fuente": "BBC World",
    "fuentes": [
-    "BBC World"
+    "BBC World",
+    "The Guardian World"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-17T22:13:02.000Z",
-   "ultimaHora": true,
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-18T02:02:10.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "6e037fee46f1",
-   "titulo": "Netflix compra los derechos de los Mundiales de fútbol de 2030 y 2034 en EE. UU.",
-   "resumen": "La FIFA formalizó un acuerdo para que la plataforma de streaming emita en exclusiva los torneos masculinos de 2030 y 2034 en Estados Unidos, tanto en inglés como en español. El contrato excluye a la televisión tradicional en el mercado más lucrativo del deporte.",
-   "porQue": "Consolida el traspaso definitivo de los mayores espectáculos deportivos globales de las cadenas lineales a las plataformas digitales de pago.",
-   "pilar": "economia",
+   "id": "8da0d7688135",
+   "titulo": "Al menos 13 muertos por un deslizamiento de tierra en los Andes peruanos",
+   "resumen": "Torrenciales precipitaciones agravadas por el fenómeno de El Niño provocaron un alud de lodo y rocas de tres pisos de altura que sepultó viviendas en Perú.",
+   "porQue": "Ilustra el impacto letal y directo de los fenómenos climáticos extremos en poblaciones vulnerables de América Latina.",
+   "pilar": "global",
    "etiquetas": [
-    "netflix",
-    "fifa",
-    "fútbol",
-    "streaming"
+    "perú",
+    "clima",
+    "el niño",
+    "catástrofe"
    ],
    "importancia": 7,
-   "fuente": "The Verge",
+   "fuente": "BBC Ciencia y Medio Ambiente",
    "fuentes": [
-    "The Verge"
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World"
    ],
-   "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-   "fecha": "2026-12-17T23:04:20.000Z",
+   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-17T20:51:07.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "40c3cf6b0ec3",
-   "titulo": "El Senado de EE. UU. cerca a Lutnick por la fuga de chips de IA de Nvidia hacia China",
-   "resumen": "El secretario de Comercio, Howard Lutnick, protagonizó una tensa audiencia en la que senadores republicanos y demócratas le reprocharon la inacción de su departamento ante el contrabando de microprocesadores avanzados a Pekín. Varios miembros del comité reclamaron su dimisión por negligencia en la seguridad nacional.",
-   "porQue": "Muestra las debilidades del bloqueo tecnológico estadounidense y augura un endurecimiento de controles sobre el suministro de semiconductores para inteligencia artificial.",
+   "id": "1c3f7530ff29",
+   "titulo": "Cinco países reciben los primeros fondos de la ONU por pérdidas climáticas",
+   "resumen": "Armenia, Costa de Marfil, Jamaica, Somalia y Vanuatu han sido seleccionados entre 119 naciones para percibir las primeras ayudas monetarias del fondo de pérdidas y daños climáticos de Naciones Unidas.",
+   "porQue": "Pone en marcha operativa el histórico fondo internacional destinado a compensar los estragos climáticos en países vulnerables.",
+   "pilar": "global",
+   "etiquetas": [
+    "cambio climático",
+    "onu",
+    "fondos",
+    "sostenibilidad"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-17T16:38:34.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "6acb6f465ddc",
+   "titulo": "2026 se encamina a ser el año más cálido registrado en el Reino Unido",
+   "resumen": "La oficina meteorológica británica proyecta una temperatura media anual de 10,25 °C, superando el récord histórico anterior establecido el año pasado.",
+   "porQue": "Acredita de forma empírica la aceleración constante del calentamiento global en el continente europeo.",
+   "pilar": "global",
+   "etiquetas": [
+    "clima",
+    "reino unido",
+    "temperaturas",
+    "calentamiento global"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian Clima",
+   "fuentes": [
+    "The Guardian Clima",
+    "BBC Ciencia y Medio Ambiente"
+   ],
+   "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+   "fecha": "2026-12-17T00:51:09.000Z",
+   "ultimaHora": false,
+   "reaccion": "Los científicos alertan sobre la persistencia de anomalías térmicas extremas, respaldando las proyecciones del Met Office sobre el colapso de los registros históricos de temperatura en Europa."
+  },
+  {
+   "id": "b1e25565f379",
+   "titulo": "China toma la delantera en la redacción del marco normativo global para la IA",
+   "resumen": "Informes de política internacional señalan que Pekín está impulsando con fuerza sus propias directrices y estándares regulatorios para la inteligencia artificial ante el vacío de gobernanza occidental.",
+   "porQue": "Define quién establecerá las reglas tecnológicas, éticas y de seguridad que regirán la IA a escala planetaria.",
    "pilar": "tecnologia",
    "etiquetas": [
     "ia",
-    "nvidia",
+    "china",
+    "geopolítica",
+    "regulación"
+   ],
+   "importancia": 8,
+   "fuente": "Foreign Policy",
+   "fuentes": [
+    "Foreign Policy"
+   ],
+   "url": "https://foreignpolicy.com/2026/12/18/china-ai-rulebook-us-competition/",
+   "fecha": "2026-12-18T05:01:02.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "2057466f8d79",
+   "titulo": "Radiografía de los inversores de 'deeptech' más activos en Europa en 2026",
+   "resumen": "El ecosistema de capital riesgo europeo destaca a las firmas que lideran la financiación de tecnologías profundas en sectores como computación cuántica, nuevos materiales y aeroespacial.",
+   "porQue": "Mide la capacidad de Europa para retener talento tecnológico estratégico y competir con EE.UU. y China en innovación avanzada.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "deeptech",
+    "startups",
+    "inversión",
+    "europa"
+   ],
+   "importancia": 6,
+   "fuente": "Sifted",
+   "fuentes": [
+    "Sifted"
+   ],
+   "url": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
+   "fecha": "2026-12-18T05:00:50.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "6048fb60ed9a",
+   "titulo": "El mapa de las startups europeas que alcanzaron el estatus de unicornio",
+   "resumen": "El balance anual del ecosistema tecnológico europeo detalla qué compañías emergentes han superado los 1.000 millones de valoración durante este año pese al contexto macroeconómico adverso.",
+   "porQue": "Sirve de termómetro para evaluar la salud del emprendimiento tecnológico y la atracción de capital en el continente.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "unicornios",
+    "startups",
+    "venture capital",
+    "emprendimiento"
+   ],
+   "importancia": 6,
+   "fuente": "Sifted",
+   "fuentes": [
+    "Sifted"
+   ],
+   "url": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
+   "fecha": "2026-12-18T05:00:31.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "fb8ef29caddb",
+   "titulo": "El Congreso de EE.UU. aprueba prohibir la importación de coches chinos",
+   "resumen": "La nueva legislación estadounidense bloquea la entrada de vehículos fabricados en China durante un periodo mínimo de 15 años por motivos de seguridad nacional.",
+   "porQue": "Intensifica la guerra comercial automovilística entre las dos superpotencias y blinda el mercado norteamericano frente al auge eléctrico asiático.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "china",
     "eeuu",
+    "automóviles",
+    "aranceles"
+   ],
+   "importancia": 7,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/congreso-de-ee-uu-aprueba-prohibición-para-importar-carros-chinos/a-80260461?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-18T04:54:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c47bed7c9d56",
+   "titulo": "Andalucía suprime la Lengua Árabe en sus colegios tras exigencia de Vox",
+   "resumen": "El Gobierno andaluz ha eliminado el programa de enseñanza de lengua árabe, manteniéndose otros de rumano y chino, en una decisión criticada por asociaciones que la vinculan a discursos de intolerancia.",
+   "porQue": "Pone de relieve las tensiones políticas en torno a la integración cultural y la influencia parlamentaria de la extrema derecha en las autonomías.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "andalucía",
+    "educación",
+    "vox",
+    "integración"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/espana/andalucia/2026-12-18/andalucia-suprime-el-programa-de-lengua-arabe-pero-mantiene-otros-similares-de-rumano-y-chino-es-consecuencia-del-discurso-de-odio.html",
+   "fecha": "2026-12-18T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "2ee4656d8c93",
+   "titulo": "La EMA buscará acelerar la llegada de fármacos innovadores a los pacientes",
+   "resumen": "La nueva directora de la Agencia Europea de Medicamentos, la española María Jesús Lamas, advierte del reto de competir con la pujanza biotecnológica de China y las presiones de EE.UU.",
+   "porQue": "Apunta a la soberanía sanitaria y farmacéutica de Europa frente a la dependencia de otras potencias globales.",
+   "pilar": "global",
+   "etiquetas": [
+    "salud",
+    "farmaindustria",
+    "europa",
+    "biotecnología"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/sociedad/2026-12-18/maria-jesus-lamas-queremos-que-europa-desarrolle-farmacos-mas-innovadores-y-que-lleguen-antes-al-paciente.html",
+   "fecha": "2026-12-18T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d53c93190bb3",
+   "titulo": "Los desafíos de supervisar el imparable auge de los agentes autónomos de IA",
+   "resumen": "Expertos en economía digital advierten de los vacíos de responsabilidad legal y el enorme poder de las grandes tecnológicas ante la proliferación de software autónomo en los negocios.",
+   "porQue": "Plantea un dilema crítico sobre cómo regular sistemas informáticos capaces de operar y decidir sin supervisión humana directa.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "ética",
+    "regulación",
+    "big tech"
+   ],
+   "importancia": 7,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/la-ardua-tarea-de-vigilar-a-quienes-controlan-la-ia.html",
+   "fecha": "2026-12-18T04:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "e5ea83cf7cd3",
+   "titulo": "Una nueva crisis petrolera amenaza con asfixiar la economía global",
+   "resumen": "La escalada del conflicto en Oriente Próximo dispara los costes energéticos y de carburantes, estrangulando el tejido industrial y reduciendo el poder adquisitivo de los consumidores.",
+   "porQue": "Amenaza con reactivar la estanflación y frenar el crecimiento económico internacional.",
+   "pilar": "economia",
+   "etiquetas": [
+    "petróleo",
+    "oriente medio",
+    "inflación",
+    "energía"
+   ],
+   "importancia": 8,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/una-nueva-crisis-petrolera-acorrala-a-la-economia-mundial.html",
+   "fecha": "2026-12-18T04:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": "La tensión bélica en Oriente Próximo continúa tensionando los mercados de futuros del crudo, obligando a los gobiernos a replantearse sus reservas estratégicas y previsiones fiscales."
+  },
+  {
+   "id": "3e9eec2cfff2",
+   "titulo": "Europa emula los subsidios chinos para rescatar su industria automotriz",
+   "resumen": "La Unión Europea intensifica paquetes de ayudas públicas e instrumentos proteccionistas para sostener a sus fabricantes de vehículos frente al dominio comercial de los eléctricos asiáticos.",
+   "porQue": "Ejemplifica el giro intervencionista de la política industrial europea para evitar la deslocalización de un sector clave.",
+   "pilar": "economia",
+   "etiquetas": [
+    "automóvil",
+    "unión europea",
+    "industria",
     "china"
    ],
    "importancia": 7,
-   "fuente": "BBC World",
+   "fuente": "Cinco Días",
    "fuentes": [
-    "BBC World"
+    "Cinco Días"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-17T23:22:33.000Z",
+   "url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/europa-aplica-la-receta-china-para-salvar-su-industria-del-automovil.html",
+   "fecha": "2026-12-18T04:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b815d40d4a40",
+   "titulo": "La crisis de Irán desbarata los planes del Tesoro de recortar la deuda",
+   "resumen": "El organismo emisor español mantiene sus necesidades de financiación neta en 55.000 millones de euros debido al impacto de paquetes anticrisis y al encarecimiento generalizado de las emisiones.",
+   "porQue": "Obstaculiza la consolidación fiscal exigida por la normativa europea en plena tormenta geopolítica.",
+   "pilar": "economia",
+   "etiquetas": [
+    "tesoro",
+    "deuda",
+    "españa",
+    "economia"
+   ],
+   "importancia": 6,
+   "fuente": "El País Economía",
+   "fuentes": [
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/la-guerra-de-iran-frustra-los-planes-del-tesoro-de-reducir-sus-emisiones-de-deuda.html",
+   "fecha": "2026-12-18T04:25:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "10558932e0ea",
+   "titulo": "La armamentística europea MBDA triplica su producción en tres años",
+   "resumen": "El fabricante de misiles reclama una mayor integración industrial militar y aboga por consolidar un marco equivalente a unos 'Estados Unidos de Europa' en defensa.",
+   "porQue": "Refleja la militarización acelerada del continente y los cambios estructurales en la industria de defensa ante el nuevo escenario de seguridad.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "defensa",
+    "industria militar",
+    "europa",
+    "geopolítica"
+   ],
+   "importancia": 7,
+   "fuente": "El País Economía",
+   "fuentes": [
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-18/jean-brice-dumont-director-ejecutivo-de-la-armamentistica-mbda-tenemos-que-convertirnos-en-los-estados-unidos-de-europa.html",
+   "fecha": "2026-12-18T04:15:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b6632211e00f",
+   "titulo": "La construcción de viviendas libres en España marca máximos desde 2008",
+   "resumen": "Entre julio y septiembre se iniciaron 32.175 viviendas libres, impulsando la actividad constructora, aunque la oferta de pisos protegidos sigue estancada por debajo de las 6.000 unidades.",
+   "porQue": "Muestra la dinámica del sector inmobiliario frente a una crisis de accesibilidad a la vivienda que afecta especialmente a las grandes ciudades.",
+   "pilar": "economia",
+   "etiquetas": [
+    "vivienda",
+    "construcción",
+    "mercado inmobiliario",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/nacional/construccion-viviendas-coge-ritmo-con-un-18-mas-pisos-terminados-aunque-los-protegidos-no-alcanzan-los-6-000_7074806_0.html",
+   "fecha": "2026-12-18T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "8855ecf67e90",
+   "titulo": "Aemet activa alertas por la borrasca Diane con olas de diez metros y nieve",
+   "resumen": "Un temporal invernal severo golpeará la península ibérica durante el fin de semana con rachas de viento superiores a 90 km/h, fuertes precipitaciones y cota de nieve en descenso.",
+   "porQue": "Alerta sobre riesgos meteorológicos extremos para la movilidad ciudadana y las infraestructuras en plenas fechas navideñas.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "aemet",
+    "temporal",
+    "clima",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/nacional/aemet-alerta-un-temporal-por-borrasca-diane-olas-diez-metros-fuertes-vientos-nieve-desde-los-1-000-metros_7075019_0.html",
+   "fecha": "2026-12-18T04:00:00.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

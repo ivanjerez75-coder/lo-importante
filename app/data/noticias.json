@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-19T05:20:44.957Z",
- "actualizado": "2026-12-19T17:10:42.510Z",
+ "actualizado": "2026-12-19T21:22:50.477Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -884,15 +884,15 @@
   },
   {
    "id": "fd2d9ce70a0a",
-   "titulo": "Alerta roja en el norte de España por la borrasca 'Diane' y olas de hasta 12 metros",
-   "resumen": "La AEMET ha activado el aviso rojo de riesgo extremo en las costas de Asturias, Cantabria y Galicia debido a un temporal marítimo excepcional con olas de hasta 12 metros. Casi toda la península permanece bajo alertas por fuertes vientos, lluvias o nevadas, activándose el sistema de alertas Es-Alert en los municipios del litoral cantábrico.",
-   "porQue": "Supone un grave riesgo para la seguridad ciudadana y provoca afecciones severas al tráfico terrestre y marítimo en vísperas de las fiestas.",
+   "titulo": "El temporal 'Diane' pone en alerta a casi toda España con olas récord de 19 metros",
+   "resumen": "La borrasca Diane azota la península con especial virulencia en Asturias, Cantabria y Galicia, donde rigen avisos rojos por condiciones marítimas extremas. Meteorología ha registrado olas de hasta 19 metros en el Atlántico y el Cantábrico, obligando a suspender actividades en los litorales afectados.",
+   "porQue": "Provoca un impacto severo e inmediato en infraestructuras, transporte y seguridad en prácticamente todas las comunidades autónomas.",
    "pilar": "ultima",
    "etiquetas": [
     "temporal",
-    "aemet",
+    "clima",
     "españa",
-    "clima"
+    "alertas"
    ],
    "importancia": 7,
    "fuente": "El País",
@@ -900,7 +900,7 @@
     "El País"
    ],
    "url": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
-   "fecha": "2026-12-19T11:59:50.000Z",
+   "fecha": "2026-12-19T20:57:45.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -923,7 +923,7 @@
    ],
    "url": "https://www.eldiario.es/desalambre/17-muertos-incluidos-ocho-ninos-naufragio-lampedusa-temen-desaparecidos_1_13748318.html",
    "fecha": "2026-12-19T11:18:39.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1058,6 +1058,99 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261219/11712851/incidentes-grandes-ciudades-francesas-pese-masivo-despliegue-judicial.html",
    "fecha": "2026-12-19T15:21:28.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "8d38f983e876",
+   "titulo": "Red.es sufre un ciberataque a sus sistemas aunque descarta fuga de datos personales",
+   "resumen": "La entidad pública estatal encargada de impulsar la digitalización y gestionar los dominios '.es' trabaja en restablecer sus servicios tras ser vulnerada. Según los análisis preliminares de la institución, no se ha detectado filtración ni compromiso de información confidencial de ciudadanos.",
+   "porQue": "Compromete a la infraestructura crítica responsable del registro oficial de dominios de internet y la agenda digital española.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "red.es",
+    "españa",
+    "digitalización"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "elDiario.es",
+    "20minutos",
+    "Europa Press Economía"
+   ],
+   "url": "https://www.lavanguardia.com/economia/20261219/11712913/red-sufre-ciberataque-asegura-detectado-filtracion-datos-personales.html",
+   "fecha": "2026-12-19T18:24:44.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a0415bc7ba52",
+   "titulo": "Ascienden a 19 los fallecidos tras un nuevo naufragio frente a Lampedusa",
+   "resumen": "Los equipos de rescate italianos localizaron cuatro nuevos cuerpos, incluidos los de dos niños, incrementando la cifra de víctimas de la embarcación volcada en el Mediterráneo. Diversas ONG humanitarias han vuelto a exigir a la Unión Europea la apertura urgente de corredores migratorios legales y seguros.",
+   "porQue": "Refleja la constante gravedad de la crisis humanitaria en la ruta migratoria más mortífera del planeta.",
+   "pilar": "global",
+   "etiquetas": [
+    "migración",
+    "mediterráneo",
+    "italia",
+    "crisis humanitaria"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-19/el-hallazgo-de-otros-cuatro-cuerpos-entre-ellos-los-de-dos-ninos-eleva-la-cifra-de-muertos-en-el-naufragio-de-lampedusa.html",
+   "fecha": "2026-12-19T19:09:35.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "462bf721cb00",
+   "titulo": "Los hutíes amenazan los puertos saudíes del mar Rojo tras nuevos bombardeos",
+   "resumen": "La milicia yemení respaldada por Irán anunció que atacará terminales portuarias e instalaciones energéticas en Arabia Saudí como respuesta a una ofensiva contra buques en Ras Isa. La advertencia reactiva el riesgo de una confrontación regional directa y cortes en corredores logísticos marítimos.",
+   "porQue": "Aumenta la inestabilidad en una arteria marítima crucial para el comercio internacional y el suministro energético global.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "yemen",
+    "arabia saudí",
+    "mar rojo",
+    "geopolítica"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/medio-oriente/20261219-hut%C3%ADes-de-yemen-apuntan-a-todos-los-puertos-sauditas-del-mar-rojo-en-respuesta-a-un-ataque-en-ras-isa",
+   "fecha": "2026-12-19T21:16:02.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2b02304410ad",
+   "titulo": "EE UU atribuye al espionaje militar ruso un sabotaje mortal en una fábrica de Serbia",
+   "resumen": "Informes de los servicios de inteligencia de Washington señalan al GRU ruso como autor de la explosión que dejó 14 muertos y centenares de heridos en una planta de municiones serbia. La acción respondería a una estrategia de Moscú para neutralizar industrias que abastecen de armamento a socios de Ucrania.",
+   "porQue": "Confirma la expansión de operaciones de sabotaje y guerra híbrida encubierta del Kremlin dentro del continente europeo.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "rusia",
+    "serbia",
+    "eeuu",
+    "guerra híbrida"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+   "fecha": "2026-12-19T18:47:47.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

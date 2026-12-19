@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-19T05:20:44.957Z",
- "actualizado": "2026-12-19T12:15:13.831Z",
+ "actualizado": "2026-12-19T17:10:42.510Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -28,7 +28,7 @@
    ],
    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
    "fecha": "2026-12-19T06:49:56.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -791,7 +791,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/eeuu-organiza-su-ejercito-para-una-posible-operacion-militar-cuba-segun-cnn_7075604_0.html",
    "fecha": "2026-12-19T08:00:48.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -812,7 +812,7 @@
    ],
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
    "fecha": "2026-12-19T08:41:21.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -834,7 +834,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/china-confirma-sus-primeros-tres-casos-coronavirus-mers-desde-2015-pais-incluido-un-fallecido_7075608_0.html",
    "fecha": "2026-12-19T08:21:58.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -856,7 +856,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/evacuan-cientos-personas-rusia-tras-un-ataque-ucraniano-contra-region-fronteriza-rostov_7075612_0.html",
    "fecha": "2026-12-19T09:29:18.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -879,7 +879,7 @@
    ],
    "url": "https://www.lavanguardia.com/sucesos/20261219/11712697/mueren-dos-jovenes-tres-menores-resultan-heridas-accidente-trafico-mallorca.html",
    "fecha": "2026-12-19T07:39:31.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -945,7 +945,7 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261219/11712763/virus-mers-reaparece-china-once-anos-tres-casos-muerte.html",
    "fecha": "2026-12-19T10:52:35.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -969,6 +969,95 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html",
    "fecha": "2026-12-19T10:12:12.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "2bde45bcc34b",
+   "titulo": "Rumanía derriba un dron ruso y denuncia ataques a buques mercantes en el mar Negro",
+   "resumen": "El ejército rumano ha derribado un dron que vulneró su espacio aéreo sobre el mar Negro, horas después de denunciar ataques rusos con aparatos no tripulados contra tres buques mercantes en la zona. Las embarcaciones atacadas navegaban con banderas de Panamá, Togo y Chipre con destino a puertos ucranianos y rumanos.",
+   "porQue": "Supone un grave salto de tensión al registrarse incidentes armados directos en el espacio marítimo y aéreo de un Estado miembro de la OTAN.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "rumanía",
+    "rusia",
+    "otan",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es",
+    "20minutos"
+   ],
+   "url": "https://www.eldiario.es/internacional/rumania-derriba-dron-habia-violado-espacio-aereo-mar-negro_1_13748687.html",
+   "fecha": "2026-12-19T16:09:37.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "64c680ba49d9",
+   "titulo": "El temporal interrumpe la alta velocidad ferroviaria entre Madrid y Andalucía",
+   "resumen": "Una avería en la catenaria provocada por los fuertes vientos de la borrasca Diane ha obligado a suspender por completo la circulación ferroviaria entre Madrid y Andalucía. La incidencia afecta a servicios de alta velocidad y media distancia en ambas vías.",
+   "porQue": "Paraliza uno de los principales ejes de transporte de España y deja a miles de viajeros atrapados en el inicio del fin de semana.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "trenes",
+    "renfe",
+    "temporal",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
+   "fecha": "2026-12-19T16:32:21.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8a3282c11f01",
+   "titulo": "La Administración Trump ordena la deportación masiva de refugiados somalíes en EE. UU.",
+   "resumen": "El secretario de Estado, Marco Rubio, ha catalogado a miles de refugiados somalíes sin residencia permanente como una amenaza para la seguridad nacional para activar su proceso de expulsión. La medida afecta de manera directa a cerca de 5.000 personas asentadas en Estados Unidos.",
+   "porQue": "Consolida un giro drástico en la política de asilo estadounidense al despojar de protección a colectivos con estatus humanitario.",
+   "pilar": "global",
+   "etiquetas": [
+    "eeuu",
+    "inmigración",
+    "trump",
+    "somalia"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/us/2026-12-19/la-administracion-trump-alega-que-miles-de-refugiados-somalies-son-una-amenaza-para-ee-uu-y-ordena-la-deportacion.html",
+   "fecha": "2026-12-19T15:43:37.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7bc9cb42ad75",
+   "titulo": "Incidentes en varias ciudades de Francia durante las protestas contra el coste de vida",
+   "resumen": "Se registran altercados y choques con las fuerzas de seguridad en París, Marsella, Lyon y Toulouse en una jornada de movilizaciones convocada por la subida de los precios. El Gobierno francés mantiene un despliegue extraordinario de más de 70.000 policías para evitar el bloqueo de zonas comerciales.",
+   "porQue": "Refleja el enquistamiento del malestar social y la fragilidad política que afronta Francia en plena campaña de compras navideñas.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "francia",
+    "protestas",
+    "inflación",
+    "europa"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261219/11712851/incidentes-grandes-ciudades-francesas-pese-masivo-despliegue-judicial.html",
+   "fecha": "2026-12-19T15:21:28.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

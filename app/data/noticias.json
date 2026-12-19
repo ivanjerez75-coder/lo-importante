@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-19T05:20:44.957Z",
- "actualizado": "2026-12-19T09:44:18.964Z",
+ "actualizado": "2026-12-19T12:15:13.831Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -879,6 +879,96 @@
    ],
    "url": "https://www.lavanguardia.com/sucesos/20261219/11712697/mueren-dos-jovenes-tres-menores-resultan-heridas-accidente-trafico-mallorca.html",
    "fecha": "2026-12-19T07:39:31.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "fd2d9ce70a0a",
+   "titulo": "Alerta roja en el norte de España por la borrasca 'Diane' y olas de hasta 12 metros",
+   "resumen": "La AEMET ha activado el aviso rojo de riesgo extremo en las costas de Asturias, Cantabria y Galicia debido a un temporal marítimo excepcional con olas de hasta 12 metros. Casi toda la península permanece bajo alertas por fuertes vientos, lluvias o nevadas, activándose el sistema de alertas Es-Alert en los municipios del litoral cantábrico.",
+   "porQue": "Supone un grave riesgo para la seguridad ciudadana y provoca afecciones severas al tráfico terrestre y marítimo en vísperas de las fiestas.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "temporal",
+    "aemet",
+    "españa",
+    "clima"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
+   "fecha": "2026-12-19T11:59:50.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "edb29feb3740",
+   "titulo": "Al menos 17 migrantes muertos tras el naufragio de una barcaza en Lampedusa",
+   "resumen": "Los servicios de rescate italianos han recuperado 17 cadáveres, entre ellos los de ocho niños, tras el hundimiento de una embarcación precaria cerca de la isla de Lampedusa. Unas 32 personas han sido rescatadas con vida mientras las autoridades mantienen la búsqueda de varios desaparecidos en el Mediterráneo.",
+   "porQue": "Vuelve a evidenciar la extrema peligrosidad de la ruta marítima del Mediterráneo central ante condiciones marítimas adversas en pleno invierno.",
+   "pilar": "global",
+   "etiquetas": [
+    "migración",
+    "mediterráneo",
+    "lampedusa",
+    "derechos humanos"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/desalambre/17-muertos-incluidos-ocho-ninos-naufragio-lampedusa-temen-desaparecidos_1_13748318.html",
+   "fecha": "2026-12-19T11:18:39.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "033074d3b509",
+   "titulo": "El virus MERS reaparece en China once años después con tres contagios y una muerte",
+   "resumen": "Las autoridades sanitarias chinas han notificado tres casos del Síndrome Respiratorio de Oriente Medio (MERS), uno de los cuales ha fallecido debido a complicaciones derivadas de patologías previas. Se trata de la primera detección del patógeno en el país asiático desde 2015.",
+   "porQue": "Eleva la alerta en vigilancia epidemiológica internacional debido a la elevada tasa de letalidad asociada históricamente a este coronavirus.",
+   "pilar": "global",
+   "etiquetas": [
+    "mers",
+    "pandemias",
+    "salud",
+    "china"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261219/11712763/virus-mers-reaparece-china-once-anos-tres-casos-muerte.html",
+   "fecha": "2026-12-19T10:52:35.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1d0560ae86ad",
+   "titulo": "Un juez de EE. UU. reconoce la inmunidad de Delcy Rodríguez ante una demanda",
+   "resumen": "La justicia federal estadounidense ha desestimado una demanda por torturas interpuesta contra la dirigente venezolana Delcy Rodríguez al concederle inmunidad soberana por su cargo. La resolución llega solo 24 horas después de que Nicolás Maduro reclamase idéntica protección para frenar causas penales en Nueva York.",
+   "porQue": "Marca un precedente procesal clave que podría obstaculizar el enjuiciamiento en cortes estadounidenses a miembros de la cúpula del Gobierno venezolano.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "venezuela",
+    "eeuu",
+    "justicia",
+    "geopolitica"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "La Vanguardia",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html",
+   "fecha": "2026-12-19T10:12:12.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-19T05:20:44.957Z",
- "actualizado": "2026-12-19T09:05:25.126Z",
+ "actualizado": "2026-12-19T09:44:18.964Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -775,15 +775,14 @@
   },
   {
    "id": "625717a30018",
-   "titulo": "EE. UU. prepara una operación militar contra Cuba, según la CNN",
-   "resumen": "Fuentes oficiales de defensa en activo confirman que Washington evalúa planes para una intervención armada en la isla caribeña. La revelación coincide con las declaraciones de Donald Trump, quien anticipó que ocurrirá algo dramático en Cuba antes de dos años.",
-   "porQue": "Una acción militar directa de Washington supondría una ruptura radical de décadas de statu quo y desataría una grave crisis diplomática regional.",
+   "titulo": "EEUU prepara posible operación militar en Cuba según CNN",
+   "resumen": "Cadenas estadounidenses citan a fuentes oficiales que indican que el ejército de EE. UU. está organizando una posible intervención militar en Cuba, sin detallar objetivos ni cronograma preciso.",
+   "porQue": "Podría escalar tensiones en el Caribe y afectar la seguridad regional y relaciones bilaterales.",
    "pilar": "geopolitica",
    "etiquetas": [
     "cuba",
-    "estados unidos",
-    "defensa",
-    "geopolitica"
+    "eeuu",
+    "militar"
    ],
    "importancia": 8,
    "fuente": "20minutos",
@@ -797,15 +796,14 @@
   },
   {
    "id": "38cd991c4d5a",
-   "titulo": "Israel despliega una gran operación militar y bloquea Cisjordania",
-   "resumen": "Las fuerzas armadas israelíes han puesto en marcha redadas simultáneas y cortes generalizados de carreteras en Cisjordania ocupada alegando motivos de seguridad. Las severas restricciones de movimiento afectan ya el día a día de más de dos millones de residentes.",
-   "porQue": "Agrava la tensión y amplía la intervención armada en territorio cisjordano mientras persiste la crisis en la Franja de Gaza.",
-   "pilar": "geopolitica",
+   "titulo": "Israel lanza una gran operación militar en Cisjordania ocupada",
+   "resumen": "Fuerzas israelíes iniciaron una operación a gran escala con redadas en la Cisjordania ocupada, afectando la vida de más de dos millones de palestinos. Se reportan enfrentamientos y restricciones de movimiento en varias ciudades.",
+   "porQue": "Aumenta la tensión en el conflicto israelí‑palestino y puede generar mayor inestabilidad regional.",
+   "pilar": "ultima",
    "etiquetas": [
     "israel",
     "cisjordania",
-    "palestina",
-    "oriente medio"
+    "conflicto"
    ],
    "importancia": 7,
    "fuente": "Al Jazeera",
@@ -836,6 +834,51 @@
    ],
    "url": "https://www.20minutos.es/internacional/china-confirma-sus-primeros-tres-casos-coronavirus-mers-desde-2015-pais-incluido-un-fallecido_7075608_0.html",
    "fecha": "2026-12-19T08:21:58.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f418fdfa3eb1",
+   "titulo": "Evacúan a cientos en Rusia tras ataque ucraniano en la región de Rostov",
+   "resumen": "Las autoridades locales informan que cientos de personas fueron trasladadas a refugios seguros después de un ataque con drones ucranianos en la zona fronteriza de Rostov, dejando al menos tres heridos por fragmentos.",
+   "porQue": "El incidente incrementa la tensión en la frontera ruso-ucraniana y afecta a la población civil.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "rusia",
+    "ucrania",
+    "conflicto",
+    "refugios"
+   ],
+   "importancia": 7,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/evacuan-cientos-personas-rusia-tras-un-ataque-ucraniano-contra-region-fronteriza-rostov_7075612_0.html",
+   "fecha": "2026-12-19T09:29:18.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "eb61acbc2203",
+   "titulo": "Dos jóvenes mueren y tres menores resultan heridas en accidente de tráfico en Mallorca",
+   "resumen": "Un vehículo se salió de la calzada y chocó contra un árbol en Mallorca, provocando la muerte del conductor y una pasajera, además de heridas en tres menores que viajaban a bordo.",
+   "porQue": "El accidente genera preocupación por la seguridad vial en una zona turística con alto flujo de viajeros.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "mallorca",
+    "accidente",
+    "tráfico",
+    "víctimas"
+   ],
+   "importancia": 5,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "20minutos"
+   ],
+   "url": "https://www.lavanguardia.com/sucesos/20261219/11712697/mueren-dos-jovenes-tres-menores-resultan-heridas-accidente-trafico-mallorca.html",
+   "fecha": "2026-12-19T07:39:31.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

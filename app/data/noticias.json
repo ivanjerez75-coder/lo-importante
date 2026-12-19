@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-19T05:20:44.957Z",
- "actualizado": "2026-12-19T05:20:44.957Z",
+ "actualizado": "2026-12-19T09:05:25.126Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -10,26 +10,26 @@
  "noticias": [
   {
    "id": "17cdd019e530",
-   "titulo": "El Niño agrava las catástrofes en América Latina con aludes e inundaciones",
-   "resumen": "Un deslizamiento de tierra en la región andina de Huancavelica (Perú) ha causado al menos 21 muertos, mientras que las lluvias torrenciales dejan 11 víctimas en Ecuador. En Paraguay, las crecidas han desplazado a más de 30.000 hogares.",
-   "porQue": "Muestra la intensificación de episodios climáticos extremos y su devastador coste humano y de infraestructuras en el continente.",
+   "titulo": "El Niño azota Latinoamérica con decenas de muertos e inundaciones",
+   "resumen": "Un corrimiento de tierras ha provocado al menos 21 víctimas mortales en Perú, mientras que las crecidas dejan otros 11 fallecidos en Ecuador. En Paraguay, las lluvias extremas han obligado a evacuar a más de 30.000 hogares.",
+   "porQue": "Ilustra el impacto devastador y creciente de los extremos meteorológicos sobre infraestructuras y poblaciones vulnerables de la región.",
    "pilar": "global",
    "etiquetas": [
-    "clima",
     "el niño",
-    "latinoamérica",
-    "desastres"
+    "clima",
+    "perú",
+    "latinoamérica"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "The Guardian Clima",
    "fuentes": [
     "The Guardian Clima",
     "The Guardian World"
    ],
    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "fecha": "2026-12-18T19:23:13.000Z",
-   "ultimaHora": false,
-   "reaccion": "La cifra de fallecidos en Perú ha ascendido de 13 a 21 mientras prosiguen las labores de rescate de una decena de desaparecidos y la emergencia se extiende por el cono sur."
+   "fecha": "2026-12-19T06:49:56.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
   },
   {
    "id": "aabe980299aa",
@@ -98,7 +98,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/rumania-confirma-impacto-un-dron-contra-un-petrolero-sus-aguas-territoriales-mar-negro_7075559_0.html",
    "fecha": "2026-12-18T20:39:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -771,6 +771,72 @@
    "url": "https://elpais.com/deportes/futbol/2026-12-19/el-futuro-de-pochettino-pasa-por-los-pies-de-odegaard-un-united-en-descenso-se-la-juega-contra-el-arsenal-lider-de-la-premier.html",
    "fecha": "2026-12-19T04:30:01.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "625717a30018",
+   "titulo": "EE. UU. prepara una operación militar contra Cuba, según la CNN",
+   "resumen": "Fuentes oficiales de defensa en activo confirman que Washington evalúa planes para una intervención armada en la isla caribeña. La revelación coincide con las declaraciones de Donald Trump, quien anticipó que ocurrirá algo dramático en Cuba antes de dos años.",
+   "porQue": "Una acción militar directa de Washington supondría una ruptura radical de décadas de statu quo y desataría una grave crisis diplomática regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "estados unidos",
+    "defensa",
+    "geopolitica"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/eeuu-organiza-su-ejercito-para-una-posible-operacion-militar-cuba-segun-cnn_7075604_0.html",
+   "fecha": "2026-12-19T08:00:48.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "38cd991c4d5a",
+   "titulo": "Israel despliega una gran operación militar y bloquea Cisjordania",
+   "resumen": "Las fuerzas armadas israelíes han puesto en marcha redadas simultáneas y cortes generalizados de carreteras en Cisjordania ocupada alegando motivos de seguridad. Las severas restricciones de movimiento afectan ya el día a día de más de dos millones de residentes.",
+   "porQue": "Agrava la tensión y amplía la intervención armada en territorio cisjordano mientras persiste la crisis en la Franja de Gaza.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "cisjordania",
+    "palestina",
+    "oriente medio"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+   "fecha": "2026-12-19T08:41:21.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7cf21599c1c7",
+   "titulo": "China registra sus primeros tres contagios de MERS desde 2015",
+   "resumen": "Las autoridades sanitarias de China han confirmado tres casos del coronavirus MERS, entre ellos un paciente fallecido, tras casi una década sin contagios registrados. El departamento de salud mantiene a los contactos bajo aislamiento y vigilancia activa.",
+   "porQue": "Dada la elevada letalidad del virus del síndrome respiratorio de Oriente Medio, cualquier foco genera alarma epidemiológica internacional.",
+   "pilar": "global",
+   "etiquetas": [
+    "salud",
+    "china",
+    "pandemias",
+    "mers"
+   ],
+   "importancia": 7,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/china-confirma-sus-primeros-tres-casos-coronavirus-mers-desde-2015-pais-incluido-un-fallecido_7075608_0.html",
+   "fecha": "2026-12-19T08:21:58.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

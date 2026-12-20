@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-20T08:18:57.109Z",
- "actualizado": "2026-12-20T20:07:26.281Z",
+ "actualizado": "2026-12-20T23:36:49.376Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -945,6 +945,98 @@
    ],
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
    "fecha": "2026-12-20T18:09:55.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "77ead58d3658",
+   "titulo": "El Gobierno indultará este lunes al ex fiscal general Álvaro García Ortiz",
+   "resumen": "El Ejecutivo aprobará en el último Consejo de Ministros del año la medida de gracia que reduce la inhabilitación del ex fiscal general del Estado. La decisión ha provocado un rechazo frontal de la oposición, que acusa a Pedro Sánchez de debilitar el Estado de derecho.",
+   "porQue": "Abre una severa crisis institucional entre el poder ejecutivo, los tribunales y los partidos políticos antes del cierre del año.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "justicia",
+    "política",
+    "gobierno"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press",
+    "La Vanguardia",
+    "El País España",
+    "elDiario.es"
+   ],
+   "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
+   "fecha": "2026-12-20T21:30:46.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9341b498c164",
+   "titulo": "El Senado de EE. UU. aprueba restringir la exportación de chips avanzados de IA",
+   "resumen": "La Cámara Alta estadounidense dio luz verde a nuevas medidas de control para evitar que tecnología crítica de semiconductores termine en manos de potencias rivales tras la polémica con Nvidia. La propuesta pasará de inmediato a la Cámara de Representantes.",
+   "porQue": "Endurece la contienda geopolítica por la supremacía tecnológica y condiciona el negocio global de los mayores fabricantes de chips.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "eeuu",
+    "chips",
+    "ia",
+    "semiconductores"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html",
+   "fecha": "2026-12-20T21:07:53.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "daffa6237b6b",
+   "titulo": "Nuevos ataques ucranianos paralizan el tráfico en el puente de Crimea",
+   "resumen": "El servicio ferroviario que conecta Rusia con la península de Crimea quedó suspendido tras nuevos impactos que obligaron a revisar la integridad de la estructura. Kiev confirmó las acciones dirigidas a golpear las rutas de suministro rusas.",
+   "porQue": "Dificulta directamente la logística militar rusa en el frente sur en plena fase crítica de la guerra.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "crimea",
+    "guerra"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T22:19:15.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "665b4dfbe325",
+   "titulo": "Decenas de muertos en un ataque con drones contra desplazados en Sudán",
+   "resumen": "La ONU informó de que bombardeos con vehículos no tripulados alcanzaron un campamento en Nyala, provocando decenas de víctimas mortales, incluidos varios niños. La zona acoge a miles de personas que huían de los combates en Darfur.",
+   "porQue": "Evidencia la impunidad bélica y profundiza una catástrofe humanitaria con millones de desplazados sin asistencia básica.",
+   "pilar": "global",
+   "etiquetas": [
+    "sudán",
+    "crisis humanitaria",
+    "áfrica",
+    "conflicto"
+   ],
+   "importancia": 8,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/%C3%A1frica/20261220-ataques-con-drones-dejan-decenas-de-muertos-incluidos-ni%C3%B1os-en-un-campamento-de-desplazados-en-sud%C3%A1n",
+   "fecha": "2026-12-20T20:46:51.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

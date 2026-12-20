@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-20T08:18:57.109Z",
- "actualizado": "2026-12-20T08:18:57.109Z",
+ "actualizado": "2026-12-20T09:19:30.641Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -51,7 +51,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-19/rumania-acusa-a-rusia-de-atacar-tres-buques-en-el-mar-negro-con-drones-lanzados-desde-crimea.html",
    "fecha": "2026-12-19T17:30:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Los aliados occidentales condenan la escalada de agresiones rusas contra el tráfico marítimo civil en aguas de la Alianza Atlántica."
   },
   {
@@ -239,17 +239,17 @@
   },
   {
    "id": "7da12360cf9a",
-   "titulo": "Red.es confirma un acceso no autorizado a sus sistemas de gestión de dominios",
-   "resumen": "La empresa pública dependiente de la Secretaría de Estado de Digitalización e Inteligencia Artificial ha sufrido una brecha de seguridad en la administración de los dominios '.es'.",
-   "porQue": "Afecta directamente a la infraestructura digital básica de internet en España y eleva las alertas sobre vulnerabilidad institucional.",
+   "titulo": "Un ciberataque contra Red.es compromete al gestor de los dominios '.es' en España",
+   "resumen": "La empresa pública adscrita a la Secretaría de Estado de Digitalización confirmó una intrusión no autorizada en sus sistemas. El incidente se suma a una reciente oleada de ciberataques contra la administración estatal.",
+   "porQue": "Afecta a una entidad crítica para la infraestructura digital del país y reabre el debate sobre la seguridad informática pública.",
    "pilar": "tecnologia",
    "etiquetas": [
     "ciberseguridad",
-    "españa",
-    "internet",
-    "tecnologia"
+    "espana",
+    "red.es",
+    "hackers"
    ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "Xataka",
    "fuentes": [
     "Xataka"
@@ -680,6 +680,51 @@
    "url": "https://www.mundodeportivo.com/baloncesto/nba/20261220/1004265166/nba-impone-severo-castigo-milwaukee-bucks-saltarse-normas.html",
    "fecha": "2026-12-20T07:05:39.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "220451f830bf",
+   "titulo": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+   "resumen": "Las fuerzas ucranianas lanzaron una ofensiva masiva contra el paso estratégico de Kerch combinando drones y proyectiles. Las autoridades prorrusas suspendieron de urgencia la circulación ferroviaria en el viaducto.",
+   "porQue": "Busca cortar la arteria logística clave para el abastecimiento militar ruso en el frente sur y la península.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "crimea"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "20minutos"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html",
+   "fecha": "2026-12-20T07:34:47.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "63c25053adba",
+   "titulo": "Graves disturbios en Israel dejan casi 30 policías heridos en protestas derechistas",
+   "resumen": "El Gobierno israelí condenó la violencia desatada durante masivas manifestaciones convocadas por la oposición conservadora. La tensión se disparó tras las llamadas de Netanyahu a desafiar al Ejecutivo en las calles.",
+   "porQue": "Profundiza la fractura social y la inestabilidad institucional en un momento de máxima tensión bélica regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "netanyahu",
+    "protestas",
+    "oriente medio"
+   ],
+   "importancia": 6,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+   "fecha": "2026-12-20T08:58:49.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

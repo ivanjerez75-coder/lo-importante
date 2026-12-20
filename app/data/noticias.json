@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-20T08:18:57.109Z",
- "actualizado": "2026-12-20T09:48:46.768Z",
+ "actualizado": "2026-12-20T14:38:06.549Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -143,7 +143,7 @@
    ],
    "url": "https://www.dw.com/es/ucrania-lanza-ataque-con-drones-y-misiles-contra-el-puente-de-kerch/a-80267414?maca=spa-rss-sp-all-1122-rdf",
    "fecha": "2026-12-20T07:59:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "El Kremlin intensifica las medidas de defensa antiaérea alrededor del estratégico paso mientras evalúa los daños estructurales."
   },
   {
@@ -234,7 +234,7 @@
    ],
    "url": "https://www.20minutos.es/cataluna/12-meses-30-dias-para-obtener-una-licencia-obras-govern-aprueba-ley-antiburocracia_7075376_0.html",
    "fecha": "2026-12-20T07:28:24.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -256,7 +256,7 @@
    ],
    "url": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
    "fecha": "2026-12-20T07:02:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -702,7 +702,7 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html",
    "fecha": "2026-12-20T07:34:47.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -746,6 +746,118 @@
    ],
    "url": "https://www.eldiario.es/internacional/45-detenidos-protestas-nuevo-gobierno-eisenkot-azuzadas-netanyahu_1_13749141.html",
    "fecha": "2026-12-20T09:13:50.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "096797b49bcc",
+   "titulo": "Convocada huelga en los controles de seguridad del aeropuerto de El Prat por Navidad",
+   "resumen": "Los trabajadores de los filtros de seguridad del aeropuerto de Barcelona-El Prat preparan paros durante las fiestas navideñas tras fracasar las negociaciones entre los sindicatos y la concesionaria I-SEC. La falta de acuerdo amenaza con generar importantes colas y demoras en una de las épocas con mayor tráfico de viajeros.",
+   "porQue": "La protesta puede provocar fuertes retrasos y complicaciones en los desplazamientos desde y hacia la capital catalana en plena temporada vacacional.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "el prat",
+    "barcelona",
+    "huelga",
+    "aeropuertos"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/local/baix-llobregat/20261220/11713361/filtros-seguridad-aeropuerto-prat-preparan-volver-huelga-navidad.html",
+   "fecha": "2026-12-20T13:29:15.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "bd054351e3c2",
+   "titulo": "Un ciberataque al banco Crédit Mutuel Arkéa provoca pérdidas de 220 millones",
+   "resumen": "La entidad financiera francesa Crédit Mutuel Arkéa ha sufrido un ciberataque que ha ocasionado pérdidas valoradas en 220 millones de euros. La Fiscalía de París mantiene imputadas a nueve personas dentro de una investigación judicial por sustracción informática, organización delictiva y blanqueo de capitales.",
+   "porQue": "Representa uno de los mayores robos digitales recientes contra una entidad bancaria europea y eleva la alerta sobre la seguridad del sistema financiero.",
+   "pilar": "economia",
+   "etiquetas": [
+    "ciberseguridad",
+    "banca",
+    "francia",
+    "delincuencia"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
+   "fecha": "2026-12-20T13:25:29.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "fb37741a9ad3",
+   "titulo": "Orange, Bouygues e Iliad sellan la compra de SFR por 20.350 millones de euros",
+   "resumen": "Los tres principales operadores de telecomunicaciones de Francia han firmado la adquisición definitiva de los activos de SFR por 20.350 millones de euros. La operación impulsada por Patrick Drahi incluye un compromiso laboral formal para proteger el empleo de los 8.000 trabajadores de la compañía.",
+   "porQue": "Transforma radicalmente el mercado de las telecomunicaciones francés y marca un hito en los procesos de consolidación empresarial en Europa.",
+   "pilar": "economia",
+   "etiquetas": [
+    "telecomunicaciones",
+    "orange",
+    "francia",
+    "fusiones"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-20/bouygues-free-iliad-y-orange-firman-la-compra-definitiva-de-sfr-por-20350-millones.html",
+   "fecha": "2026-12-20T12:58:57.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "637404de12c4",
+   "titulo": "Drones hutíes atacan una instalación de gas licuado en la ciudad saudí de Yeda",
+   "resumen": "La coalición militar liderada por Arabia Saudí informó de que un ataque con drones reivindicado por los rebeldes hutíes de Yemen impactó contra las instalaciones de la empresa de gas Khazeen en el puerto de Yeda. Las autoridades no han comunicado víctimas mortales de forma inmediata tras las detonaciones.",
+   "porQue": "Reaviva la amenaza directa de las milicias proiraníes contra infraestructuras energéticas críticas y puede agravar la inestabilidad en los mercados petroleros.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "arabia saudí",
+    "hutíes",
+    "petróleo",
+    "oriente medio"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+   "fecha": "2026-12-20T13:26:34.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9db0a3b13ae9",
+   "titulo": "Ucrania lanza un nuevo ataque contra el estratégico puente de Kerch en Crimea",
+   "resumen": "Las fuerzas de Kiev han llevado a cabo una nueva ofensiva contra el viaducto de Kerch, la infraestructura clave que une Rusia con la península anexionada de Crimea. La acción se produce en un contexto de recrudecimiento de ataques con drones rusos sobre Zaporiyia y otras siete regiones ucranianas.",
+   "porQue": "Trata de estrangular la arteria logística y de abastecimiento más crítica para el despliegue del ejército ruso en el frente meridional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "crimea",
+    "guerra"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "fecha": "2026-12-20T13:30:12.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-19T05:20:44.957Z",
- "actualizado": "2026-12-19T21:22:50.477Z",
+ "actualizado": "2026-12-20T01:00:14.973Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -992,7 +992,7 @@
    ],
    "url": "https://www.eldiario.es/internacional/rumania-derriba-dron-habia-violado-espacio-aereo-mar-negro_1_13748687.html",
    "fecha": "2026-12-19T16:09:37.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1014,7 +1014,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
    "fecha": "2026-12-19T16:32:21.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1036,7 +1036,7 @@
    ],
    "url": "https://elpais.com/us/2026-12-19/la-administracion-trump-alega-que-miles-de-refugiados-somalies-son-una-amenaza-para-ee-uu-y-ordena-la-deportacion.html",
    "fecha": "2026-12-19T15:43:37.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1083,7 +1083,7 @@
    ],
    "url": "https://www.lavanguardia.com/economia/20261219/11712913/red-sufre-ciberataque-asegura-detectado-filtracion-datos-personales.html",
    "fecha": "2026-12-19T18:24:44.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1151,6 +1151,93 @@
    ],
    "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
    "fecha": "2026-12-19T18:47:47.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "491cb0ea750a",
+   "titulo": "Rumanía acusa a Rusia de atacar tres cargueros en aguas de la OTAN",
+   "resumen": "El Gobierno de Rumanía denunció el impacto de ataques rusos contra tres buques de carga dentro de sus aguas territoriales en el mar Negro. El incidente eleva al máximo la tensión militar en una zona bajo estricta vigilancia de los aliados atlánticos.",
+   "porQue": "Un ataque armado dentro de las aguas de un Estado miembro de la OTAN eleva el riesgo de una escalada militar directa con Moscú.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "otan",
+    "rusia",
+    "rumanía",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/c6pw4wezp1zjo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-19T22:57:37.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "12a801d8ab12",
+   "titulo": "El temporal por El Niño deja casi cien muertos en Ecuador y Paraguay",
+   "resumen": "Las lluvias torrenciales asociadas al fenómeno de El Niño han provocado la muerte de al menos 74 personas en Ecuador y 24 en Paraguay. El desbordamiento masivo de ríos y los deslaves dejan miles de damnificados y decenas de desaparecidos.",
+   "porQue": "Constata la gravedad del impacto del cambio climático y la extrema vulnerabilidad de las infraestructuras sudamericanas ante desastres naturales.",
+   "pilar": "global",
+   "etiquetas": [
+    "el niño",
+    "clima",
+    "inundaciones",
+    "latinoamérica"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261219-el-ni%C3%B1o-deja-casi-un-centenar-de-muertos-y-miles-de-damnificados-en-ecuador-y-paraguay",
+   "fecha": "2026-12-19T23:04:38.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2efc3c3dbd80",
+   "titulo": "Graves disturbios en Tel Aviv tras la marcha de Netanyahu contra el Gobierno",
+   "resumen": "Al menos 29 policías resultaron heridos y una veintena de personas fueron detenidas en Tel Aviv durante choques violentos. Miles de simpatizantes de Benjamin Netanyahu salieron a las calles para rechazar al nuevo Ejecutivo encabezado por Gadi Eisenkot.",
+   "porQue": "Muestra una fractura política interna sin precedentes en Israel que amenaza con desestabilizar al país en pleno conflicto regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "netanyahu",
+    "protestas",
+    "oriente medio"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+   "fecha": "2026-12-19T22:46:48.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "358158ca0366",
+   "titulo": "Siete muertos en choques entre policías y manifestantes en Bangladesh",
+   "resumen": "Al menos siete personas murieron y más de 60 resultaron heridas por disparos de las fuerzas de seguridad durante disturbios en el centro de Bangladesh. Los enfrentamientos comenzaron cuando simpatizantes de la derrocada Sheikh Hasina bloquearon varias autopistas clave.",
+   "porQue": "La ola de violencia armada prolonga la inestabilidad civil tras el cambio de régimen y aleja la transición pacífica en el país.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "bangladesh",
+    "protestas",
+    "crisis política"
+   ],
+   "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+   "fecha": "2026-12-19T23:46:30.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

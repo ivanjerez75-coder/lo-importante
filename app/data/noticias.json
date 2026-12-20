@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-20T08:18:57.109Z",
- "actualizado": "2026-12-20T09:19:30.641Z",
+ "actualizado": "2026-12-20T09:48:46.768Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -217,37 +217,37 @@
   },
   {
    "id": "654002b946ac",
-   "titulo": "El Govern catalán aprueba la ley antiburocracia para acelerar licencias",
-   "resumen": "La nueva norma, que se tramitará por vía de urgencia en el Parlament, busca reducir los plazos de concesión de permisos de obras y medioambientales de un año a 30 días.",
-   "porQue": "Introduce reformas estructurales de calado económico y administrativo en Cataluña para dinamizar la inversión empresarial.",
+   "titulo": "Cataluña recortará por ley el plazo para licencias de obras de 12 meses a 30 días",
+   "resumen": "El Govern ha aprobado el proyecto de ley de simplificación administrativa para tramitarlo de urgencia en el Parlament. La norma busca reducir el tiempo de concesión de permisos de edificación de un año a un mes. La regulación también prevé aligerar de forma sustancial la burocracia en autorizaciones medioambientales.",
+   "porQue": "Afecta de forma directa a la agilidad de construcción de vivienda y la actividad económica del sector inmobiliario catalán.",
    "pilar": "economia",
    "etiquetas": [
-    "catalunya",
-    "economia",
-    "bureaucracy",
-    "gobierno"
+    "cataluña",
+    "vivienda",
+    "urbanismo",
+    "generalitat"
    ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "20minutos",
    "fuentes": [
     "20minutos"
    ],
    "url": "https://www.20minutos.es/cataluna/12-meses-30-dias-para-obtener-una-licencia-obras-govern-aprueba-ley-antiburocracia_7075376_0.html",
    "fecha": "2026-12-20T07:28:24.000Z",
-   "ultimaHora": false,
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "7da12360cf9a",
-   "titulo": "Un ciberataque contra Red.es compromete al gestor de los dominios '.es' en España",
-   "resumen": "La empresa pública adscrita a la Secretaría de Estado de Digitalización confirmó una intrusión no autorizada en sus sistemas. El incidente se suma a una reciente oleada de ciberataques contra la administración estatal.",
-   "porQue": "Afecta a una entidad crítica para la infraestructura digital del país y reabre el debate sobre la seguridad informática pública.",
+   "titulo": "La entidad pública Red.es sufre un ciberataque con acceso no autorizado",
+   "resumen": "Red.es, organismo adscrito al Ministerio de Transformación Digital y responsable de gestionar el registro de dominios .es, ha detectado una brecha en sus servidores. Los servicios de ciberseguridad investigan la profundidad de la intrusión para calibrar qué datos han quedado expuestos. El incidente se suma a la reciente ola de ataques dirigidos contra organismos estatales españoles.",
+   "porQue": "Compromete una entidad neurálgica para la infraestructura y la gobernanza de internet en España.",
    "pilar": "tecnologia",
    "etiquetas": [
     "ciberseguridad",
-    "espana",
+    "españa",
     "red.es",
-    "hackers"
+    "administracion"
    ],
    "importancia": 6,
    "fuente": "Xataka",
@@ -684,17 +684,17 @@
   },
   {
    "id": "220451f830bf",
-   "titulo": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
-   "resumen": "Las fuerzas ucranianas lanzaron una ofensiva masiva contra el paso estratégico de Kerch combinando drones y proyectiles. Las autoridades prorrusas suspendieron de urgencia la circulación ferroviaria en el viaducto.",
-   "porQue": "Busca cortar la arteria logística clave para el abastecimiento militar ruso en el frente sur y la península.",
+   "titulo": "Ucrania lanza un ataque masivo con drones y misiles contra el puente de Crimea",
+   "resumen": "Las fuerzas ucranianas han atacado el estratégico puente de Kerch utilizando más de 200 drones y misiles de forma coordinada. Las autoridades rusas se vieron obligadas a suspender nuevamente el tráfico ferroviario en la infraestructura. Moscú sostiene que no transporta pertrechos bélicos por esa vía, extremo desmentido por Kyiv.",
+   "porQue": "Representa un nuevo intento de cortar la principal arteria logística rusa para abastecer a sus tropas en el sur de Ucrania.",
    "pilar": "geopolitica",
    "etiquetas": [
     "ucrania",
     "rusia",
-    "guerra",
-    "crimea"
+    "crimea",
+    "guerra"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "La Vanguardia",
    "fuentes": [
     "La Vanguardia",
@@ -724,6 +724,28 @@
    ],
    "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
    "fecha": "2026-12-20T08:58:49.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "968cbff66c4a",
+   "titulo": "Disturbios en Tel Aviv: más de 45 detenidos en protestas impulsadas por Netanyahu",
+   "resumen": "Multitudinarias manifestaciones opositoras derivaron en graves enfrentamientos con la policía israelí, dejando decenas de agentes heridos y más de 45 arrestados. El primer ministro Gadi Eisenkot aseguró que su Ejecutivo no cederá ante la violencia callejera. El Gobierno acusó directamente a Benjamín Netanyahu de azuzar a sus seguidores.",
+   "porQue": "La polarización política en Israel escala a niveles críticos que amenazan la gobernabilidad y la estabilidad interior del país.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "netanyahu",
+    "protestas",
+    "oriente medio"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/internacional/45-detenidos-protestas-nuevo-gobierno-eisenkot-azuzadas-netanyahu_1_13749141.html",
+   "fecha": "2026-12-20T09:13:50.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-20T08:18:57.109Z",
- "actualizado": "2026-12-20T14:38:06.549Z",
+ "actualizado": "2026-12-20T20:07:26.281Z",
  "modo": "ia",
  "top3": [
   "17cdd019e530",
@@ -724,7 +724,7 @@
    ],
    "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
    "fecha": "2026-12-20T08:58:49.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -746,7 +746,7 @@
    ],
    "url": "https://www.eldiario.es/internacional/45-detenidos-protestas-nuevo-gobierno-eisenkot-azuzadas-netanyahu_1_13749141.html",
    "fecha": "2026-12-20T09:13:50.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -768,7 +768,7 @@
    ],
    "url": "https://www.lavanguardia.com/local/baix-llobregat/20261220/11713361/filtros-seguridad-aeropuerto-prat-preparan-volver-huelga-navidad.html",
    "fecha": "2026-12-20T13:29:15.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -791,7 +791,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
    "fecha": "2026-12-20T13:25:29.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -814,7 +814,7 @@
    ],
    "url": "https://cincodias.elpais.com/companias/2026-12-20/bouygues-free-iliad-y-orange-firman-la-compra-definitiva-de-sfr-por-20350-millones.html",
    "fecha": "2026-12-20T12:58:57.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -836,7 +836,7 @@
    ],
    "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
    "fecha": "2026-12-20T13:26:34.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -858,6 +858,93 @@
    ],
    "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
    "fecha": "2026-12-20T13:30:12.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "2dce63852069",
+   "titulo": "OpenAI afirma haber resuelto con IA el tercer problema matemático del milenio",
+   "resumen": "La compañía ha presentado una solución para la conjetura de Birch y Swinnerton-Dyer mediante nuevos modelos de inteligencia artificial. Se trata del tercer problema matemático del milenio abordado por la tecnológica en solo tres meses. El hallazgo promete avances de fondo en matemáticas puras y sistemas criptográficos.",
+   "porQue": "Abre una nueva era en la investigación científica autónoma y plantea implicaciones críticas para la seguridad de las comunicaciones globales.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "openai",
+    "ciencia",
+    "matemáticas"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
+   "fecha": "2026-12-20T17:54:14.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "0f99f101285d",
+   "titulo": "Tensión extrema en Beirut tras una marcha masiva de Hezbolá y un tiroteo mortal",
+   "resumen": "Decenas de miles de simpatizantes del grupo chií se concentraron en el centro de la capital libanesa en el mayor pulso contra el gobierno en casi dos décadas. Tras la manifestación se produjo un tiroteo que dejó al menos un muerto y varios heridos. El Ejército libanés confirmó la detención del presunto atacante mientras se redobla el despliegue militar.",
+   "porQue": "Amenaza con quebrar el frágil equilibrio interno libanés y abrir un nuevo foco de conflicto civil en Oriente Próximo.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "líbano",
+    "hezbolá",
+    "oriente próximo"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-20T17:57:08.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4c2dbfcacf0b",
+   "titulo": "El Senado de EE. UU. aprueba restringir la exportación de chips avanzados de IA",
+   "resumen": "La Cámara Alta estadounidense ha aprobado un paquete legislativo bipartidista para blindar el control sobre las exportaciones de semiconductores y tecnología estratégica. La medida llega impulsada tras las investigaciones sobre posibles fugas de chips de firmas como Nvidia. La propuesta pasa ahora a votación en la Cámara de Representantes.",
+   "porQue": "Endurece la guerra comercial y tecnológica con China y aumentará la vigilancia regulatoria sobre las grandes cotizadas de semiconductores.",
+   "pilar": "economia",
+   "etiquetas": [
+    "chips",
+    "ia",
+    "estados unidos",
+    "nvidia"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "fecha": "2026-12-20T20:06:14.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "24b6d212f272",
+   "titulo": "Chile suspende la mina Los Bronces de Anglo American por un vertido tóxico al río Mapocho",
+   "resumen": "Las autoridades medioambientales de Chile han ordenado la paralización preventiva de las faenas en la mina de cobre Los Bronces tras registrarse un vertido de residuos. El incidente contaminó el caudal del río Mapocho, una de las principales arterias fluviales de la cuenca metropolitana. La compañía minera deberá ejecutar medidas de contención inmediata antes de optar a reanudar la actividad.",
+   "porQue": "Pone en riesgo el abastecimiento hídrico de Santiago de Chile e impacta en la producción del mayor proveedor mundial de cobre.",
+   "pilar": "global",
+   "etiquetas": [
+    "chile",
+    "medio ambiente",
+    "minería",
+    "agua"
+   ],
+   "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+   "fecha": "2026-12-20T18:09:55.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

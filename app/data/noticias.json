@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-21T05:49:26.574Z",
- "actualizado": "2026-12-21T10:25:04.466Z",
+ "actualizado": "2026-12-21T11:17:25.060Z",
  "modo": "ia",
  "top3": [
   "d646153139e2",
@@ -461,7 +461,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
    "fecha": "2026-12-21T04:34:18.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -777,15 +777,15 @@
   },
   {
    "id": "f3aa563c9a33",
-   "titulo": "El Gobierno indulta al maquinista del Alvia para evitar su entrada en prisión",
-   "resumen": "El Consejo de Ministros ha concedido el indulto parcial a Francisco Garzón, único condenado a dos años y medio de cárcel por el descarrilamiento en Angrois que causó 80 muertes en 2013. La medida de gracia cuenta con el informe favorable del juzgado de ejecución y de la fiscalía. La resolución extingue el tramo de pena que le obligaba a ingresar en un centro penitenciario.",
-   "porQue": "Cierra por la vía de gracia la única responsabilidad penal efectiva de la mayor catástrofe ferroviaria reciente de España.",
+   "titulo": "El Gobierno indulta de forma parcial al maquinista del accidente de Angrois",
+   "resumen": "El Consejo de Ministros ha concedido el indulto parcial a Francisco Garzón, maquinista del Alvia cuyo descarrilamiento causó 79 muertos en 2013 en Santiago de Compostela. La medida conmuta la pena privativa de libertad y evita su ingreso en prisión, contando con el respaldo previo del juzgado y la fiscalía.",
+   "porQue": "Pone fin al itinerario penal individual derivado de la mayor catástrofe ferroviaria de la democracia española.",
    "pilar": "ultima",
    "etiquetas": [
-    "alvia",
-    "justicia",
+    "españa",
     "angrois",
-    "españa"
+    "trenes",
+    "justicia"
    ],
    "importancia": 6,
    "fuente": "El País",
@@ -795,6 +795,75 @@
    ],
    "url": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
    "fecha": "2026-12-21T08:30:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "68a1b16acfba",
+   "titulo": "La OMS vigila un brote de coronavirus MERS con tres casos en China",
+   "resumen": "La Organización Mundial de la Salud confirmó el seguimiento de tres infecciones por el coronavirus MERS en territorio chino, una de las cuales resultó mortal. Por ahora las autoridades sanitarias no han determinado el origen del foco ni encontrado vínculos epidemiológicos directos entre los afectados.",
+   "porQue": "El MERS tiene una tasa de letalidad cercana al 35% y la ausencia de cadenas claras de transmisión enciende las alertas internacionales ante potenciales riesgos epidémicos.",
+   "pilar": "global",
+   "etiquetas": [
+    "mers",
+    "pandemia",
+    "china",
+    "oms"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "20minutos"
+   ],
+   "url": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
+   "fecha": "2026-12-21T11:06:28.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "b3f81abbe230",
+   "titulo": "La huelga de seguridad en El Prat provoca largas colas en plenas Navidades",
+   "resumen": "Los vigilantes de seguridad de los filtros de control del aeropuerto de Barcelona-El Prat han iniciado paros convocados por el comité de empresa de I-SEC. La protesta ya genera importantes demoras en las terminales y está previsto que se prolongue de forma discontinua hasta el 7 de enero.",
+   "porQue": "Afecta de forma directa a la movilidad aérea de miles de personas en Cataluña durante uno de los periodos de mayor tráfico vacacional del año.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "barcelona",
+    "el prat",
+    "huelga",
+    "aeropuertos"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Mundo Deportivo"
+   ],
+   "url": "https://elpais.com/espana/catalunya/2026-12-21/largas-colas-en-el-aeropuerto-de-barcelona-por-el-paro-de-los-vigilantes-de-seguridad.html",
+   "fecha": "2026-12-21T10:20:24.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a0c02918810a",
+   "titulo": "Serbia pide ayuda a la UE para investigar una explosión vinculada a sabotaje",
+   "resumen": "Belgrado ha solicitado formalmente el apoyo de la agencia Eurojust para esclarecer la explosión en una fábrica de Barič que dejó 16 fallecidos. Los servicios de inteligencia occidentales investigan indicios de una operación de sabotaje orquestada por agentes rusos.",
+   "porQue": "Intensifica la alarma en Europa ante la proliferación de actos de guerra híbrida contra infraestructuras sensibles en el continente.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "serbia",
+    "rusia",
+    "sabotaje",
+    "ue"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-21/un-equipo-de-investigadores-europeos-se-suma-a-las-pesquisas-de-la-explosion-mortal-de-la-fabrica-de-municion-en-serbia.html",
+   "fecha": "2026-12-21T10:47:56.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

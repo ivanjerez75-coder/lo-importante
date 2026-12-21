@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-21T05:49:26.574Z",
- "actualizado": "2026-12-21T15:32:26.031Z",
+ "actualizado": "2026-12-21T23:05:54.727Z",
  "modo": "ia",
  "top3": [
   "d646153139e2",
@@ -728,7 +728,7 @@
    ],
    "url": "https://www.lavanguardia.com/local/baix-llobregat/20261221/11713730/largas-colas-regresan-aeropuerto-prat-plena-campana-navidad.html",
    "fecha": "2026-12-21T09:51:14.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -750,7 +750,7 @@
    ],
    "url": "https://www.xataka.com/medicina-y-salud/china-confirma-primeros-casos-mers-decada-hay-mujer-fallecida-ningun-rastro-origen",
    "fecha": "2026-12-21T09:37:31.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -772,7 +772,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-21T09:41:29.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -818,7 +818,7 @@
    ],
    "url": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
    "fecha": "2026-12-21T11:06:28.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -841,7 +841,7 @@
    ],
    "url": "https://elpais.com/espana/catalunya/2026-12-21/largas-colas-en-el-aeropuerto-de-barcelona-por-el-paro-de-los-vigilantes-de-seguridad.html",
    "fecha": "2026-12-21T10:20:24.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -864,7 +864,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-21/un-equipo-de-investigadores-europeos-se-suma-a-las-pesquisas-de-la-explosion-mortal-de-la-fabrica-de-municion-en-serbia.html",
    "fecha": "2026-12-21T10:47:56.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -886,7 +886,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-21T14:53:39.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -909,7 +909,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-21T14:30:59.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -930,7 +930,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-21/obiang-supedita-la-puesta-en-libertad-de-los-dos-espanoles-presos-en-guinea-ecuatorial-al-pago-de-su-empresa.html",
    "fecha": "2026-12-21T14:48:11.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -951,6 +951,119 @@
    ],
    "url": "https://www.lavanguardia.com/vida/20261221/11714049/escasas-posibilidades-virus-mers-llegue-espana.html",
    "fecha": "2026-12-21T14:48:44.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "4d73e5c2607f",
+   "titulo": "La ONU nombra a Catherine Pollard líder interina ante el bloqueo de las potencias",
+   "resumen": "El Consejo de Seguridad de la ONU ha acordado recomendar a la funcionaria guyanesa Catherine Pollard como secretaria general interina por un periodo de dos meses. La medida de emergencia busca evitar un vacío de poder ante la falta de consenso para relevar a António Guterres a solo diez días de concluir su mandato.",
+   "porQue": "Evita la parálisis institucional del organismo multilateral provocada por los vetos cruzados entre las grandes potencias.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "onu",
+    "diplomacia",
+    "geopolitica"
+   ],
+   "importancia": 7,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press",
+    "France 24 ES",
+    "20minutos",
+    "DW Español"
+   ],
+   "url": "https://www.europapress.es/internacional/noticia-consejo-seguridad-recomienda-catherine-pollard-secretaria-general-interina-onu-20261221224435.html",
+   "fecha": "2026-12-21T22:40:21.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1fd6134ef549",
+   "titulo": "La Cámara de EEUU aprueba vetar la exportación de chips de IA a China tras el caso Nvidia",
+   "resumen": "La Cámara de Representantes estadounidense ha votado por unanimidad de 331 a favor y cero en contra una ley para restringir severamente el acceso de China a microchips avanzados de inteligencia artificial. La iniciativa surge tras el escándalo de desvío irregular de semiconductores de Nvidia a empresas chinas y eleva la presión sobre el presidente Trump.",
+   "porQue": "Escala la confrontación tecnológica entre Washington y Pekín y amenaza con estrangular las cadenas de suministro de hardware para IA a nivel global.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "chips",
+    "eeuu",
+    "china"
+   ],
+   "importancia": 8,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/internacional/camara-representantes-eeuu-aprueba-reforzar-controles-exportacion-ia-plena-crisis-chips-nvidia-desviados-china_1_13752390.html",
+   "fecha": "2026-12-21T21:56:44.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "72b7fc4c2e99",
+   "titulo": "El ministro de Defensa de Israel revela que frenó una orden de Netanyahu de atacar a Irán",
+   "resumen": "El nuevo ministro de Defensa israelí ha confirmado que paralizó una orden directa emitida por Benjamín Netanyahu para bombardear Irán, dictada el 9 de diciembre sin coordinación con Estados Unidos. El incidente será sometido a una investigación interna mientras el primer ministro Gadi Eisenkot viaja a Florida para reunirse con Donald Trump.",
+   "porQue": "Destapa fracturas críticas en la cúpula de seguridad israelí y el riesgo latente de un conflicto militar abierto de alcance regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "irán",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/nuevo-ministro-defensa-israel-reconoce-que-ha-frenado-una-orden-netanyahu-para-atacar-iran_7076429_0.html",
+   "fecha": "2026-12-21T20:34:31.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "5d8aee10af71",
+   "titulo": "SpaceX atrapa de nuevo el propulsor del Starship y pone la nave en órbita",
+   "resumen": "SpaceX ha lanzado con éxito su megacohete Starship desde Texas y ha recuperado en la propia plataforma de lanzamiento la primera fase propulsora mediante brazos mecánicos. La nave principal ha alcanzado la órbita terrestre para una prueba de navegación de casi un día antes de su reentrada.",
+   "porQue": "Confirma la viabilidad de cohetes pesados totalmente reutilizables, clave para reducir drásticamente los costes de misiones satelitales y lunares.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "espacio",
+    "spacex",
+    "tecnologia"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html",
+   "fecha": "2026-12-21T22:46:23.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "453c67473624",
+   "titulo": "El PSOE cede a ERC y Frente Amplio asientos clave en las Mesas de Congreso y Senado",
+   "resumen": "El PSOE ha pactado traspasar a Esquerra Republicana uno de sus cuatro puestos en la Mesa del Congreso y a Frente Amplio una plaza en el Senado. El movimiento sella los equilibrios parlamentarios para arrancar la legislatura y garantiza el respaldo de sus socios independentistas y de izquierdas.",
+   "porQue": "Da al soberanismo catalán capacidad directa de decisión sobre el calendario legislativo y la admisión a trámite de leyes en las Cortes Generales.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "congreso",
+    "erc",
+    "psoe"
+   ],
+   "importancia": 6,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press",
+    "La Vanguardia",
+    "elDiario.es",
+    "20minutos"
+   ],
+   "url": "https://www.europapress.es/nacional/noticia-psoe-cedera-puesto-erc-mesa-congreso-otro-frente-amplio-senado-20261221231017.html",
+   "fecha": "2026-12-21T22:45:19.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

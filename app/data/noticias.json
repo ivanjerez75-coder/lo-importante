@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-21T05:49:26.574Z",
- "actualizado": "2026-12-21T05:49:26.574Z",
+ "actualizado": "2026-12-21T10:25:04.466Z",
  "modo": "ia",
  "top3": [
   "d646153139e2",
@@ -30,7 +30,7 @@
    ],
    "url": "https://www.europapress.es/nacional/noticia-gobierno-indultara-lunes-ex-fiscal-general-garcia-ortiz-20261220223046.html",
    "fecha": "2026-12-20T21:30:46.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "El PP ha intensificado sus críticas calificando la medida de 'vergonzosa' y estudiará vías legales para anularla, mientras juristas recuerdan que la ley avala al Gobierno en funciones para conceder indultos."
   },
   {
@@ -682,6 +682,120 @@
    "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/confirma-cambio-nominas-trabajadores-partir-enero-afectara-sueldo_7074185_0.html",
    "fecha": "2026-12-21T04:00:00.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "af24a7c7d83b",
+   "titulo": "El Gobierno aprueba el indulto parcial al ex fiscal general Álvaro García Ortiz",
+   "resumen": "El Ejecutivo en funciones ha acordado una medida de gracia por razones de justicia y equidad que reduce a solo un mes la condena de inhabilitación impuesta por el Tribunal Supremo. La decisión sostiene que la conducta sancionada buscaba preservar el prestigio de la institución y que la condena conllevó un perjuicio reputacional desproporcionado. Las partes personadas ya han anunciado recursos ante los tribunales contra la resolución.",
+   "porQue": "Provoca un profundo choque político e institucional al aliviar la pena judicial antes del traspaso de poderes.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "justicia",
+    "españa",
+    "política",
+    "tribunales"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
+   "fecha": "2026-12-21T07:59:32.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "aa7a614e00a1",
+   "titulo": "Vuelven las largas colas al aeropuerto de El Prat por la huelga de seguridad",
+   "resumen": "Los empleados de la empresa I-SEC, responsables de los filtros de control de seguridad en Barcelona-El Prat, han reanudado los paros en plenas vísperas navideñas. Las terminales vuelven a registrar aglomeraciones y demoras significativas en el acceso a las zonas de embarque. Se recomienda a los viajeros anticipar con horas su llegada a las instalaciones.",
+   "porQue": "Afecta a miles de personas en Barcelona al inicio de los días con mayor volumen de desplazamientos del año.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "barcelona",
+    "el prat",
+    "huelga",
+    "aeropuertos"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "20minutos"
+   ],
+   "url": "https://www.lavanguardia.com/local/baix-llobregat/20261221/11713730/largas-colas-regresan-aeropuerto-prat-plena-campana-navidad.html",
+   "fecha": "2026-12-21T09:51:14.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4ae7cd60f538",
+   "titulo": "China confirma los primeros casos del virus MERS en más de una década",
+   "resumen": "Las autoridades sanitarias de China han informado de tres contagios confirmados y el fallecimiento de una mujer por el Síndrome Respiratorio de Oriente Medio. Se trata de los primeros casos registrados en el país desde hace más de diez años y por el momento se desconoce el foco de origen de la infección. Los equipos epidemiológicos han activado protocolos de rastreo y vigilancia intensiva de contactos.",
+   "porQue": "Reaviva la alerta sanitaria global ante un patógeno de alta letalidad del que aún no se ha podido rastrear la fuente de contagio.",
+   "pilar": "global",
+   "etiquetas": [
+    "salud",
+    "mers",
+    "china",
+    "virus"
+   ],
+   "importancia": 7,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/medicina-y-salud/china-confirma-primeros-casos-mers-decada-hay-mujer-fallecida-ningun-rastro-origen",
+   "fecha": "2026-12-21T09:37:31.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "daffa6237b6b",
+   "titulo": "Un ataque ucraniano detiene el tráfico ferroviario en el puente de Crimea",
+   "resumen": "Las autoridades rusas han suspendido el paso de trenes a través del puente de Kerch tras una nueva oleada de impactos atribuidos a las fuerzas ucranianas. Técnicos sobre el terreno inspeccionan los daños estructurales sufridos por la vía para evaluar su reapertura. Kiev confirma haber alcanzado la infraestructura clave para el abastecimiento militar del Kremlin en el sur.",
+   "porQue": "Interrumpe la principal arteria logística rusa hacia la península ocupada en plena fase de desgaste en el frente.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "crimea",
+    "guerra"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-21T09:41:29.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f3aa563c9a33",
+   "titulo": "El Gobierno indulta al maquinista del Alvia para evitar su entrada en prisión",
+   "resumen": "El Consejo de Ministros ha concedido el indulto parcial a Francisco Garzón, único condenado a dos años y medio de cárcel por el descarrilamiento en Angrois que causó 80 muertes en 2013. La medida de gracia cuenta con el informe favorable del juzgado de ejecución y de la fiscalía. La resolución extingue el tramo de pena que le obligaba a ingresar en un centro penitenciario.",
+   "porQue": "Cierra por la vía de gracia la única responsabilidad penal efectiva de la mayor catástrofe ferroviaria reciente de España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "alvia",
+    "justicia",
+    "angrois",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
+   "fecha": "2026-12-21T08:30:00.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

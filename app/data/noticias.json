@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-22T06:52:36.548Z",
- "actualizado": "2026-12-22T06:52:36.548Z",
+ "actualizado": "2026-12-22T10:08:39.124Z",
  "modo": "ia",
  "top3": [
   "1ee2b4c97a5c",
@@ -50,7 +50,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-21T12:47:35.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "El balance de muertos sube a 19, según la última actualización de las autoridades locales."
   },
   {
@@ -202,7 +202,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-22T03:36:05.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -492,23 +492,26 @@
   },
   {
    "id": "dceaacbb8514",
-   "titulo": "Junts y PNV apoyarán la prórroga del impuesto a la banca en Cataluña",
-   "resumen": "Los partidos catalanes Junts y el PNV votarán a favor de extender el gravamen bancario, pese a la oposición del sector financiero que denuncia su ilegalidad.",
-   "porQue": "Afecta la recaudación fiscal y el debate sobre la autonomía fiscal catalana.",
+   "titulo": "Junts y PNV votarán a favor de prorrogar el impuesto a la banca",
+   "resumen": "Junts y PNV han confirmado que votarán a favor de prorrogar el impuesto extraordinario a la banca en la tramitación parlamentaria. El gravamen saldrá adelante a pesar de las reiteradas advertencias del sector financiero sobre su supuesta ilegalidad y su impacto en la competitividad.",
+   "porQue": "Asegura la recaudación fiscal prevista por el Gobierno para este tributo y demuestra la estabilidad de los apoyos parlamentarios en materia económica.",
    "pilar": "economia",
    "etiquetas": [
     "banca",
-    "cataluña",
-    "impuestos"
+    "impuestos",
+    "pnv",
+    "junts"
    ],
-   "importancia": 5,
+   "importancia": 7,
    "fuente": "La Vanguardia",
    "fuentes": [
-    "La Vanguardia"
+    "La Vanguardia",
+    "elDiario.es",
+    "El Español Invertia"
    ],
    "url": "https://www.lavanguardia.com/economia/20261222/11714349/junts-pnv-votaran-favor-prorrogar-impuesto-banca.html",
-   "fecha": "2026-12-22T05:00:00.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-22T09:06:21.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -594,6 +597,73 @@
    "url": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/",
    "fecha": "2026-12-22T05:00:42.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c3f84bec90d8",
+   "titulo": "El Congreso de EE UU aprueba restricciones al comercio de chips",
+   "resumen": "El Congreso de Estados Unidos ha aprobado una nueva legislación que endurece drásticamente las restricciones a la exportación y comercio de semiconductores avanzados. China ha reaccionado acusando a Washington de coaccionar a terceros países para aceptar leyes arbitrarias.",
+   "porQue": "Escala la guerra tecnológica global entre las dos superpotencias y amenaza con fracturar aún más las cadenas de suministro de componentes electrónicos.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "chips",
+    "eeuu",
+    "china",
+    "tecnologia"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
+   "fecha": "2026-12-22T09:12:54.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "ecdbc525fa2b",
+   "titulo": "El nuevo primer ministro israelí Gadi Eisenkot se reúne con Trump",
+   "resumen": "El nuevo primer ministro de Israel, Gadi Eisenkot, mantendrá este martes su primer encuentro oficial de alto nivel con el presidente estadounidense Donald Trump. El mandatario israelí busca recomponer las relaciones bilaterales tras las tensiones públicas vividas durante la etapa de Netanyahu.",
+   "porQue": "Define las nuevas coordenadas de la alianza estratégica en Oriente Medio y la postura de la Casa Blanca ante el conflicto regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "eeuu",
+    "trump",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
+   "fecha": "2026-12-22T09:00:01.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1f91d1bd5ebc",
+   "titulo": "Kutxabank y Caixa Geral de Depósitos sufren nuevos ciberataques",
+   "resumen": "Las entidades financieras Kutxabank en España y Caixa Geral de Depósitos en Portugal han confirmado ciberataques simultáneos que han afectado temporalmente al acceso a sus plataformas digitales y aplicaciones móviles. Los bancos han activado los protocolos de seguridad.",
+   "porQue": "Pone de manifiesto la creciente vulnerabilidad de las infraestructuras críticas del sector bancario frente a ofensivas informáticas coordinadas.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "banca",
+    "espana",
+    "portugal"
+   ],
+   "importancia": 7,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/seguridad/kutxabank-caixa-geral-depositos-mayor-banco-portugal-victimas-nuevos-ciberataques",
+   "fecha": "2026-12-22T09:08:00.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

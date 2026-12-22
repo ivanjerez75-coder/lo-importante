@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-22T06:52:36.548Z",
- "actualizado": "2026-12-22T10:08:39.124Z",
+ "actualizado": "2026-12-22T10:52:37.643Z",
  "modo": "ia",
  "top3": [
   "1ee2b4c97a5c",
@@ -94,7 +94,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
    "fecha": "2026-12-22T04:45:01.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -138,7 +138,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-22/rusia-abre-un-frente-contra-japon-en-la-nueva-guerra-fria.html",
    "fecha": "2026-12-22T04:30:01.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -185,24 +185,24 @@
   },
   {
    "id": "36ad2babf583",
-   "titulo": "Cientos de miles quedan sin energía en EE.UU. por tormenta invernal que amenaza viajes navideños",
-   "resumen": "Una intensa tormenta de nieve, lluvia y viento corta la electricidad a millones y complica el desplazamiento de los viajeros durante la Navidad.",
-   "porQue": "Interrumpe la vida cotidiana y la logística logística en una de las economías más grandes del mundo.",
+   "titulo": "Una gran tormenta invernal deja sin luz a miles de hogares y cancela vuelos en EE. UU.",
+   "resumen": "Un frente severo de viento, frío y fuertes nevadas en el noroeste estadounidense ha cortado el suministro eléctrico a cientos de miles de usuarios. La emergencia climática ha forzado la cancelación y el retraso de cientos de vuelos en una de las semanas de mayor movilidad del año.",
+   "porQue": "Golpea infraestructuras críticas y perturba el transporte continental en vísperas de las festividades navideñas.",
    "pilar": "global",
    "etiquetas": [
     "clima",
-    "tormenta",
-    "electricidad"
+    "eeuu",
+    "temporal",
+    "transporte"
    ],
    "importancia": 6,
    "fuente": "BBC Ciencia y Medio Ambiente",
    "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
+    "BBC Ciencia y Medio Ambiente"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-22T03:36:05.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-22T10:46:00.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -377,7 +377,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
    "fecha": "2026-12-22T04:30:01.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -601,15 +601,15 @@
   },
   {
    "id": "c3f84bec90d8",
-   "titulo": "El Congreso de EE UU aprueba restricciones al comercio de chips",
-   "resumen": "El Congreso de Estados Unidos ha aprobado una nueva legislación que endurece drásticamente las restricciones a la exportación y comercio de semiconductores avanzados. China ha reaccionado acusando a Washington de coaccionar a terceros países para aceptar leyes arbitrarias.",
-   "porQue": "Escala la guerra tecnológica global entre las dos superpotencias y amenaza con fracturar aún más las cadenas de suministro de componentes electrónicos.",
+   "titulo": "EE. UU. aprueba duras restricciones a la exportación de chips de IA a China",
+   "resumen": "El Congreso estadounidense ha aprobado nuevos controles que limitan de forma severa el comercio y mantenimiento de semiconductores avanzados hacia el gigante asiático. La medida ha provocado caídas en las bolsas de los grandes fabricantes de chips, mientras Pekín califica la ley de coacción arbitraria.",
+   "porQue": "Agrava la pugna tecnológica entre ambas potencias y tensiona la cadena de suministro de hardware esencial para el desarrollo de la inteligencia artificial.",
    "pilar": "geopolitica",
    "etiquetas": [
     "chips",
+    "ia",
     "eeuu",
-    "china",
-    "tecnologia"
+    "china"
    ],
    "importancia": 8,
    "fuente": "El País",
@@ -663,6 +663,52 @@
    ],
    "url": "https://www.xataka.com/seguridad/kutxabank-caixa-geral-depositos-mayor-banco-portugal-victimas-nuevos-ciberataques",
    "fecha": "2026-12-22T09:08:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "716d6ef2e51b",
+   "titulo": "SpaceX recupera con éxito el propulsor Super Heavy tras el despegue de Starship",
+   "resumen": "La compañía espacial logró lanzar el cohete Starship y atrapar en su torre de lanzamiento el propulsor gigante en su regreso controlado a la Tierra. La maniobra confirma los progresos técnicos en la reutilización rápida de vehículos espaciales de gran tonelaje.",
+   "porQue": "Abarata drásticamente el coste del acceso a la órbita y acelera los planes para las futuras misiones tripuladas.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "spacex",
+    "espacio",
+    "starship",
+    "tecnología"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-22T08:53:39.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "de554179db64",
+   "titulo": "El Gobierno español asegura la convalidación de cinco decretos en el Congreso",
+   "resumen": "El Ejecutivo central se ha garantizado los apoyos necesarios en la Diputación Permanente gracias al acuerdo con el PNV para sacar adelante su paquete legislativo de fin de año. Entre las medidas convalidadas se encuentra la ampliación de los permisos laborales por nacimiento y por fallecimiento de familiares.",
+   "porQue": "Despeja la estabilidad parlamentaria inmediata del Gobierno y consolida nuevas coberturas y derechos laborales en España.",
+   "pilar": "economia",
+   "etiquetas": [
+    "españa",
+    "congreso",
+    "laboral",
+    "gobierno"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
+   "fecha": "2026-12-22T09:58:23.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

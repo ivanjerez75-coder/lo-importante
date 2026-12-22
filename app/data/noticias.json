@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-22T06:52:36.548Z",
- "actualizado": "2026-12-22T15:56:01.984Z",
+ "actualizado": "2026-12-22T21:30:35.976Z",
  "modo": "ia",
  "top3": [
   "1ee2b4c97a5c",
@@ -202,7 +202,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-22T10:46:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -620,7 +620,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
    "fecha": "2026-12-22T13:15:06.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -710,7 +710,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
    "fecha": "2026-12-22T09:58:23.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -732,7 +732,7 @@
    ],
    "url": "https://www.france24.com/es/europa/20261222-espa%C3%B1a-el-supremo-ratifica-la-condena-a-rubiales-por-el-beso-no-consentido-a-jenni-hermoso",
    "fecha": "2026-12-22T14:55:45.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -755,7 +755,7 @@
    ],
    "url": "https://www.lavanguardia.com/economia/20261222/11714820/gobierno-funciones-prorroga-impuesto-banca-apoyos-junts-pnv.html",
    "fecha": "2026-12-22T14:08:09.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -776,6 +776,97 @@
    ],
    "url": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html",
    "fecha": "2026-12-22T15:52:25.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "eecb947d70f1",
+   "titulo": "SpaceX recupera por primera vez las dos etapas de su megacohete Starship",
+   "resumen": "En su decimosexto vuelo de prueba, SpaceX ha logrado recuperar con éxito tanto el propulsor Super Heavy como la nave Starship en la plataforma de lanzamiento. El hito marca la primera vez en la historia aeroespacial que ambas partes de un cohete orbital regresan intactas a la Tierra.",
+   "porQue": "Abarata drásticamente el coste del acceso a la órbita y acelera el desarrollo de misiones a gran escala hacia la Luna y Marte.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "spacex",
+    "starship",
+    "espacio",
+    "elon musk"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html",
+   "fecha": "2026-12-22T19:55:16.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7cc9f003519e",
+   "titulo": "El Supremo confirma la condena a Luis Rubiales por el beso a Jenni Hermoso",
+   "resumen": "El Tribunal Supremo ha ratificado de manera definitiva la condena al expresidente de la RFEF por el beso no consentido a la futbolista Jenni Hermoso. El alto tribunal dictamina que ninguna mujer está obligada a soportar besos en la boca sin consentimiento bajo ninguna justificación cordial o festiva.",
+   "porQue": "Cierra judicialmente el caso más mediático del fútbol español y refuerza la doctrina jurídica sobre el consentimiento explícito.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "justicia",
+    "españa",
+    "fútbol",
+    "sociedad"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "France 24 ES",
+    "El País Deportes"
+   ],
+   "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
+   "fecha": "2026-12-22T20:52:44.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a92018f00087",
+   "titulo": "S&P rebaja la calificación crediticia de Nvidia por riesgos en exportaciones",
+   "resumen": "La agencia S&P ha recortado la nota de Nvidia debido a las investigaciones abiertas sobre presuntas violaciones a las restricciones de exportación a China y la falta de supervisión ejecutiva. La decisión ha lastrado de inmediato las cotizaciones de semiconductores en el Nasdaq.",
+   "porQue": "Evidencia el creciente impacto que la batalla geopolítica entre Washington y Pekín tiene sobre la compañía central del auge de la inteligencia artificial.",
+   "pilar": "economia",
+   "etiquetas": [
+    "nvidia",
+    "semiconductores",
+    "bolsa",
+    "ia"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "fecha": "2026-12-22T21:06:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "b7762d739a0e",
+   "titulo": "El nuevo primer ministro israelí viaja a Florida para reunirse con Trump",
+   "resumen": "Gadi Eisenkot ha aterrizado en Estados Unidos en su primera salida internacional como mandatario de Israel para mantener una reunión directa con Donald Trump en Mar-a-Lago. Sobre la mesa se encuentran la situación en Gaza, la postura frente a Irán y la futura relación bilateral.",
+   "porQue": "Sentará las bases de la estrategia conjunta entre la Casa Blanca y el nuevo liderazgo israelí en la crisis de Oriente Próximo.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "estados unidos",
+    "oriente próximo",
+    "trump"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+   "fecha": "2026-12-22T21:22:48.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

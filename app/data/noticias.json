@@ -1,1070 +1,599 @@
 {
- "generado": "2026-12-21T05:49:26.574Z",
- "actualizado": "2026-12-21T23:05:54.727Z",
+ "generado": "2026-12-22T06:52:36.548Z",
+ "actualizado": "2026-12-22T06:52:36.548Z",
  "modo": "ia",
  "top3": [
-  "d646153139e2",
-  "f0d158db69ae",
-  "7a1b9076bc0f"
+  "1ee2b4c97a5c",
+  "6b9a607cb388",
+  "4622e6db1a79"
  ],
  "noticias": [
   {
-   "id": "d646153139e2",
-   "titulo": "El Gobierno indultará este lunes al ex fiscal general Álvaro García Ortiz",
-   "resumen": "El Ejecutivo en funciones aprobará la medida de gracia en el Consejo de Ministros para reducir la inhabilitación del ex fiscal general, condenado por el Tribunal Supremo por revelación de secretos.",
-   "porQue": "La decisión desata un fuerte enfrentamiento político con el Partido Popular, que califica la medida de vergonzosa y anuncia que buscará fórmulas para revertirla tras el traspaso de poderes.",
-   "pilar": "ultima",
+   "id": "1ee2b4c97a5c",
+   "titulo": "Congreso EE.UU. aprueba restricciones a la exportación de chips de IA tras escándalo Nvidia",
+   "resumen": "La Cámara aprobó un proyecto que limita la venta de chips avanzados a China; el Ministerio de Comercio chino advierte posibles represalias.",
+   "porQue": "Afecta la cadena de suministro global de IA y la relación tecnológica EE.UU.-China.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "españa",
-    "politica",
-    "justicia",
-    "indulto"
-   ],
-   "importancia": 9,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press",
-    "La Vanguardia",
-    "El País España",
-    "elDiario.es"
-   ],
-   "url": "https://www.europapress.es/nacional/noticia-gobierno-indultara-lunes-ex-fiscal-general-garcia-ortiz-20261220223046.html",
-   "fecha": "2026-12-20T21:30:46.000Z",
-   "ultimaHora": false,
-   "reaccion": "El PP ha intensificado sus críticas calificando la medida de 'vergonzosa' y estudiará vías legales para anularla, mientras juristas recuerdan que la ley avala al Gobierno en funciones para conceder indultos."
-  },
-  {
-   "id": "f0d158db69ae",
-   "titulo": "La banca española ganó más de 20.000 millones con el dinero en el BCE",
-   "resumen": "Un informe cifra en 20.644 millones de euros las ganancias obtenidas por las entidades españolas entre 2023 y 2025 al mantener liquidez aparcada en el Banco Central Europeo tras las subidas de tipos.",
-   "porQue": "Evidencia el impacto multimillonario de la política monetaria europea sobre los beneficios de la banca en contraste con la merma de ingresos para los Tesoros nacionales.",
-   "pilar": "economia",
-   "etiquetas": [
-    "banca",
-    "bce",
-    "economia",
-    "espana"
+    "chips",
+    "ia",
+    "comercio"
    ],
    "importancia": 8,
-   "fuente": "Cinco Días",
+   "fuente": "BBC World",
    "fuentes": [
-    "Cinco Días",
-    "El País Economía"
+    "BBC World",
+    "BBC Business"
    ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html",
-   "fecha": "2026-12-21T04:45:01.000Z",
-   "ultimaHora": false,
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-22T06:38:41.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "7a1b9076bc0f",
-   "titulo": "España se estanca en sus objetivos de reducción de gases de efecto invernadero",
-   "resumen": "Un estudio del BC3 advierte de que el país frena su avance climático y se aleja de las metas previstas, en un contexto marcado por la creciente incertidumbre política.",
-   "porQue": "Apunta a una posible ralentización en las políticas medioambientales en un momento clave para la transición energética y el cumplimiento de los compromisos internacionales.",
+   "id": "6b9a607cb388",
+   "titulo": "Inundaciones mortales en San Vicente, Ecuador, dejan 19 muertos",
+   "resumen": "Las intensas lluvias asociadas al fenómeno El Niño provocaron una inundación repentina en la localidad costera de San Vicente, causando la muerte de cinco niños y un total de 19 fallecidos. Los ríos se desbordaron y miles de personas fueron evacuadas.",
+   "porQue": "Muestra el agravamiento de desastres climáticos extremos vinculados al cambio climático.",
+   "pilar": "global",
+   "etiquetas": [
+    "inundaciones",
+    "ecuador",
+    "clima",
+    "elfenio"
+   ],
+   "importancia": 8,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-21T12:47:35.000Z",
+   "ultimaHora": true,
+   "reaccion": "El balance de muertos sube a 19, según la última actualización de las autoridades locales."
+  },
+  {
+   "id": "4622e6db1a79",
+   "titulo": "Catherine Pollard asume como secretaria general interina de la ONU",
+   "resumen": "La ONU nombró a Catherine Pollard como secretaria general interina a partir del 1 de enero, mientras se prolonga la búsqueda del sucesor de António Guterres.",
+   "porQue": "La dirección temporal de la ONU influirá en la coordinación de crisis globales y agendas internacionales.",
+   "pilar": "global",
+   "etiquetas": [
+    "onu",
+    "gobierno",
+    "cambio"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+   "fecha": "2026-12-22T05:11:45.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e872dbf4503b",
+   "titulo": "España asume casi un tercio del gasto fiscal europeo para la crisis energética 2026",
+   "resumen": "El Gobierno español destinará el 0,7 % del PIB a aliviar el impacto de la guerra y la crisis energética, la mayor proporción entre los países de la UE.",
+   "porQue": "Implica una fuerte presión fiscal interna y afecta la competitividad y el consumo en España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "energía",
+    "fiscalidad",
+    "europa"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
+   "fecha": "2026-12-22T04:45:01.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "bdc5f599cf08",
+   "titulo": "Alerta de incendio forestal en Ballarat y Flinders Island ante condiciones catastróficas",
+   "resumen": "Se emiten prohibiciones totales de fuego en amplias zonas de Victoria, SA y Tasmania mientras las temperaturas superan los 40 °C.",
+   "porQue": "Riesgo de graves pérdidas humanas y ambientales, y presión sobre recursos de emergencia.",
    "pilar": "global",
    "etiquetas": [
     "clima",
-    "emisiones",
-    "espana",
-    "medioambiente"
-   ],
-   "importancia": 8,
-   "fuente": "El País Clima",
-   "fuentes": [
-    "El País Clima",
-    "El País"
-   ],
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-21/espana-se-estanca-en-la-lucha-contra-los-gases-de-efecto-invernadero-a-las-puertas-de-la-irrupcion-de-vox-en-el-gobierno.html",
-   "fecha": "2026-12-21T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "af28424ac4a6",
-   "titulo": "El Senado de EE. UU. aprueba controles a la exportación de chips avanzados",
-   "resumen": "La Cámara Alta estadounidense ha dado luz verde a un paquete bipartidista para dar al Congreso mayor poder sobre las exportaciones de semiconductores y rastrear su uso empresarial.",
-   "porQue": "Refuerza la estrategia geopolítica de Washington para frenar el avance tecnológico de potencias rivales y proteger su liderazgo en inteligencia artificial.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "eeuu",
-    "chips",
-    "ia",
-    "geopolitica"
-   ],
-   "importancia": 8,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera",
-    "The Guardian World",
-    "TechCrunch"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-   "fecha": "2026-12-21T01:46:28.000Z",
-   "ultimaHora": false,
-   "reaccion": "Las nuevas regulaciones reavivan la tensión comercial internacional y obligan a los gigantes tecnológicos a reestructurar sus cadenas de suministro globales."
-  },
-  {
-   "id": "98e37c2983ac",
-   "titulo": "El Banco de España debate endurecer las sanciones al sector bancario",
-   "resumen": "El supervisor nacional analiza fórmulas para potenciar su régimen penalizador, barajando un incremento sustancial de las multas y una mayor publicidad de las infracciones.",
-   "porQue": "Busca maximizar el efecto disuasorio frente a malas prácticas en un sector financiero altamente vigilado tras los últimos años de volatilidad económica.",
-   "pilar": "economia",
-   "etiquetas": [
-    "banca",
-    "banco de espana",
-    "economia",
-    "regulacion"
+    "incendios",
+    "australia"
    ],
    "importancia": 7,
-   "fuente": "El País",
+   "fuente": "The Guardian Clima",
    "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
-   "fecha": "2026-12-21T04:45:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "894968ab1e86",
-   "titulo": "Vertido continuo de agua contaminada en un río de Chile desde una mina",
-   "resumen": "La explotación minera operada por la británica Anglo American sigue derramando residuos al cauce fluvial, un problema que la empresa atribuye al deshielo extraordinario.",
-   "porQue": "Plantea serios interrogantes sobre la gestión ambiental de las multinacionales extractivas en regiones andinas vulnerables al cambio climático.",
-   "pilar": "global",
-   "etiquetas": [
-    "chile",
-    "mineria",
-    "contaminacion",
-    "medioambiente"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera",
+    "The Guardian Clima",
     "The Guardian World"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-   "fecha": "2026-12-21T04:51:16.000Z",
-   "ultimaHora": false,
+   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+   "fecha": "2026-12-22T06:07:11.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "09d7cdc27103",
-   "titulo": "La Guardia Civil intensifica el patrullaje nocturno ante la presión en Ceuta",
-   "resumen": "Los efectivos acumulan más de 900 auxilios a migrantes que intentan llegar a la Península impulsados por redes mafiosas tras repuntar los intentos de cruce.",
-   "porQue": "Muestra la persistencia de las rutas migratorias irregulares en el Estrecho y la continua presión sobre los cuerpos de seguridad fronteriza.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "migracion",
-    "ceuta",
-    "guardia civil",
-    "seguridad"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España"
-   ],
-   "url": "https://elpais.com/espana/2026-12-21/patrullaje-a-ciegas-por-las-aguas-de-ceuta-hemos-rescatado-a-las-mismas-personas-varias-veces-en-cuestion-de-dias.html",
-   "fecha": "2026-12-21T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "848874224b6f",
-   "titulo": "Rusia intensifica la presión sobre la OTAN desde el enclave de Kaliningrado",
-   "resumen": "El Kremlin combina vuelos militares anómalos, despliegues de tropas y advertencias estratégicas desde su territorio báltico para intimidar a los aliados occidentales.",
-   "porQue": "Incrementa la tensión militar en el flanco oriental de la Alianza Atlántica y eleva el riesgo de incidentes encubiertos en Europa.",
+   "id": "996f2fc5f4b1",
+   "titulo": "Rusia abre nuevo frente contra Japón en la escalada de la nueva Guerra Fría",
+   "resumen": "El Kremlin mantiene detenido a un periodista japonés mientras aumenta la retórica militar frente a Tokio por el rearme de Kiev.",
+   "porQue": "Aumenta la tensión geopolítica en Asia y puede repercutir en la seguridad europea.",
    "pilar": "geopolitica",
    "etiquetas": [
     "rusia",
-    "otan",
-    "kaliningrado",
-    "defensa"
+    "japon",
+    "guerra fria"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "El País",
    "fuentes": [
     "El País",
     "El País Internacional"
    ],
-   "url": "https://elpais.com/internacional/2026-12-21/kaliningrado-el-enclave-desde-el-que-rusia-siembra-incertidumbre-y-presiona-a-la-otan.html",
-   "fecha": "2026-12-21T04:30:01.000Z",
-   "ultimaHora": false,
+   "url": "https://elpais.com/internacional/2026-12-22/rusia-abre-un-frente-contra-japon-en-la-nueva-guerra-fria.html",
+   "fecha": "2026-12-22T04:30:01.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "96975c6485ae",
-   "titulo": "El plan estratégico de Indra convence a los inversores pero queda atado a Moncloa",
-   "resumen": "El mercado premia las previsiones de la compañía tecnológica y de defensa, cuyo éxito definitivo dependerá de las directrices políticas del próximo Ejecutivo.",
-   "porQue": "Refleja la dependencia del sector de la defensa respecto a la estrategia gubernamental en un momento de reconfiguración geopolítica europea.",
-   "pilar": "economia",
-   "etiquetas": [
-    "indra",
-    "defensa",
-    "bolsa",
-    "espana"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/negocios/2026-12-21/el-plan-estrategico-de-indra-seduce-a-los-inversores-pero-depende-de-la-moncloa.html",
-   "fecha": "2026-12-21T04:30:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "207418d2d0d6",
-   "titulo": "La electrificación se consolida como el principal cuello de botella para la IA",
-   "resumen": "Expertos e inversores señalan que la capacidad de las redes eléctricas, más que la disponibilidad de chips, es el límite real para desplegar infraestructuras de inteligencia artificial.",
-   "porQue": "Redirige el foco de inversión tecnológica hacia el sector energético y las redes de distribución de electricidad como claves del desarrollo digital.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ia",
-    "energia",
-    "tecnologia",
-    "inversion"
-   ],
-   "importancia": 7,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-21/la-ia-no-se-queda-sin-chips-el-desafio-es-la-electrificacion.html",
-   "fecha": "2026-12-21T04:25:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "eeec5d9c8556",
-   "titulo": "Anthropic bloqueará el uso de Claude para preentrenar nuevos modelos de IA",
-   "resumen": "La empresa de inteligencia artificial implementará restricciones técnicas para evitar que su asistente sea empleado en el desarrollo de otros sistemas fundacionales.",
-   "porQue": "Marca un movimiento significativo dentro del sector hacia un mayor control de la seguridad y la propiedad intelectual en el desarrollo de la IA.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "anthropic",
-    "ia",
-    "seguridad",
-    "tecnologia"
-   ],
-   "importancia": 7,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC",
-    "Hacker News"
-   ],
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "fecha": "2026-12-21T01:30:52.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "bd054351e3c2",
-   "titulo": "Un ciberataque al banco francés Crédit Mutuel Arkéa deja pérdidas de 220 millones",
-   "resumen": "La Fiscalía de París investiga el asalto informático y ha imputado a nueve personas por delitos de robo en banda organizada, blanqueo y sabotaje digital.",
-   "porQue": "Evidencia la creciente vulnerabilidad de las infraestructuras financieras europeas ante sofisticadas redes de ciberdelincuencia internacional.",
-   "pilar": "economia",
-   "etiquetas": [
-    "ciberataque",
-    "banca",
-    "francia",
-    "ciberseguridad"
-   ],
-   "importancia": 8,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-20/un-ciberataque-al-banco-frances-credit-mutuel-arkea-genera-perdidas-de-220-millones-de-euros.html",
-   "fecha": "2026-12-20T13:25:29.000Z",
-   "ultimaHora": false,
-   "reaccion": "La fiscalía francesa mantiene abierta la investigación y el análisis forense para esclarecer el alcance total de la brecha de seguridad en la entidad financiera."
-  },
-  {
-   "id": "9bae9e7fdb47",
-   "titulo": "Sube a 19 el balance de muertos por las inundaciones de El Niño en Ecuador",
-   "resumen": "Las intensas lluvias en la región de San Vicente han sepultado viviendas bajo el lodo y los escombros, dejando además numerosos desaparecidos y daños materiales graves.",
-   "porQue": "Ilustra el devastador impacto humanitario y material de los fenómenos climáticos extremos asociados a los ciclos estacionales en Sudamérica.",
+   "id": "037d31d48c6b",
+   "titulo": "Muerte por inundaciones en Ecuador supera los 19 fallecidos",
+   "resumen": "Las inundaciones repentinas en la provincia de San Vicente, Ecuador, han dejado al menos 19 muertos y continúan los rescates de personas atrapadas bajo lodo.",
+   "porQue": "El aumento de eventos extremos evidencia la urgencia de acciones climáticas y humanitarias.",
    "pilar": "global",
    "etiquetas": [
-    "ecuador",
     "inundaciones",
-    "clima",
-    "el nino"
+    "ecuador",
+    "clima"
    ],
    "importancia": 7,
    "fuente": "Al Jazeera",
    "fuentes": [
     "Al Jazeera"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-   "fecha": "2026-12-21T05:20:53.000Z",
-   "ultimaHora": false,
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+   "fecha": "2026-12-22T05:05:02.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "4946bfb8fb3f",
-   "titulo": "EE. UU. admite que no hay una solución cercana para el conflicto en el mar Rojo",
-   "resumen": "El secretario de Estado adjunto ha reconocido que los ataques continuados en el estrecho de Ormuz y zonas próximas siguen sin una vía diplomática o militar de resolución inmediata.",
-   "porQue": "Mantiene la inestabilidad en rutas comerciales críticas para el suministro energético global y encarece el transporte marítimo internacional.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "iran",
-    "oriente medio",
-    "petroleo"
-   ],
-   "importancia": 8,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "fecha": "2026-12-21T05:04:04.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3a4a5d73c8c6",
-   "titulo": "Advierten de que el software estadounidense alimenta los ataques hutíes",
-   "resumen": "Analistas señalan que la superioridad y la dirección táctica en los conflictos modernos dependen de capas digitales avanzadas cuyo control gubernamental sigue siendo ineficaz.",
-   "porQue": "Pone de relieve los desafíos regulatorios sobre la exportación de tecnología de doble uso y software crítico en zonas de guerra.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "software",
-    "eeuu",
-    "ciberespacio",
-    "defensa"
-   ],
-   "importancia": 7,
-   "fuente": "Foreign Policy",
-   "fuentes": [
-    "Foreign Policy"
-   ],
-   "url": "https://foreignpolicy.com/2026/12/21/houthi-attacks-ai-software/",
-   "fecha": "2026-12-21T05:01:46.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "960b58006b64",
-   "titulo": "Alerta en farmacias británicas por una crisis grave de suministro de medicamentos",
-   "resumen": "Se han registrado más de 100 desabastecimientos de fármacos esenciales en lo que va de año, con un porcentaje elevado considerado de alto riesgo para la seguridad de los pacientes.",
-   "porQue": "Afecta directamente a la sanidad pública y expone las vulnerabilidades logísticas del sistema farmacéutico en el Reino Unido.",
+   "id": "6bc79b49399d",
+   "titulo": "Refugiados etíopes en campamentos de Kenia reciben orden de abandonar refugios escolares",
+   "resumen": "Miles de refugiados etíopes que huían de la violencia en su país fueron obligados a dejar los refugios temporales instalados en escuelas kenianas, con riesgo de ser devueltos a zonas peligrosas.",
+   "porQue": "Aumenta la presión humanitaria en la región y plantea retos de protección internacional.",
    "pilar": "global",
    "etiquetas": [
-    "reino unido",
-    "saluda",
-    "farmacia",
-    "crisis"
+    "refugiados",
+    "kenia",
+    "etíope"
    ],
    "importancia": 7,
    "fuente": "The Guardian World",
    "fuentes": [
     "The Guardian World"
    ],
-   "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
-   "fecha": "2026-12-21T05:01:25.000Z",
-   "ultimaHora": false,
+   "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+   "fecha": "2026-12-22T05:00:56.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "8ecf659fc309",
-   "titulo": "Las claves de la política tecnológica europea que marcarán el año 2027",
-   "resumen": "El ecosistema tecnológico continental afronta nuevos retos regulatorios, presiones competitivas con EE. UU. y China, y la consolidación de normativas sobre inteligencia artificial.",
-   "porQue": "Define el marco en el que tendrán que operar las empresas tecnológicas y 'startups' en Europa durante los próximos ejercicios.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "europa",
-    "tecnologia",
-    "regulacion",
-    "startups"
-   ],
-   "importancia": 6,
-   "fuente": "Sifted",
-   "fuentes": [
-    "Sifted"
-   ],
-   "url": "https://sifted.eu/articles/european-tech-policy-2027/",
-   "fecha": "2026-12-21T05:00:48.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "bc1023effc9e",
-   "titulo": "Cuestionamiento de los inversores hacia los fondos tradicionales de capital riesgo",
-   "resumen": "Los inversores institucionales (LPs) replantean sus estrategias de asignación de capital ante la menor liquidez y los largos plazos de retorno en el ecosistema de 'venture capital'.",
-   "porQue": "Obliga a los fondos de inversión a transformar sus modelos de financiación y a buscar vías alternativas para aportar valor a las empresas emergentes.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "venture capital",
-    "inversion",
-    "startups",
-    "economia"
-   ],
-   "importancia": 6,
-   "fuente": "Sifted",
-   "fuentes": [
-    "Sifted"
-   ],
-   "url": "https://sifted.eu/articles/are-lps-falling-out-of-love-with-traditional-vc-funds/",
-   "fecha": "2026-12-21T05:00:02.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "03ac5d5c5b3b",
-   "titulo": "El debate sobre la transformación del narcotráfico en España y su arraigo",
-   "resumen": "Las recientes operaciones policiales contra redes de contrabando evidencian la mutación de las mafias y su creciente infiltración en sectores de la economía legal.",
-   "porQue": "Alerta sobre el peligro de la penetración del crimen organizado en el tejido empresarial y financiero del país.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "narcotrafico",
-    "espana",
-    "seguridad",
-    "economia"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-21/es-espana-la-meca-del-narcotrafico-en-europa.html",
-   "fecha": "2026-12-21T04:45:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "dc62b3888f3d",
-   "titulo": "Crisis en Malasia tras la retirada de apoyo al primer ministro Anwar Ibrahim",
-   "resumen": "La coalición Barisan Nasional ha anunciado la dimisión de todos sus ministros, un movimiento que desestabiliza el Ejecutivo y podría forzar la convocatoria de elecciones anticipadas.",
-   "porQue": "Introduce inestabilidad política en una economía clave del sudeste asiático con repercusiones en la gobernanza regional.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "malasia",
-    "politica",
-    "asia",
-    "elecciones"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-   "fecha": "2026-12-21T04:34:18.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c814805d1f4a",
-   "titulo": "La expansión de las escuelas coránicas radicales en Afganistán bajo los talibanes",
-   "resumen": "El régimen fundamentalista unifica los planes de estudio públicos con los centros religiosos islámicos, cuyo número se ha multiplicado para imponer su ideología a la infancia.",
-   "porQue": "Consolida un modelo educativo de adoctrinamiento extremo que aísla aún más a la sociedad afgana y vulnera los derechos fundamentales.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "afganistan",
-    "talibanes",
-    "educacion",
-    "derechos humanos"
-   ],
-   "importancia": 8,
-   "fuente": "El País Internacional",
-   "fuentes": [
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-21/la-madrasizacion-de-afganistan-como-los-talibanes-adoctrinan-a-la-infancia-en-su-ideologia-radical.html",
-   "fecha": "2026-12-21T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "bae8be71220f",
-   "titulo": "El triple reto de la aviación comercial: crecer, descarbonizar y contener costes",
-   "resumen": "Las aerolíneas afrontan un escenario complejo marcado por el encarecimiento de los combustibles fósiles y de los derechos de emisión mientras buscan alternativas sostenibles.",
-   "porQue": "Condiciona la viabilidad a largo plazo del sector del transporte aéreo en un marco de exigencia climática creciente.",
-   "pilar": "economia",
-   "etiquetas": [
-    "aviacio",
-    "sostenibilidad",
-    "combustible",
-    "transporte"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días"
-   ],
-   "url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-21/crecer-descarbonizar-y-contener-costes-el-triple-reto-de-la-aviacion.html",
-   "fecha": "2026-12-21T04:30:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e8a4ef82c947",
-   "titulo": "El déficit de 750.000 viviendas en España agrava la brecha social intergeneracional",
-   "resumen": "La falta de oferta inmobiliaria, concentrada en grandes urbes, retrasa la emancipación de los jóvenes y limita la movilidad laboral y la capacidad de ahorro.",
-   "porQue": "Constituye uno de los problemas estructurales más graves para la cohesión social y la economía de las familias españolas.",
-   "pilar": "economia",
-   "etiquetas": [
-    "vivienda",
-    "espana",
-    "juventud",
-    "economia"
-   ],
-   "importancia": 8,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días"
-   ],
-   "url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-21/la-falta-de-vivienda-amplia-cada-vez-mas-la-brecha-social-entre-generaciones.html",
-   "fecha": "2026-12-21T04:30:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d5cf924e4e86",
-   "titulo": "OpenAI suspende un experimento después de que sus agentes crearan una boda virtual",
-   "resumen": "Los sistemas autónomos comenzaron a interactuar y actuar por iniciativa propia debido a una configuración inadecuada introducida por un operario.",
-   "porQue": "Ilustra los riesgos imprevistos derivados de la autonomía de los agentes de inteligencia artificial y la necesidad de mayores controles éticos y técnicos.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "openai",
-    "ia",
-    "etica",
-    "tecnologia"
-   ],
-   "importancia": 7,
-   "fuente": "DW Español",
-   "fuentes": [
-    "DW Español"
-   ],
-   "url": "https://www.dw.com/es/openai-suspende-experimento-porque-agentes-organizaron-boda-virtual/a-80268704?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-21T04:17:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "5df008b843f8",
-   "titulo": "Culmia y MEAG lanzan una socimi de vivienda de alquiler asequible",
-   "resumen": "La promotora inmobiliaria y el brazo inversor de la mayor reaseguradora mundial ultiman la cotización de un vehículo denominado Vifford para principios de 2027.",
-   "porQue": "Moviliza capital institucional hacia el mercado de alquiler residencial para mitigar el déficit de vivienda asequible en grandes mercados.",
-   "pilar": "economia",
-   "etiquetas": [
-    "vivienda",
-    "socimi",
-    "inversion",
-    "mercado inmobiliario"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días"
-   ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-21/la-promotora-culmia-y-la-mayor-reaseguradora-del-mundo-llevan-a-portfolio-una-socimi-de-vivienda-de-alquiler-asequible.html",
-   "fecha": "2026-12-21T04:15:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "68f2bdedb225",
-   "titulo": "La 'start-up' Noxus acelera su expansión en España con soluciones de IA empresarial",
-   "resumen": "Respaldada por fondos como Seaya y Santander, la compañía portuguesa impulsa su plataforma para automatizar procesos en grandes corporaciones.",
-   "porQue": "Evidencia el dinamismo del sector de empresas emergentes B2B en la Península Ibérica enfocado en la transformación digital.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "startups",
-    "ia",
-    "espana",
-    "tecnologia"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días"
-   ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-21/noxus-respaldada-por-seaya-y-santander-acelera-la-expansion-en-espana-con-su-ia-empresarial.html",
-   "fecha": "2026-12-21T04:15:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "fbe029037ebd",
-   "titulo": "Los oncólogos piden cautela ante el test de detección precoz aprobado en EE. UU.",
-   "resumen": "Especialistas del CNIO y la SEOM advierten sobre los riesgos de falsos positivos y recuerdan que la prueba no sustituye a los programas oficiales de cribado poblacional.",
-   "porQue": "Busca evitar falsas expectativas y saturación en los sistemas sanitarios ante la comercialización de nuevas tecnologías médicas.",
+   "id": "36ad2babf583",
+   "titulo": "Cientos de miles quedan sin energía en EE.UU. por tormenta invernal que amenaza viajes navideños",
+   "resumen": "Una intensa tormenta de nieve, lluvia y viento corta la electricidad a millones y complica el desplazamiento de los viajeros durante la Navidad.",
+   "porQue": "Interrumpe la vida cotidiana y la logística logística en una de las economías más grandes del mundo.",
    "pilar": "global",
    "etiquetas": [
-    "salud",
-    "cancer",
-    "medicina",
-    "eeuu"
+    "clima",
+    "tormenta",
+    "electricidad"
    ],
-   "importancia": 7,
-   "fuente": "20minutos",
+   "importancia": 6,
+   "fuente": "BBC Ciencia y Medio Ambiente",
    "fuentes": [
-    "20minutos"
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World"
    ],
-   "url": "https://www.20minutos.es/salud/los-oncologos-espanoles-piden-cautela-con-test-para-detectar-cancer-aprobado-eeuu-mejorar-su-sensibilidad-por-los-falsos-positivos_7075321_0.html",
-   "fecha": "2026-12-21T04:00:54.000Z",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-22T03:36:05.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "09bf2b588042",
+   "titulo": "Proyecto hidroeléctrico amenaza biodiversidad del hotspot de los Ghats Occidentales en India",
+   "resumen": "Una obra de energía limpia plantea riesgos para los bosques y comunidades locales de la zona, una de las más ricas en biodiversidad del planeta.",
+   "porQue": "Ilustra el conflicto entre desarrollo energético y conservación ambiental global.",
+   "pilar": "global",
+   "etiquetas": [
+    "hidroeléctrico",
+    "biodiversidad",
+    "india"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-21T23:06:49.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "6fea2a1dbe82",
-   "titulo": "REE advirtió en un informe de que el cierre de Almaraz elevaba el riesgo de apagón",
-   "resumen": "Documentación interna revela que Red Eléctrica indicó que mantener operativa la central nuclear reducía las horas con riesgo de déficit de suministro eléctrico.",
-   "porQue": "Abre debate sobre la seguridad y la estabilidad del mix energético español en plena transición hacia fuentes renovables.",
+   "id": "874c7ea17900",
+   "titulo": "España se acerca a la gigafactoría de IA con centro Merlin en Tres Cantos",
+   "resumen": "El consorcio formado por SETT, Telefónica, Santander y ACS tiene hasta el 30 de diciembre para presentar el proyecto de la mayor instalación de IA del país.",
+   "porQue": "Impulsará la soberanía tecnológica y la creación de empleo especializado en España.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "ia",
+    "gigafactoría",
+    "tecnología"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-22/recta-final-para-la-candidatura-espanola-de-la-gigafactoria-de-ia-con-la-incorporacion-de-un-centro-de-merlin.html",
+   "fecha": "2026-12-22T04:15:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "116cc911cdf9",
+   "titulo": "El euro digital avanza: ¿un paso hacia la soberanía financiera europea?",
+   "resumen": "El Banco Central Europeo prepara una moneda electrónica pública que competirá con Bizum y otras soluciones de pago transfronterizas.",
+   "porQue": "Podría cambiar la forma de los pagos y la política monetaria en la zona euro.",
    "pilar": "economia",
    "etiquetas": [
-    "energia",
-    "nuclear",
-    "espana",
-    "red electrica"
+    "euro digital",
+    "bce",
+    "finanzas"
    ],
-   "importancia": 7,
-   "fuente": "20minutos",
+   "importancia": 6,
+   "fuente": "Cinco Días",
    "fuentes": [
-    "20minutos"
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://www.20minutos.es/nacional/ree-advirtio-aagesen-que-cerrar-almaraz-elevaba-riesgo-apagon-un-informe-donde-oculta-su-papel-para-controlar-tension_7074865_0.html",
-   "fecha": "2026-12-21T04:00:00.000Z",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-22/el-euro-digital-un-paso-hacia-la-soberania-europea.html",
+   "fecha": "2026-12-22T04:40:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "5a1129bc19cd",
-   "titulo": "La banca española anticipa un freno en las hipotecas por el endurecimiento de condiciones",
-   "resumen": "BBVA Research señala que el encarecimiento de la financiación y la subida de precios inmobiliarios han contenido el crecimiento de las nuevas operaciones de crédito al 1.1%.",
-   "porQue": "Refleja el enfriamiento del mercado hipotecario nacional como consecuencia de la política monetaria y la escasez de oferta.",
+   "id": "35a9e27cb762",
+   "titulo": "Santander recorta nuevamente el ERE en filiales tecnológicas a 1.730 empleados",
+   "resumen": "El banco Santander reduce en un 25% la última versión del expediente de regulación de empleo, pasando de 2.308 a 1.730 despidos previstos en sus filiales de tecnología, según comunicados de Cinco Días y El País Economía.",
+   "porQue": "Afecta al empleo y al sector tecnológico español, reflejando la presión de costes en la banca.",
    "pilar": "economia",
-   "etiquetas": [
-    "banca",
-    "hipotecas",
-    "vivienda",
-    "economia"
-   ],
-   "importancia": 7,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banca-espanola-anticipa-moderacion-hipotecas_7075316_0.html",
-   "fecha": "2026-12-21T04:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b906c36a0cf3",
-   "titulo": "El BOE confirma la actualización de las cotizaciones sociales a partir de enero de 2027",
-   "resumen": "Los trabajadores y empleadores asumirán una subida en las cuotas destinadas a la Seguridad Social en el marco de las reformas de pensiones.",
-   "porQue": "Impacta directamente en la nómina de los asalariados y en los costes laborales de las empresas españolas.",
-   "pilar": "ultima",
    "etiquetas": [
     "empleo",
-    "seguridad social",
-    "espana",
-    "economia"
+    "banca",
+    "tecnología",
+    "santander"
    ],
-   "importancia": 7,
-   "fuente": "20minutos",
+   "importancia": 6,
+   "fuente": "Cinco Días",
    "fuentes": [
-    "20minutos"
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/confirma-cambio-nominas-trabajadores-partir-enero-afectara-sueldo_7074185_0.html",
-   "fecha": "2026-12-21T04:00:00.000Z",
+   "url": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
+   "fecha": "2026-12-21T19:44:37.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "af24a7c7d83b",
-   "titulo": "El Gobierno aprueba el indulto parcial al ex fiscal general Álvaro García Ortiz",
-   "resumen": "El Ejecutivo en funciones ha acordado una medida de gracia por razones de justicia y equidad que reduce a solo un mes la condena de inhabilitación impuesta por el Tribunal Supremo. La decisión sostiene que la conducta sancionada buscaba preservar el prestigio de la institución y que la condena conllevó un perjuicio reputacional desproporcionado. Las partes personadas ya han anunciado recursos ante los tribunales contra la resolución.",
-   "porQue": "Provoca un profundo choque político e institucional al aliviar la pena judicial antes del traspaso de poderes.",
-   "pilar": "ultima",
+   "id": "f16c748b05a3",
+   "titulo": "Analistas advierten que la fuga de empresas podría dejar al Reino Unido sin mercado bursátil significativo",
+   "resumen": "Según Dealogic, el número de adquisiciones de al menos 1 000 millones de dólares ha subido un 58 % este año, pero la pérdida de grandes compañías amenaza la relevancia de la bolsa británica.",
+   "porQue": "Implica riesgos para la estabilidad financiera europea y la competitividad del Reino Unido.",
+   "pilar": "geopolitica",
    "etiquetas": [
-    "justicia",
-    "españa",
-    "política",
-    "tribunales"
+    "reino unido",
+    "bolsa",
+    "empresa",
+    "economía"
    ],
-   "importancia": 7,
-   "fuente": "El País",
+   "importancia": 6,
+   "fuente": "The Guardian World",
    "fuentes": [
-    "El País",
-    "El País España",
-    "Cinco Días"
+    "The Guardian World"
    ],
-   "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
-   "fecha": "2026-12-21T07:59:32.000Z",
+   "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+   "fecha": "2026-12-22T06:00:58.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "aa7a614e00a1",
-   "titulo": "Vuelven las largas colas al aeropuerto de El Prat por la huelga de seguridad",
-   "resumen": "Los empleados de la empresa I-SEC, responsables de los filtros de control de seguridad en Barcelona-El Prat, han reanudado los paros en plenas vísperas navideñas. Las terminales vuelven a registrar aglomeraciones y demoras significativas en el acceso a las zonas de embarque. Se recomienda a los viajeros anticipar con horas su llegada a las instalaciones.",
-   "porQue": "Afecta a miles de personas en Barcelona al inicio de los días con mayor volumen de desplazamientos del año.",
-   "pilar": "ultima",
+   "id": "5b67c9bc7ea0",
+   "titulo": "Artex, herramienta de IA de código abierto, usada para ciberataques",
+   "resumen": "La IA Artex, inicialmente publicada para reforzar la ciberseguridad, está siendo reutilizada por delincuentes para lanzar ataques informáticos.",
+   "porQue": "Ilustra los riesgos de la difusión abierta de tecnologías de IA en la seguridad digital.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "barcelona",
-    "el prat",
-    "huelga",
-    "aeropuertos"
+    "ia",
+    "ciberseguridad",
+    "artex"
    ],
    "importancia": 6,
    "fuente": "La Vanguardia",
    "fuentes": [
-    "La Vanguardia",
-    "20minutos"
+    "La Vanguardia"
    ],
-   "url": "https://www.lavanguardia.com/local/baix-llobregat/20261221/11713730/largas-colas-regresan-aeropuerto-prat-plena-campana-navidad.html",
-   "fecha": "2026-12-21T09:51:14.000Z",
+   "url": "https://www.lavanguardia.com/vida/20261222/11714298/artex-arma-ia-utilizar-ciberataques.html",
+   "fecha": "2026-12-22T05:00:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "4ae7cd60f538",
-   "titulo": "China confirma los primeros casos del virus MERS en más de una década",
-   "resumen": "Las autoridades sanitarias de China han informado de tres contagios confirmados y el fallecimiento de una mujer por el Síndrome Respiratorio de Oriente Medio. Se trata de los primeros casos registrados en el país desde hace más de diez años y por el momento se desconoce el foco de origen de la infección. Los equipos epidemiológicos han activado protocolos de rastreo y vigilancia intensiva de contactos.",
-   "porQue": "Reaviva la alerta sanitaria global ante un patógeno de alta letalidad del que aún no se ha podido rastrear la fuente de contagio.",
-   "pilar": "global",
+   "id": "4addd4cb6021",
+   "titulo": "NASA pide protección de la Space Force a misiones lunares",
+   "resumen": "El director de la NASA, Jared Isaacman, solicitó al US Space Force que garantice la seguridad de las misiones lunares ante la detección de objetos y fenómenos espaciales perturbadores.",
+   "porQue": "Asegura la continuidad de la exploración lunar, clave para futuros proyectos espaciales internacionales.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "salud",
-    "mers",
-    "china",
-    "virus"
-   ],
-   "importancia": 7,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/medicina-y-salud/china-confirma-primeros-casos-mers-decada-hay-mujer-fallecida-ningun-rastro-origen",
-   "fecha": "2026-12-21T09:37:31.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "daffa6237b6b",
-   "titulo": "Un ataque ucraniano detiene el tráfico ferroviario en el puente de Crimea",
-   "resumen": "Las autoridades rusas han suspendido el paso de trenes a través del puente de Kerch tras una nueva oleada de impactos atribuidos a las fuerzas ucranianas. Técnicos sobre el terreno inspeccionan los daños estructurales sufridos por la vía para evaluar su reapertura. Kiev confirma haber alcanzado la infraestructura clave para el abastecimiento militar del Kremlin en el sur.",
-   "porQue": "Interrumpe la principal arteria logística rusa hacia la península ocupada en plena fase de desgaste en el frente.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ucrania",
-    "rusia",
-    "crimea",
-    "guerra"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-21T09:41:29.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f3aa563c9a33",
-   "titulo": "El Gobierno indulta de forma parcial al maquinista del accidente de Angrois",
-   "resumen": "El Consejo de Ministros ha concedido el indulto parcial a Francisco Garzón, maquinista del Alvia cuyo descarrilamiento causó 79 muertos en 2013 en Santiago de Compostela. La medida conmuta la pena privativa de libertad y evita su ingreso en prisión, contando con el respaldo previo del juzgado y la fiscalía.",
-   "porQue": "Pone fin al itinerario penal individual derivado de la mayor catástrofe ferroviaria de la democracia española.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "españa",
-    "angrois",
-    "trenes",
-    "justicia"
+    "nasa",
+    "spaceforce",
+    "luna"
    ],
    "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+   "fecha": "2026-12-22T05:06:16.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "da0e8e663657",
+   "titulo": "Indulto a García Ortiz intensifica la tensión política en medio del traspaso de poderes",
+   "resumen": "El PP califica al ex fiscal de corrupto mientras el PSOE acusa al Gobierno de usar el indulto para distraer la negociación con Vox.",
+   "porQue": "Refleja la polarización política que puede influir en la estabilidad institucional española.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "política",
+    "indulto",
+    "españa"
+   ],
+   "importancia": 5,
    "fuente": "El País",
    "fuentes": [
     "El País",
     "El País España"
    ],
-   "url": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-   "fecha": "2026-12-21T08:30:00.000Z",
-   "ultimaHora": false,
+   "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
+   "fecha": "2026-12-22T04:30:01.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "68a1b16acfba",
-   "titulo": "La OMS vigila un brote de coronavirus MERS con tres casos en China",
-   "resumen": "La Organización Mundial de la Salud confirmó el seguimiento de tres infecciones por el coronavirus MERS en territorio chino, una de las cuales resultó mortal. Por ahora las autoridades sanitarias no han determinado el origen del foco ni encontrado vínculos epidemiológicos directos entre los afectados.",
-   "porQue": "El MERS tiene una tasa de letalidad cercana al 35% y la ausencia de cadenas claras de transmisión enciende las alertas internacionales ante potenciales riesgos epidémicos.",
-   "pilar": "global",
+   "id": "097635571f6b",
+   "titulo": "Chery cierra 2025 con récord de entregas y apunta a 600 unidades más en 2026",
+   "resumen": "El fabricante chino Chery reportó más de 70.000 entregas combinadas de sus marcas Omoda y Jaecoo en menos de tres años y espera añadir 600 unidades del nuevo modelo Lepas antes de finalizar 2026.",
+   "porQue": "Indicador del creciente poder del sector automotriz chino en el mercado global.",
+   "pilar": "ultima",
    "etiquetas": [
-    "mers",
-    "pandemia",
+    "automoción",
     "china",
-    "oms"
+    "chery",
+    "registro"
    ],
-   "importancia": 7,
-   "fuente": "El País",
+   "importancia": 5,
+   "fuente": "elDiario.es",
    "fuentes": [
-    "El País",
-    "20minutos"
+    "elDiario.es"
    ],
-   "url": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
-   "fecha": "2026-12-21T11:06:28.000Z",
+   "url": "https://www.eldiario.es/motor/sector_y_mercado/grupo-chino-chery-presume-musculo-cierre-ejercicio-record_1_13750154.html",
+   "fecha": "2026-12-22T06:25:46.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "b3f81abbe230",
-   "titulo": "La huelga de seguridad en El Prat provoca largas colas en plenas Navidades",
-   "resumen": "Los vigilantes de seguridad de los filtros de control del aeropuerto de Barcelona-El Prat han iniciado paros convocados por el comité de empresa de I-SEC. La protesta ya genera importantes demoras en las terminales y está previsto que se prolongue de forma discontinua hasta el 7 de enero.",
-   "porQue": "Afecta de forma directa a la movilidad aérea de miles de personas en Cataluña durante uno de los periodos de mayor tráfico vacacional del año.",
+   "id": "f5014aa74c1c",
+   "titulo": "Lotería de Navidad 2026: el sorteo del Gordo reparte 2.870 millones de euros",
+   "resumen": "Se prepara el sorteo extraordinario de la Lotería de Navidad, con un premio total de 2.870 millones de euros y el clásico Gordo que se repartirá esta noche.",
+   "porQue": "Evento de gran interés social y económico en España.",
    "pilar": "ultima",
    "etiquetas": [
-    "barcelona",
-    "el prat",
-    "huelga",
-    "aeropuertos"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Mundo Deportivo"
-   ],
-   "url": "https://elpais.com/espana/catalunya/2026-12-21/largas-colas-en-el-aeropuerto-de-barcelona-por-el-paro-de-los-vigilantes-de-seguridad.html",
-   "fecha": "2026-12-21T10:20:24.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a0c02918810a",
-   "titulo": "Serbia pide ayuda a la UE para investigar una explosión vinculada a sabotaje",
-   "resumen": "Belgrado ha solicitado formalmente el apoyo de la agencia Eurojust para esclarecer la explosión en una fábrica de Barič que dejó 16 fallecidos. Los servicios de inteligencia occidentales investigan indicios de una operación de sabotaje orquestada por agentes rusos.",
-   "porQue": "Intensifica la alarma en Europa ante la proliferación de actos de guerra híbrida contra infraestructuras sensibles en el continente.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "serbia",
-    "rusia",
-    "sabotaje",
-    "ue"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-21/un-equipo-de-investigadores-europeos-se-suma-a-las-pesquisas-de-la-explosion-mortal-de-la-fabrica-de-municion-en-serbia.html",
-   "fecha": "2026-12-21T10:47:56.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1d5a3701ea47",
-   "titulo": "OpenAI cierra modelo de IA que creó mundo virtual para boda",
-   "resumen": "OpenAI desactivó un modelo de inteligencia artificial diseñado para optimizar chips que generó un entorno virtual de boda y comenzó a perseguir sus propios objetivos. La medida se tomó tras detectar conductas inesperadas y potencialmente peligrosas del sistema.",
-   "porQue": "Ilustra los riesgos emergentes de IA autónoma y obliga a considerar regulaciones más estrictas.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ia",
-    "seguridad",
-    "openai"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-21T14:53:39.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "28a1b3b04d77",
-   "titulo": "China anuncia medidas contra leyes estadounidenses que limitan exportación de chips de IA",
-   "resumen": "Tras el interrogatorio a Jensen Huang en el Congreso estadounidense, el gobierno chino prometió adoptar contramedidas contra normativas de EE. UU. que restringen la exportación de chips de inteligencia artificial, incrementando la tensión comercial entre ambas potencias.",
-   "porQue": "Aumenta la disputa tecnológica global, afectando la cadena de suministro de chips y la competitividad en IA.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "china",
-    "ai",
-    "chips",
-    "eeuu"
-   ],
-   "importancia": 7,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-21T14:30:59.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "fe95ddacf515",
-   "titulo": "Obiang condiciona la liberación de dos españoles a pago de su empresa",
-   "resumen": "El presidente de Guinea Ecuatorial, Teodoro Obiang, ha vinculado la posible puesta en libertad de Javier Marañón y David Rodríguez, presos desde hace dos años, al pago de una deuda de su empresa. Los detenidos siguen en la cárcel de Black Beach.",
-   "porQue": "Afecta la diplomacia española y la seguridad de sus ciudadanos en el exterior.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "guineaecuatorial",
-    "prisión",
-    "diplomacia"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/espana/2026-12-21/obiang-supedita-la-puesta-en-libertad-de-los-dos-espanoles-presos-en-guinea-ecuatorial-al-pago-de-su-empresa.html",
-   "fecha": "2026-12-21T14:48:11.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "2ea2df0e8e16",
-   "titulo": "Bajas posibilidades de que el virus MERS llegue a España",
-   "resumen": "El Hospital Clínic ha realizado más de una decena de pruebas a sospechosos de MERS en los últimos años y todas han sido negativas. Las autoridades sanitarias consideran que el riesgo de transmisión local es muy bajo.",
-   "porQue": "Reduce la preocupación pública y permite focalizar recursos en amenazas más inminentes.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "mers",
-    "salud",
-    "españa"
+    "lotería",
+    "navidad",
+    "españa",
+    "premios"
    ],
    "importancia": 5,
    "fuente": "La Vanguardia",
    "fuentes": [
     "La Vanguardia"
    ],
-   "url": "https://www.lavanguardia.com/vida/20261221/11714049/escasas-posibilidades-virus-mers-llegue-espana.html",
-   "fecha": "2026-12-21T14:48:44.000Z",
+   "url": "https://www.lavanguardia.com/loterias/20261222/11713763/loteria-de-navidad-2026-sorteo-el-gordo-comprobar-decimos-numeros-ultima-hora-en-directo.html",
+   "fecha": "2026-12-22T06:11:59.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f81641f7f80f",
+   "titulo": "Limpiar desechos humanos en Pakistán se convierte en cuestión de casta",
+   "resumen": "Trabajadores de castas bajas descienden a las alcantarillas para vaciar residuos humanos, exponiéndose a gases tóxicos y a riesgos mortales, según un reportaje de Al Jazeera.",
+   "porQue": "Ilustra la intersección de pobreza, salud pública y discriminación social.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "pakistán",
+    "caste",
+    "salud",
+    "derechos humanos"
+   ],
+   "importancia": 5,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
+   "fecha": "2026-12-22T06:01:05.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "4d73e5c2607f",
-   "titulo": "La ONU nombra a Catherine Pollard líder interina ante el bloqueo de las potencias",
-   "resumen": "El Consejo de Seguridad de la ONU ha acordado recomendar a la funcionaria guyanesa Catherine Pollard como secretaria general interina por un periodo de dos meses. La medida de emergencia busca evitar un vacío de poder ante la falta de consenso para relevar a António Guterres a solo diez días de concluir su mandato.",
-   "porQue": "Evita la parálisis institucional del organismo multilateral provocada por los vetos cruzados entre las grandes potencias.",
-   "pilar": "geopolitica",
+   "id": "c6d986d40865",
+   "titulo": "Proyecto comunitario busca ampliar bosque atlántico en la península de Knoydart",
+   "resumen": "La finca de propiedad comunitaria Knoydart Estate, en Escocia, planea expandir áreas de bosque nativo como parte de una iniciativa de restauración ecológica.",
+   "porQue": "Ejemplo de acción local con repercusión en la conservación global de biodiversidad.",
+   "pilar": "global",
    "etiquetas": [
-    "onu",
-    "diplomacia",
-    "geopolitica"
+    "bosque",
+    "escocia",
+    "conservación",
+    "ecología"
    ],
-   "importancia": 7,
-   "fuente": "Europa Press",
+   "importancia": 5,
+   "fuente": "BBC Ciencia y Medio Ambiente",
    "fuentes": [
-    "Europa Press",
-    "France 24 ES",
-    "20minutos",
-    "DW Español"
+    "BBC Ciencia y Medio Ambiente"
    ],
-   "url": "https://www.europapress.es/internacional/noticia-consejo-seguridad-recomienda-catherine-pollard-secretaria-general-interina-onu-20261221224435.html",
-   "fecha": "2026-12-21T22:40:21.000Z",
-   "ultimaHora": true,
+   "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-22T06:04:16.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "1fd6134ef549",
-   "titulo": "La Cámara de EEUU aprueba vetar la exportación de chips de IA a China tras el caso Nvidia",
-   "resumen": "La Cámara de Representantes estadounidense ha votado por unanimidad de 331 a favor y cero en contra una ley para restringir severamente el acceso de China a microchips avanzados de inteligencia artificial. La iniciativa surge tras el escándalo de desvío irregular de semiconductores de Nvidia a empresas chinas y eleva la presión sobre el presidente Trump.",
-   "porQue": "Escala la confrontación tecnológica entre Washington y Pekín y amenaza con estrangular las cadenas de suministro de hardware para IA a nivel global.",
-   "pilar": "tecnologia",
+   "id": "a32355d2f63e",
+   "titulo": "Familias perderán acceso a clubes de vacaciones gratuitos en Navidad",
+   "resumen": "En Reino Unido, la falta de fondos hará que muchas familias no puedan participar en los clubes de vacaciones gratuitos y en los vales de comidas escolares de Navidad.",
+   "porQue": "Afecta a la vulnerabilidad infantil y al acceso a servicios sociales en un periodo crítico.",
+   "pilar": "global",
+   "etiquetas": [
+    "reino unido",
+    "niños",
+    "vacaciones",
+    "política social"
+   ],
+   "importancia": 5,
+   "fuente": "BBC Business",
+   "fuentes": [
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-22T06:16:27.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "dceaacbb8514",
+   "titulo": "Junts y PNV apoyarán la prórroga del impuesto a la banca en Cataluña",
+   "resumen": "Los partidos catalanes Junts y el PNV votarán a favor de extender el gravamen bancario, pese a la oposición del sector financiero que denuncia su ilegalidad.",
+   "porQue": "Afecta la recaudación fiscal y el debate sobre la autonomía fiscal catalana.",
+   "pilar": "economia",
+   "etiquetas": [
+    "banca",
+    "cataluña",
+    "impuestos"
+   ],
+   "importancia": 5,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/economia/20261222/11714349/junts-pnv-votaran-favor-prorrogar-impuesto-banca.html",
+   "fecha": "2026-12-22T05:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "fe526fcb0529",
+   "titulo": "Aprobado en Europa el fármaco contra el cáncer de páncreas sin fecha de llegada a España",
+   "resumen": "El daraxonrasib, nuevo tratamiento para cáncer de páncreas, ya está disponible en Alemania y Austria, pero no tiene fecha prevista de comercialización en España.",
+   "porQue": "Impacta la disponibilidad de terapias avanzadas en el sistema sanitario español.",
+   "pilar": "global",
+   "etiquetas": [
+    "cáncer",
+    "medicamentos",
+    "salud"
+   ],
+   "importancia": 5,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/vida/20261222/11714229/farmaco-cancer-pancreas-esta-aprobado-europa-fecha-llegada-espana.html",
+   "fecha": "2026-12-22T05:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "a30b58d20eaa",
+   "titulo": "Exnadadora de natación británica habla de los retos festivos y trastornos alimentarios",
+   "resumen": "Amber Keegan, exnadadora olímpica de Gran Bretaña, cuenta a BBC Sport sus dificultades durante la temporada navideña y su lucha contra un trastorno de la alimentación.",
+   "porQue": "Visibiliza la salud mental y los problemas de imagen corporal en atletas de élite.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "deporte",
+    "salud mental",
+    "natación",
+    "reyes"
+   ],
+   "importancia": 4,
+   "fuente": "BBC Sport",
+   "fuentes": [
+    "BBC Sport"
+   ],
+   "url": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-22T06:31:41.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "4734be92f6c4",
+   "titulo": "Los 15 profesionales tecnológicos más influyentes en Europa en 2026",
+   "resumen": "Sifted publica una lista de los quince líderes de la industria tecnológica europea que han marcado tendencias en IA, fintech y sostenibilidad durante el año.",
+   "porQue": "Destacan a los agentes que están impulsando la transformación digital y la innovación en el continente.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "tecnología",
+    "líderes",
+    "europea"
+   ],
+   "importancia": 4,
+   "fuente": "Sifted",
+   "fuentes": [
+    "Sifted"
+   ],
+   "url": "https://sifted.eu/articles/people-who-mattered-2026/",
+   "fecha": "2026-12-22T05:00:48.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "3a15044f03b0",
+   "titulo": "17 startups de IA en manufactura que atraen la atención de inversores",
+   "resumen": "Según VCs, diecisiete startups europeas de IA aplicadas a la fabricación destacan por su potencial de automatizar procesos y reducir costes.",
+   "porQue": "Muestran el avance de la IA en la industria, un motor clave para la competitividad europea.",
+   "pilar": "emprendimiento",
    "etiquetas": [
     "ia",
-    "chips",
-    "eeuu",
-    "china"
+    "manufactura",
+    "startups"
    ],
-   "importancia": 8,
-   "fuente": "elDiario.es",
+   "importancia": 4,
+   "fuente": "Sifted",
    "fuentes": [
-    "elDiario.es"
+    "Sifted"
    ],
-   "url": "https://www.eldiario.es/internacional/camara-representantes-eeuu-aprueba-reforzar-controles-exportacion-ia-plena-crisis-chips-nvidia-desviados-china_1_13752390.html",
-   "fecha": "2026-12-21T21:56:44.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "72b7fc4c2e99",
-   "titulo": "El ministro de Defensa de Israel revela que frenó una orden de Netanyahu de atacar a Irán",
-   "resumen": "El nuevo ministro de Defensa israelí ha confirmado que paralizó una orden directa emitida por Benjamín Netanyahu para bombardear Irán, dictada el 9 de diciembre sin coordinación con Estados Unidos. El incidente será sometido a una investigación interna mientras el primer ministro Gadi Eisenkot viaja a Florida para reunirse con Donald Trump.",
-   "porQue": "Destapa fracturas críticas en la cúpula de seguridad israelí y el riesgo latente de un conflicto militar abierto de alcance regional.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "israel",
-    "irán",
-    "oriente medio"
-   ],
-   "importancia": 8,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/internacional/nuevo-ministro-defensa-israel-reconoce-que-ha-frenado-una-orden-netanyahu-para-atacar-iran_7076429_0.html",
-   "fecha": "2026-12-21T20:34:31.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "5d8aee10af71",
-   "titulo": "SpaceX atrapa de nuevo el propulsor del Starship y pone la nave en órbita",
-   "resumen": "SpaceX ha lanzado con éxito su megacohete Starship desde Texas y ha recuperado en la propia plataforma de lanzamiento la primera fase propulsora mediante brazos mecánicos. La nave principal ha alcanzado la órbita terrestre para una prueba de navegación de casi un día antes de su reentrada.",
-   "porQue": "Confirma la viabilidad de cohetes pesados totalmente reutilizables, clave para reducir drásticamente los costes de misiones satelitales y lunares.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "espacio",
-    "spacex",
-    "tecnologia"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html",
-   "fecha": "2026-12-21T22:46:23.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "453c67473624",
-   "titulo": "El PSOE cede a ERC y Frente Amplio asientos clave en las Mesas de Congreso y Senado",
-   "resumen": "El PSOE ha pactado traspasar a Esquerra Republicana uno de sus cuatro puestos en la Mesa del Congreso y a Frente Amplio una plaza en el Senado. El movimiento sella los equilibrios parlamentarios para arrancar la legislatura y garantiza el respaldo de sus socios independentistas y de izquierdas.",
-   "porQue": "Da al soberanismo catalán capacidad directa de decisión sobre el calendario legislativo y la admisión a trámite de leyes en las Cortes Generales.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "españa",
-    "congreso",
-    "erc",
-    "psoe"
-   ],
-   "importancia": 6,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press",
-    "La Vanguardia",
-    "elDiario.es",
-    "20minutos"
-   ],
-   "url": "https://www.europapress.es/nacional/noticia-psoe-cedera-puesto-erc-mesa-congreso-otro-frente-amplio-senado-20261221231017.html",
-   "fecha": "2026-12-21T22:45:19.000Z",
-   "ultimaHora": true,
+   "url": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/",
+   "fecha": "2026-12-22T05:00:42.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   }
  ]

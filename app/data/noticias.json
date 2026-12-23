@@ -1,89 +1,115 @@
 {
- "generado": "2026-12-22T06:52:36.548Z",
- "actualizado": "2026-12-23T02:30:29.426Z",
+ "generado": "2026-12-23T09:54:43.923Z",
+ "actualizado": "2026-12-23T09:54:43.923Z",
  "modo": "ia",
  "top3": [
-  "1ee2b4c97a5c",
-  "6b9a607cb388",
-  "4622e6db1a79"
+  "ac41c5007c75",
+  "2751d19d40d6",
+  "9894f3e08475"
  ],
  "noticias": [
   {
-   "id": "1ee2b4c97a5c",
-   "titulo": "Congreso EE.UU. aprueba restricciones a la exportación de chips de IA tras escándalo Nvidia",
-   "resumen": "La Cámara aprobó un proyecto que limita la venta de chips avanzados a China; el Ministerio de Comercio chino advierte posibles represalias.",
-   "porQue": "Afecta la cadena de suministro global de IA y la relación tecnológica EE.UU.-China.",
-   "pilar": "tecnologia",
+   "id": "ac41c5007c75",
+   "titulo": "Rusia bombardea Ucrania y deja al menos 12 muertos horas antes de la tregua navideña",
+   "resumen": "Las fuerzas rusas lanzaron ataques aéreos masivos contra Kiev y Zaporiyia que causaron al menos doce víctimas mortales y destrozos en infraestructuras eléctricas. Las agresiones se producen justo antes del inicio de la primera de las tres treguas de 48 horas pactadas entre ambos países. Miles de civiles continúan sin suministro eléctrico en varias zonas urbanas.",
+   "porQue": "Pone en grave riesgo el cumplimiento del primer alto el fuego acordado en meses y anticipa un invierno de extrema dureza sobre la población civil ucraniana.",
+   "pilar": "geopolitica",
    "etiquetas": [
-    "chips",
-    "ia",
-    "comercio"
+    "ucrania",
+    "rusia",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
+   "fecha": "2026-12-23T09:02:25.000Z",
+   "ultimaHora": true,
+   "reaccion": "El ataque sobre zonas residenciales e infraestructuras a pocas horas del alto el fuego genera un profundo escepticismo entre los aliados occidentales sobre la viabilidad de la tregua navideña."
+  },
+  {
+   "id": "2751d19d40d6",
+   "titulo": "Trump descarta una acción militar inmediata contra Irán tras reunirse con Eisenkot",
+   "resumen": "El presidente de Estados Unidos confirmó que no planea ataques militares a corto plazo contra Irán tras su primer cara a cara oficial con el nuevo primer ministro israelí, Gadi Eisenkot. La cumbre bilateral en Florida abordó las garantías de seguridad mutuas y el futuro de las operaciones en la región. Eisenkot calificó al mandatario estadounidense como el mayor aliado del Estado judío.",
+   "porQue": "Rebaja la probabilidad de una escalada bélica directa entre Washington y Teherán en el corto plazo.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "israel",
+    "irán",
+    "oriente próximo"
    ],
    "importancia": 8,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World",
-    "BBC Business"
+    "CNBC",
+    "The Guardian World"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-22T06:38:41.000Z",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-23T06:15:28.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "El anuncio disipa de momento los temores de los mercados energéticos a una ofensiva inminente contra refinerías o plantas nucleares iraníes."
   },
   {
-   "id": "6b9a607cb388",
-   "titulo": "Inundaciones mortales en San Vicente, Ecuador, dejan 19 muertos",
-   "resumen": "Las intensas lluvias asociadas al fenómeno El Niño provocaron una inundación repentina en la localidad costera de San Vicente, causando la muerte de cinco niños y un total de 19 fallecidos. Los ríos se desbordaron y miles de personas fueron evacuadas.",
-   "porQue": "Muestra el agravamiento de desastres climáticos extremos vinculados al cambio climático.",
-   "pilar": "global",
+   "id": "9894f3e08475",
+   "titulo": "El veto de EE UU a chips de inteligencia artificial desata una pugna con China y la UE",
+   "resumen": "Pekín, Japón y la Unión Europea han criticado duramente las nuevas restricciones unilaterales impuestas por el Congreso estadounidense a la exportación de semiconductores punteros para IA. La medida responde al endurecimiento normativo tras el escándalo que involucró a Nvidia y sus ventas en el exterior. Las autoridades chinas advirtieron de medidas comerciales recíprocas si no se corrigen las trabas.",
+   "porQue": "Fragmenta la cadena mundial de suministro tecnológico y acelera la batalla comercial entre los grandes bloques por el dominio de la IA.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "inundaciones",
-    "ecuador",
-    "clima",
-    "elfenio"
+    "ia",
+    "chips",
+    "eeuu",
+    "china"
    ],
    "importancia": 8,
-   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuente": "Cinco Días",
    "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
+    "Cinco Días",
+    "El País Internacional"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-21T12:47:35.000Z",
+   "url": "https://elpais.com/us/2026-12-23/el-congreso-de-ee-uu-abre-una-guerra-con-china-por-los-chips-para-inteligencia-artificial.html",
+   "fecha": "2026-12-23T04:30:01.000Z",
    "ultimaHora": false,
-   "reaccion": "El balance de muertos sube a 19, según la última actualización de las autoridades locales."
+   "reaccion": "Bruselas y Tokio han solicitado consultas formales con Washington, mientras el sector de los semiconductores intenta digerir el golpe normativo."
   },
   {
-   "id": "4622e6db1a79",
-   "titulo": "Catherine Pollard asume como secretaria general interina de la ONU",
-   "resumen": "La ONU nombró a Catherine Pollard como secretaria general interina a partir del 1 de enero, mientras se prolonga la búsqueda del sucesor de António Guterres.",
-   "porQue": "La dirección temporal de la ONU influirá en la coordinación de crisis globales y agendas internacionales.",
-   "pilar": "global",
-   "etiquetas": [
-    "onu",
-    "gobierno",
-    "cambio"
-   ],
-   "importancia": 8,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-   "fecha": "2026-12-22T05:11:45.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e872dbf4503b",
-   "titulo": "España asume casi un tercio del gasto fiscal europeo para la crisis energética 2026",
-   "resumen": "El Gobierno español destinará el 0,7 % del PIB a aliviar el impacto de la guerra y la crisis energética, la mayor proporción entre los países de la UE.",
-   "porQue": "Implica una fuerte presión fiscal interna y afecta la competitividad y el consumo en España.",
+   "id": "7faf3aa90841",
+   "titulo": "Cayetana Álvarez de Toledo asume la presidencia del Congreso al inaugurar la legislatura",
+   "resumen": "Las Cortes Generales han quedado formalmente constituidas con la elección de Cayetana Álvarez de Toledo como presidenta de la Cámara Baja y de Pedro Rollán al frente del Senado. La sesión marca el arranque institucional de la XVI Legislatura tras las elecciones del 29 de noviembre. La nueva configuración parlamentaria comienza con una amplia renovación de diputados y una inédita presencia femenina.",
+   "porQue": "Define el control de los órganos rectores parlamentarios que arbitrarán el proceso de investidura y la futura tramitación de leyes.",
    "pilar": "ultima",
    "etiquetas": [
-    "energía",
-    "fiscalidad",
-    "europa"
+    "españa",
+    "congreso",
+    "política"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
+   "fecha": "2026-12-23T09:46:32.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cd3fc273f565",
+   "titulo": "El PIB español creció un 0,7% en el tercer trimestre y sitúa la tasa anual en el 2,7%",
+   "resumen": "El Instituto Nacional de Estadística elevó una décima el avance de la economía española entre julio y septiembre gracias al empuje del gasto de los hogares y la exportación de bienes. La tasa interanual se afianza en el 2,7%, superando las previsiones iniciales del panel de analistas. El consumo de las familias aumentó dos décimas por encima de lo proyectado.",
+   "porQue": "Confirma la resistencia del crecimiento español frente al estancamiento de las principales economías de la eurozona.",
+   "pilar": "economia",
+   "etiquetas": [
+    "españa",
+    "pib",
+    "crecimiento"
    ],
    "importancia": 7,
    "fuente": "El País",
@@ -92,21 +118,65 @@
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
-   "fecha": "2026-12-22T04:45:01.000Z",
+   "url": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+   "fecha": "2026-12-23T09:30:18.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "bdc5f599cf08",
-   "titulo": "Alerta de incendio forestal en Ballarat y Flinders Island ante condiciones catastróficas",
-   "resumen": "Se emiten prohibiciones totales de fuego en amplias zonas de Victoria, SA y Tasmania mientras las temperaturas superan los 40 °C.",
-   "porQue": "Riesgo de graves pérdidas humanas y ambientales, y presión sobre recursos de emergencia.",
+   "id": "a60abbee7e3f",
+   "titulo": "Los analistas alertan de un invierno con el gas a 90 euros tras el veto al suministro ruso",
+   "resumen": "Los mercados de futuros energéticos en Europa anticipan un fuerte repunte en la cotización del gas natural que podría rebasar los 90 euros por megavatio hora a inicios de 2027. La prohibición comunitaria de importar gas ruso coincide con unos niveles de almacenamiento más bajos de lo habitual de cara a la temporada fría. La industria teme un nuevo encarecimiento en los costes productivos.",
+   "porQue": "Amenaza con reactivar presiones inflacionistas en el continente e incrementar la factura energética para familias y empresas.",
+   "pilar": "economia",
+   "etiquetas": [
+    "gas",
+    "energía",
+    "ue",
+    "inflación"
+   ],
+   "importancia": 7,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/los-analistas-auguran-un-invierno-con-un-gas-mas-caro-y-reservas-en-minimos.html",
+   "fecha": "2026-12-23T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d8a8995b11ce",
+   "titulo": "El FMI aprueba un desembolso de 1.600 millones para Ucrania y avisa de deuda insostenible",
+   "resumen": "El directorio ejecutivo del Fondo Monetario Internacional liberó un nuevo tramo de asistencia financiera por 1.600 millones de dólares para apuntalar las cuentas de Kiev. No obstante, el organismo advirtió formalmente de que el endeudamiento soberano de Ucrania no es sostenible sin una profunda reestructuración y más donaciones a fondo perdido. La destrucción de tejido productivo agrava la asfixia fiscal del país.",
+   "porQue": "Condiciona la viabilidad macroeconómica ucraniana a la voluntad de sus acreedores internacionales de condonar parte sustancial de los préstamos.",
+   "pilar": "economia",
+   "etiquetas": [
+    "ucrania",
+    "fmi",
+    "deuda"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+   "fecha": "2026-12-23T09:44:20.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "8bbbf5b80d68",
+   "titulo": "Tormentas torrenciales azotan Sídney tras una histórica ola de calor en Australia",
+   "resumen": "Fuertes vendavales y lluvias torrenciales barrieron la costa este de Australia tras registrarse temperaturas extremas superiores a los 40 grados. Las precipitaciones ayudaron a contener los frentes de incendios forestales más virulentos en Victoria y Tasmania, donde las temperaturas cayeron hasta 20 grados en pocas horas. Sin embargo, los vientos provocaron inundaciones repentinas y cortes de energía en Sídney.",
+   "porQue": "Ilustra la volatilidad climática extrema provocada por el calentamiento global con transiciones bruscas de megaincendios a inundaciones.",
    "pilar": "global",
    "etiquetas": [
     "clima",
-    "incendios",
-    "australia"
+    "australia",
+    "incendios"
    ],
    "importancia": 7,
    "fuente": "The Guardian Clima",
@@ -114,107 +184,395 @@
     "The Guardian Clima",
     "The Guardian World"
    ],
-   "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-   "fecha": "2026-12-22T06:07:11.000Z",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+   "fecha": "2026-12-23T06:42:29.000Z",
+   "ultimaHora": false,
+   "reaccion": "El drástico descenso de los termómetros y el agua dieron una tregua a los bomberos en el sur, aunque dejaron sin suministro a decenas de miles de hogares en el área metropolitana."
+  },
+  {
+   "id": "87cf8806b13f",
+   "titulo": "Fallece a los 96 años Clint Eastwood, figura legendaria del cine estadounidense",
+   "resumen": "El actor y cineasta falleció por causas naturales en su residencia de California tras una trayectoria artística que abarcó más de siete décadas. Ganador de cuatro premios Oscar y referente fundamental del wéstern y el drama moderno, se mantuvo en activo como realizador hasta pasados los noventa años. Su fallecimiento cierra una de las etapas más influyentes de la historia del cine comercial de autor.",
+   "porQue": "Desaparece uno de los directores e intérpretes más influyentes y galardonados de la cinematografía contemporánea mundial.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cine",
+    "obituario",
+    "cultura"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo",
+    "Europa Press"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-23T02:27:31.000Z",
+   "ultimaHora": false,
+   "reaccion": "Estudios cinematográficos y festivales internacionales han anunciado ciclos especiales de homenaje mientras cineastas de todo el mundo elogian su sobriedad narrativa."
+  },
+  {
+   "id": "7ea072646dc4",
+   "titulo": "SpaceX logra la primera recuperación simultánea de ambas etapas del cohete Starship",
+   "resumen": "En el marco de la misión Starship Flight 16, SpaceX consiguió capturar con éxito en la torre de lanzamiento tanto el propulsor Super Heavy como la etapa superior de la nave. Es la primera ocasión en que las dos partes de un sistema de transporte orbital pesado regresan y se recuperan intactas en tierra. El ensayo representa un paso crítico para el despliegue de naves orbitales completamente reutilizables.",
+   "porQue": "Abre la puerta a una reducción drástica en los costes de acceso al espacio y acelera los planes para vuelos interplanetarios y lunares.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "espacio",
+    "spacex",
+    "starship"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-22T20:13:34.000Z",
+   "ultimaHora": false,
+   "reaccion": "Agencias internacionales y operadores de satélites coinciden en que la reutilización integral reconfigurará por completo la economía del transporte espacial."
+  },
+  {
+   "id": "aec2d3299734",
+   "titulo": "Más de la mitad de los contratos de alquiler en Cataluña vulneran el tope de precios",
+   "resumen": "Un informe sobre la aplicación del control de alquileres en Cataluña revela que más del 50% de los nuevos arrendamientos firmados esquivan los límites legales fijados por la administración. Propietarios y agencias recurren masivamente a fórmulas como el alquiler de temporada o cláusulas accesorias para saltarse las restricciones. El estudio pide reforzar los inspectores y fijar sanciones severas.",
+   "porQue": "Demuestra la dificultad técnica de contener los precios de la vivienda mediante regulación si no se acompaña de una fiscalización exhaustiva.",
+   "pilar": "economia",
+   "etiquetas": [
+    "vivienda",
+    "cataluña",
+    "alquiler"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/opinion/2026-12-23/las-claves-deficiencias-regulatorias-en-vivienda-a-la-espera-del-nuevo-paradigma.html",
+   "fecha": "2026-12-23T04:40:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "996f2fc5f4b1",
-   "titulo": "Rusia abre nuevo frente contra Japón en la escalada de la nueva Guerra Fría",
-   "resumen": "El Kremlin mantiene detenido a un periodista japonés mientras aumenta la retórica militar frente a Tokio por el rearme de Kiev.",
-   "porQue": "Aumenta la tensión geopolítica en Asia y puede repercutir en la seguridad europea.",
-   "pilar": "geopolitica",
+   "id": "1d30f0f37d6a",
+   "titulo": "El seguimiento de la huelga por la vivienda en España se situó en 620.000 trabajadores",
+   "resumen": "Las estadísticas oficiales del Ministerio de Trabajo estiman en un 3,2% la participación laboral en la huelga general convocada en defensa de la vivienda asequible, lo que equivale a unos 620.000 huelguistas. Las organizaciones sindicales criticaron el conteo oficial al considerarlo restrictivo, aunque reconocieron que el impacto productivo fue inferior al de paros laborales de décadas pasadas. La protesta mantuvo gran visibilidad en manifestaciones callejeras.",
+   "porQue": "Mide la capacidad de movilización real del conflicto de la vivienda en el terreno laboral y condiciona las exigencias sindicales.",
+   "pilar": "economia",
    "etiquetas": [
-    "rusia",
-    "japon",
-    "guerra fria"
+    "españa",
+    "vivienda",
+    "huelga"
    ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "El País Internacional"
+    "El País Economía"
    ],
-   "url": "https://elpais.com/internacional/2026-12-22/rusia-abre-un-frente-contra-japon-en-la-nueva-guerra-fria.html",
-   "fecha": "2026-12-22T04:30:01.000Z",
+   "url": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
+   "fecha": "2026-12-23T04:45:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "037d31d48c6b",
-   "titulo": "Muerte por inundaciones en Ecuador supera los 19 fallecidos",
-   "resumen": "Las inundaciones repentinas en la provincia de San Vicente, Ecuador, han dejado al menos 19 muertos y continúan los rescates de personas atrapadas bajo lodo.",
-   "porQue": "El aumento de eventos extremos evidencia la urgencia de acciones climáticas y humanitarias.",
-   "pilar": "global",
+   "id": "420b5b3113de",
+   "titulo": "Generalitat y Ayuntamiento de Barcelona pactan el plan para la escalinata de la Sagrada Família",
+   "resumen": "El presidente de la Generalitat, Salvador Illa, el alcalde Jaume Collboni y el Arzobispado han presentado el consorcio público que abordará la fase final de las obras del templo expiatorio. El plan contempla el diseño de la escalinata sobre la calle Mallorca y el realojo pactado de los vecinos cuyas viviendas se verán derribadas. Las obras urbanísticas asociadas comenzarán a perfilarse durante los próximos meses.",
+   "porQue": "Desbloquea el conflicto urbanístico y residencial más complejo del centro de Barcelona tras décadas de incertidumbre para los vecinos.",
+   "pilar": "ultima",
    "etiquetas": [
-    "inundaciones",
-    "ecuador",
-    "clima"
+    "barcelona",
+    "urbanismo",
+    "sagrada família"
    ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
+   "importancia": 6,
+   "fuente": "La Vanguardia",
    "fuentes": [
-    "Al Jazeera"
+    "La Vanguardia"
    ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-   "fecha": "2026-12-22T05:05:02.000Z",
+   "url": "https://www.lavanguardia.com/local/barcelona/20261223/11715424/generalitat-ayuntamiento-blindan-sagrada-familia-escalinata-finalizacion-obras.html",
+   "fecha": "2026-12-23T08:13:42.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "6bc79b49399d",
-   "titulo": "Refugiados etíopes en campamentos de Kenia reciben orden de abandonar refugios escolares",
-   "resumen": "Miles de refugiados etíopes que huían de la violencia en su país fueron obligados a dejar los refugios temporales instalados en escuelas kenianas, con riesgo de ser devueltos a zonas peligrosas.",
-   "porQue": "Aumenta la presión humanitaria en la región y plantea retos de protección internacional.",
-   "pilar": "global",
+   "id": "d53f5f13a1f2",
+   "titulo": "Seat suspende de nuevo la producción de coches eléctricos en Martorell por baterías",
+   "resumen": "La dirección de Seat comunicó al comité de empresa un nuevo parón en la línea de montaje de los modelos urbanos Cupra Raval y Volkswagen ID. Polo. La falta de celdas de batería y componentes clave impidió operar en el turno del 23 de diciembre, agravando los problemas en la factoría catalana. La fabricación de automóviles en España encadena meses de volatilidad operativa.",
+   "porQue": "Refleja los cuellos de botella en la electrificación de la industria del motor catalana y su impacto sobre el empleo fabril.",
+   "pilar": "economia",
    "etiquetas": [
-    "refugiados",
-    "kenia",
-    "etíope"
+    "seat",
+    "motor",
+    "cataluña",
+    "industria"
    ],
-   "importancia": 7,
+   "importancia": 6,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/motor/sector_y_mercado/seat-nuevo-produccion-electricos-falta-baterias_1_13754558.html",
+   "fecha": "2026-12-23T09:00:17.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f172cc9a043c",
+   "titulo": "El robo de criptomonedas bate récords en 2026 al alcanzar los 10.000 millones de dólares",
+   "resumen": "Las pérdidas mundiales provocadas por ciberataques contra plataformas de activos digitales tocaron su máximo histórico en el último año, impulsadas por el macroataque sufrido por Binance. Los expertos en ciberseguridad señalan que los delincuentes emplean modelos de inteligencia artificial para auditar vulnerabilidades en contratos inteligentes a gran escala. Más de la mitad de los fondos desviados procedieron de una sola brecha masiva.",
+   "porQue": "Aumenta la presión de los reguladores sobre los custodios de criptoactivos y exige mayores exigencias técnicas de solvencia.",
+   "pilar": "economia",
+   "etiquetas": [
+    "criptomonedas",
+    "ciberseguridad",
+    "ia"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html",
+   "fecha": "2026-12-23T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d6eafcc0c5c8",
+   "titulo": "La FTC de EE UU demanda a Roblox por engañar a las familias sobre la seguridad infantil",
+   "resumen": "La Comisión Federal de Comercio estadounidense, en coalición con los estados de Pensilvania y Utah, presentó una demanda contra Roblox y su consejero delegado por prácticas comerciales engañosas. El organismo alega que la plataforma exageró la efectividad de sus herramientas de moderación y no protegió adecuadamente a los menores de interacciones inapropiadas y contenidos violentos. La empresa niega las acusaciones y defiende sus protocolos de protección.",
+   "porQue": "Marca un precedente en la exigencia de responsabilidad legal directa a ejecutivos de plataformas de videojuegos con público mayoritariamente infantil.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "roblox",
+    "ftc",
+    "privacidad",
+    "menores"
+   ],
+   "importancia": 6,
+   "fuente": "The Verge",
+   "fuentes": [
+    "The Verge",
+    "TechCrunch"
+   ],
+   "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+   "fecha": "2026-12-22T21:27:12.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "0c15b79b95c9",
+   "titulo": "Condenan a hasta 10 años de cárcel a seis médicos por el homicidio de Diego Maradona",
+   "resumen": "Un tribunal de Argentina declaró culpables a seis miembros del equipo médico que trató a Diego Armando Maradona antes de su fallecimiento en noviembre de 2020. Los magistrados dictaron penas de entre ocho y diez años de prisión al apreciar homicidio con dolo eventual por omisión y negligencia grave en los cuidados domiciliarios. La sentencia concluye que los profesionales abandonaron el tratamiento del paciente.",
+   "porQue": "Establece un hito en la jurisprudencia médica argentina al sancionar con penas de cárcel de cumplimiento efectivo el abandono de pacientes de alto riesgo.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "justicia",
+    "argentina",
+    "maradona"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo",
+    "France 24 ES"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/cwzdd10431qdo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-23T02:45:24.000Z",
+   "ultimaHora": false,
+   "reaccion": "Los abogados de la defensa han anunciado recursos de casación mientras familiares del futbolista expresaron alivio por el fallo judicial."
+  },
+  {
+   "id": "18cce3a3ecec",
+   "titulo": "El Tribunal Supremo ratifica la condena a Luis Rubiales por el beso no consentido",
+   "resumen": "El Tribunal Supremo desestimó los recursos interpuestos y confirmó de manera definitiva la condena impuesta al expresidente de la RFEF, Luis Rubiales, por el beso no consentido a Jenni Hermoso en 2023. La resolución judicial confirma la existencia de un delito de agresión sexual y valida las indemnizaciones y medidas de alejamiento fijadas en instancias anteriores. La sentencia agota las vías ordinarias de apelación.",
+   "porQue": "Cierra definitivamente el caso que transformó los protocolos contra abusos y conductas de poder en el deporte profesional español.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "rubiales",
+    "justicia",
+    "fútbol"
+   ],
+   "importancia": 6,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "BBC Sport"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-22T16:41:08.000Z",
+   "ultimaHora": false,
+   "reaccion": "La ratificación firme por la máxima instancia penal española cierra el proceso y consolida la inhabilitación del exdirigente deportivo."
+  },
+  {
+   "id": "ae1e21e41e40",
+   "titulo": "El Gobierno aprueba la revalorización general de las pensiones en un 3,5% para 2027",
+   "resumen": "El Consejo de Ministros formalizó el incremento del 3,5% en las pensiones contributivas que entrará en vigor a partir del 1 de enero. La actualización se ajusta a la fórmula de cálculo vinculada a la inflación media del último año para preservar el poder adquisitivo de más de diez millones de perceptores. El gasto público de la Seguridad Social aumentará correlativamente en los próximos presupuestos.",
+   "porQue": "Garantiza la renta de los pensionistas pero eleva la exigencia fiscal para financiar el sistema público de pensiones.",
+   "pilar": "economia",
+   "etiquetas": [
+    "pensiones",
+    "españa",
+    "gobierno"
+   ],
+   "importancia": 6,
+   "fuente": "Mundo Deportivo",
+   "fuentes": [
+    "Mundo Deportivo"
+   ],
+   "url": "https://www.mundodeportivo.com/actualidad/20261223/1004266248/gobierno-cambia-normas-partir-1-enero-revaloriza-pensiones-aumento-3-5-finanzas-dct.html",
+   "fecha": "2026-12-23T09:12:22.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "550d1947dbf6",
+   "titulo": "El PSOE pide prisión provisional para el exministro Fernández Díaz por el caso Kitchen",
+   "resumen": "La acusación popular socialista registró formalmente ante la Audiencia Nacional una petición para que decrete el ingreso en prisión sin fianza del exministro del Interior Jorge Fernández Díaz, condenado a doce años de cárcel. La solicitud se extiende al excomisario José Manuel Villarejo y otros altos cargos implicados en el espionaje parapolicial a Luis Bárcenas. La petición alega elevado riesgo de fuga ante la gravedad de las condenas.",
+   "porQue": "Acelera los plazos para la ejecución penal de una de las mayores tramas de corrupción institucional de las últimas décadas en España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "kitchen",
+    "corrupción",
+    "audiencia nacional"
+   ],
+   "importancia": 6,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/nacional/psoe-pide-ingreso-prision-fernandez-diaz-villarejo-otros-tres-condenados-por-caso-kitchen_7077018_0.html",
+   "fecha": "2026-12-23T08:46:02.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "faf66ef36be5",
+   "titulo": "Jensen Huang promete que Nvidia será una de las mayores empresas del mundo por ingresos",
+   "resumen": "El consejero delegado de Nvidia, Jensen Huang, defendió con firmeza la hoja de ruta corporativa tras las fuertes ventas que castigaron sus títulos en los últimos dos meses. Huang insistió en que la demanda de infraestructura computacional para centros de datos sigue expandiéndose más allá de las turbulencias geopolíticas. La compañía confía en recuperar el favor de los inversores mediante el lanzamiento de nuevas arquitecturas de procesamiento.",
+   "porQue": "Busca frenar la desconfianza del mercado bursátil tras las dudas surgidas sobre el ciclo alcista del hardware para inteligencia artificial.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "nvidia",
+    "ia",
+    "hardware",
+    "bolsa"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/economia/2026-12-23/jensen-huang-ceo-de-nvidia-vamos-a-construir-una-de-las-mayores-empresas-del-mundo-por-ingresos.html",
+   "fecha": "2026-12-23T08:53:19.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "7b2dcbb0e885",
+   "titulo": "Nvidia invirtió 70.000 millones en 2026 y refuerza la dependencia de las firmas de IA",
+   "resumen": "Un análisis financiero revela que Nvidia desplegó más de 70.000 millones de dólares a lo largo del año en adquisiciones y participaciones estratégicas en startups y centros de computación. Esta red inversora ha llevado a que analistas de Wall Street describan a la compañía como el banco central del ecosistema de la inteligencia artificial. La estrategia asegura el consumo exclusivo de sus procesadores por parte de los desarrolladores financiados.",
+   "porQue": "Consolida un monopolio fáctico en el desarrollo tecnológico que suscita crecientes sospechas entre los organismos antimonopolio globales.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "nvidia",
+    "startups",
+    "ia",
+    "inversión"
+   ],
+   "importancia": 6,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "fecha": "2026-12-23T08:46:15.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "69d7b548cab1",
+   "titulo": "La falta de supervisión efectiva en la UE lastra la prohibición de las 'nudify apps'",
+   "resumen": "Pese a que la Ley de Inteligencia Artificial europea prohíbe formalmente la generación no consentida de desnudos sintéticos, expertos advierten de que las herramientas proliferan sin trabas por la lentitud de los organismos de supervisión. El reciente escándalo en torno a Grok ha evidenciado las lagunas existentes en la retirada inmediata de contenidos lesivos. La brecha entre el marco legislativo y su ejecución técnica deja desprotegidas a miles de víctimas.",
+   "porQue": "Pone a prueba la credibilidad del reglamento europeo de IA frente al auge de herramientas nocivas de libre acceso en internet.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "ai act",
+    "privacidad",
+    "ue"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/opinion/2026-12-23/lecciones-europeas-de-las-nudify-apps-el-caso-grok.html",
+   "fecha": "2026-12-23T04:40:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "078a77279f9b",
+   "titulo": "El movimiento estudiantil de Serbia nomina a un exgobernador del banco central como primer ministro",
+   "resumen": "La plataforma estudiantil que venció en las elecciones legislativas de octubre en Serbia tras dos años de manifestaciones designó al economista Dejan Šoškić para liderar el próximo Gobierno. La candidatura surge a raíz de la indignación ciudadana por el trágico estallido de una fábrica y las denuncias de corrupción endémica. El nombramiento busca garantizar estabilidad técnica y confianza ante las instituciones europeas.",
+   "porQue": "Supone un giro democrático inédito en los Balcanes protagonizado por el activismo juvenil contra el poder tradicional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "serbia",
+    "balcanes",
+    "elecciones"
+   ],
+   "importancia": 6,
    "fuente": "The Guardian World",
    "fuentes": [
     "The Guardian World"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-   "fecha": "2026-12-22T05:00:56.000Z",
+   "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+   "fecha": "2026-12-23T09:41:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "36ad2babf583",
-   "titulo": "Una gran tormenta invernal deja sin luz a miles de hogares y cancela vuelos en EE. UU.",
-   "resumen": "Un frente severo de viento, frío y fuertes nevadas en el noroeste estadounidense ha cortado el suministro eléctrico a cientos de miles de usuarios. La emergencia climática ha forzado la cancelación y el retraso de cientos de vuelos en una de las semanas de mayor movilidad del año.",
-   "porQue": "Golpea infraestructuras críticas y perturba el transporte continental en vísperas de las festividades navideñas.",
-   "pilar": "global",
+   "id": "2652eedff3c8",
+   "titulo": "Florida veta a varios países de la Unión Europea por restringir compras en colonias israelíes",
+   "resumen": "El estado de Florida amplió su legislación contra el boicot a Israel e incorporó a entidades y Estados miembros de la Unión Europea a su lista negra de inversiones públicas. La medida castiga las directivas comunitarias que obligan a etiquetar o excluir productos elaborados en asentamientos ilegales en Cisjordania. La iniciativa desató quejas diplomáticas en Bruselas al considerarla una intromisión ilegal en la política comercial europea.",
+   "porQue": "Intensifica el uso de sanciones a escala estatal en EE UU contra las normativas de respeto a los derechos humanos aprobadas por la UE.",
+   "pilar": "geopolitica",
    "etiquetas": [
-    "clima",
     "eeuu",
-    "temporal",
-    "transporte"
+    "ue",
+    "israel",
+    "comercio"
    ],
    "importancia": 6,
-   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuente": "Al Jazeera",
    "fuentes": [
-    "BBC Ciencia y Medio Ambiente"
+    "Al Jazeera"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-22T10:46:00.000Z",
+   "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+   "fecha": "2026-12-23T08:42:43.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "09bf2b588042",
-   "titulo": "Proyecto hidroeléctrico amenaza biodiversidad del hotspot de los Ghats Occidentales en India",
-   "resumen": "Una obra de energía limpia plantea riesgos para los bosques y comunidades locales de la zona, una de las más ricas en biodiversidad del planeta.",
-   "porQue": "Ilustra el conflicto entre desarrollo energético y conservación ambiental global.",
+   "titulo": "Un proyecto hidroeléctrico en la India amenaza la biodiversidad de los Ghats occidentales",
+   "resumen": "Comunidades locales y biólogos han alzado la voz contra un ambicioso plan de presas hidroeléctricas impulsado por el Gobierno indio en la cordillera de los Ghats occidentales. Aunque el proyecto busca elevar la cuota de energía renovable, implicará talar bosques primarios que albergan especies en peligro crítico de extinción. Grupos conservacionistas exigen paralizar las autorizaciones ambientales de inmediato.",
+   "porQue": "Plantea el dilema global de sacrificar puntos clave de biodiversidad en aras de cumplir metas cuantitativas de transición energética.",
    "pilar": "global",
    "etiquetas": [
-    "hidroeléctrico",
     "biodiversidad",
-    "india"
+    "india",
+    "energía",
+    "medio ambiente"
    ],
    "importancia": 6,
    "fuente": "BBC Ciencia y Medio Ambiente",
@@ -223,20 +581,20 @@
     "BBC World"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-21T23:06:49.000Z",
+   "fecha": "2026-12-22T12:25:25.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "874c7ea17900",
-   "titulo": "España se acerca a la gigafactoría de IA con centro Merlin en Tres Cantos",
-   "resumen": "El consorcio formado por SETT, Telefónica, Santander y ACS tiene hasta el 30 de diciembre para presentar el proyecto de la mayor instalación de IA del país.",
-   "porQue": "Impulsará la soberanía tecnológica y la creación de empleo especializado en España.",
-   "pilar": "emprendimiento",
+   "id": "e1919f68e02e",
+   "titulo": "La vulnerabilidad energética europea persiste cinco años después de la guerra en Ucrania",
+   "resumen": "Un balance de la seguridad energética comunitaria subraya que la Unión Europea continúa dependiendo en exceso de combustibles fósiles importados, habiendo sustituido el gas ruso por cargamentos externos más costosos. Los analistas insisten en que la autonomía no se logrará sin un despliegue radical de renovables y almacenamiento eléctrico. La volatilidad geopolítica internacional sigue condicionando las tarifas de la industria europea.",
+   "porQue": "Demuestra la fragilidad estructural del modelo industrial europeo ante nuevos choques en el aprovisionamiento de hidrocarburos.",
+   "pilar": "global",
    "etiquetas": [
-    "ia",
-    "gigafactoría",
-    "tecnología"
+    "energía",
+    "ue",
+    "transición ecológica"
    ],
    "importancia": 6,
    "fuente": "Cinco Días",
@@ -244,744 +602,162 @@
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-22/recta-final-para-la-candidatura-espanola-de-la-gigafactoria-de-ia-con-la-incorporacion-de-un-centro-de-merlin.html",
-   "fecha": "2026-12-22T04:15:00.000Z",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-23/la-independencia-energetica-de-europa-no-deberia-ser-utopica.html",
+   "fecha": "2026-12-23T04:40:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "116cc911cdf9",
-   "titulo": "El euro digital avanza: ¿un paso hacia la soberanía financiera europea?",
-   "resumen": "El Banco Central Europeo prepara una moneda electrónica pública que competirá con Bizum y otras soluciones de pago transfronterizas.",
-   "porQue": "Podría cambiar la forma de los pagos y la política monetaria en la zona euro.",
-   "pilar": "economia",
+   "id": "790ac8aa2011",
+   "titulo": "Un informe sitúa a los robots industriales de EE UU por delante de China hacia 2027",
+   "resumen": "Los avances en automatización impulsada por modelos de inteligencia artificial permitirán a las empresas estadounidenses superar la capacidad de la robótica industrial china en 2027, según un estudio sectorial. Aunque Pekín domina el volumen de instalaciones por subsidios estatales, el frenazo de su demanda interna ha mermado el ritmo de actualización fabril. La robótica avanzada se perfila como el nuevo campo de batalla en la competitividad de costes.",
+   "porQue": "Podría alterar la ventaja de costes de la manufactura global a favor de fábricas automatizadas en Occidente.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "euro digital",
-    "bce",
-    "finanzas"
+    "robótica",
+    "industria",
+    "ia",
+    "eeuu"
    ],
-   "importancia": 6,
+   "importancia": 5,
    "fuente": "Cinco Días",
    "fuentes": [
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://cincodias.elpais.com/opinion/2026-12-22/el-euro-digital-un-paso-hacia-la-soberania-europea.html",
-   "fecha": "2026-12-22T04:40:00.000Z",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-23/los-robots-estadounidenses-superaran-a-los-chinos-en-2027.html",
+   "fecha": "2026-12-23T04:40:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "35a9e27cb762",
-   "titulo": "Santander recorta nuevamente el ERE en filiales tecnológicas a 1.730 empleados",
-   "resumen": "El banco Santander reduce en un 25% la última versión del expediente de regulación de empleo, pasando de 2.308 a 1.730 despidos previstos en sus filiales de tecnología, según comunicados de Cinco Días y El País Economía.",
-   "porQue": "Afecta al empleo y al sector tecnológico español, reflejando la presión de costes en la banca.",
-   "pilar": "economia",
-   "etiquetas": [
-    "empleo",
-    "banca",
-    "tecnología",
-    "santander"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
-   "fecha": "2026-12-21T19:44:37.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f16c748b05a3",
-   "titulo": "Analistas advierten que la fuga de empresas podría dejar al Reino Unido sin mercado bursátil significativo",
-   "resumen": "Según Dealogic, el número de adquisiciones de al menos 1 000 millones de dólares ha subido un 58 % este año, pero la pérdida de grandes compañías amenaza la relevancia de la bolsa británica.",
-   "porQue": "Implica riesgos para la estabilidad financiera europea y la competitividad del Reino Unido.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "reino unido",
-    "bolsa",
-    "empresa",
-    "economía"
-   ],
-   "importancia": 6,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
-   "fecha": "2026-12-22T06:00:58.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "5b67c9bc7ea0",
-   "titulo": "Artex, herramienta de IA de código abierto, usada para ciberataques",
-   "resumen": "La IA Artex, inicialmente publicada para reforzar la ciberseguridad, está siendo reutilizada por delincuentes para lanzar ataques informáticos.",
-   "porQue": "Ilustra los riesgos de la difusión abierta de tecnologías de IA en la seguridad digital.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ia",
-    "ciberseguridad",
-    "artex"
-   ],
-   "importancia": 6,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/vida/20261222/11714298/artex-arma-ia-utilizar-ciberataques.html",
-   "fecha": "2026-12-22T05:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "4addd4cb6021",
-   "titulo": "NASA pide protección de la Space Force a misiones lunares",
-   "resumen": "El director de la NASA, Jared Isaacman, solicitó al US Space Force que garantice la seguridad de las misiones lunares ante la detección de objetos y fenómenos espaciales perturbadores.",
-   "porQue": "Asegura la continuidad de la exploración lunar, clave para futuros proyectos espaciales internacionales.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "nasa",
-    "spaceforce",
-    "luna"
-   ],
-   "importancia": 6,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-   "fecha": "2026-12-22T05:06:16.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "da0e8e663657",
-   "titulo": "Indulto a García Ortiz intensifica la tensión política en medio del traspaso de poderes",
-   "resumen": "El PP califica al ex fiscal de corrupto mientras el PSOE acusa al Gobierno de usar el indulto para distraer la negociación con Vox.",
-   "porQue": "Refleja la polarización política que puede influir en la estabilidad institucional española.",
+   "id": "f28b368bc9c1",
+   "titulo": "La Fiscalía Europea pide al Tribunal Supremo investigar a un diputado de Vox por fraude",
+   "resumen": "Los fiscales europeos remitieron a la Sala de lo Penal del Tribunal Supremo una petición para incoar diligencias previas contra un parlamentario de Vox por presuntas irregularidades en la contratación de asesores con cargo a fondos comunitarios. Se trata de la primera solicitud de este tipo formulada por el organismo investigador ante el alto tribunal español. La causa podría derivar en una solicitud formal de suplicatorio.",
+   "porQue": "Extiende la supervisión de las instituciones anticorrupción de la UE sobre aforados de la política parlamentaria española.",
    "pilar": "ultima",
    "etiquetas": [
-    "política",
-    "indulto",
-    "españa"
+    "fiscalía europea",
+    "supremo",
+    "vox",
+    "justicia"
    ],
    "importancia": 5,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España"
-   ],
-   "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
-   "fecha": "2026-12-22T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "097635571f6b",
-   "titulo": "Chery cierra 2025 con récord de entregas y apunta a 600 unidades más en 2026",
-   "resumen": "El fabricante chino Chery reportó más de 70.000 entregas combinadas de sus marcas Omoda y Jaecoo en menos de tres años y espera añadir 600 unidades del nuevo modelo Lepas antes de finalizar 2026.",
-   "porQue": "Indicador del creciente poder del sector automotriz chino en el mercado global.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "automoción",
-    "china",
-    "chery",
-    "registro"
-   ],
-   "importancia": 5,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/motor/sector_y_mercado/grupo-chino-chery-presume-musculo-cierre-ejercicio-record_1_13750154.html",
-   "fecha": "2026-12-22T06:25:46.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f5014aa74c1c",
-   "titulo": "Lotería de Navidad 2026: el sorteo del Gordo reparte 2.870 millones de euros",
-   "resumen": "Se prepara el sorteo extraordinario de la Lotería de Navidad, con un premio total de 2.870 millones de euros y el clásico Gordo que se repartirá esta noche.",
-   "porQue": "Evento de gran interés social y económico en España.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "lotería",
-    "navidad",
-    "españa",
-    "premios"
-   ],
-   "importancia": 5,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/loterias/20261222/11713763/loteria-de-navidad-2026-sorteo-el-gordo-comprobar-decimos-numeros-ultima-hora-en-directo.html",
-   "fecha": "2026-12-22T06:11:59.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f81641f7f80f",
-   "titulo": "Limpiar desechos humanos en Pakistán se convierte en cuestión de casta",
-   "resumen": "Trabajadores de castas bajas descienden a las alcantarillas para vaciar residuos humanos, exponiéndose a gases tóxicos y a riesgos mortales, según un reportaje de Al Jazeera.",
-   "porQue": "Ilustra la intersección de pobreza, salud pública y discriminación social.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "pakistán",
-    "caste",
-    "salud",
-    "derechos humanos"
-   ],
-   "importancia": 5,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
-   "fecha": "2026-12-22T06:01:05.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c6d986d40865",
-   "titulo": "Proyecto comunitario busca ampliar bosque atlántico en la península de Knoydart",
-   "resumen": "La finca de propiedad comunitaria Knoydart Estate, en Escocia, planea expandir áreas de bosque nativo como parte de una iniciativa de restauración ecológica.",
-   "porQue": "Ejemplo de acción local con repercusión en la conservación global de biodiversidad.",
-   "pilar": "global",
-   "etiquetas": [
-    "bosque",
-    "escocia",
-    "conservación",
-    "ecología"
-   ],
-   "importancia": 5,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-22T06:04:16.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a32355d2f63e",
-   "titulo": "Familias perderán acceso a clubes de vacaciones gratuitos en Navidad",
-   "resumen": "En Reino Unido, la falta de fondos hará que muchas familias no puedan participar en los clubes de vacaciones gratuitos y en los vales de comidas escolares de Navidad.",
-   "porQue": "Afecta a la vulnerabilidad infantil y al acceso a servicios sociales en un periodo crítico.",
-   "pilar": "global",
-   "etiquetas": [
-    "reino unido",
-    "niños",
-    "vacaciones",
-    "política social"
-   ],
-   "importancia": 5,
-   "fuente": "BBC Business",
-   "fuentes": [
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-22T06:16:27.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "dceaacbb8514",
-   "titulo": "Junts y PNV votarán a favor de prorrogar el impuesto a la banca",
-   "resumen": "Junts y PNV han confirmado que votarán a favor de prorrogar el impuesto extraordinario a la banca en la tramitación parlamentaria. El gravamen saldrá adelante a pesar de las reiteradas advertencias del sector financiero sobre su supuesta ilegalidad y su impacto en la competitividad.",
-   "porQue": "Asegura la recaudación fiscal prevista por el Gobierno para este tributo y demuestra la estabilidad de los apoyos parlamentarios en materia económica.",
-   "pilar": "economia",
-   "etiquetas": [
-    "banca",
-    "impuestos",
-    "pnv",
-    "junts"
-   ],
-   "importancia": 7,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia",
-    "elDiario.es",
-    "El Español Invertia"
-   ],
-   "url": "https://www.lavanguardia.com/economia/20261222/11714349/junts-pnv-votaran-favor-prorrogar-impuesto-banca.html",
-   "fecha": "2026-12-22T09:06:21.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "fe526fcb0529",
-   "titulo": "Aprobado en Europa el fármaco contra el cáncer de páncreas sin fecha de llegada a España",
-   "resumen": "El daraxonrasib, nuevo tratamiento para cáncer de páncreas, ya está disponible en Alemania y Austria, pero no tiene fecha prevista de comercialización en España.",
-   "porQue": "Impacta la disponibilidad de terapias avanzadas en el sistema sanitario español.",
-   "pilar": "global",
-   "etiquetas": [
-    "cáncer",
-    "medicamentos",
-    "salud"
-   ],
-   "importancia": 5,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/vida/20261222/11714229/farmaco-cancer-pancreas-esta-aprobado-europa-fecha-llegada-espana.html",
-   "fecha": "2026-12-22T05:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a30b58d20eaa",
-   "titulo": "Exnadadora de natación británica habla de los retos festivos y trastornos alimentarios",
-   "resumen": "Amber Keegan, exnadadora olímpica de Gran Bretaña, cuenta a BBC Sport sus dificultades durante la temporada navideña y su lucha contra un trastorno de la alimentación.",
-   "porQue": "Visibiliza la salud mental y los problemas de imagen corporal en atletas de élite.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "deporte",
-    "salud mental",
-    "natación",
-    "reyes"
-   ],
-   "importancia": 4,
-   "fuente": "BBC Sport",
-   "fuentes": [
-    "BBC Sport"
-   ],
-   "url": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-22T06:31:41.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "4734be92f6c4",
-   "titulo": "Los 15 profesionales tecnológicos más influyentes en Europa en 2026",
-   "resumen": "Sifted publica una lista de los quince líderes de la industria tecnológica europea que han marcado tendencias en IA, fintech y sostenibilidad durante el año.",
-   "porQue": "Destacan a los agentes que están impulsando la transformación digital y la innovación en el continente.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "tecnología",
-    "líderes",
-    "europea"
-   ],
-   "importancia": 4,
-   "fuente": "Sifted",
-   "fuentes": [
-    "Sifted"
-   ],
-   "url": "https://sifted.eu/articles/people-who-mattered-2026/",
-   "fecha": "2026-12-22T05:00:48.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3a15044f03b0",
-   "titulo": "17 startups de IA en manufactura que atraen la atención de inversores",
-   "resumen": "Según VCs, diecisiete startups europeas de IA aplicadas a la fabricación destacan por su potencial de automatizar procesos y reducir costes.",
-   "porQue": "Muestran el avance de la IA en la industria, un motor clave para la competitividad europea.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "ia",
-    "manufactura",
-    "startups"
-   ],
-   "importancia": 4,
-   "fuente": "Sifted",
-   "fuentes": [
-    "Sifted"
-   ],
-   "url": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/",
-   "fecha": "2026-12-22T05:00:42.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "c3f84bec90d8",
-   "titulo": "El Congreso de EE UU aprueba restricciones al comercio de chips de IA",
-   "resumen": "La Cámara de Representantes de Estados Unidos ha aprobado por unanimidad una nueva legislación para restringir las exportaciones de semiconductores avanzados, en medio del escándalo de Nvidia. Pekín ha acusado a Washington de coaccionar a terceros países con leyes arbitrarias.",
-   "porQue": "Escala la guerra tecnológica y comercial entre Estados Unidos y China por el dominio de la inteligencia artificial global.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "chips",
-    "eeuu",
-    "china",
-    "ia"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
-   "fecha": "2026-12-22T13:15:06.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ecdbc525fa2b",
-   "titulo": "El nuevo primer ministro israelí Gadi Eisenkot se reúne con Trump",
-   "resumen": "El nuevo primer ministro de Israel, Gadi Eisenkot, mantendrá este martes su primer encuentro oficial de alto nivel con el presidente estadounidense Donald Trump. El mandatario israelí busca recomponer las relaciones bilaterales tras las tensiones públicas vividas durante la etapa de Netanyahu.",
-   "porQue": "Define las nuevas coordenadas de la alianza estratégica en Oriente Medio y la postura de la Casa Blanca ante el conflicto regional.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "israel",
-    "eeuu",
-    "trump",
-    "oriente medio"
-   ],
-   "importancia": 8,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
-   "fecha": "2026-12-22T09:00:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1f91d1bd5ebc",
-   "titulo": "Kutxabank y Caixa Geral de Depósitos sufren nuevos ciberataques",
-   "resumen": "Las entidades financieras Kutxabank en España y Caixa Geral de Depósitos en Portugal han confirmado ciberataques simultáneos que han afectado temporalmente al acceso a sus plataformas digitales y aplicaciones móviles. Los bancos han activado los protocolos de seguridad.",
-   "porQue": "Pone de manifiesto la creciente vulnerabilidad de las infraestructuras críticas del sector bancario frente a ofensivas informáticas coordinadas.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ciberseguridad",
-    "banca",
-    "espana",
-    "portugal"
-   ],
-   "importancia": 7,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/seguridad/kutxabank-caixa-geral-depositos-mayor-banco-portugal-victimas-nuevos-ciberataques",
-   "fecha": "2026-12-22T09:08:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "716d6ef2e51b",
-   "titulo": "SpaceX recupera con éxito el propulsor Super Heavy tras el despegue de Starship",
-   "resumen": "La compañía espacial logró lanzar el cohete Starship y atrapar en su torre de lanzamiento el propulsor gigante en su regreso controlado a la Tierra. La maniobra confirma los progresos técnicos en la reutilización rápida de vehículos espaciales de gran tonelaje.",
-   "porQue": "Abarata drásticamente el coste del acceso a la órbita y acelera los planes para las futuras misiones tripuladas.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "spacex",
-    "espacio",
-    "starship",
-    "tecnología"
-   ],
-   "importancia": 7,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-22T08:53:39.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "de554179db64",
-   "titulo": "El Gobierno español asegura la convalidación de cinco decretos en el Congreso",
-   "resumen": "El Ejecutivo central se ha garantizado los apoyos necesarios en la Diputación Permanente gracias al acuerdo con el PNV para sacar adelante su paquete legislativo de fin de año. Entre las medidas convalidadas se encuentra la ampliación de los permisos laborales por nacimiento y por fallecimiento de familiares.",
-   "porQue": "Despeja la estabilidad parlamentaria inmediata del Gobierno y consolida nuevas coberturas y derechos laborales en España.",
-   "pilar": "economia",
-   "etiquetas": [
-    "españa",
-    "congreso",
-    "laboral",
-    "gobierno"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días"
-   ],
-   "url": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "fecha": "2026-12-22T09:58:23.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f91fd9e1b965",
-   "titulo": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual",
-   "resumen": "El Tribunal Supremo ha confirmado la condena por agresión sexual al expresidente de la RFEF Luis Rubiales por el beso no consentido a la jugadora Jenni Hermoso tras la final del Mundial femenino de 2023.",
-   "porQue": "Fija jurisprudencia definitiva en el ámbito judicial español sobre el consentimiento y los abusos en el deporte de élite.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "tribunales",
-    "fútbol",
-    "igualdad"
-   ],
-   "importancia": 7,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES",
-    "El País Deportes"
-   ],
-   "url": "https://www.france24.com/es/europa/20261222-espa%C3%B1a-el-supremo-ratifica-la-condena-a-rubiales-por-el-beso-no-consentido-a-jenni-hermoso",
-   "fecha": "2026-12-22T14:55:45.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "4e15c336066d",
-   "titulo": "El Congreso convalida el impuesto a la banca y la subida de pensiones",
-   "resumen": "La Diputación Permanente del Congreso ha aprobado una batería de reales decretos que incluyen la prórroga del impuesto extraordinario a la banca con apoyo de PNV y Junts, la actualización de las pensiones y la ampliación de permisos por nacimiento.",
-   "porQue": "Marca el cierre de la legislatura con medidas fiscales y sociales de alto impacto económico para ciudadanos y entidades financieras en España.",
-   "pilar": "economia",
-   "etiquetas": [
-    "impuestos",
-    "banca",
-    "pensiones",
-    "congreso"
-   ],
-   "importancia": 7,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia",
-    "El Español Invertia"
-   ],
-   "url": "https://www.lavanguardia.com/economia/20261222/11714820/gobierno-funciones-prorroga-impuesto-banca-apoyos-junts-pnv.html",
-   "fecha": "2026-12-22T14:08:09.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d1dfdbbd9c60",
-   "titulo": "Condenan a hasta 10 años de cárcel al equipo médico de Maradona",
-   "resumen": "La Justicia argentina ha condenado a penas de entre ocho y diez años de prisión a los seis profesionales sanitarios que atendieron a Diego Armando Maradona, incluido su médico Leopoldo Luque, por homicidio con negligencia.",
-   "porQue": "Culmina judicialmente la investigación sobre las responsabilidades médicas en la muerte de una de las mayores leyendas del deporte mundial.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "argentina",
-    "maradona",
-    "tribunales"
-   ],
-   "importancia": 7,
    "fuente": "El País",
    "fuentes": [
     "El País"
    ],
-   "url": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html",
-   "fecha": "2026-12-22T15:52:25.000Z",
+   "url": "https://elpais.com/espana/2026-12-23/la-fiscalia-europea-pide-al-supremo-investigar-al-diputado-de-vox-salpicado-por-el-presunto-fraude-en-la-contratacion-de-asesores.html",
+   "fecha": "2026-12-23T09:21:16.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "eecb947d70f1",
-   "titulo": "SpaceX recupera por primera vez las dos etapas de su megacohete Starship",
-   "resumen": "En su decimosexto vuelo de prueba, SpaceX ha logrado recuperar con éxito tanto el propulsor Super Heavy como la nave Starship en la plataforma de lanzamiento. El hito marca la primera vez en la historia aeroespacial que ambas partes de un cohete orbital regresan intactas a la Tierra.",
-   "porQue": "Abarata drásticamente el coste del acceso a la órbita y acelera el desarrollo de misiones a gran escala hacia la Luna y Marte.",
+   "id": "85d050e3dd28",
+   "titulo": "Crean un mecanismo giratorio en puentes para evitar el taponamiento por riadas",
+   "resumen": "Dos inventores valencianos patentaron una estructura hidráulica móvil diseñada para impedir que árboles, vehículos y lodo colapsen los pilares de los puentes durante avenidas torrenciales. El sistema aprovecha el propio empuje del agua para orientar desvíos que reducen el efecto presa responsable de desbordamientos e inundaciones urbanas. El diseño surge tras las lecciones de catástrofes hidrológicas recientes en la vertiente mediterránea.",
+   "porQue": "Ofrece una solución de ingeniería de bajo coste para mitigar daños catastróficos provocados por lluvias extremas y DANAs.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "spacex",
-    "starship",
-    "espacio",
-    "elon musk"
+    "innovación",
+    "dana",
+    "valencia",
+    "clima"
    ],
-   "importancia": 8,
-   "fuente": "El País",
+   "importancia": 5,
+   "fuente": "Xataka",
    "fuentes": [
-    "El País",
-    "Cinco Días"
+    "Xataka"
    ],
-   "url": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html",
-   "fecha": "2026-12-22T19:55:16.000Z",
+   "url": "https://www.xataka.com/ecologia-y-naturaleza/dos-valencianos-han-creado-sistema-giratorio-que-usa-fuerza-agua-para-intentar-evitar-que-puentes-se-taponen-riadas",
+   "fecha": "2026-12-23T08:55:06.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "7cc9f003519e",
-   "titulo": "El Supremo confirma la condena a Luis Rubiales por el beso a Jenni Hermoso",
-   "resumen": "El Tribunal Supremo ha ratificado de manera definitiva la condena al expresidente de la RFEF por el beso no consentido a la futbolista Jenni Hermoso. El alto tribunal dictamina que ninguna mujer está obligada a soportar besos en la boca sin consentimiento bajo ninguna justificación cordial o festiva.",
-   "porQue": "Cierra judicialmente el caso más mediático del fútbol español y refuerza la doctrina jurídica sobre el consentimiento explícito.",
-   "pilar": "ultima",
+   "id": "aea10b89605c",
+   "titulo": "Grupo Entrepinares factura 723 millones e invierte 80 millones para ampliar plantas",
+   "resumen": "La compañía láctea interproveedora de Mercadona aumentó sus ventas un 8,7% durante el último ejercicio, aproximándose a los 750 millones de euros anuales. La empresa vallisoletana ha aprobado un programa de inversiones de 80 millones destinado a modernizar centros de envasado y mejorar la eficiencia energética de sus líneas industriales. La operación consolida su liderazgo en la industria agroalimentaria nacional.",
+   "porQue": "Refleja el dinamismo inversor del sector agroindustrial español y su adaptación a estándares de escala y sostenibilidad.",
+   "pilar": "emprendimiento",
    "etiquetas": [
-    "justicia",
-    "españa",
-    "fútbol",
-    "sociedad"
+    "negocio",
+    "agroalimentación",
+    "inversión"
    ],
-   "importancia": 6,
-   "fuente": "El País",
+   "importancia": 4,
+   "fuente": "El Español Invertia",
    "fuentes": [
-    "El País",
-    "France 24 ES",
-    "El País Deportes"
+    "El Español Invertia"
    ],
-   "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
-   "fecha": "2026-12-22T20:52:44.000Z",
-   "ultimaHora": true,
+   "url": "https://www.elespanol.com/invertia/empresas/distribucion/20261223/grupo-entrepinares-dispara-facturacion-millones-activa-inversiones/1003744505004_0.html",
+   "fecha": "2026-12-23T09:00:22.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "a92018f00087",
-   "titulo": "S&P rebaja la calificación crediticia de Nvidia por riesgos en exportaciones",
-   "resumen": "La agencia S&P ha recortado la nota de Nvidia debido a las investigaciones abiertas sobre presuntas violaciones a las restricciones de exportación a China y la falta de supervisión ejecutiva. La decisión ha lastrado de inmediato las cotizaciones de semiconductores en el Nasdaq.",
-   "porQue": "Evidencia el creciente impacto que la batalla geopolítica entre Washington y Pekín tiene sobre la compañía central del auge de la inteligencia artificial.",
+   "id": "db468c84f295",
+   "titulo": "El foro inversor Al Andalus Innovation Venture prepara su sexta edición para 2027",
+   "resumen": "El encuentro de startups, 'scaleups' e inversores de Sevilla confirmó las fechas de su próxima edición tras superar los 3.100 asistentes en su última convocatoria. El foro reunió a más de 400 fondos de capital riesgo e inversores corporativos en busca de proyectos tecnológicos en fases de crecimiento. La organización aspira a consolidarse como el mayor escaparate de financiación e innovación del sur de España.",
+   "porQue": "Fomenta la descentralización del capital riesgo en España fuera de los polos tradicionales de Madrid y Barcelona.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "startups",
+    "capital riesgo",
+    "inversión"
+   ],
+   "importancia": 4,
+   "fuente": "El Referente",
+   "fuentes": [
+    "El Referente"
+   ],
+   "url": "https://elreferente.es/actualidad/al-andalus-innovation-venture-celebrara-su-sexta-edicion-los-dias-28-y-29-de-septiembre-de-2027/",
+   "fecha": "2026-12-23T09:30:35.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "de12a778f5c0",
+   "titulo": "La taquilla cinematográfica de Hollywood supera los 10.000 millones de dólares tras años",
+   "resumen": "Los ingresos agregados de las salas de cine en Estados Unidos y Canadá rebasaron la barrera psicológica de los 10.000 millones de dólares por primera vez desde la pandemia de 2020. Los récords de taquilla cosechados por los estrenos simultáneos de grandes franquicias a final de año impulsaron una recuperación esperada por los exhibidores. El sector confía en mantener el ritmo de asistencia familiar el próximo año.",
+   "porQue": "Certifica la recuperación comercial de la exhibición en salas frente al auge y estancamiento del modelo de suscripción en streaming.",
    "pilar": "economia",
-   "etiquetas": [
-    "nvidia",
-    "semiconductores",
-    "bolsa",
-    "ia"
-   ],
-   "importancia": 7,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "fecha": "2026-12-22T21:06:10.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "b7762d739a0e",
-   "titulo": "El nuevo primer ministro israelí viaja a Florida para reunirse con Trump",
-   "resumen": "Gadi Eisenkot ha aterrizado en Estados Unidos en su primera salida internacional como mandatario de Israel para mantener una reunión directa con Donald Trump en Mar-a-Lago. Sobre la mesa se encuentran la situación en Gaza, la postura frente a Irán y la futura relación bilateral.",
-   "porQue": "Sentará las bases de la estrategia conjunta entre la Casa Blanca y el nuevo liderazgo israelí en la crisis de Oriente Próximo.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "israel",
-    "estados unidos",
-    "oriente próximo",
-    "trump"
-   ],
-   "importancia": 7,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "fecha": "2026-12-22T21:22:48.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "8d3f7a1653fd",
-   "titulo": "Muere Clint Eastwood, leyenda de Hollywood, a los 96 años",
-   "resumen": "El icónico actor y director ha fallecido a los 96 años en su hogar en California. Deja atrás una carrera de ocho décadas marcada por inolvidables westerns y películas aclamadas como realizador.",
-   "porQue": "Despide a una de las figuras más influyentes de la historia del cine moderno y del género de Hollywood.",
-   "pilar": "global",
    "etiquetas": [
     "cine",
     "hollywood",
-    "fallecimiento"
+    "negocio"
    ],
-   "importancia": 8,
-   "fuente": "El País",
+   "importancia": 5,
+   "fuente": "BBC World",
    "fuentes": [
-    "El País",
-    "20minutos",
-    "DW Español"
-   ],
-   "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
-   "fecha": "2026-12-23T02:11:10.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "7ea072646dc4",
-   "titulo": "SpaceX logra una histórica doble recuperación de su cohete Starship",
-   "resumen": "La compañía espacial ha completado con éxito la primera recuperación simultánea de ambas fases de un cohete orbital durante la misión Starship Flight 16. Es un hito clave para la reutilización aeroespacial.",
-   "porQue": "Abarata drásticamente el coste de los vuelos orbitales y acelera la carrera hacia la exploración espacial masiva.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "spacex",
-    "starship",
-    "espacio",
-    "tecnologia"
-   ],
-   "importancia": 9,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
     "BBC World",
-    "Al Jazeera"
+    "BBC Business"
    ],
-   "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-23T00:47:26.000Z",
-   "ultimaHora": true,
+   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-23T03:03:02.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "cd32eda75427",
-   "titulo": "Trump se reúne con Eisenkot y descarta un plan inmediato sobre Irán",
-   "resumen": "El presidente de EE.UU. mantuvo un encuentro en Florida con el nuevo primer ministro israelí, Gadi Eisenkot, donde aseguró que no hay planes inmediatos de ataques contra Irán, aunque respaldó a Israel frente a Hamás.",
-   "porQue": "Modera temporalmente la escalada de tensiones en Oriente Medio pero mantiene la presión militar regional.",
-   "pilar": "geopolitica",
+   "id": "dffb238f819c",
+   "titulo": "Científicos documentan en China el avistamiento de dos pandas completamente albinos",
+   "resumen": "Investigadores en la provincia de Sichuan confirmaron por primera vez la supervivencia en libertad de un ejemplar adulto macho de oso panda de nueve años totalmente blanco y el hallazgo de una cría con la misma mutación. El registro descarta que la anomalía genética impida el desarrollo de los animales en su hábitat salvaje. La comunidad científica investiga ahora el origen de este rasgo genético recesivo en la población silvestre.",
+   "porQue": "Aporta datos científicos clave sobre la variabilidad genética y la capacidad adaptativa de una de las especies más amenazadas del planeta.",
+   "pilar": "global",
    "etiquetas": [
-    "eeuu",
-    "israel",
-    "iran",
-    "oriente medio"
+    "ciencia",
+    "biodiversidad",
+    "china"
    ],
-   "importancia": 8,
-   "fuente": "Al Jazeera",
+   "importancia": 5,
+   "fuente": "El País Clima",
    "fuentes": [
-    "Al Jazeera",
-    "The Guardian World"
+    "El País Clima",
+    "El País"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-   "fecha": "2026-12-23T01:49:45.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "9a578d309d51",
-   "titulo": "Rusia ataca Kiev con misiles balísticos y bombardea Zaporiyia",
-   "resumen": "Las fuerzas rusas han lanzado nuevos bombardeos contra la capital ucraniana y Zaporiyia, dejando víctimas mortales e infraestructuras severamente dañadas ante la inminencia de las festividades.",
-   "porQue": "Intensifica el conflicto en plena temporada navideña y agrava la crisis humanitaria en Ucrania.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "rusia",
-    "ucrania",
-    "guerra",
-    "ataques"
-   ],
-   "importancia": 8,
-   "fuente": "DW Español",
-   "fuentes": [
-    "DW Español"
-   ],
-   "url": "https://www.dw.com/es/rusia-ataca-kiev-con-misiles-balísticos-y-bombardea-zaporiyia/a-80282699?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-23T01:14:00.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "27945da9d020",
-   "titulo": "La NBA aprueba una nueva franquicia en Las Vegas por 13.000 millones",
-   "resumen": "La liga de baloncesto estadounidense ha dado luz verde a un nuevo equipo en Las Vegas tras aceptar una oferta récord liderada por la heredera de Walmart, Nancy Walton Laurie, y su esposo.",
-   "porQue": "Marca una cifra histórica en la valoración y expansión comercial de las grandes ligas deportivas norteamericanas.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "nba",
-    "las vegas",
-    "negocio",
-    "deporte"
-   ],
-   "importancia": 6,
-   "fuente": "BBC Sport",
-   "fuentes": [
-    "BBC Sport"
-   ],
-   "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-22T23:50:17.000Z",
-   "ultimaHora": true,
+   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-23/por-que-hay-pandas-completamente-blancos-el-hallazgo-de-dos-ejemplares-abre-un-misterio-genetico.html",
+   "fecha": "2026-12-23T08:44:10.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   }
  ]

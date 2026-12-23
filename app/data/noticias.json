@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-22T06:52:36.548Z",
- "actualizado": "2026-12-22T21:30:35.976Z",
+ "actualizado": "2026-12-23T02:30:29.426Z",
  "modo": "ia",
  "top3": [
   "1ee2b4c97a5c",
@@ -776,7 +776,7 @@
    ],
    "url": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html",
    "fecha": "2026-12-22T15:52:25.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -799,7 +799,7 @@
    ],
    "url": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html",
    "fecha": "2026-12-22T19:55:16.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -867,6 +867,120 @@
    ],
    "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
    "fecha": "2026-12-22T21:22:48.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8d3f7a1653fd",
+   "titulo": "Muere Clint Eastwood, leyenda de Hollywood, a los 96 años",
+   "resumen": "El icónico actor y director ha fallecido a los 96 años en su hogar en California. Deja atrás una carrera de ocho décadas marcada por inolvidables westerns y películas aclamadas como realizador.",
+   "porQue": "Despide a una de las figuras más influyentes de la historia del cine moderno y del género de Hollywood.",
+   "pilar": "global",
+   "etiquetas": [
+    "cine",
+    "hollywood",
+    "fallecimiento"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "20minutos",
+    "DW Español"
+   ],
+   "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
+   "fecha": "2026-12-23T02:11:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7ea072646dc4",
+   "titulo": "SpaceX logra una histórica doble recuperación de su cohete Starship",
+   "resumen": "La compañía espacial ha completado con éxito la primera recuperación simultánea de ambas fases de un cohete orbital durante la misión Starship Flight 16. Es un hito clave para la reutilización aeroespacial.",
+   "porQue": "Abarata drásticamente el coste de los vuelos orbitales y acelera la carrera hacia la exploración espacial masiva.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "spacex",
+    "starship",
+    "espacio",
+    "tecnologia"
+   ],
+   "importancia": 9,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-23T00:47:26.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cd32eda75427",
+   "titulo": "Trump se reúne con Eisenkot y descarta un plan inmediato sobre Irán",
+   "resumen": "El presidente de EE.UU. mantuvo un encuentro en Florida con el nuevo primer ministro israelí, Gadi Eisenkot, donde aseguró que no hay planes inmediatos de ataques contra Irán, aunque respaldó a Israel frente a Hamás.",
+   "porQue": "Modera temporalmente la escalada de tensiones en Oriente Medio pero mantiene la presión militar regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "israel",
+    "iran",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera",
+    "The Guardian World"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+   "fecha": "2026-12-23T01:49:45.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9a578d309d51",
+   "titulo": "Rusia ataca Kiev con misiles balísticos y bombardea Zaporiyia",
+   "resumen": "Las fuerzas rusas han lanzado nuevos bombardeos contra la capital ucraniana y Zaporiyia, dejando víctimas mortales e infraestructuras severamente dañadas ante la inminencia de las festividades.",
+   "porQue": "Intensifica el conflicto en plena temporada navideña y agrava la crisis humanitaria en Ucrania.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "rusia",
+    "ucrania",
+    "guerra",
+    "ataques"
+   ],
+   "importancia": 8,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/rusia-ataca-kiev-con-misiles-balísticos-y-bombardea-zaporiyia/a-80282699?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-23T01:14:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "27945da9d020",
+   "titulo": "La NBA aprueba una nueva franquicia en Las Vegas por 13.000 millones",
+   "resumen": "La liga de baloncesto estadounidense ha dado luz verde a un nuevo equipo en Las Vegas tras aceptar una oferta récord liderada por la heredera de Walmart, Nancy Walton Laurie, y su esposo.",
+   "porQue": "Marca una cifra histórica en la valoración y expansión comercial de las grandes ligas deportivas norteamericanas.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "nba",
+    "las vegas",
+    "negocio",
+    "deporte"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Sport",
+   "fuentes": [
+    "BBC Sport"
+   ],
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-22T23:50:17.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

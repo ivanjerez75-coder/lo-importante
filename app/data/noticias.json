@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-23T09:54:43.923Z",
- "actualizado": "2026-12-23T09:54:43.923Z",
+ "actualizado": "2026-12-23T11:01:41.058Z",
  "modo": "ia",
  "top3": [
   "ac41c5007c75",
@@ -758,6 +758,96 @@
    "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-23/por-que-hay-pandas-completamente-blancos-el-hallazgo-de-dos-ejemplares-abre-un-misterio-genetico.html",
    "fecha": "2026-12-23T08:44:10.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "296d9498ec2c",
+   "titulo": "Rusia y Ucrania intensifican ofensivas antes de la tregua navideña",
+   "resumen": "El Kremlin derribó más de 850 drones en casi 20 regiones, mientras Ucrania reportó ataques con más de 600 drones contra Moscú y nueve muertos en ofensivas rusas. Ambas partes se preparan para una posible tregua durante las fiestas.",
+   "porQue": "Incrementa la tensión en el conflicto y puede modificar la dinámica de la guerra justo antes de la pausa navideña.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "rusia",
+    "ukrania",
+    "drones",
+    "conflicto"
+   ],
+   "importancia": 9,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/rusia-ucrania-cruzan-ofensivas-antes-tregua-navidena-nueve-muertos-ataques-rusos-mas-600-drones-contra-moscu_7077061_0.html",
+   "fecha": "2026-12-23T10:22:24.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8063f6c120fc",
+   "titulo": "Ataques israelíes matan al menos a cuatro personas en Gaza",
+   "resumen": "Fuerzas israelíes llevaron a cabo ataques en la Franja de Gaza que dejaron como mínimo cuatro muertos. Hamas acusó al Consejo de Paz liderado por EE. UU. de ignorar las víctimas, mientras Israel exigió el desarme en tres meses.",
+   "porQue": "Incrementa la tensión en el conflicto palestino‑israelí y puede desencadenar mayor inestabilidad regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "gaza",
+    "israel",
+    "conflicto",
+    "hamas"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+   "fecha": "2026-12-23T10:39:05.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6cb230e39067",
+   "titulo": "NASA planifica reparación de emergencia en la Estación Espacial Internacional",
+   "resumen": "Los astronautas de la NASA intentarán arreglar una avería del sistema de refrigeración de la ISS mediante una caminata espacial improvisada, pese a que normalmente se programa con semanas de antelación. La falla obliga a activar protocolos de emergencia durante la temporada navideña.",
+   "porQue": "Afecta la operatividad de la estación y la seguridad de la tripulación, con repercusiones en la investigación espacial global.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "nasa",
+    "estación espacial",
+    "reparación",
+    "ciencia"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/ciencia/2026-12-23/la-nasa-improvisa-una-reparacion-navidena-de-emergencia-los-astronautas-intentaran-arreglar-la-averia-desde-el-exterior-de-la-estacion-espacial.html",
+   "fecha": "2026-12-23T10:25:07.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "53d59a682583",
+   "titulo": "Tres muertos en accidente de helicóptero de control de aludes en la Bonaigua",
+   "resumen": "Un helicóptero de control de aludes se estrelló en el Port de la Bonaigua (Lleida) alrededor de las 9:30, provocando la muerte de tres personas. Las causas del accidente están bajo investigación.",
+   "porQue": "Afecta a la seguridad de operaciones de rescate en zonas de montaña y genera preocupación local.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "accidente",
+    "helicóptero",
+    "lleida",
+    "aludes"
+   ],
+   "importancia": 4,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "elDiario.es",
+    "20minutos"
+   ],
+   "url": "https://elpais.com/espana/catalunya/2026-12-23/un-helicoptero-de-control-de-aludes-se-estrella-en-el-port-de-la-bonaigua-lleida.html",
+   "fecha": "2026-12-23T09:59:33.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

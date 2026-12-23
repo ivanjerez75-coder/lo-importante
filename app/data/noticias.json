@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-23T09:54:43.923Z",
- "actualizado": "2026-12-23T11:34:50.737Z",
+ "actualizado": "2026-12-23T19:08:48.379Z",
  "modo": "ia",
  "top3": [
   "ac41c5007c75",
@@ -10,14 +10,15 @@
  "noticias": [
   {
    "id": "ac41c5007c75",
-   "titulo": "Rusia bombardea Ucrania y deja al menos 12 muertos horas antes de la tregua navideña",
-   "resumen": "Las fuerzas rusas lanzaron ataques aéreos masivos contra Kiev y Zaporiyia que causaron al menos doce víctimas mortales y destrozos en infraestructuras eléctricas. Las agresiones se producen justo antes del inicio de la primera de las tres treguas de 48 horas pactadas entre ambos países. Miles de civiles continúan sin suministro eléctrico en varias zonas urbanas.",
-   "porQue": "Pone en grave riesgo el cumplimiento del primer alto el fuego acordado en meses y anticipa un invierno de extrema dureza sobre la población civil ucraniana.",
-   "pilar": "geopolitica",
+   "titulo": "Rusia bombardea Ucrania y mata al menos a 15 personas antes de la tregua navideña",
+   "resumen": "Un ataque aéreo ruso en la madrugada mató al menos a 15 personas en Ucrania, horas antes de que comenzara el alto el fuego de 48 horas pactado para Navidad. El bombardeo se produjo en la región de Zaporizhzhia, donde también se reportó daño a infraestructura civil.",
+   "porQue": "Afecta la viabilidad del alto el fuego y aumenta la tensión en el conflicto, con repercusiones internacionales.",
+   "pilar": "ultima",
    "etiquetas": [
-    "ucrania",
+    "ucranía",
     "rusia",
-    "guerra"
+    "conflicto",
+    "navidad"
    ],
    "importancia": 8,
    "fuente": "El País",
@@ -26,9 +27,9 @@
     "El País Internacional"
    ],
    "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
-   "fecha": "2026-12-23T09:02:25.000Z",
+   "fecha": "2026-12-23T18:00:18.000Z",
    "ultimaHora": true,
-   "reaccion": "El ataque sobre zonas residenciales e infraestructuras a pocas horas del alto el fuego genera un profundo escepticismo entre los aliados occidentales sobre la viabilidad de la tregua navideña."
+   "reaccion": ""
   },
   {
    "id": "2751d19d40d6",
@@ -97,7 +98,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
    "fecha": "2026-12-23T09:46:32.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -779,7 +780,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/rusia-ucrania-cruzan-ofensivas-antes-tregua-navidena-nueve-muertos-ataques-rusos-mas-600-drones-contra-moscu_7077061_0.html",
    "fecha": "2026-12-23T10:22:24.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -801,7 +802,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
    "fecha": "2026-12-23T10:39:05.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -823,7 +824,7 @@
    ],
    "url": "https://elpais.com/ciencia/2026-12-23/la-nasa-improvisa-una-reparacion-navidena-de-emergencia-los-astronautas-intentaran-arreglar-la-averia-desde-el-exterior-de-la-estacion-espacial.html",
    "fecha": "2026-12-23T10:25:07.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -848,7 +849,7 @@
    ],
    "url": "https://elpais.com/espana/catalunya/2026-12-23/un-helicoptero-de-control-de-aludes-se-estrella-en-el-port-de-la-bonaigua-lleida.html",
    "fecha": "2026-12-23T10:36:42.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -871,7 +872,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-23/china-exhibe-su-control-sobre-las-materias-primas-estrategicas-para-fabricar-chips-multando-a-dos-empresas-niponas.html",
    "fecha": "2026-12-23T10:38:20.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -892,7 +893,7 @@
    ],
    "url": "https://www.lavanguardia.com/politica/20261223/11715406/constitucion-cortes-generales-presidencia-congreso-ultima-hora-hoy-en-directo.html",
    "fecha": "2026-12-23T10:51:25.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -913,6 +914,72 @@
    ],
    "url": "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
    "fecha": "2026-12-23T10:55:34.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "21fe4a110e02",
+   "titulo": "Anglo American acusada de ocultar causa del vertido tóxico en río chileno",
+   "resumen": "Dos directivos de la minera enfrentan una denuncia penal tras un derrame de residuos tóxicos que contaminó un río que abastece a 500.000 habitantes de Santiago. La investigación sugiere que la empresa habría ocultado la verdadera causa del accidente.",
+   "porQue": "Afecta la salud de medio millón de personas y plantea graves fallos regulatorios en la minería.",
+   "pilar": "global",
+   "etiquetas": [
+    "chile",
+    "contaminación",
+    "agua",
+    "minería"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
+   "fecha": "2026-12-23T18:27:32.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "bb0af6317a9a",
+   "titulo": "Paraguay declara catástrofe climática por inundaciones mortales",
+   "resumen": "El presidente Pedro Alliana declara estado de catástrofe climática por 120 días tras inundaciones que han causado al menos 26 muertos y desplazado a miles de personas en todo el país.",
+   "porQue": "Ilustra la creciente vulnerabilidad de América Latina ante eventos climáticos extremos.",
+   "pilar": "global",
+   "etiquetas": [
+    "paraguay",
+    "inundaciones",
+    "clima",
+    "desastre"
+   ],
+   "importancia": 8,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-paraguay-declara-la-cat%C3%A1strofe-clim%C3%A1tica-durante-120-d%C3%ADas-por-las-inundaciones-que-dejan-al-menos-26-muertos",
+   "fecha": "2026-12-23T18:03:27.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "af5ddbcad48b",
+   "titulo": "Ataques rusos matan al menos a 14 en Ucrania mientras se acerca el cese de hostilidades de Navidad",
+   "resumen": "Un nuevo bombardeo ruso en la zona de Zaporizhzhia dejó 14 muertos, entre ellos una madre y sus dos hijas, y provocó cortes de energía en Kyiv. El ataque ocurre justo antes del comienzo del alto el fuego acordado para la Navidad.",
+   "porQue": "Complica la instauración del cese de hostilidades y genera presión sobre la comunidad internacional para una respuesta.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "ucranía",
+    "rusia",
+    "cese de hostilidades",
+    "navidad"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-23T18:43:15.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

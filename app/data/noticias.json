@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-23T09:54:43.923Z",
- "actualizado": "2026-12-23T11:01:41.058Z",
+ "actualizado": "2026-12-23T11:34:50.737Z",
  "modo": "ia",
  "top3": [
   "ac41c5007c75",
@@ -828,25 +828,91 @@
   },
   {
    "id": "53d59a682583",
-   "titulo": "Tres muertos en accidente de helicóptero de control de aludes en la Bonaigua",
-   "resumen": "Un helicóptero de control de aludes se estrelló en el Port de la Bonaigua (Lleida) alrededor de las 9:30, provocando la muerte de tres personas. Las causas del accidente están bajo investigación.",
-   "porQue": "Afecta a la seguridad de operaciones de rescate en zonas de montaña y genera preocupación local.",
+   "titulo": "Tres muertos en accidente de helicóptero de control de aludes en Port de la Bonaigua",
+   "resumen": "Un helicóptero que realizaba tareas de control de aludes se estrelló cerca del Port de la Bonaigua, Lleida, a las 9:30 del miércoles, provocando la muerte de tres personas. Las causas del accidente están bajo investigación.",
+   "porQue": "Impacta la seguridad de operaciones de rescate en zonas de montaña, un tema relevante para la gestión de riesgos en alta montaña.",
    "pilar": "ultima",
    "etiquetas": [
     "accidente",
     "helicóptero",
-    "lleida",
-    "aludes"
+    "aludes",
+    "lleida"
    ],
-   "importancia": 4,
+   "importancia": 5,
    "fuente": "El País",
    "fuentes": [
     "El País",
+    "La Vanguardia",
     "elDiario.es",
-    "20minutos"
+    "Mundo Deportivo"
    ],
    "url": "https://elpais.com/espana/catalunya/2026-12-23/un-helicoptero-de-control-de-aludes-se-estrella-en-el-port-de-la-bonaigua-lleida.html",
-   "fecha": "2026-12-23T09:59:33.000Z",
+   "fecha": "2026-12-23T10:36:42.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c997eda796cf",
+   "titulo": "China multa a dos empresas japonesas por exportar galio, controla materias primas para chips",
+   "resumen": "China ha impuesto sanciones a dos compañías niponas por exportar galio, un metal estratégico para la fabricación de semiconductores. La medida se produce en el contexto de crecientes tensiones entre Pekín y Washington sobre el suministro de chips.",
+   "porQue": "Afecta la cadena de suministro global de semiconductores y puede encarecer la producción tecnológica.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "chips",
+    "china",
+    "galio",
+    "sanciones"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-23/china-exhibe-su-control-sobre-las-materias-primas-estrategicas-para-fabricar-chips-multando-a-dos-empresas-niponas.html",
+   "fecha": "2026-12-23T10:38:20.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e673d4d31d93",
+   "titulo": "Inauguran la nueva legislatura de las Cortes Generales tras las elecciones de noviembre",
+   "resumen": "El Congreso y el Senado de España comenzaron la sesión constitutiva, elegiendo la mesa del Congreso y dando inicio al mandato de los parlamentarios electos el 29 de noviembre. La ceremonia contó con la presencia de los partidos mayoritarios y la prensa.",
+   "porQue": "Define la agenda política y las prioridades legislativas para los próximos cuatro años en España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cortesgenerales",
+    "politica",
+    "elecciones"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/politica/20261223/11715406/constitucion-cortes-generales-presidencia-congreso-ultima-hora-hoy-en-directo.html",
+   "fecha": "2026-12-23T10:51:25.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "491ea80a327d",
+   "titulo": "Vox nombra a Pepa Millán como vicepresidenta de la Cámara bajo la nueva composición",
+   "resumen": "El partido Vox ha designado a su portavoz en el Congreso, Pepa Rodríguez de Millán, para ocupar una vicepresidencia en la Cámara que se elige durante la sesión constitutiva. La decisión se produce en medio de la reconfiguración de cargos parlamentarios.",
+   "porQue": "Afecta la distribución de poder y la influencia de Vox en la gestión de la Cámara baja.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "vox",
+    "congreso",
+    "cataluña"
+   ],
+   "importancia": 6,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/nacional/noticia-vox-coloca-pepa-millan-portavoz-congreso-vicepresidencia-camara-20261223115534.html",
+   "fecha": "2026-12-23T10:55:34.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

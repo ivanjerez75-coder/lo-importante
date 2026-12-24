@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-24T08:56:08.240Z",
- "actualizado": "2026-12-24T17:19:05.264Z",
+ "actualizado": "2026-12-24T22:59:07.258Z",
  "modo": "ia",
  "top3": [
   "ffab2aea2d0f",
@@ -804,7 +804,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
    "fecha": "2026-12-24T14:50:42.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -874,7 +874,7 @@
    ],
    "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
    "fecha": "2026-12-24T16:44:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -897,7 +897,7 @@
    ],
    "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
    "fecha": "2026-12-24T16:53:03.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -920,7 +920,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-24/la-guardia-civil-atribuye-a-una-veterana-ong-propalestina-valenciana-el-desvio-de-fondos-para-la-financiacion-de-hamas.html",
    "fecha": "2026-12-24T14:51:14.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -943,6 +943,93 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-24T14:25:11.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "6cd6ed3ba97f",
+   "titulo": "EE. UU. y China prorrogan su tregua arancelaria hasta julio de 2027",
+   "resumen": "Washington y Pekín han acordado prolongar por seis meses la suspensión de los aranceles derivados de su guerra comercial bilateral. La medida congela la imposición de nuevos gravámenes mutuos hasta el 10 de julio de 2027. El entendimiento busca ofrecer certidumbre temporal al comercio y a las cadenas de suministro globales.",
+   "porQue": "Evita un choque comercial inmediato entre las dos mayores economías mundiales y frena nuevas presiones inflacionarias a corto plazo.",
+   "pilar": "economia",
+   "etiquetas": [
+    "eeuu",
+    "china",
+    "aranceles",
+    "comercio"
+   ],
+   "importancia": 8,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/video/20261224-estados-unidos-y-china-prorrogan-su-tregua-arancelaria-hasta-julio-de-2027",
+   "fecha": "2026-12-24T20:23:59.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a6231a97974c",
+   "titulo": "Trump avalará endurecer las restricciones de acceso a chips de IA para China",
+   "resumen": "Donald Trump confirmó que no vetará la legislación aprobada por el Congreso para restringir severamente el acceso de China a semiconductores avanzados para inteligencia artificial. La normativa consolida el bloqueo tecnológico sobre empresas y centros de investigación del país asiático. La decisión intensifica la rivalidad geopolítica en el sector tecnológico.",
+   "porQue": "Limita de forma estructural la capacidad china de entrenar modelos de IA frontera y redefine el comercio global de semiconductores.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "chips",
+    "eeuu",
+    "china"
+   ],
+   "importancia": 8,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "fecha": "2026-12-24T21:41:34.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8f9e8f289143",
+   "titulo": "Al menos 64 muertos y 60 desaparecidos por una avalancha de lodo en Perú",
+   "resumen": "Un alud provocado por intensas lluvias torrenciales ha causado al menos 64 víctimas mortales y mantiene desaparecidas a unas 60 personas en Perú. Las autoridades vinculan las precipitaciones extremas a la incidencia de fenómenos climáticos agravados en la región andina. Los equipos de emergencia prosiguen las labores de búsqueda en zonas de difícil acceso.",
+   "porQue": "Subraya la vulnerabilidad de las poblaciones andinas ante eventos meteorológicos extremos asociados al cambio climático.",
+   "pilar": "global",
+   "etiquetas": [
+    "perú",
+    "desastres naturales",
+    "clima"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-asciende-a-64-el-n%C3%BAmero-de-muertos-por-una-avalancha-de-lodo-en-per%C3%BA-60-personas-siguen-desaparecidas",
+   "fecha": "2026-12-24T21:59:12.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "72be77fc7765",
+   "titulo": "Felipe VI apela a superar la división política y alerta de la crisis de vivienda",
+   "resumen": "En su tradicional mensaje de Nochebuena, el monarca instó a evitar la normalización del enfrentamiento y reclamó respeto y concordia de cara a la nueva legislatura. Felipe VI dedicó atención específica a la crisis de acceso a la vivienda, el encarecimiento de la vida y la preservación de los servicios públicos. Asimismo, defendió un debate migratorio abordado con profundidad y sosiego.",
+   "porQue": "Fija la postura de la jefatura del Estado ante el clima de tensión política y los problemas sociales más urgentes en España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "felipe vi",
+    "vivienda",
+    "política"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
+   "fecha": "2026-12-24T20:10:19.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

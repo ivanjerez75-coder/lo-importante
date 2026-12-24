@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-24T08:56:08.240Z",
- "actualizado": "2026-12-24T08:56:08.240Z",
+ "actualizado": "2026-12-24T10:13:07.426Z",
  "modo": "ia",
  "top3": [
   "ffab2aea2d0f",
@@ -671,6 +671,116 @@
    "url": "https://www.xataka.com/seguridad/endesa-empezo-2026-ciberataque-va-a-cerrar-acceso-no-autorizado-nombre-telefono-dni-robados",
    "fecha": "2026-12-24T06:47:03.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b6835e37c7c3",
+   "titulo": "Entra en vigor el alto el fuego navideño entre Ucrania y Rusia",
+   "resumen": "Una tregua de 48 horas pactada con motivo de las fiestas navideñas ha entrado en vigor este miércoles en el frente ucraniano. El presidente Volodímir Zelenski ha solicitado formalmente ampliar el cese de hostilidades durante dos semanas para intentar abrir una vía negociadora estable.",
+   "porQue": "Es el primer alto el fuego a escala nacional en meses y pone a prueba la viabilidad de futuras conversaciones diplomáticas.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "tregua"
+   ],
+   "importancia": 8,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+   "fecha": "2026-12-24T10:02:54.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "00b1becf064a",
+   "titulo": "China amenaza a EE. UU. con represalias por el bloqueo a sus semiconductores",
+   "resumen": "El Gobierno chino ha reiterado su intención de imponer contramedidas inmediatas si Washington aprueba nuevas restricciones a la exportación de microchips avanzados. La advertencia se produce a pesar de la prórroga temporal de la tregua arancelaria entre las dos mayores economías del mundo.",
+   "porQue": "La pugna por la tecnología punta amenaza con encarecer suministros y fragmentar aún más las cadenas de producción globales.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "china",
+    "eeuu",
+    "semiconductores",
+    "comercio"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
+   "fecha": "2026-12-24T09:15:51.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "5e1bdb054c33",
+   "titulo": "SpaceX admite que limitó el servicio de Starlink en Ucrania para frenar drones",
+   "resumen": "La compañía de Elon Musk ha confirmado que recortó deliberadamente la conectividad de su red satelital en territorio ucraniano para impedir su empleo en ataques con drones. Autoridades de Kiev denuncian que esta decisión debilitó sus defensas aéreas ante las ofensivas militares rusas.",
+   "porQue": "Evidencia el riesgo geopolítico que entraña depender de empresas privadas para operar infraestructuras de defensa críticas.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "spacex",
+    "starlink",
+    "ucrania",
+    "elon musk"
+   ],
+   "importancia": 8,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
+   "fecha": "2026-12-24T08:06:57.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7834f656e16b",
+   "titulo": "Al menos 17 muertos en un atentado suicida durante un funeral en Pakistán",
+   "resumen": "Un atacante suicida detonó una carga explosiva en medio de un funeral multitudinario cerca de Peshawar, en el noroeste del país. La explosión ha provocado al menos 17 fallecidos y varias decenas de heridos, según el balance de las autoridades sanitarias y de rescate.",
+   "porQue": "Confirma el recrudecimiento de la violencia extremista en las zonas fronterizas paquistaníes.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "pakistán",
+    "terrorismo",
+    "atentado"
+   ],
+   "importancia": 6,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-17-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-24T09:15:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4493c4ea59a4",
+   "titulo": "La DGT paraliza trámites y amplía plazos en toda España tras un ciberataque",
+   "resumen": "La Dirección General de Tráfico ha aprobado una prórroga generalizada de todos sus plazos administrativos ante la caída de sus sistemas provocada por un ciberataque. La incidencia mantiene bloqueadas matriculaciones de vehículos, gestiones de licencias de conducir y cobro de sanciones.",
+   "porQue": "Afecta a miles de ciudadanos y paraliza las ventas del sector del automóvil en vísperas del cierre de año.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "dgt",
+    "ciberataque",
+    "españa",
+    "tráfico"
+   ],
+   "importancia": 6,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
+   "fecha": "2026-12-24T09:58:59.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

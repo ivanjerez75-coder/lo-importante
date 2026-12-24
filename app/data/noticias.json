@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-24T08:56:08.240Z",
- "actualizado": "2026-12-24T10:13:07.426Z",
+ "actualizado": "2026-12-24T10:58:05.894Z",
  "modo": "ia",
  "top3": [
   "ffab2aea2d0f",
@@ -675,9 +675,9 @@
   },
   {
    "id": "b6835e37c7c3",
-   "titulo": "Entra en vigor el alto el fuego navideño entre Ucrania y Rusia",
-   "resumen": "Una tregua de 48 horas pactada con motivo de las fiestas navideñas ha entrado en vigor este miércoles en el frente ucraniano. El presidente Volodímir Zelenski ha solicitado formalmente ampliar el cese de hostilidades durante dos semanas para intentar abrir una vía negociadora estable.",
-   "porQue": "Es el primer alto el fuego a escala nacional en meses y pone a prueba la viabilidad de futuras conversaciones diplomáticas.",
+   "titulo": "Entra en vigor una frágil tregua navideña en Ucrania entre acusaciones cruzadas",
+   "resumen": "El alto el fuego de 48 horas con motivo de la Navidad ha comenzado en Ucrania, mientras Kyiv y la Unión Europea solicitan ampliarlo a dos semanas. Horas antes del inicio del cese de hostilidades, bombardeos rusos causaron una veintena de muertos y Moscú ya denuncia infracciones del acuerdo.",
+   "porQue": "Supone el primer intento formal de pausa en el frente en meses, aunque la desconfianza mutua amenaza con quebrar el alto el fuego de forma inminente.",
    "pilar": "geopolitica",
    "etiquetas": [
     "ucrania",
@@ -691,21 +691,21 @@
     "The Guardian World"
    ],
    "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "fecha": "2026-12-24T10:02:54.000Z",
+   "fecha": "2026-12-24T10:37:20.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "00b1becf064a",
-   "titulo": "China amenaza a EE. UU. con represalias por el bloqueo a sus semiconductores",
-   "resumen": "El Gobierno chino ha reiterado su intención de imponer contramedidas inmediatas si Washington aprueba nuevas restricciones a la exportación de microchips avanzados. La advertencia se produce a pesar de la prórroga temporal de la tregua arancelaria entre las dos mayores economías del mundo.",
-   "porQue": "La pugna por la tecnología punta amenaza con encarecer suministros y fragmentar aún más las cadenas de producción globales.",
-   "pilar": "geopolitica",
+   "titulo": "China extiende la tregua comercial con EE. UU. pero amenaza con represalias por los chips",
+   "resumen": "Pekín ha acordado mantener la tregua arancelaria bilateral pero ha advertido formalmente a Washington de contramedidas inmediatas si avanza en sus restricciones tecnológicas. La disputa se centra en los vetos a la exportación de semiconductores avanzados hacia el gigante asiático.",
+   "porQue": "Mantiene en vilo las cadenas de suministro globales de tecnología ante la posibilidad de una nueva oleada de restricciones cruzadas.",
+   "pilar": "economia",
    "etiquetas": [
     "china",
     "eeuu",
     "semiconductores",
-    "comercio"
+    "aranceles"
    ],
    "importancia": 7,
    "fuente": "El País",
@@ -780,6 +780,75 @@
    ],
    "url": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
    "fecha": "2026-12-24T09:58:59.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1934a5ea58e2",
+   "titulo": "Al menos 17 muertos en un atentado suicida durante un funeral en Pakistán",
+   "resumen": "Un atacante suicida ha provocado una explosión durante un entierro en la zona fronteriza entre Pakistán y Afganistán, causando al menos 17 víctimas mortales y más de veinte heridos. La región experimenta un repunte constante de ataques insurgentes.",
+   "porQue": "Intensifica la inestabilidad en una frontera crítica y eleva el riesgo de fricciones militares abiertas entre Islamabad y el régimen talibán afgano.",
+   "pilar": "global",
+   "etiquetas": [
+    "pakistán",
+    "terrorismo",
+    "afganistán",
+    "seguridad"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "DW Español"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
+   "fecha": "2026-12-24T10:16:03.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "3e100b107ba2",
+   "titulo": "Endesa notifica una brecha de seguridad que expone datos de clientes",
+   "resumen": "La compañía energética ha informado a sus usuarios de un ciberataque sufrido por un proveedor externo de firma digital de contratos. La brecha ha comprometido información personal y teléfonos, y ya ha sido trasladada a la Agencia Española de Protección de Datos.",
+   "porQue": "Subraya la vulnerabilidad en la cadena de custodia de datos de los grandes suministradores de servicios esenciales en España.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "endesa",
+    "españa",
+    "privacidad"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/economia/2026-12-24/endesa-se-suma-a-la-lista-de-empresas-ciberatacadas-este-diciembre.html",
+   "fecha": "2026-12-24T10:37:50.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "86842b083835",
+   "titulo": "El PSOE irá al Tribunal Constitucional si las Cortes vetan las lenguas cooficiales",
+   "resumen": "La dirección socialista ha advertido de que interpondrá un recurso ante el TC si prospera la iniciativa para revocar el uso del catalán, el euskera y el gallego en el Congreso. Consideran que suprimir las intervenciones plurilingües vulnera derechos parlamentarios consolidados.",
+   "porQue": "Abre una nueva batalla jurídica y política de alto impacto para la representación catalana y territorial en las instituciones del Estado.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "congreso",
+    "cataluña",
+    "españa",
+    "lenguas cooficiales"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press"
+   ],
+   "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
+   "fecha": "2026-12-24T10:07:11.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-24T08:56:08.240Z",
- "actualizado": "2026-12-24T10:58:05.894Z",
+ "actualizado": "2026-12-24T17:19:05.264Z",
  "modo": "ia",
  "top3": [
   "ffab2aea2d0f",
@@ -77,7 +77,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-24T08:44:03.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Las organizaciones humanitarias y los civiles en las zonas afectadas acogen el cese con escepticismo tras los fuertes ataques previos registrados en la madrugada."
   },
   {
@@ -494,7 +494,7 @@
    ],
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
    "fecha": "2026-12-24T08:46:50.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -516,7 +516,7 @@
    ],
    "url": "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones",
    "fecha": "2026-12-24T08:30:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -604,7 +604,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/trump-dice-que-eeuu-conservara-los-chips-mas-avanzados-pero-exportara-los-menor-nivel-tras-escandalo-nvidia_7077426_0.html",
    "fecha": "2026-12-24T08:06:59.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -692,7 +692,7 @@
    ],
    "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
    "fecha": "2026-12-24T10:37:20.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -715,7 +715,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
    "fecha": "2026-12-24T09:15:51.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -737,7 +737,7 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
    "fecha": "2026-12-24T08:06:57.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -758,7 +758,7 @@
    ],
    "url": "https://www.dw.com/es/ataque-suicida-en-funeral-deja-al-menos-17-muertos-en-pakistán/a-80291564?maca=spa-rss-sp-all-1122-rdf",
    "fecha": "2026-12-24T09:15:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -780,29 +780,30 @@
    ],
    "url": "https://www.europapress.es/sociedad/noticia-dgt-amplia-plazos-todos-tramites-ciberataque-lunes-restablecer-servicio-20261224105859.html",
    "fecha": "2026-12-24T09:58:59.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "1934a5ea58e2",
-   "titulo": "Al menos 17 muertos en un atentado suicida durante un funeral en Pakistán",
-   "resumen": "Un atacante suicida ha provocado una explosión durante un entierro en la zona fronteriza entre Pakistán y Afganistán, causando al menos 17 víctimas mortales y más de veinte heridos. La región experimenta un repunte constante de ataques insurgentes.",
-   "porQue": "Intensifica la inestabilidad en una frontera crítica y eleva el riesgo de fricciones militares abiertas entre Islamabad y el régimen talibán afgano.",
+   "titulo": "Al menos 27 muertos en un atentado suicida durante un funeral en Pakistán",
+   "resumen": "Una fuerte explosión en la provincia de Khyber Pakhtunkhwa, cerca de la frontera con Afganistán, ha dejado al menos 27 fallecidos y medio centenar de heridos en plena ceremonia fúnebre.",
+   "porQue": "Agrava la tensa escalada de seguridad en la frontera afgano-pakistaní y eleva la inestabilidad en la región.",
    "pilar": "global",
    "etiquetas": [
-    "pakistán",
-    "terrorismo",
-    "afganistán",
+    "pakistan",
+    "afganistan",
+    "atentado",
     "seguridad"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "DW Español"
+    "La Vanguardia",
+    "El País Internacional"
    ],
    "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
-   "fecha": "2026-12-24T10:16:03.000Z",
+   "fecha": "2026-12-24T14:50:42.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -826,7 +827,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-24/endesa-se-suma-a-la-lista-de-empresas-ciberatacadas-este-diciembre.html",
    "fecha": "2026-12-24T10:37:50.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -849,6 +850,99 @@
    ],
    "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
    "fecha": "2026-12-24T10:07:11.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "a7b183c24cca",
+   "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+   "resumen": "Un tribunal de Ámsterdam ha ordenado a Meta cesar la comercialización de sus gafas inteligentes en el país. Considera que su diseño y la escasa visibilidad de la luz LED facilitan grabaciones ocultas sin consentimiento.",
+   "porQue": "Establece un precedente regulatorio severo en Europa contra los dispositivos de grabación wearable de las grandes tecnológicas.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "meta",
+    "privacidad",
+    "ia",
+    "europa"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "elDiario.es",
+    "Xataka"
+   ],
+   "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
+   "fecha": "2026-12-24T16:44:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "67f35e7f9db0",
+   "titulo": "Trump rebaja las expectativas sobre Cuba y asegura que carece de petróleo",
+   "resumen": "El presidente estadounidense ha enfriado la posibilidad de una intervención militar inminente en la isla. A diferencia de Venezuela, la Casa Blanca valora que Cuba no cuenta con recursos petroleros que rentabilicen una operación de ese calibre.",
+   "porQue": "Modifica el tablero geopolítico en el Caribe y reorienta la estrategia de presión de Washington hacia la isla.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "cuba",
+    "venezuela",
+    "geopolitica"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "20minutos"
+   ],
+   "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
+   "fecha": "2026-12-24T16:53:03.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "0ca22a326dd1",
+   "titulo": "Desarticulada una red en Valencia por desviar ayuda humanitaria a Hamás",
+   "resumen": "La Guardia Civil ha detenido a cuatro directivos de una veterana ONG propalestina acusados de camuflar como ayuda humanitaria fondos destinados al brazo armado de la organización.",
+   "porQue": "Pone el foco en los mecanismos de control financiero de las organizaciones no gubernamentales frente a redes de financiación del terrorismo.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "espana",
+    "ong",
+    "hamas",
+    "valencia"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/2026-12-24/la-guardia-civil-atribuye-a-una-veterana-ong-propalestina-valenciana-el-desvio-de-fondos-para-la-financiacion-de-hamas.html",
+   "fecha": "2026-12-24T14:51:14.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "46d73c7ec340",
+   "titulo": "EE UU y China acuerdan prorrogar su tregua comercial seis meses",
+   "resumen": "Washington y Pekín han pactado extender el alto el fuego arancelario medio año más. El movimiento se produce mientras la administración estadounidense valora endurecer las restricciones a la exportación de chips.",
+   "porQue": "Evita una escalada arancelaria inmediata entre las dos mayores potencias económicas globales, estabilizando temporalmente los mercados.",
+   "pilar": "economia",
+   "etiquetas": [
+    "eeuu",
+    "china",
+    "comercio",
+    "economia"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-24T14:25:11.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-23T09:54:43.923Z",
- "actualizado": "2026-12-23T19:08:48.379Z",
+ "actualizado": "2026-12-24T00:26:39.257Z",
  "modo": "ia",
  "top3": [
   "ac41c5007c75",
@@ -28,7 +28,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
    "fecha": "2026-12-23T18:00:18.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -958,7 +958,7 @@
    ],
    "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-paraguay-declara-la-cat%C3%A1strofe-clim%C3%A1tica-durante-120-d%C3%ADas-por-las-inundaciones-que-dejan-al-menos-26-muertos",
    "fecha": "2026-12-23T18:03:27.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -980,6 +980,121 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-23T18:43:15.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "60f847c24bf6",
+   "titulo": "EE. UU. y China prorrogan seis meses su tregua comercial",
+   "resumen": "Estados Unidos y China han acordado extender su tregua comercial por otros seis meses, según anunció el secretario del Tesoro, Scott Bessent. La medida busca evitar perturbaciones económicas mientras la administración de Donald Trump valora controles adicionales a la exportación de chips.",
+   "porQue": "Previene una escalada arancelaria inmediata entre las dos mayores economías del mundo en un momento de tensiones tecnológicas.",
+   "pilar": "economia",
+   "etiquetas": [
+    "eeuu",
+    "china",
+    "comercio",
+    "aranceles"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "elDiario.es",
+    "20minutos",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
+   "fecha": "2026-12-23T21:39:15.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c585becafe0e",
+   "titulo": "SpaceX restringe Starlink en Ucrania por uso no autorizado en drones",
+   "resumen": "La compañía SpaceX ha confirmado que limitó la velocidad y el alcance de su servicio Starlink en Ucrania tras detectar un uso militar masivo y no autorizado en operaciones con drones. La empresa justificó la medida por cuestiones de seguridad y uso indebido de su red en el conflicto.",
+   "porQue": "Muestra las tensiones sobre el control civil de infraestructuras críticas de telecomunicaciones en zonas de guerra.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "starlink",
+    "ucrania",
+    "elon musk",
+    "drones"
+   ],
+   "importancia": 8,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World",
+    "The Guardian World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-23T23:54:02.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8432b03c8189",
+   "titulo": "Escalada en Oriente Medio: drones hutíes hacia Riad y petroleros atacados",
+   "resumen": "La coalición liderada por Arabia Saudí ha interceptado cuatro drones lanzados por los hutíes contra Riad, mientras que al menos cuatro petroleros sufrieron daños por minas marinas en el estrecho de Ormuz. Los incidentes incrementan drásticamente la tensión energética y militar en la región.",
+   "porQue": "Amenaza directamente las rutas clave de suministro de petróleo global y la estabilidad en Oriente Medio.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "oriente medio",
+    "petroleo",
+    "arabia saudi",
+    "yemen"
+   ],
+   "importancia": 9,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+   "fecha": "2026-12-24T00:00:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f69664b721f6",
+   "titulo": "Tragedia por un alud en Perú deja más de 50 muertos y 60 desaparecidos",
+   "resumen": "Un devastador deslizamiento de tierra en el sur de Perú ha causado al menos 54 muertos y más de 60 desaparecidos, según informaron las autoridades regionales. El país andino sufre fuertes temporales agravados por fenómenos climáticos extremos.",
+   "porQue": "Representa una grave crisis humanitaria y climática con un alto coste en vidas humanas en América Latina.",
+   "pilar": "global",
+   "etiquetas": [
+    "peru",
+    "clima",
+    "desastres",
+    "latinoamerica"
+   ],
+   "importancia": 8,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-tragedia-por-un-alud-en-per%C3%BA-deja-ya-m%C3%A1s-de-50-muertos-y-60-desaparecidos",
+   "fecha": "2026-12-23T22:18:15.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "84f5a8151f88",
+   "titulo": "Chile ordena el cierre de una gran mina de cobre por contaminación",
+   "resumen": "Las autoridades chilenas han ordenado el cierre temporal de una importante mina de cobre operada por Anglo American tras una crisis de contaminación ambiental. Los directivos afrontan escrutinio legal en lo que se califica como una de las peores tragedias ambientales del país.",
+   "porQue": "Impacta directamente en la producción mundial de cobre y en los estándares de responsabilidad ambiental minera.",
+   "pilar": "economia",
+   "etiquetas": [
+    "chile",
+    "mineria",
+    "cobre",
+    "medio ambiente"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+   "fecha": "2026-12-23T22:32:54.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

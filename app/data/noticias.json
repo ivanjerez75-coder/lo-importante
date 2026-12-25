@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-25T06:10:09.580Z",
- "actualizado": "2026-12-25T06:10:09.580Z",
+ "actualizado": "2026-12-25T10:20:53.355Z",
  "modo": "ia",
  "top3": [
   "6cc525514830",
@@ -28,7 +28,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-25T03:31:33.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -73,7 +73,7 @@
    ],
    "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
    "fecha": "2026-12-25T02:59:32.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Zelenski y la diplomacia europea presionan para prolongar el cese del fuego dos semanas, mientras Donald Trump intensificó contactos con Kyiv y Moscú para evitar el reinicio de ataques masivos."
   },
   {
@@ -324,7 +324,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-25T00:22:28.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -845,6 +845,73 @@
    "url": "https://elpais.com/deportes/futbol/2026-12-24/el-desplome-del-manchester-united-un-gigante-del-futbol.html",
    "fecha": "2026-12-24T04:30:01.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "9d16cd31108c",
+   "titulo": "Trump sopesa una intervención militar en Cuba en las próximas semanas",
+   "resumen": "El presidente de Estados Unidos ha afirmado que evaluará a corto plazo si es necesaria una acción militar sobre Cuba. Aseguró además que se producirán cambios drásticos en la isla caribeña antes del fin de su mandato en 2029.",
+   "porQue": "Supone una grave escalada diplomática y de seguridad regional que tensa aún más la relación de Washington con La Habana y sus aliados internacionales.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "estados unidos",
+    "defensa",
+    "geopolitica"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+   "fecha": "2026-12-25T09:32:20.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "bb4b3919516f",
+   "titulo": "Rusia y Ucrania cruzan ataques y bajas en las primeras horas de la tregua",
+   "resumen": "Pese al cese temporal de hostilidades pactado por Navidad, Ucrania denunció al menos dos muertos y diez heridos por bombardeos rusos en la línea de frente. Por su parte, Moscú aseguró haber frustrado un atentado con coche bomba contra un alto mando militar.",
+   "porQue": "Constata la extrema fragilidad de las treguas temporales sobre el terreno y aleja las posibilidades de abrir vías diplomáticas estables.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "tregua"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html",
+   "fecha": "2026-12-25T08:40:49.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "22158a2f1061",
+   "titulo": "Trump firmará una ley para endurecer el veto de chips de IA a China",
+   "resumen": "La Casa Blanca se dispone a promulgar una reforma exhaustiva que refuerza las restricciones a la exportación de semiconductores avanzados hacia el mercado chino. La iniciativa surge tras investigaciones sobre el desvío de tecnología y componentes de fabricantes punteros.",
+   "porQue": "Impacta de lleno en la cadena de suministro tecnológico mundial y recrudece la batalla estratégica entre Washington y Pekín por el dominio de la inteligencia artificial.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "chips",
+    "china",
+    "estados unidos"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+   "fecha": "2026-12-25T08:54:51.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

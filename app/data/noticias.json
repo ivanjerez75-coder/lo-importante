@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-25T06:10:09.580Z",
- "actualizado": "2026-12-25T11:09:03.661Z",
+ "actualizado": "2026-12-25T13:53:13.593Z",
  "modo": "ia",
  "top3": [
   "6cc525514830",
@@ -954,6 +954,97 @@
    ],
    "url": "https://www.20minutos.es/internacional/iran-responde-las-amenazas-trump-le-advierte-si-le-ataca-nuevo-paralizara-produccion-petroleo-gas-durante-anos_7077694_0.html",
    "fecha": "2026-12-25T10:41:03.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "70f5e2c538a3",
+   "titulo": "Finlandia confirma que el objeto que derribó en su espacio aéreo era un misil ruso",
+   "resumen": "El Gobierno finlandés identificó los restos del proyectil derribado como un misil de crucero ruso Kh-101 y convocó al embajador de Moscú para exigir explicaciones. La OTAN y la Unión Europea expresaron su respaldo a Helsinki y calificaron la incursión fronteriza como peligrosa.",
+   "porQue": "Eleva la tensión militar en el flanco este de la Alianza Atlántica ante el riesgo de errores de cálculo o escaladas accidentales con Rusia.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "finlandia",
+    "rusia",
+    "otan",
+    "defensa"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+   "fecha": "2026-12-25T13:45:59.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cdae329910eb",
+   "titulo": "Un ciberataque a Ikea expone datos personales de clientes en plena oleada de intrusiones",
+   "resumen": "La compañía confirmó una brecha de seguridad que ha expuesto nombres y correos electrónicos de usuarios que habían dejado reseñas de artículos comprados. La incidencia se suma a la reciente serie de ciberataques contra grandes empresas y entidades públicas en España.",
+   "porQue": "Aumenta el riesgo de fraudes masivos de suplantación de identidad para los consumidores y confirma la vulnerabilidad de las cadenas de suministro digital.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "ikea",
+    "privacidad",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "elDiario.es",
+    "Europa Press Economía"
+   ],
+   "url": "https://www.lavanguardia.com/economia/20261225/11716988/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes.html",
+   "fecha": "2026-12-25T11:51:37.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e83c15990146",
+   "titulo": "Rusia y Ucrania se acusan de miles de violaciones en plena tregua navideña",
+   "resumen": "A pesar del cese de hostilidades anunciado por las fiestas, Kiev denunció el lanzamiento de miles de drones kamikazes, mientras Moscú reportó más de 3.000 infracciones ucranianas. Pese a la ausencia de grandes bombardeos masivos, los combates locales no se han detenido.",
+   "porQue": "Muestra la absoluta fragilidad de los acuerdos sobre el terreno y aleja cualquier posibilidad de extender un alto el fuego duradero.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "tregua"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-25T13:03:48.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "95a6ef938012",
+   "titulo": "Un temporal invernal deja a más de 200.000 personas sin luz y frena el tráfico en EE. UU.",
+   "resumen": "Fuertes tormentas de viento, lluvia y nieve azotan la costa este estadounidense durante la jornada de Navidad. El temporal ha dejado sin suministro eléctrico a casi 240.000 abonados y forzado la cancelación o retraso de cientos de vuelos comerciales.",
+   "porQue": "Trastoca gravemente las infraestructuras de transporte y energía en una de las fechas de mayor desplazamiento del año.",
+   "pilar": "global",
+   "etiquetas": [
+    "temporal",
+    "eeuu",
+    "clima",
+    "aeropuertos"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-25T13:26:26.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

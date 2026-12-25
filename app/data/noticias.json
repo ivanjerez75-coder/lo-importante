@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-25T06:10:09.580Z",
- "actualizado": "2026-12-25T13:53:13.593Z",
+ "actualizado": "2026-12-25T19:54:31.117Z",
  "modo": "ia",
  "top3": [
   "6cc525514830",
@@ -867,7 +867,7 @@
    ],
    "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
    "fecha": "2026-12-25T09:32:20.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -889,7 +889,7 @@
    ],
    "url": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html",
    "fecha": "2026-12-25T08:40:49.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -911,7 +911,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
    "fecha": "2026-12-25T08:54:51.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -932,7 +932,7 @@
    ],
    "url": "https://www.europapress.es/internacional/noticia-ucrania-rusia-acusan-mutuamente-romper-alto-fuego-navideno-cientos-ocasiones-20261225102811.html",
    "fecha": "2026-12-25T09:28:11.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -954,7 +954,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/iran-responde-las-amenazas-trump-le-advierte-si-le-ataca-nuevo-paralizara-produccion-petroleo-gas-durante-anos_7077694_0.html",
    "fecha": "2026-12-25T10:41:03.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -977,7 +977,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
    "fecha": "2026-12-25T13:45:59.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1001,7 +1001,7 @@
    ],
    "url": "https://www.lavanguardia.com/economia/20261225/11716988/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes.html",
    "fecha": "2026-12-25T11:51:37.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1023,28 +1023,93 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-25T13:03:48.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "95a6ef938012",
-   "titulo": "Un temporal invernal deja a más de 200.000 personas sin luz y frena el tráfico en EE. UU.",
-   "resumen": "Fuertes tormentas de viento, lluvia y nieve azotan la costa este estadounidense durante la jornada de Navidad. El temporal ha dejado sin suministro eléctrico a casi 240.000 abonados y forzado la cancelación o retraso de cientos de vuelos comerciales.",
-   "porQue": "Trastoca gravemente las infraestructuras de transporte y energía en una de las fechas de mayor desplazamiento del año.",
-   "pilar": "global",
+   "titulo": "Un fuerte temporal en EE. UU. deja 200.000 hogares sin luz y colapsa los vuelos",
+   "resumen": "Una ola de tormentas invernales en el noreste de Estados Unidos ha dejado sin electricidad a más de 200.000 usuarios en pleno día de Navidad. Las condiciones meteorológicas han forzado la cancelación o el retraso de más de 2.000 vuelos comerciales.",
+   "porQue": "Afecta a infraestructuras clave y paraliza la red de transporte en la jornada de mayor movilidad anual del país.",
+   "pilar": "ultima",
    "etiquetas": [
-    "temporal",
     "eeuu",
-    "clima",
-    "aeropuertos"
+    "temporal",
+    "transporte"
    ],
    "importancia": 6,
    "fuente": "BBC Ciencia y Medio Ambiente",
    "fuentes": [
-    "BBC Ciencia y Medio Ambiente"
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World"
    ],
    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-25T13:26:26.000Z",
+   "fecha": "2026-12-25T17:30:13.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a8e620505b8e",
+   "titulo": "El juez archiva la causa contra el empresario Barrabés del caso Begoña Gómez",
+   "resumen": "El magistrado que sustituye al juez Peinado ha decretado el archivo de las actuaciones contra el empresario Juan Carlos Barrabés. El auto concluye que no existen indicios de delito en las adjudicaciones públicas que motivaron la investigación penal.",
+   "porQue": "Debilita sustancialmente el núcleo de la causa judicial que afecta al entorno del presidente del Gobierno.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "justicia",
+    "política"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "elDiario.es"
+   ],
+   "url": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html",
+   "fecha": "2026-12-25T17:32:38.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "de18663037f2",
+   "titulo": "El brote de ébola en la República Democrática del Congo roza los 7.000 muertos",
+   "resumen": "La Unión Africana ha instado a no bajar la guardia ante una epidemia que continúa descontrolada en el este del país debido a los conflictos armados. Pese a que cuatro provincias llevan más de 40 días sin contagios, la cifra de fallecidos sigue aumentando con rapidez.",
+   "porQue": "La persistencia del virus en zonas de guerra eleva el riesgo de propagación transfronteriza y agrava una emergencia humanitaria crítica.",
+   "pilar": "global",
+   "etiquetas": [
+    "ébola",
+    "congo",
+    "salud pública",
+    "áfrica"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/brote-ebola-congo-roza-los-7-000-muertos-union-africana-llama-no-bajar-guardia_7077779_0.html",
+   "fecha": "2026-12-25T19:05:13.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "666f666d4667",
+   "titulo": "Al menos 19 muertos en una estampida durante un reparto de comida en Nigeria",
+   "resumen": "Una multitud congregada para recibir arroz y bienes de primera necesidad en un acto benéfico de Navidad provocó una avalancha con al menos 19 víctimas mortales y 12 heridos. Amnistía Internacional ha pedido abrir una investigación urgente.",
+   "porQue": "Refleja la desesperación extrema de la población ante la aguda crisis de inflación y escasez de alimentos que sufre el país.",
+   "pilar": "global",
+   "etiquetas": [
+    "nigeria",
+    "crisis humanitaria",
+    "hambre"
+   ],
+   "importancia": 6,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+   "fecha": "2026-12-25T17:57:12.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

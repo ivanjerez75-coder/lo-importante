@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-25T06:10:09.580Z",
- "actualizado": "2026-12-25T10:20:53.355Z",
+ "actualizado": "2026-12-25T11:09:03.661Z",
  "modo": "ia",
  "top3": [
   "6cc525514830",
@@ -849,15 +849,15 @@
   },
   {
    "id": "9d16cd31108c",
-   "titulo": "Trump sopesa una intervención militar en Cuba en las próximas semanas",
-   "resumen": "El presidente de Estados Unidos ha afirmado que evaluará a corto plazo si es necesaria una acción militar sobre Cuba. Aseguró además que se producirán cambios drásticos en la isla caribeña antes del fin de su mandato en 2029.",
-   "porQue": "Supone una grave escalada diplomática y de seguridad regional que tensa aún más la relación de Washington con La Habana y sus aliados internacionales.",
+   "titulo": "Trump decidirá en semanas si ordena una acción militar en Cuba",
+   "resumen": "El presidente de Estados Unidos afirmó que en las próximas semanas resolverá si recurre a la fuerza militar en la isla. Trump sostuvo que habrá cambios en el país caribeño antes del término de su mandato en enero de 2029.",
+   "porQue": "Abre un escenario de confrontación directa y desestabilización en el Caribe con impacto diplomático global.",
    "pilar": "geopolitica",
    "etiquetas": [
     "cuba",
     "estados unidos",
     "defensa",
-    "geopolitica"
+    "donald trump"
    ],
    "importancia": 8,
    "fuente": "El País",
@@ -894,23 +894,66 @@
   },
   {
    "id": "22158a2f1061",
-   "titulo": "Trump firmará una ley para endurecer el veto de chips de IA a China",
-   "resumen": "La Casa Blanca se dispone a promulgar una reforma exhaustiva que refuerza las restricciones a la exportación de semiconductores avanzados hacia el mercado chino. La iniciativa surge tras investigaciones sobre el desvío de tecnología y componentes de fabricantes punteros.",
-   "porQue": "Impacta de lleno en la cadena de suministro tecnológico mundial y recrudece la batalla estratégica entre Washington y Pekín por el dominio de la inteligencia artificial.",
+   "titulo": "Trump promulgará una ley con nuevos límites a la venta de chips de IA a China",
+   "resumen": "El presidente estadounidense se dispone a firmar una reforma integral de los controles de exportación tras la polémica vinculada a Nvidia. La medida endurecerá los requisitos para enviar semiconductores avanzados a territorio chino.",
+   "porQue": "Agudiza la guerra comercial tecnológica y condiciona el suministro global de hardware para inteligencia artificial.",
    "pilar": "tecnologia",
    "etiquetas": [
     "ia",
-    "chips",
+    "semiconductores",
     "china",
     "estados unidos"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "Al Jazeera",
    "fuentes": [
     "Al Jazeera"
    ],
    "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
    "fecha": "2026-12-25T08:54:51.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c707bc0ff127",
+   "titulo": "Rusia y Ucrania se cruzan acusaciones por violar la tregua navideña",
+   "resumen": "Ambos bandos denunciaron centenares de infracciones al alto el fuego pactado para estas fechas a lo largo de la línea del frente. Los ataques en las primeras horas dejaron al menos dos muertos y diez heridos en territorio ucraniano.",
+   "porQue": "Frustra la vía de desescalada temporal e intensifica el desgaste en el frente a las puertas del quinto año de conflicto.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/internacional/noticia-ucrania-rusia-acusan-mutuamente-romper-alto-fuego-navideno-cientos-ocasiones-20261225102811.html",
+   "fecha": "2026-12-25T09:28:11.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "0524e5da7e18",
+   "titulo": "Irán amenaza con paralizar el petróleo y gas si recibe un ataque de EE. UU.",
+   "resumen": "La Guardia Revolucionaria advirtió de que una nueva agresión militar provocaría la suspensión de su producción energética durante años. El mando iraní aseguró que las repercusiones económicas sobre Occidente serían devastadoras.",
+   "porQue": "Introduce volatilidad directa en el mercado de hidrocarburos y reactiva el riesgo de choque en el golfo Pérsico.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "irán",
+    "petróleo",
+    "energía",
+    "oriente medio"
+   ],
+   "importancia": 7,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/iran-responde-las-amenazas-trump-le-advierte-si-le-ataca-nuevo-paralizara-produccion-petroleo-gas-durante-anos_7077694_0.html",
+   "fecha": "2026-12-25T10:41:03.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

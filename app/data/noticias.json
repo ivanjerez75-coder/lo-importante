@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-26T05:59:53.966Z",
- "actualizado": "2026-12-26T18:54:09.433Z",
+ "actualizado": "2026-12-26T23:46:34.099Z",
  "modo": "ia",
  "top3": [
   "2cc85b7f8e4b",
@@ -860,7 +860,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-26T13:05:14.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1102,31 +1102,29 @@
    ],
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
    "fecha": "2026-12-26T16:55:29.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "f66c5749b14a",
-   "titulo": "Cazas polacos interceptan un avión militar ruso en el mar Báltico",
-   "resumen": "Cazas de la fuerza aérea polaca interceptaron sobre aguas internacionales del Báltico a un avión militar ruso que operaba sin plan de vuelo ni transpondedor. El Ministerio de Defensa de Polonia calificó la maniobra de nueva provocación cerca del espacio aéreo de la Alianza. El suceso se suma a una reciente denuncia de Finlandia por violación de su espacio aéreo.",
-   "porQue": "Evidencia la constante fricción militar entre Rusia y la OTAN en el Báltico y el riesgo persistente de incidentes no deseados.",
-   "pilar": "geopolitica",
+   "titulo": "Polonia y Finlandia denuncian nuevas violaciones de su espacio aéreo por parte de Rusia",
+   "resumen": "Polonia ha afirmado que un dron ruso violó su espacio aéreo y cayó cerca de Hrubieszów, horas después de que cazas polacos interceptaran un avión militar en el Báltico. Por su parte, Finlandia ha reportado otro incidente con un misil y asegura que no descarta ningún escenario.",
+   "porQue": "Aumenta la preocupación internacional ante el riesgo real de que la guerra en Ucrania se expanda hacia territorio de la OTAN.",
+   "pilar": "global",
    "etiquetas": [
-    "polonia",
     "rusia",
-    "otan",
-    "mar báltico"
+    "polonia",
+    "finlandia",
+    "otans"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "La Vanguardia",
-    "elDiario.es",
     "El País Internacional"
    ],
    "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
-   "fecha": "2026-12-26T17:44:20.000Z",
+   "fecha": "2026-12-26T21:02:56.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -1149,7 +1147,7 @@
    ],
    "url": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos",
    "fecha": "2026-12-26T17:10:49.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1171,6 +1169,99 @@
    ],
    "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
    "fecha": "2026-12-26T17:15:53.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "81a4f828af89",
+   "titulo": "Israel asegura haber matado al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
+   "resumen": "El ejército israelí ha llevado a cabo un bombardeo en el Monte Líbano, cerca de Beirut, dirigido contra Bilal Abu Issa, identificado como el jefe militar o del Estado Mayor de Hezbolá. El ataque ha desencadenado protestas masivas y bloqueos en las carreteras hacia el aeropuerto de la capital libanesa.",
+   "porQue": "Supone la escalada más grave en el frente norte y el golpe de mayor entidad contra la milicia libanesa en el último año.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "hezbolá",
+    "libano",
+    "medio-oriente"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+   "fecha": "2026-12-26T22:39:30.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c943083bcac3",
+   "titulo": "Un buque de guerra de EE.UU. se sitúa frente a las costas de Cuba en plena tensión",
+   "resumen": "El buque USS Hershel 'Woody' Williams ha sido avistado frente a las costas cubanas transportando helicópteros militares vinculados a operaciones recientes en la región. El presidente cubano, Miguel Díaz-Canel, ha advertido que 'no habrá rendición' ante posibles amenazas.",
+   "porQue": "Eleva drásticamente la tensión geopolítica en el Caribe y el riesgo de una confrontación militar directa entre Estados Unidos y Cuba.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "eeuu",
+    "caribe",
+    "tensiones"
+   ],
+   "importancia": 8,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo",
+    "France 24 ES"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-26T22:44:01.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "02869d176882",
+   "titulo": "Protestas masivas en Tel Aviv contra el gobierno israelí con enfrentamientos policiales",
+   "resumen": "Cientos de partidarios del exprimer ministro Netanyahu se han manifestado en Tel Aviv al grito de 'hasta que caiga el Gobierno', rompiendo perímetros de seguridad y cortando una autopista principal. Los disturbios se saldaron con varios agentes heridos y cargas policiales con granadas aturdidoras.",
+   "porQue": "Refleja la profunda polarización y la extrema inestabilidad política interna que vive Israel en plena crisis de seguridad.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "israel",
+    "netanyahu",
+    "protestas",
+    "politica"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+   "fecha": "2026-12-26T20:44:31.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a0b85d93888d",
+   "titulo": "Al menos 20 muertos en Nigeria en una estampida durante un reparto navideño de alimentos",
+   "resumen": "Una nueva estampida mortal se ha producido en Nigeria durante un evento de la comunidad cristiana para la distribución de comida y regalos con motivo del Boxing Day. El suceso deja al menos 20 mujeres fallecidas tras registrarse otro incidente similar el día anterior.",
+   "porQue": "Pone de relieve la extrema vulnerabilidad alimentaria y la gravedad de las crisis humanitarias en el país africano.",
+   "pilar": "global",
+   "etiquetas": [
+    "nigeria",
+    "crisis-humanitaria",
+    "hambre",
+    "africa"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "20minutos",
+    "DW Español"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20261226/11717255/20-muertos-nigeria-nueva-estampida-reparto-navideno-alimentos.html",
+   "fecha": "2026-12-26T21:18:00.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

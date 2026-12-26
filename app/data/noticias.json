@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-26T05:59:53.966Z",
- "actualizado": "2026-12-26T13:14:21.495Z",
+ "actualizado": "2026-12-26T18:54:09.433Z",
  "modo": "ia",
  "top3": [
   "2cc85b7f8e4b",
@@ -501,7 +501,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-26T07:30:35.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -882,7 +882,7 @@
    ],
    "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
    "fecha": "2026-12-26T07:15:27.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -904,7 +904,7 @@
    ],
    "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
    "fecha": "2026-12-26T07:27:33.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -926,7 +926,7 @@
    ],
    "url": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
    "fecha": "2026-12-26T07:33:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -948,7 +948,7 @@
    ],
    "url": "https://www.europapress.es/internacional/noticia-tercer-petrolero-incendia-impactar-contra-mina-maritima-estrecho-ormuz-20261226111307.html",
    "fecha": "2026-12-26T10:13:07.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -970,7 +970,7 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261226/11717105/boko-haram-mata-soldados-chad.html",
    "fecha": "2026-12-26T09:27:17.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -992,7 +992,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
    "fecha": "2026-12-26T07:55:15.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1014,7 +1014,7 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261226/11717072/fuertes-lluvias-ecuador-dejan-17-muertos.html",
    "fecha": "2026-12-26T08:29:55.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1036,7 +1036,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/oms-urge-los-paises-compartir-informacion-sobre-coronavirus-mers-tras-resurgir-con-nuevos-casos-china_7077887_0.html",
    "fecha": "2026-12-26T12:39:57.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1058,7 +1058,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
    "fecha": "2026-12-26T12:38:46.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1080,6 +1080,97 @@
    ],
    "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-26T12:06:51.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b09d9e1e312d",
+   "titulo": "Un petrolero se incendia en el estrecho de Ormuz tras chocar con una mina naval",
+   "resumen": "La Marina iraní informó del incendio de un buque petrolero tras impactar contra una mina en el estrecho de Ormuz. Equipos de rescate acudieron a la zona para contener las llamas y evitar un vertido mayor. El incidente afecta al paso marítimo más crítico para el comercio global de crudo.",
+   "porQue": "Cualquier amenaza al tráfico en Ormuz eleva el riesgo de confrontación bélica e impacta directamente en los precios mundiales de la energía.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "petróleo",
+    "irán",
+    "oriente próximo",
+    "estrecho de ormuz"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "fecha": "2026-12-26T16:55:29.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f66c5749b14a",
+   "titulo": "Cazas polacos interceptan un avión militar ruso en el mar Báltico",
+   "resumen": "Cazas de la fuerza aérea polaca interceptaron sobre aguas internacionales del Báltico a un avión militar ruso que operaba sin plan de vuelo ni transpondedor. El Ministerio de Defensa de Polonia calificó la maniobra de nueva provocación cerca del espacio aéreo de la Alianza. El suceso se suma a una reciente denuncia de Finlandia por violación de su espacio aéreo.",
+   "porQue": "Evidencia la constante fricción militar entre Rusia y la OTAN en el Báltico y el riesgo persistente de incidentes no deseados.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "polonia",
+    "rusia",
+    "otan",
+    "mar báltico"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "La Vanguardia",
+    "elDiario.es",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+   "fecha": "2026-12-26T17:44:20.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1465074952d8",
+   "titulo": "Nuevos ataques rusos dejan sin calefacción a miles de edificios en Kiev",
+   "resumen": "Moscú reanudó los ataques con misiles y drones contra la capital ucraniana nada más expirar la tregua navideña, causando al menos un muerto. El impacto en infraestructuras básicas ha dejado sin suministro térmico a miles de bloques de viviendas en pleno invierno. Kiev advierte de que las fuerzas rusas preparan una ofensiva aérea masiva antes de fin de año.",
+   "porQue": "Agrava la crisis humanitaria de la población civil ucraniana al desmantelar la red de calefacción durante los meses más fríos.",
+   "pilar": "global",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "kiev",
+    "guerra"
+   ],
+   "importancia": 8,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos",
+   "fecha": "2026-12-26T17:10:49.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "219f7678c64e",
+   "titulo": "Buques de guerra de EE. UU. frente a Cuba elevan la tensión en el Caribe",
+   "resumen": "El despliegue de navíos anfibios y operaciones militares estadounidenses cerca de las costas cubanas y de la bahía de Guantánamo ha disparado las alertas en La Habana. La movilización coincide con advertencias de congresistas en Washington que piden cautela ante una posible acción militar de la Administración Trump. La aviación civil ha tenido que ajustar rutas sobre el sur de Florida por maniobras especiales.",
+   "porQue": "Abre un foco de fricción militar directo entre Estados Unidos y Cuba con potencial de desestabilizar la región caribeña.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "cuba",
+    "caribe",
+    "defensa"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "fecha": "2026-12-26T17:15:53.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-26T05:59:53.966Z",
- "actualizado": "2026-12-26T10:40:21.205Z",
+ "actualizado": "2026-12-26T13:14:21.495Z",
  "modo": "ia",
  "top3": [
   "2cc85b7f8e4b",
@@ -28,7 +28,7 @@
    ],
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
    "fecha": "2026-12-26T05:10:34.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Tras el fin de la tregua de 48 horas, Moscú ha reactivado los ataques sobre infraestructuras civiles de Kiev, enterrando las peticiones de Ucrania y la UE de extender el cese de hostilidades."
   },
   {
@@ -844,15 +844,14 @@
   },
   {
    "id": "c89fbb4aa13f",
-   "titulo": "Rusia reanuda los ataques masivos contra Ucrania tras concluir la tregua navideña",
-   "resumen": "Las fuerzas rusas lanzaron misiles y drones contra Kiev, Zaporiyia y Odesa apenas finalizada la tregua pactada por Navidad. Los bombardeos dejaron al menos un muerto, 13 heridos y daños en infraestructura energética y redes de suministro civil.",
-   "porQue": "Devuelve la ofensiva de desgaste a las ciudades ucranianas e impacta directamente en los servicios básicos en pleno invierno.",
+   "titulo": "Rusia reanuda los bombardeos sobre Ucrania tras expirar la tregua navideña",
+   "resumen": "Las fuerzas rusas han lanzado una nueva oleada de misiles y drones contra diversas ciudades ucranianas, incluidas Kiev, Odesa y Zaporiyia, nada más vencer la tregua de 48 horas. En la capital ucraniana se reporta al menos un fallecido y 13 heridos tras el impacto en zonas residenciales e infraestructuras críticas. Las alarmas antiaéreas continúan activas en gran parte del país.",
+   "porQue": "El reinicio inmediato de los ataques evidencia el fracaso de cualquier distensión diplomática y agrava la crisis energética ucraniana en pleno invierno.",
    "pilar": "geopolitica",
    "etiquetas": [
     "ucrania",
     "rusia",
-    "guerra",
-    "kiev"
+    "guerra"
    ],
    "importancia": 8,
    "fuente": "BBC World",
@@ -860,7 +859,7 @@
     "BBC World"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-26T09:35:19.000Z",
+   "fecha": "2026-12-26T13:05:14.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -933,14 +932,14 @@
   {
    "id": "8e1a9a04a147",
    "titulo": "Un tercer petrolero se incendia tras chocar con una mina en el estrecho de Ormuz",
-   "resumen": "Un buque petrolero sufrió un incendio en el este del estrecho de Ormuz tras impactar contra una mina marítima en una zona restringida. El suceso, informado por la Armada de Irán, marca el tercer incidente similar registrado en las últimas semanas en el paso estratégico.",
-   "porQue": "Amenaza la seguridad de la navegación en el principal cuello de botella del transporte marítimo mundial de crudo.",
+   "resumen": "Un buque cisterna se ha incendiado en aguas del estrecho de Ormuz tras impactar contra una mina marítima en una zona restringida, según ha informado la Armada iraní. Se trata del tercer incidente similar en pocos días en una de las rutas marítimas más transitadas del mundo. Varios remolcadores y equipos de emergencia han sido movilizados para contener el fuego y asistir a la tripulación.",
+   "porQue": "La colocación de minas en este paso marítimo estratégico amenaza directamente el suministro mundial de petróleo y eleva el riesgo de una grave escalada bélica regional.",
    "pilar": "geopolitica",
    "etiquetas": [
     "petróleo",
-    "ormuz",
-    "irán",
-    "energía"
+    "oriente medio",
+    "estrecho de ormuz",
+    "seguridad"
    ],
    "importancia": 8,
    "fuente": "Europa Press",
@@ -1015,6 +1014,72 @@
    ],
    "url": "https://www.lavanguardia.com/internacional/20261226/11717072/fuertes-lluvias-ecuador-dejan-17-muertos.html",
    "fecha": "2026-12-26T08:29:55.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "aa620a757e2a",
+   "titulo": "La OMS pide datos urgentes ante nuevos casos del coronavirus MERS en China",
+   "resumen": "La Organización Mundial de la Salud ha instado a la comunidad internacional a compartir información epidemiológica tras detectarse nuevos contagios del síndrome respiratorio de Oriente Medio (MERS) en territorio chino. Los casos ya han provocado al menos una víctima mortal sin que por ahora se haya identificado una cadena de transmisión clara. Las autoridades sanitarias chinas investigan el origen del reservorio animal o contagio.",
+   "porQue": "El MERS presenta una tasa de letalidad cercana al 35%, por lo que cualquier rebrote sin nexo epidemiológico evidente despierta alertas globales de bioseguridad.",
+   "pilar": "global",
+   "etiquetas": [
+    "salud",
+    "china",
+    "oms",
+    "pandemias"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/oms-urge-los-paises-compartir-informacion-sobre-coronavirus-mers-tras-resurgir-con-nuevos-casos-china_7077887_0.html",
+   "fecha": "2026-12-26T12:39:57.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cc452220385a",
+   "titulo": "Irak refuerza la seguridad ante las amenazas de milicias a la embajada de EE. UU.",
+   "resumen": "El Ministerio del Interior iraquí ha ordenado un despliegue de emergencia en Bagdad tras las advertencias del grupo proiraní Kataib Hezbolá, que ha instado a los ciudadanos a mantenerse lejos de la legación estadounidense. Unidades blindadas de las fuerzas especiales han acordonado los accesos a la Zona Verde para prevenir asaltos o bombardeos. La embajada norteamericana permanece en máxima alerta.",
+   "porQue": "Un ataque coordinado de milicias aliadas de Irán contra instalaciones estadounidenses podría desatar represalias militares directas y desestabilizar Irak.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "irak",
+    "eeuu",
+    "oriente medio",
+    "seguridad"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+   "fecha": "2026-12-26T12:38:46.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "dfb296adb362",
+   "titulo": "Al menos 17 muertos en Ecuador por intensas lluvias vinculadas a El Niño",
+   "resumen": "Las precipitaciones torrenciales han provocado inundaciones repentinas y deslizamientos de tierra en la provincia de Esmeraldas, en el norte de Ecuador, causando al menos 17 fallecidos y centenares de damnificados. Los servicios de socorro buscan a decenas de desaparecidos bajo el lodo mientras colapsan puentes y vías de comunicación. Los meteorólogos atribuyen la agresividad del temporal al episodio extraordinario de El Niño.",
+   "porQue": "Demuestra la vulnerabilidad de las infraestructuras andinas ante eventos meteorológicos extremos intensificados por la crisis climática en la región.",
+   "pilar": "global",
+   "etiquetas": [
+    "ecuador",
+    "el niño",
+    "clima",
+    "catástrofes"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-26T12:06:51.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

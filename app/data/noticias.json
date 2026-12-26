@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-25T06:10:09.580Z",
- "actualizado": "2026-12-25T19:54:31.117Z",
+ "actualizado": "2026-12-26T00:02:39.627Z",
  "modo": "ia",
  "top3": [
   "6cc525514830",
@@ -959,9 +959,9 @@
   },
   {
    "id": "70f5e2c538a3",
-   "titulo": "Finlandia confirma que el objeto que derribó en su espacio aéreo era un misil ruso",
-   "resumen": "El Gobierno finlandés identificó los restos del proyectil derribado como un misil de crucero ruso Kh-101 y convocó al embajador de Moscú para exigir explicaciones. La OTAN y la Unión Europea expresaron su respaldo a Helsinki y calificaron la incursión fronteriza como peligrosa.",
-   "porQue": "Eleva la tensión militar en el flanco este de la Alianza Atlántica ante el riesgo de errores de cálculo o escaladas accidentales con Rusia.",
+   "titulo": "Finlandia confirma que el objeto derribado en su espacio aéreo era un misil ruso",
+   "resumen": "El Gobierno finlandés ha convocado al embajador de Rusia tras verificar que el artefacto abatido el miércoles en su espacio soberano era un misil ruso. Aunque Helsinki considera que el cruce no fue intencionado, la OTAN ha anunciado que reforzará la vigilancia y las defensas a lo largo de su flanco oriental.",
+   "porQue": "Eleva al máximo la tensión militar en la frontera terrestre más extensa entre la Alianza Atlántica y Rusia.",
    "pilar": "geopolitica",
    "etiquetas": [
     "finlandia",
@@ -976,8 +976,8 @@
     "El País Internacional"
    ],
    "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
-   "fecha": "2026-12-25T13:45:59.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-25T21:35:47.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -1045,7 +1045,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-25T17:30:13.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1067,7 +1067,7 @@
    ],
    "url": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html",
    "fecha": "2026-12-25T17:32:38.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1110,6 +1110,28 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
    "fecha": "2026-12-25T17:57:12.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c89fbb4aa13f",
+   "titulo": "Rusia reanuda los ataques con misiles contra Kiev tras expirar la tregua de Navidad",
+   "resumen": "Apenas finalizada la tregua navideña, el ejército ruso ha lanzado una nueva oleada de misiles sobre la capital ucraniana. El alcalde de Kiev, Vitali Klitschko, ha confirmado explosiones en la ciudad e instado a la población a permanecer en refugios. Kiev había propuesto extender el cese de hostilidades hasta Año Nuevo, pero el Kremlin rechazó la ampliación.",
+   "porQue": "Certifica el fracaso de los intentos de prolongar el alto el fuego y devuelve los bombardeos de inmediato a los centros urbanos ucranianos.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "kiev"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-25T23:21:36.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

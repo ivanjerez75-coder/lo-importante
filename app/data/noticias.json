@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-27T05:54:34.622Z",
- "actualizado": "2026-12-27T13:27:48.887Z",
+ "actualizado": "2026-12-27T18:54:36.252Z",
  "modo": "ia",
  "top3": [
   "9f92ca6717ab",
@@ -677,7 +677,7 @@
    ],
    "url": "https://www.eldiario.es/internacional/hizbula-confirma-asesinato-jefe-mayor-levanta-bloqueos-libano_1_13760282.html",
    "fecha": "2026-12-27T07:46:04.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -699,7 +699,7 @@
    ],
    "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-27T09:21:42.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -721,7 +721,7 @@
    ],
    "url": "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-all-1122-rdf",
    "fecha": "2026-12-27T09:15:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -744,7 +744,7 @@
    ],
    "url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
    "fecha": "2026-12-27T09:24:06.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -766,7 +766,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/israel-mata-monte-libano-jefe-estado-mayor-hezbola-bilal-abu-isa_7077992_0.html",
    "fecha": "2026-12-27T08:07:05.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -788,7 +788,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-27T08:33:11.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -810,7 +810,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
    "fecha": "2026-12-27T08:23:42.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -832,7 +832,7 @@
    ],
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
    "fecha": "2026-12-27T08:36:45.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -855,7 +855,7 @@
    ],
    "url": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html",
    "fecha": "2026-12-27T11:41:58.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -899,7 +899,7 @@
    ],
    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
    "fecha": "2026-12-27T12:44:01.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -921,7 +921,7 @@
    ],
    "url": "https://www.lavanguardia.com/local/barcelona/20261227/11717215/barcelona-multa-medio-millon-euros-fondo-inmobiliario.html",
    "fecha": "2026-12-27T12:25:43.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -943,6 +943,96 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-27T12:01:12.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "619e07702a32",
+   "titulo": "Hezbolá despide a su jefe militar abatido por Israel en plena escalada",
+   "resumen": "El grupo chií Hezbolá ha celebrado un multitudinario funeral por su comandante militar Bilal Abu Issa, muerto en un ataque aéreo israelí al sur de Beirut. El ataque representa el golpe militar más contundente de Israel contra la milicia en un año, al que han seguido nuevas oleadas de bombardeos en el valle de la Becá.",
+   "porQue": "Eleva al límite el riesgo de una represalia a gran escala y de un recrudecimiento del conflicto abierto en la frontera libanesa.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "líbano",
+    "israel",
+    "hezbolá",
+    "oriente próximo"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
+   "fecha": "2026-12-27T18:33:43.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "d29ec3b8d117",
+   "titulo": "Alerta máxima en la OTAN por incursiones aéreas rusas en Finlandia y Polonia",
+   "resumen": "Autoridades de Polonia y Finlandia han denunciado violaciones de su espacio aéreo vinculadas a un caza, un dron y un misil rusos detectados en las últimas horas. El Ministerio de Defensa polaco ha advertido de que Moscú busca medir y provocar la capacidad de respuesta de los sistemas de defensa aérea aliados.",
+   "porQue": "Multiplica el riesgo de un error de cálculo o un choque militar directo entre las fuerzas de la Alianza Atlántica y Rusia.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "otan",
+    "rusia",
+    "polonia",
+    "defensa"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/tension-maxima-europa-otan-por-incidentes-con-un-misil-un-dron-un-caza-rusos-finlandia-polonia_7078089_0.html",
+   "fecha": "2026-12-27T18:21:18.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "06e7932c5a51",
+   "titulo": "El brote de ébola en la República Democrática del Congo alcanza los 14.000 casos",
+   "resumen": "Los registros sanitarios han contabilizado un repunte vertical de casos de ébola en la República Democrática del Congo hasta superar los 14.000 afectados tras un marcado incremento diario. Es el brote de propagación más acelerada registrado recientemente en el país africano.",
+   "porQue": "Pone bajo colapso el sistema sanitario local y dispara la alarma internacional ante la dificultad de frenar la transmisión comunitaria.",
+   "pilar": "global",
+   "etiquetas": [
+    "ébola",
+    "rd congo",
+    "salud",
+    "crisis humanitaria"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+   "fecha": "2026-12-27T18:01:45.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "15fff45f92a7",
+   "titulo": "Al menos 40 muertos en Nigeria en estampidas durante repartos de comida",
+   "resumen": "Al menos 40 personas, en su gran mayoría mujeres, han muerto asfixiadas o aplastadas en varios tumultos durante entregas benéficas de arroz con motivo de la Navidad en Nigeria. En Camerún, otro aplastamiento multitudinario a las puertas de un concierto multitudinario en Yaundé se ha cobrado al menos 21 vidas.",
+   "porQue": "Evidencia el nivel crítico de precariedad y hambre al que la inflación galopante ha empujado a millones de personas en la región.",
+   "pilar": "global",
+   "etiquetas": [
+    "nigeria",
+    "crisis humanitaria",
+    "camerún",
+    "hambre"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-27/varios-muertos-la-mayoria-mujeresen-varias-estampidas-durante-el-reparto-de-arroz-en-nigeria-por-navidad.html",
+   "fecha": "2026-12-27T17:21:08.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

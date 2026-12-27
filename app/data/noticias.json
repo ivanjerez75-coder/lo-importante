@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-27T05:54:34.622Z",
- "actualizado": "2026-12-27T05:54:34.622Z",
+ "actualizado": "2026-12-27T10:13:21.086Z",
  "modo": "ia",
  "top3": [
   "9f92ca6717ab",
@@ -655,6 +655,95 @@
    ],
    "url": "https://www.france24.com/es/video/20261227-serbia-vota-en-unas-presidenciales-marcadas-por-el-impulso-estudiantil",
    "fecha": "2026-12-27T01:31:39.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "9e91b0e0b10d",
+   "titulo": "Israel mata al jefe militar de Hezbolá en un bombardeo en Líbano",
+   "resumen": "Hezbolá confirmó la muerte de su jefe de Estado Mayor, Bilal Abu Isa, tras un ataque aéreo israelí en Monte Líbano que dejó al menos diez fallecidos. Tras el bombardeo, la milicia chií levantó los bloqueos que mantenía sobre los accesos al aeropuerto de Beirut.",
+   "porQue": "El descabezamiento de la cúpula operativa de Hezbolá amenaza con recrudecer el conflicto bélico regional y desestabilizar aún más la frágil situación interna del Líbano.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "líbano",
+    "israel",
+    "hezbolá",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/internacional/hizbula-confirma-asesinato-jefe-mayor-levanta-bloqueos-libano_1_13760282.html",
+   "fecha": "2026-12-27T07:46:04.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c943083bcac3",
+   "titulo": "EE.UU. intensifica la presión sobre Cuba con maniobras aéreas y navales",
+   "resumen": "El Pentágono ha concentrado una flota de 22 aviones cisterna en Florida y situado el buque de guerra USS Hershel 'Woody' Williams cerca de las costas cubanas. El presidente Miguel Díaz-Canel respondió advirtiendo que la isla no se rendirá ante las presiones de Washington.",
+   "porQue": "Representa uno de los mayores despliegues militares estadounidenses en las inmediaciones de Cuba en los últimos años y eleva el riesgo de confrontación en el Caribe.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "estados unidos",
+    "cuba",
+    "defensa",
+    "caribe"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-27T09:21:42.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4a2f962d411d",
+   "titulo": "Polonia confirma la caída de un dron militar ruso en su territorio",
+   "resumen": "La fiscalía polaca verificó que un dron ruso cayó en el sureste del país tras vulnerar el espacio aéreo soberano y de la OTAN durante dos minutos y medio. El suceso ha motivado el refuerzo de los protocolos de vigilancia en las zonas limítrofes.",
+   "porQue": "Cualquier violación del espacio aéreo de la Alianza Atlántica por proyectiles rusos incrementa la tensión diplomática directa entre Moscú y los socios europeos.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "polonia",
+    "rusia",
+    "otan",
+    "guerra de ucrania"
+   ],
+   "importancia": 7,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-27T09:15:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "42fba5e39e0f",
+   "titulo": "ERC, Bildu y BNG crean un grupo conjunto en el Senado como tercera fuerza",
+   "resumen": "Las formaciones soberanistas han acordado constituir el grupo parlamentario 'Naciones por la Soberanía' en la Cámara alta española. Esta alianza estratégica les permite superar a Vox en número de representantes y coordinar iniciativas de forma unificada.",
+   "porQue": "Permite al bloque independentista y nacionalista aumentar su capacidad de negociación e influencia directa sobre los proyectos legislativos del Gobierno central.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "españa",
+    "senado",
+    "erc",
+    "bildu"
+   ],
+   "importancia": 5,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es",
+    "20minutos"
+   ],
+   "url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
+   "fecha": "2026-12-27T09:24:06.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

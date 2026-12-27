@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-27T05:54:34.622Z",
- "actualizado": "2026-12-27T10:48:56.349Z",
+ "actualizado": "2026-12-27T13:27:48.887Z",
  "modo": "ia",
  "top3": [
   "9f92ca6717ab",
@@ -27,7 +27,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-27T05:17:18.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -231,7 +231,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-27T05:20:03.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -832,6 +832,117 @@
    ],
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
    "fecha": "2026-12-27T08:36:45.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1a04d3fd6adf",
+   "titulo": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
+   "resumen": "El líder del PP, Alberto Núñez Feijóo, ha reclamado a las formaciones soberanistas e independentistas que recapaciten tras anunciar que no acudirán a la ronda de consultas del rey Felipe VI. Calificó la ausencia de falta de educación y criticó que se disfracen de rebeldía posturas institucionales de desprecio.",
+   "porQue": "Afecta directamente a la estabilidad institucional y al normal funcionamiento de la jefatura del Estado en plena fase de negociaciones políticas.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "feijóo",
+    "casa real",
+    "congreso",
+    "política nacional"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "La Vanguardia"
+   ],
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html",
+   "fecha": "2026-12-27T11:41:58.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e6e93b252931",
+   "titulo": "Asesinato del jefe militar de Hezbolá arrastra a Líbano a una nueva crisis",
+   "resumen": "Un ataque atribuido a Israel acabó con la vida de un alto comandante de Hezbolá, desatando una fuerte escalada de violencia con bombardeos en el valle de la Bekaa y protestas internas. Las autoridades libanesas han denunciado el ataque como una violación flagrante de su soberanía.",
+   "porQue": "Incrementa de forma drástica el riesgo de una conflagración regional a gran escala en Oriente Medio tras la reciente tregua y el cambio de gobierno en Israel.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "israel",
+    "hezbolá",
+    "líbano",
+    "oridente medio"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+   "fecha": "2026-12-27T13:03:18.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8abadba118ac",
+   "titulo": "Burnham acelera la entrega de activos rusos congelados a Ucrania",
+   "resumen": "El primer ministro británico, Andy Burnham, ha anunciado que intensificará los esfuerzos con los líderes europeos para desbloquear 223.000 millones de libras en fondos soberanos rusos y destinarlos a Kiev. Asegura que esta inyección masiva de recursos sería decisiva para cambiar el rumbo del esfuerzo bélico ucraniano.",
+   "porQue": "Constituye un movimiento financiero y geopolítico de enorme calado que marcaría un precedente histórico en el uso de fondos estatales confiscados para financiar una guerra.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "reino unido",
+    "fondos congelados"
+   ],
+   "importancia": 8,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+   "fecha": "2026-12-27T12:44:01.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2d6fe8f682c5",
+   "titulo": "Barcelona sanciona con medio millón de euros al fondo inmobiliario Vandor",
+   "resumen": "El Ayuntamiento de Barcelona ha impuesto una nueva multa de 500.000 euros al fondo inmobiliario Vandor por reincidir en el incumplimiento de la normativa que obliga a reservar un 30% de las viviendas para protección oficial, en esta ocasión en un bloque de la calle Rocafort.",
+   "porQue": "Refuerza la presión municipal contra los abusos de los grandes tenedores en el mercado de la vivienda dentro de Cataluña.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "barcelona",
+    "vivienda",
+    "multa",
+    "fondos buitre"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/local/barcelona/20261227/11717215/barcelona-multa-medio-millon-euros-fondo-inmobiliario.html",
+   "fecha": "2026-12-27T12:25:43.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "109ee98725bf",
+   "titulo": "Dos mujeres mueren en Riad por la caída de restos de un misil hutí interceptado",
+   "resumen": "Fuentes oficiales saudíes han confirmado la muerte de dos mujeres en la capital de Arabia Saudí debido al impacto de metralla tras interceptar un misil lanzado por los rebeldes hutíes desde Yemen. Es el primer suceso mortal de este tipo en Riad desde el pasado mes de octubre.",
+   "porQue": "Evidencia la expansión y persistencia de las amenazas aéreas sobre núcleos urbanos clave en el Golfo Pérsico a pesar de los esfuerzos de defensa antiaérea.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "arabia saudí",
+    "hutíes",
+    "yemen",
+    "seguridad"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-27T12:01:12.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

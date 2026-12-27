@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-27T05:54:34.622Z",
- "actualizado": "2026-12-27T10:13:21.086Z",
+ "actualizado": "2026-12-27T10:48:56.349Z",
  "modo": "ia",
  "top3": [
   "9f92ca6717ab",
@@ -744,6 +744,94 @@
    ],
    "url": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
    "fecha": "2026-12-27T09:24:06.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2caca5128996",
+   "titulo": "Israel mata en el Monte Líbano al jefe de Estado Mayor de Hezbolá",
+   "resumen": "Un ataque israelí en el Monte Líbano ha acabado con la vida de Bilal Abu Issa, jefe de Estado Mayor de Hezbolá, junto a al menos nueve personas más. El ataque ha desencadenado protestas y bloqueos que han obligado a suspender temporalmente los vuelos en el aeropuerto de Beirut.",
+   "porQue": "Aumenta drásticamente la tensión en Oriente Medio y pone a prueba el frágil equilibrio de seguridad en la frontera norte de Israel y Líbano.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "israel",
+    "hezbola",
+    "libano",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/israel-mata-monte-libano-jefe-estado-mayor-hezbola-bilal-abu-isa_7077992_0.html",
+   "fecha": "2026-12-27T08:07:05.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e3bdc3359e01",
+   "titulo": "EE.UU. intensifica la presión sobre Cuba ante un régimen calificado de \"frágil\"",
+   "resumen": "El embajador de EE.UU. ante la ONU, Mike Waltz, ha calificado el régimen cubano de frágil mientras se observa un despliegue inusual de actividad militar estadounidense y buques de guerra frente a las costas de la isla.",
+   "porQue": "Marca una escalada en la diplomacia y la tensión militar en el Caribe que afecta directamente a la estabilidad regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "eeuu",
+    "caribe",
+    "geopolitica"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-27T08:33:11.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7599b10f2e15",
+   "titulo": "Miles de personas huyen de Gallabat en Sudán tras intensos combates",
+   "resumen": "La agencia de migración de la ONU ha alertado de que 5.000 personas han huido de la localidad sudanesa de Gallabat en un solo día debido a los enfrentamientos directos entre el ejército y las Fuerzas de Apoyo Rápido cerca de la frontera con Etiopía.",
+   "porQue": "Profundiza la grave crisis humanitaria y de desplazados que sufre Sudán desde el estallido del conflicto armado.",
+   "pilar": "global",
+   "etiquetas": [
+    "sudan",
+    "refugiados",
+    "crisis humanitaria",
+    "africa"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+   "fecha": "2026-12-27T08:23:42.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "373d5f6dcaa4",
+   "titulo": "Al menos 39 muertos en avalanchas humanas en eventos benéficos en Nigeria",
+   "resumen": "Al menos 39 personas han muerto en un periodo de dos días a causa de avalanchas humanas producidas durante la celebración de eventos benéficos navideños en diferentes puntos de Nigeria.",
+   "porQue": "Evidencia los graves problemas de control de multitudes y la extrema vulnerabilidad económica que empuja a la población a situaciones de riesgo masivo.",
+   "pilar": "global",
+   "etiquetas": [
+    "nigeria",
+    "africa",
+    "tragedia",
+    "crisis humanitaria"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+   "fecha": "2026-12-27T08:36:45.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

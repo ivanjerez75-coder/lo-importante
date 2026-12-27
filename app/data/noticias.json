@@ -1,385 +1,138 @@
 {
- "generado": "2026-12-26T05:59:53.966Z",
- "actualizado": "2026-12-26T23:46:34.099Z",
+ "generado": "2026-12-27T05:54:34.622Z",
+ "actualizado": "2026-12-27T05:54:34.622Z",
  "modo": "ia",
  "top3": [
-  "2cc85b7f8e4b",
-  "90aff02431b9",
-  "fde776e6d9af"
+  "9f92ca6717ab",
+  "85fe451458cd",
+  "a86aae4866e6"
  ],
  "noticias": [
   {
-   "id": "2cc85b7f8e4b",
-   "titulo": "Rusia bombardea Kiev con misiles al expirar la tregua de Navidad",
-   "resumen": "Moscú ha reanudado los ataques con misiles balísticos contra la capital ucraniana nada más expirar el alto el fuego navideño de 48 horas. El alcalde Vitali Klitschko reportó al menos 11 personas heridas e interrupciones en el suministro de agua en el este de la ciudad tras ser golpeada una instalación de infraestructura crítica.",
-   "porQue": "Confirma el fracaso de los intentos diplomáticos para prolongar la tregua y agrava la crisis energética civil en pleno invierno ucraniano.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "ucrania",
-    "rusia",
-    "guerra",
-    "kiev"
-   ],
-   "importancia": 8,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera",
-    "The Guardian World"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-   "fecha": "2026-12-26T05:10:34.000Z",
-   "ultimaHora": false,
-   "reaccion": "Tras el fin de la tregua de 48 horas, Moscú ha reactivado los ataques sobre infraestructuras civiles de Kiev, enterrando las peticiones de Ucrania y la UE de extender el cese de hostilidades."
-  },
-  {
-   "id": "90aff02431b9",
-   "titulo": "China advierte de un caos económico global ante la ley de chips de EE. UU.",
-   "resumen": "El Ministerio de Comercio de Pekín advirtió de que adoptará contramedidas firmes si Donald Trump firma la nueva ley que veta la exportación de semiconductores avanzados. El propio presidente estadounidense reconoció previamente que estas medidas podrían desencadenar una guerra comercial a gran escala.",
-   "porQue": "Un choque directo sobre semiconductores amenaza con fragmentar la cadena de suministros tecnológicos y desestabilizar los mercados bursátiles mundiales.",
+   "id": "9f92ca6717ab",
+   "titulo": "Israel mata al jefe de Estado Mayor de Hezbolá en un ataque cerca de Beirut",
+   "resumen": "Un bombardeo selectivo israelí en las inmediaciones de Beirut ha acabado con la vida de Bilal Abu Issa, jefe del Estado Mayor de Hezbolá. El ataque agrava la tensión regional y amenaza con romper la frágil tregua en el Líbano.",
+   "porQue": "Supone la escalada militar más importante desde el inicio del nuevo mandato en Israel y pone en peligro el alto el fuego en la frontera norte.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "china",
-    "eeuu",
-    "semiconductores",
-    "aranceles"
+    "israel",
+    "hezbola",
+    "libano",
+    "oriente medio"
    ],
-   "importancia": 8,
+   "importancia": 9,
    "fuente": "BBC World",
    "fuentes": [
-    "BBC World",
-    "BBC Business"
+    "BBC World"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-25T14:01:20.000Z",
-   "ultimaHora": false,
-   "reaccion": "Pekín eleva el tono diplomático y advierte formalmente de una guerra comercial abierta horas antes de que Trump ratifique las restricciones a la venta de procesadores de IA."
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-27T05:17:18.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
   },
   {
-   "id": "fde776e6d9af",
-   "titulo": "El cuello de botella eléctrico amenaza con frenar la expansión de la IA",
-   "resumen": "Gigantes tecnológicos como Microsoft, Amazon, Alphabet, Meta y Oracle afrontan sobrecostes y retrasos prolongados para conectar sus centros de datos a las redes eléctricas. La saturación de la infraestructura energética mundial choca frontalmente con la desmesurada demanda de potencia que exigen los nuevos modelos de inteligencia artificial.",
-   "porQue": "La disponibilidad física de energía eléctrica se perfila como el principal límite tangible para el crecimiento del negocio de la IA generativa.",
-   "pilar": "tecnologia",
+   "id": "85fe451458cd",
+   "titulo": "EE UU endurece el veto a los chips y la soberanía industrial europea se resiente",
+   "resumen": "El Congreso estadounidense ha aprobado un pacto bipartidista para endurecer la exportación de semiconductores. La medida debilita la estrategia de Trump pero deja a Europa expuesta en plena carrera tecnológica global.",
+   "porQue": "Afecta directamente a la cadena de suministro global de alta tecnología y deja a la industria europea sin margen de maniobra frente a las potencias.",
+   "pilar": "economia",
    "etiquetas": [
-    "ia",
-    "energia",
-    "datacenters",
-    "big tech"
+    "chips",
+    "eeuu",
+    "china",
+    "europa"
    ],
-   "importancia": 8,
+   "importancia": 9,
    "fuente": "Cinco Días",
    "fuentes": [
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
-   "fecha": "2026-12-26T04:40:00.000Z",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-27/ee-uu-castiga-a-china-y-europa-paga-los-platos-rotos.html",
+   "fecha": "2026-12-27T04:40:00.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "Pekín ya ha advertido de que adoptará contramedidas firmes y el mercado vigila de cerca el impacto en la cadena de suministro de semiconductores."
   },
   {
-   "id": "ff47c7822205",
-   "titulo": "Trump baraja una intervención en Cuba y la Armada cerca la isla",
-   "resumen": "Donald Trump declaró que Estados Unidos decidirá en las próximas semanas si interviene militarmente en Cuba. Horas después de sus declaraciones, el buque de guerra de la Armada estadounidense Hershel 'Woody' Williams fue avistado frente a las costas cubanas por barcos de pasajeros civiles.",
-   "porQue": "Abre la puerta a una escalada bélica directa en el Caribe tras décadas de distensión o conflicto diplomático de baja intensidad.",
+   "id": "a86aae4866e6",
+   "titulo": "Cuba responde a las amenazas de Trump: \"No va a haber rendición\"",
+   "resumen": "El presidente cubano, Miguel Díaz-Canel, aseguró que el país es consciente del peligro latente de agresión militar por parte de Washington. La tensión aumenta en el Caribe tras los movimientos de la Armada estadounidense y las advertencias desde la Casa Blanca.",
+   "porQue": "Eleva al máximo la confrontación geopolítica en América Latina y abre un debate interno en EE UU sobre una intervención directa.",
    "pilar": "geopolitica",
    "etiquetas": [
     "cuba",
     "eeuu",
     "trump",
-    "defensa"
-   ],
-   "importancia": 8,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia",
-    "El País Internacional"
-   ],
-   "url": "https://www.lavanguardia.com/internacional/20261225/11717014/trump-asegura-estados-unidos-decidira-interviene-cuba-proximas-semanas.html",
-   "fecha": "2026-12-25T15:48:34.000Z",
-   "ultimaHora": false,
-   "reaccion": "Trump ha reactivado la vía de la fuerza militar tras relativizarla un día antes, mientras el avistamiento de buques de la Armada confirma el incremento de la presión en torno a la isla."
-  },
-  {
-   "id": "9f8c9b7f1f3e",
-   "titulo": "Finlandia concluye que el objeto derribado era un misil de crucero ruso",
-   "resumen": "El presidente finlandés Alexander Stubb declaró que el proyectil abatido en el interior del país el 23 de diciembre era probablemente un misil de crucero ruso cargado con explosivos militares. Las autoridades nórdicas convocaron al embajador ruso para exigir explicaciones sobre esta violación de la frontera de la OTAN.",
-   "porQue": "Supone una peligrosa escalada de fricción militar directa entre Rusia y un país miembro de la Alianza Atlántica.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "finlandia",
-    "rusia",
-    "otan",
-    "defensa"
+    "caribe"
    ],
    "importancia": 8,
    "fuente": "France 24 ES",
    "fuentes": [
     "France 24 ES",
-    "DW Español"
+    "elDiario.es"
    ],
-   "url": "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
-   "fecha": "2026-12-25T20:45:31.000Z",
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
+   "fecha": "2026-12-26T20:57:41.000Z",
    "ultimaHora": false,
-   "reaccion": "Helsinki confirma que el artefacto portaba carga letal activa, elevando la gravedad del suceso tras las explicaciones preliminares exigidas a Moscú."
+   "reaccion": "La presión estadounidense se intensifica con ejercicios militares en la zona y la advertencia diplomática de que La Habana se encuentra en su punto más aislado."
   },
   {
-   "id": "6cc525514830",
-   "titulo": "Las inundaciones en Kinshasa dejan al menos 115 muertos por las lluvias",
-   "resumen": "Las lluvias torrenciales que golpearon la capital de la República Democrática del Congo desbordaron los ríos y provocaron derrumbes masivos de viviendas. Las autoridades locales confirmaron al menos 115 víctimas mortales causadas por ahogamiento, desplomes y electrocuciones en varias barriadas.",
-   "porQue": "Ilustra la extrema vulnerabilidad de las megaciudades africanas frente a desastres climáticos agravados por infraestructuras precarias.",
-   "pilar": "global",
-   "etiquetas": [
-    "congo",
-    "inundaciones",
-    "clima",
-    "africa"
-   ],
-   "importancia": 7,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-24T23:14:26.000Z",
-   "ultimaHora": false,
-   "reaccion": "Los equipos de rescate continúan desescombrando barriadas anegadas mientras los hospitales alertan del riesgo inminente de brotes infecciosos por aguas estancadas."
-  },
-  {
-   "id": "0e5784b51f04",
-   "titulo": "Ikea e Iberia sufren ciberataques en una oleada contra empresas en España",
-   "resumen": "Ikea e Iberia se han sumado a la lista de grandes corporaciones víctimas de intrusiones informáticas en España durante las últimas semanas. La ola de ataques ha afectado también a organismos como Renfe, Aena, la Agencia Tributaria y entidades financieras como Redsys.",
-   "porQue": "Pone de manifiesto brechas críticas de seguridad en infraestructuras clave y servicios esenciales en todo el país.",
-   "pilar": "economia",
-   "etiquetas": [
-    "ciberseguridad",
-    "espana",
-    "empresas",
-    "infraestructuras"
-   ],
-   "importancia": 7,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-   "fecha": "2026-12-25T11:05:43.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1f3452a67d76",
-   "titulo": "La red eléctrica española se satura y bloquea renovables y centros de datos",
-   "resumen": "Unos 481 nudos de la red eléctrica española carecen de megavatios disponibles para enganchar nuevos proyectos de renovables o centros de procesamiento de datos. Pese a los planes de inversión de Red Eléctrica, en tres de cada diez conexiones no habrá intervenciones de ampliación técnica.",
-   "porQue": "Amenaza con frenar el desarrollo tecnológico y la transición energética en España por falta de capacidad física de transporte.",
-   "pilar": "economia",
-   "etiquetas": [
-    "energia",
-    "espana",
-    "renovables",
-    "datacenters"
-   ],
-   "importancia": 7,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/invertia/empresas/energia/20261226/red-electrica-saturada-pese-planes-mejora-ree-conexiones-no-intervenciones/1003744506372_0.html",
-   "fecha": "2026-12-26T04:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "7c5a938f9602",
-   "titulo": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta",
-   "resumen": "El Tribunal de Distrito de Ámsterdam dictó el cese con efecto inmediato de la comercialización de las gafas inteligentes de Meta en territorio neerlandés. La resolución judicial veta además a la matriz de Facebook el tratamiento de cualquier dato captado por estos dispositivos por violar las normas de privacidad europeas.",
-   "porQue": "Sienta un precedente legal que podría extenderse al resto de la Unión Europea contra los wearables equipados con cámaras y sensores de IA.",
+   "id": "bf4e3d0f15cf",
+   "titulo": "EE UU estrecha el control sobre los gigantes de los semiconductores",
+   "resumen": "Nvidia, Broadcom, Micron, Intel y AMD concentran más del 50% de las ventas globales de chips. Las injerencias políticas de la administración estadounidense reverberan con fuerza en toda la cadena de suministro internacional.",
+   "porQue": "Condiciona el desarrollo de la inteligencia artificial y la industria tecnológica mundial a los intereses estratégicos de Washington.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "meta",
-    "privacidad",
-    "paises bajos",
-    "hardware"
+    "chips",
+    "nvidia",
+    "eeuu",
+    "inteligencia artificial"
    ],
-   "importancia": 7,
-   "fuente": "Europa Press Economía",
+   "importancia": 8,
+   "fuente": "El País",
    "fuentes": [
-    "Europa Press Economía",
-    "Xataka"
-   ],
-   "url": "https://www.europapress.es/economia/noticia-paises-bajos-prohibe-meta-vender-gafas-inteligentes-pais-20261224162120.html",
-   "fecha": "2026-12-24T16:44:00.000Z",
-   "ultimaHora": false,
-   "reaccion": "Meta ha confirmado que recurrirá de urgencia la sentencia holandesa, alegando que el tribunal valoró de forma errónea las medidas de protección implementadas en sus gafas."
-  },
-  {
-   "id": "884361d8a229",
-   "titulo": "El río Paraguay alcanza récord histórico y desaloja a 45.000 familias",
-   "resumen": "El cauce del río Paraguay llegó a 9,03 metros a su paso por Asunción, superando la marca récord de 1983 debido a las precipitaciones provocadas por el fenómeno de El Niño. Las inundaciones masivas han obligado a desplazar a más de 45.000 hogares y han anegado barrios enteros.",
-   "porQue": "Refleja el impacto devastador de los episodios hidrológicos extremos en el cono sur y la precariedad de los planes de evacuación urbana.",
-   "pilar": "global",
-   "etiquetas": [
-    "el nino",
-    "clima",
-    "paraguay",
-    "inundaciones"
-   ],
-   "importancia": 7,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/video/20261226-informe-desde-asunci%C3%B3n-r%C3%ADo-paraguay-alcanza-r%C3%A9cord-hist%C3%B3rico-por-estragos-de-el-ni%C3%B1o",
-   "fecha": "2026-12-26T00:27:03.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "08b269ed200c",
-   "titulo": "Aludes por lluvias torrenciales causan 17 muertos en Ecuador",
-   "resumen": "Al menos 17 personas murieron en la provincia de Esmeraldas tras una cadena de deslizamientos de tierra y riadas asociadas al impacto del fenómeno meteorológico de El Niño. Los servicios de socorro ecuatorianos continúan buscando supervivientes sepultados bajo el lodo.",
-   "porQue": "Subraya la vulnerabilidad de las comunidades rurales andinas ante la intensificación de temporales torrenciales en el Pacífico.",
-   "pilar": "global",
-   "etiquetas": [
-    "ecuador",
-    "desastres",
-    "el nino",
-    "latinoamerica"
-   ],
-   "importancia": 6,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-26T03:50:18.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "53d6921ecf9c",
-   "titulo": "Arabia Saudí frena megaproyectos por la crisis en Ormuz y ataques hutíes",
-   "resumen": "La economía de Arabia Saudí sufrirá una acusada contracción este año debido a la parálisis en el estrecho de Ormuz y el hostigamiento continuado de los rebeldes hutíes. El Gobierno de Riad se ha visto obligado a recortar, aplazar o descartar varios de sus ambiciosos planes del programa Visión 2030.",
-   "porQue": "Demuestra cómo el bloqueo del transporte petrolero regional socava los planes de diversificación de la principal potencia del Golfo.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "arabia saudi",
-    "petroleo",
-    "ormuz",
-    "huties"
-   ],
-   "importancia": 7,
-   "fuente": "El País Internacional",
-   "fuentes": [
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
-   "fecha": "2026-12-26T04:30:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "bd4d8d834474",
-   "titulo": "La tensión en el estrecho de Ormuz revive el temor a un shock energético",
-   "resumen": "El paso estratégico de Ormuz cerró 2026 tras sufrir el mayor shock de suministro energético en años, derivado de las tensiones bélicas y los ataques armados en la zona. Aunque parte del tráfico marítimo se ha recuperado lentamente, los analistas alertan de que la presión sobre el precio de los combustibles persistirá en 2027.",
-   "porQue": "Condiciona los costes de refino europeos y amenaza con reavivar la inflación energética en economías importadoras como España.",
-   "pilar": "economia",
-   "etiquetas": [
-    "ormuz",
-    "energia",
-    "petroleo",
-    "inflacion"
-   ],
-   "importancia": 7,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/invertia/empresas/energia/20261226/ano-ormuz-hizo-reviviera-pesadilla-crisis-energetica-europa-escasez-combustibles/1003744499526_0.html",
-   "fecha": "2026-12-26T04:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1c48e14fe02e",
-   "titulo": "Los coches eléctricos chinos amenazan la alta gama de Audi, BMW y Mercedes",
-   "resumen": "Un informe de la agencia de calificación Scope Ratings advierte de que marcas europeas de lujo como Audi, BMW y Mercedes-Benz están perdiendo la ventaja competitiva histórica que tenían en motores térmicos frente a fabricantes chinos. La rápida adopción de software avanzado y baterías asiáticas erosiona sus márgenes tradicionales.",
-   "porQue": "Pone en riesgo el núcleo de mayor rentabilidad de la industria automovilística del continente europeo.",
-   "pilar": "economia",
-   "etiquetas": [
-    "automovil",
-    "vehiculo electrico",
-    "china",
-    "europa"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
+    "El País",
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
-   "fecha": "2026-12-25T04:15:00.000Z",
-   "ultimaHora": false,
-   "reaccion": "El informe consolida el temor de los fabricantes alemanes, que ven cómo su dominio histórico en el segmento premium se debilita ante la paridad tecnológica asiática."
-  },
-  {
-   "id": "f45771f6a6c1",
-   "titulo": "De Cos llega al BCE ante la amenaza de una crisis de deuda francesa",
-   "resumen": "Pablo Hernández de Cos asumirá responsabilidades en el Banco Central Europeo con el mandato de vigilar la inflación y la estabilidad financiera del bloque. Uno de sus principales focos será monitorear la fragilidad fiscal de Francia y contener un posible contagio de diferenciales soberanos.",
-   "porQue": "La fragilidad en la deuda pública de la segunda economía del euro representa un riesgo sistémico para toda la eurozona.",
-   "pilar": "economia",
-   "etiquetas": [
-    "bce",
-    "deuda",
-    "francia",
-    "europa"
-   ],
-   "importancia": 7,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261226/cos-llegara-bce-mision-controlar-inflacion-vista-puesta-crisis-deuda-francia/1003744499074_0.html",
-   "fecha": "2026-12-26T04:00:00.000Z",
+   "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+   "fecha": "2026-12-27T04:45:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "6edab246fe79",
-   "titulo": "La vivienda en España encara 2027 con previsiones de alza del 8%",
-   "resumen": "La demanda compradora entre jóvenes de 25 a 34 años en España se ha incrementado siete puntos en dos años pese a la escasez de oferta. Las previsiones del sector inmobiliario apuntan a un encarecimiento de los precios residenciales de hasta el 8% de cara al próximo ejercicio.",
-   "porQue": "Agudiza el problema estructural de acceso a un techo digno para las nuevas generaciones y presiona el mercado del alquiler.",
-   "pilar": "economia",
+   "id": "3f36a785b674",
+   "titulo": "Rusia estira las líneas rojas en Europa mediante una campaña de ataques híbridos",
+   "resumen": "La preocupación crece en las capitales europeas ante la intensificación de las acciones de sabotaje rusas contra países que apoyan a Kiev. Los expertos alertan del riesgo de una escalada militar más allá de Ucrania.",
+   "porQue": "Amenaza directamente la seguridad de la Unión Europea y pone a prueba la capacidad de disuasión de la OTAN.",
+   "pilar": "global",
    "etiquetas": [
-    "vivienda",
-    "espana",
-    "inmobiliario",
-    "jovenes"
+    "rusia",
+    "ucrania",
+    "europa",
+    "seguridad"
    ],
-   "importancia": 6,
-   "fuente": "El Español Invertia",
+   "importancia": 8,
+   "fuente": "El País",
    "fuentes": [
-    "El Español Invertia"
+    "El País",
+    "El País Internacional"
    ],
-   "url": "https://www.elespanol.com/invertia/observatorios/vivienda/20261226/jovenes-lideran-busqueda-casa-puertas-preven-subidas-precios/1003744505182_0.html",
-   "fecha": "2026-12-26T04:00:00.000Z",
+   "url": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
+   "fecha": "2026-12-27T04:45:01.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "La presión rusa continúa tras el fin de la tregua navideña, con nuevos bombardeos y la persistencia de incidentes en el espacio aéreo europeo."
   },
   {
-   "id": "20200143855a",
-   "titulo": "Rumanía multiplica por cinco las cazas de drones rusos en su frontera",
-   "resumen": "Cazas de combate rumanos y de aliados de la OTAN han ejecutado 119 salidas en 2026 para interceptar y derribar aeronaves no tripuladas rusas cerca de su espacio aéreo y el mar Negro. La cifra casi quintuplica las operaciones realizadas durante el ejercicio anterior.",
-   "porQue": "El mar Negro sigue siendo el punto más caliente de roce inadvertido o intencionado entre fuerzas de Moscú y la OTAN.",
+   "id": "e4dcff045f2b",
+   "titulo": "Los universitarios parten como favoritos en las presidenciales de Serbia",
+   "resumen": "El movimiento estudiantil lidera las encuestas para los comicios presidenciales de este domingo en Serbia. Una victoria consolidaría el cambio político en los Balcanes tras el avance en las parlamentarias.",
+   "porQue": "Redibuja el mapa político en una región clave de influencia europea y rusa.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "otan",
-    "rumania",
-    "drones",
-    "rusia"
+    "serbia",
+    "balcanes",
+    "elecciones"
    ],
    "importancia": 6,
    "fuente": "El País",
@@ -387,180 +140,267 @@
     "El País",
     "El País Internacional"
    ],
-   "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
-   "fecha": "2026-12-26T04:30:00.000Z",
+   "url": "https://elpais.com/internacional/2026-12-27/la-lista-estudiantil-parte-como-favorita-en-las-elecciones-presidenciales-de-serbia.html",
+   "fecha": "2026-12-27T04:45:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "8e2f197d074a",
-   "titulo": "Una milicia proiraní en Irak reivindica un ataque contra Kuwait",
-   "resumen": "El grupo armado Kataeb Hezbolá se atribuyó la autoría de un ataque armado contra objetivos en Kuwait, afirmando que se trata de una represalia contra incursiones militares de Estados Unidos en territorio iraquí. Las autoridades kuwaitíes evalúan medidas de refuerzo fronterizo.",
-   "porQue": "Eleva el riesgo de extensión del conflicto regional de Oriente Próximo a los Estados del Consejo de Cooperación del Golfo.",
-   "pilar": "geopolitica",
+   "id": "916f00783cfa",
+   "titulo": "La inflación se modera en 2027 pero la vivienda seguirá encareciéndose",
+   "resumen": "El nuevo año traerá subidas en pensiones y salarios mínimos en España, pero también incrementos en peajes, energía y cuotas sociales. La vivienda mantiene su tendencia al alza en los precios.",
+   "porQue": "Impacta directamente en el poder adquisitivo de los ciudadanos y en la economía doméstica española.",
+   "pilar": "economia",
    "etiquetas": [
-    "kuwait",
-    "irak",
-    "iran",
-    "oriente proximo"
-   ],
-   "importancia": 6,
-   "fuente": "DW Español",
-   "fuentes": [
-    "DW Español"
-   ],
-   "url": "https://www.dw.com/es/grupo-armado-iraquí-proiraní-reivindica-ataque-contra-kuwait/a-80296627?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-26T01:55:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "4fff7acac3ad",
-   "titulo": "Nuevos bombardeos de Israel destruyen zonas residenciales en Gaza",
-   "resumen": "Ataques aéreos del ejército israelí impactaron en tres localidades de la Franja de Gaza derribando varios edificios de viviendas tras emitir órdenes de evacuación urgente. Los equipos de rescate informaron de decenas de víctimas entre los escombros.",
-   "porQue": "Prosigue la devastación sistemática del enclave palestino sin que fructifiquen los llamamientos internacionales al alto el fuego.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "gaza",
-    "israel",
-    "palestina",
-    "conflicto"
+    "inflacion",
+    "vivienda",
+    "economia",
+    "espana"
    ],
    "importancia": 7,
-   "fuente": "France 24 ES",
+   "fuente": "Cinco Días",
    "fuentes": [
-    "France 24 ES"
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades",
-   "fecha": "2026-12-26T01:34:51.000Z",
+   "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+   "fecha": "2026-12-26T15:19:50.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "50e1ad26ed45",
-   "titulo": "Irán declara 'organización terrorista' a la Armada de Australia",
-   "resumen": "El Gobierno de Teherán declaró oficialmente a la Marina Real Australiana como organización terrorista en respuesta a la designación previa de la Guardia Revolucionaria por parte de Camberra. La medida intensifica la batalla de sanciones diplomáticas entre países occidentales e Irán.",
-   "porQue": "Aumenta la tensión operativa para la navegación de buques aliados en corredores marítimos de Oriente Medio.",
-   "pilar": "geopolitica",
+   "id": "25dfca5ac0b6",
+   "titulo": "La española Megasa compra la acería alemana Stahlwerk Thüringen por 550 millones",
+   "resumen": "La sociedad de la familia Freire ha tomado el control de la planta industrial germana que hasta ahora operaba la brasileña CSN. La operación asciende a 550 millones de euros.",
+   "porQue": "Refuerza la posición del capital industrial español en el sector siderúrgico europeo.",
+   "pilar": "economia",
    "etiquetas": [
-    "iran",
-    "australia",
-    "defensa",
-    "diplomacia"
+    "megasa",
+    "alemania",
+    "industria",
+    "fusiones"
    ],
-   "importancia": 5,
-   "fuente": "The Guardian World",
+   "importancia": 6,
+   "fuente": "Cinco Días",
    "fuentes": [
-    "The Guardian World"
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-   "fecha": "2026-12-26T02:14:08.000Z",
+   "url": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+   "fecha": "2026-12-26T11:26:25.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "95a6ef938012",
-   "titulo": "Un temporal invernal deja a miles sin luz y caos aéreo en EE. UU.",
-   "resumen": "Una severa borrasca invernal que barrió el centro y noreste de Estados Unidos durante el día de Navidad obligó a cancelar más de 400 vuelos y demorar otros 2.700. Cientos de miles de usuarios sufrieron cortes prolongados en la red de suministro eléctrico.",
-   "porQue": "Evidencia la fragilidad de las redes eléctricas estadounidenses ante fenómenos climáticos de frío polar súbito.",
+   "id": "c4a669598b04",
+   "titulo": "Al menos 20 muertos en Nigeria tras una estampida en un reparto de alimentos",
+   "resumen": "Una avalancha humana provocada por el colapso de una puerta durante un evento navideño en Nigeria ha dejado una veintena de fallecidos. El suceso ocurre un día después de otra tragedia similar en el país.",
+   "porQue": "Pone de relieve la gravedad de las crisis humanitarias y de seguridad en zonas vulnerables de África.",
    "pilar": "global",
    "etiquetas": [
-    "clima",
-    "eeuu",
-    "temporal",
-    "transporte"
+    "nigeria",
+    "crisis humanitaria",
+    "africa"
    ],
-   "importancia": 5,
-   "fuente": "BBC Ciencia y Medio Ambiente",
+   "importancia": 7,
+   "fuente": "20minutos",
    "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
+    "20minutos",
+    "DW Español"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-25T21:15:05.000Z",
+   "url": "https://www.20minutos.es/internacional/menos-20-muertos-nigeria-por-una-nueva-estampida-un-reparto-navideno-alimentos_7077970_0.html",
+   "fecha": "2026-12-26T21:18:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "f8ff97e1807b",
-   "titulo": "Al menos 14 ancianos mueren en el incendio de una residencia en el sur de Brasil",
-   "resumen": "Un incendio en un centro geriátrico del estado de Santa Catarina ha causado la muerte de al menos 14 residentes. Los servicios de emergencia lograron evacuar a varios supervivientes mientras se investigan el origen del fuego y las condiciones del edificio.",
-   "porQue": "Representa una de las peores tragedias recientes en instalaciones asistenciales en la región y reabre el debate sobre protocolos de seguridad.",
+   "id": "77a411f00231",
+   "titulo": "Varios muertos en una avalancha humana en un concierto en Camerún",
+   "resumen": "Una avalancha de público en los accesos al estadio de Yaoundé antes de un concierto del artista Tiakola ha provocado múltiples víctimas mortales, según han confirmado las autoridades locales.",
+   "porQue": "Evidencia los graves fallos de seguridad y control de masas en eventos multitudinarios en el continente africano.",
    "pilar": "global",
    "etiquetas": [
-    "brasil",
-    "latinoamérica",
+    "camerun",
+    "africa",
     "seguridad"
    ],
    "importancia": 6,
    "fuente": "BBC World",
    "fuentes": [
-    "BBC World",
-    "Al Jazeera",
-    "The Guardian World"
+    "BBC World"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-26T07:30:35.000Z",
-   "ultimaHora": false,
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-27T05:20:03.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "1a232acaebe3",
-   "titulo": "La primera huelga nacional de repartidores convoca a 27.000 asalariados",
-   "resumen": "El sindicato CC OO lideró el 25 de diciembre el primer paro estatal de 'riders' y repartidores a domicilio para exigir mejoras salariales y laborales para 27.000 trabajadores. La protesta reflejó divisiones sindicales al no sumarse UGT ni otras centrales del sector.",
-   "porQue": "Mide el pulso de la organización laboral en la economía de plataformas tras la implantación de la Ley Rider en España.",
-   "pilar": "economia",
-   "etiquetas": [
-    "riders",
-    "huelga",
-    "espana",
-    "empleo"
-   ],
-   "importancia": 5,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
-   "fecha": "2026-12-25T04:45:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a54549fd70b9",
-   "titulo": "El fundador de Konecta retoma la firma tras una quita de 1.150 millones",
-   "resumen": "José María Pacheco recuperó el control de la multinacional de contact centers Konecta tras pactar con los acreedores una quita completa de su deuda financiera de 1.150 millones de euros. Pacheco vuelve a liderar el capital ocho años después de haber vendido el grupo a ICG.",
-   "porQue": "Supone una de las mayores reestructuraciones de deuda corporativa privada en España en los últimos ejercicios.",
-   "pilar": "economia",
-   "etiquetas": [
-    "empresas",
-    "deuda",
-    "espana",
-    "reestructuracion"
-   ],
-   "importancia": 5,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
-   "fecha": "2026-12-25T10:17:37.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "0a6edbc152e5",
-   "titulo": "Rusia prepara una tasa a las descargas de datos del extranjero",
-   "resumen": "El Kremlin prepara un nuevo gravamen sobre la descarga de datos desde servidores extranjeros para encarecer el uso de redes VPN y dificultar el acceso a contenidos censurados. Además, las autoridades de Moscú han prohibido la publicidad en plataformas vetadas en el país.",
-   "porQue": "Transforma el control de internet en una barrera financiera directa para asfixiar la disidencia informativa dentro de Rusia.",
+   "id": "3d19148531a6",
+   "titulo": "Bancos y autoridades financieras en alerta ante el aumento de ciberataques",
+   "resumen": "El Banco de España, la CNMV y el BCE siguen de cerca la creciente oleada de intrusiones informáticas que afecta a empresas e infraestructuras críticas en las últimas semanas.",
+   "porQue": "Pone en riesgo la estabilidad del sistema financiero y la seguridad digital de los servicios esenciales.",
    "pilar": "tecnologia",
    "etiquetas": [
+    "ciberseguridad",
+    "bancos",
+    "bce",
+    "espana"
+   ],
+   "importancia": 8,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html",
+   "fecha": "2026-12-27T05:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": "Empresas como Ikea, Iberia o gigantes logísticos han sufrido ataques recientes en una campaña que mantiene en alerta a las autoridades."
+  },
+  {
+   "id": "daa2eb3430be",
+   "titulo": "El sector de las baterías se juega un año clave ante el auge de las renovables",
+   "resumen": "Las más de 5.400 GWh de energía limpia desaprovechadas en España exigen un despliegue urgente de almacenamiento. El riesgo de que un único operador acapare el negocio centra las subastas de 2027.",
+   "porQue": "Condiciona la viabilidad de la transición energética y el aprovechamiento real de las energías renovables.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "renovables",
+    "baterias",
+    "energia",
+    "espana"
+   ],
+   "importancia": 7,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/invertia/empresas/energia/20261227/sector-baterias-juega-riesgo-grandes-energeticas-queden-negocio/1003744506371_0.html",
+   "fecha": "2026-12-27T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "ec68456b1597",
+   "titulo": "Chips, IA y espacio destronan al petróleo como nuevos gigantes bursátiles",
+   "resumen": "Las salidas a bolsa de compañías como SpaceX y Anthropic han superado los récords históricos de valoración de Saudi Aramco. Los mercados aguardan con gran expectación la OPV de OpenAI prevista para 2027.",
+   "porQue": "Marca un cambio de paradigma histórico en los mercados financieros globales hacia la tecnología avanzada.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "bolsa",
+    "ia",
+    "spacex",
+    "openai"
+   ],
+   "importancia": 8,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/invertia/mercados/20261227/chips-ia-espacio-destronan-petroleo-bolsa-spacex-anthropic-marcan-rumbo-mega-opv/1003744496264_0.html",
+   "fecha": "2026-12-27T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "a2200b6d0119",
+   "titulo": "Los choques fronterizos en Sudán avivan el temor a un conflicto regional",
+   "resumen": "Los enfrentamientos en la frontera oriental de Sudán aumentan el riesgo de que la guerra civil arrastre a Etiopía y a otras potencias regionales a una confrontación abierta.",
+   "porQue": "Amenaza con desestabilizar por completo el Cuerno de África con una crisis humanitaria de proporciones incalculables.",
+   "pilar": "global",
+   "etiquetas": [
+    "sudan",
+    "etiopia",
+    "africa",
+    "conflicto"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "fecha": "2026-12-27T02:30:37.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "2ca3033d97a6",
+   "titulo": "Polonia investiga la caída de un posible dron ruso en su territorio",
+   "resumen": "Las autoridades polacas han informado sobre el impacto de un aparato aéreo, presumiblemente un dron ruso, en una zona agrícola alejada de núcleos urbanos, elevando la tensión en el flanco este de la OTAN.",
+   "porQue": "Involucra directamente a un país de la OTAN en incidentes militares vinculados a la guerra en Ucrania.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "polonia",
     "rusia",
-    "censura",
-    "internet",
-    "vpn"
+    "otan",
+    "ucrania"
+   ],
+   "importancia": 7,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/polonia-afirma-que-un-posible-dron-ruso-se-estrelló-en-su-territorio/a-80299516?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-27T01:39:00.000Z",
+   "ultimaHora": false,
+   "reaccion": "Se suma a las reiteradas denuncias de violación del espacio aéreo en el Báltico y Europa del Este por parte de Moscú."
+  },
+  {
+   "id": "3720c2a34482",
+   "titulo": "Al menos 17 muertos por fuertes lluvias y deslaves en el norte de Ecuador",
+   "resumen": "Un deslizamiento de tierra provocado por las precipitaciones torrenciales en la provincia de Esmeraldas ha causado una nueva catástrofe en Ecuador, agravada por los efectos del fenómeno de El Niño.",
+   "porQue": "Muestra el impacto devastador de los fenómenos meteorológicos extremos asociados al cambio climático en América Latina.",
+   "pilar": "global",
+   "etiquetas": [
+    "ecuador",
+    "clima",
+    "lluvias",
+    "desastres"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-en-im%C3%A1genes-muerte-y-devastaci%C3%B3n-por-las-lluvias-en-esmeraldas-norte-de-ecuador",
+   "fecha": "2026-12-27T01:06:39.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "a4d0238bf4ac",
+   "titulo": "Cambio de perfil en la compra de vivienda extranjera en España",
+   "resumen": "Los ciudadanos británicos y alemanes dejan hueco a nuevos compradores internacionales. Marroquíes, holandeses, rumanos, italianos y polacos ganan peso en el mercado inmobiliario español.",
+   "porQue": "Refleja la evolución demográfica y económica de la demanda residencial en España.",
+   "pilar": "economia",
+   "etiquetas": [
+    "vivienda",
+    "inmobiliario",
+    "espana",
+    "inmigracion"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
+   "fecha": "2026-12-27T04:45:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "ea74b383d8a0",
+   "titulo": "Naturgy se prepara para una gran operación en el mapa energético europeo",
+   "resumen": "La energética española busca posicionarse como protagonista ante una inminente reordenación y consolidación del sector en el continente europeo.",
+   "porQue": "Puede transformar profundamente el panorama energético de las grandes corporaciones en España y Europa.",
+   "pilar": "economia",
+   "etiquetas": [
+    "naturgy",
+    "energia",
+    "mercados",
+    "europa"
    ],
    "importancia": 6,
    "fuente": "Cinco Días",
@@ -568,95 +408,118 @@
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://elpais.com/economia/negocios/2026-12-26/el-kremlin-amplia-su-censura-en-internet-con-un-nuevo-enfoque-atacar-el-bolsillo-de-los-rusos.html",
-   "fecha": "2026-12-26T04:30:00.000Z",
+   "url": "https://cincodias.elpais.com/opinion/2026-12-27/las-claves-naturgy-quiere-ser-protagonista-del-nuevo-mapa-energetico.html",
+   "fecha": "2026-12-27T04:40:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "aeadd88820aa",
-   "titulo": "La Audiencia Nacional avala las cartas de perdón de presos de ETA",
-   "resumen": "Un tribunal de la Audiencia Nacional ratificó la libertad condicional de la reclusa de ETA Ana Belén Egues al estimar válidas sus cartas de perdón como prueba veraz de reinserción social. La Sala descartó que las misivas redactadas respondieran únicamente a un cálculo de conveniencia penitenciaria.",
-   "porQue": "Fija criterio judicial para la concesión de beneficios penitenciarios a miembros de la extinta banda que cumplen condena.",
+   "id": "5b99f24ba98b",
+   "titulo": "Vox frena las prisas del PP para cerrar un pacto de gobierno",
+   "resumen": "El Partido Popular buscaba llegar con un nuevo acuerdo y estabilidad al Consejo Europeo de enero, pero Vox rechaza fijar plazos y mantiene la incógnita sobre su entrada en el Ejecutivo.",
+   "porQue": "Condiciona la estabilidad política y la gobernabilidad a nivel nacional e institucional en España.",
    "pilar": "ultima",
    "etiquetas": [
-    "justicia",
-    "espana",
-    "eta",
-    "tribunales"
-   ],
-   "importancia": 5,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España"
-   ],
-   "url": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html",
-   "fecha": "2026-12-26T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "0893c5acc2cb",
-   "titulo": "EH Bildu busca liderar un frente soberanista común contra PP y Vox",
-   "resumen": "La formación abertzale capitaliza sus avances parlamentarios y ha convocado a fuerzas soberanistas el próximo 10 de enero en Gernika. El encuentro persigue marcar una estrategia compartida ante la ofensiva judicial y política de la derecha en Madrid.",
-   "porQue": "Marca las relaciones entre los socios territoriales que sustentan la gobernabilidad en el Congreso de los Diputados.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "politica",
-    "espana",
-    "bildu",
-    "congreso"
-   ],
-   "importancia": 5,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País España"
-   ],
-   "url": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
-   "fecha": "2026-12-26T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "996c560cf7c0",
-   "titulo": "Adelante Andalucía toma posesión de sus escaños en el Congreso",
-   "resumen": "Los cuatro diputados de Adelante Andalucía han completado sus trámites para constituirse como nuevo grupo en la Cámara Baja española. Su portavoz afirmó que centrarán su labor parlamentaria en fiscalizar los problemas de vivienda y servicios públicos del sur peninsular.",
-   "porQue": "Introduce una nueva fuerza andalucista de izquierdas en la aritmética parlamentaria estatal.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "congreso",
-    "andalucia",
-    "politica",
+    "pp",
+    "vox",
+    "gobierno",
     "espana"
    ],
-   "importancia": 4,
+   "importancia": 6,
    "fuente": "El País",
    "fuentes": [
     "El País",
     "El País España"
    ],
-   "url": "https://elpais.com/espana/2026-12-26/adelante-andalucia-se-estrena-en-el-congreso-recoger-actas-pillar-sitio-dejar-huella.html",
-   "fecha": "2026-12-26T04:30:01.000Z",
+   "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
+   "fecha": "2026-12-27T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "19ddb6c447eb",
+   "titulo": "El Congreso de EE UU obliga a desclasificar documentos del caso Epstein",
+   "resumen": "Los legisladores han revertido el veto del presidente para forzar la liberación de dos millones de páginas pendientes sobre las actividades del financiero pedófilo, abriendo un nuevo frente para la Casa Blanca.",
+   "porQue": "Afecta a la transparencia institucional y a la credibilidad política del entorno de Donald Trump al cierre de su mandato.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "trump",
+    "congreso"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/us/2026-12-27/el-fantasma-de-epstein-persigue-a-trump-hasta-el-final-de-su-mandato.html",
+   "fecha": "2026-12-27T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "49402b8757af",
+   "titulo": "Illa reivindica el autogobierno catalán y tiende la mano al acuerdo",
+   "resumen": "El presidente de la Generalitat ha abogado por reforzar las competencias propias de Cataluña, centrando el mandato en la convivencia, la lengua y la estabilidad institucional.",
+   "porQue": "Marca la pauta política institucional en Cataluña y su relación con el marco autonómico.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "catalunya",
+    "salvador illa",
+    "generalitat",
+    "politica"
+   ],
+   "importancia": 6,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press",
+    "20minutos"
+   ],
+   "url": "https://www.europapress.es/catalunya/noticia-illa-reivindica-autogobierno-tiende-mano-acordar-aquello-sea-bueno-catalunya-20261226210645.html",
+   "fecha": "2026-12-26T21:41:45.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "6b60508d8e81",
+   "titulo": "Advertencias de inundación en el Reino Unido tras una Navidad con récord de calor",
+   "resumen": "La Oficina Meteorológica británica ha emitido alertas por fuertes lluvias y crecidas de ríos tras registrarse una de las jornadas navideñas más cálidas de la historia reciente del país.",
+   "porQue": "Ilustra las anomalías térmicas y meteorológicas derivadas de la crisis climática en Europa.",
+   "pilar": "global",
+   "etiquetas": [
+    "reino unido",
+    "clima",
+    "inundaciones",
+    "temperaturas"
+   ],
+   "importancia": 6,
+   "fuente": "The Guardian Clima",
+   "fuentes": [
+    "The Guardian Clima",
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+   "fecha": "2026-12-26T16:50:08.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "6655e4f8fc73",
-   "titulo": "El precio del aceite de oliva se hunde en origen pese a retirar oferta",
-   "resumen": "Las cotizaciones del aceite de oliva virgen extra han continuado cayendo en origen en el campo español pese a que el Ministerio de Agricultura autorizó drenar existencias al mercado. Los productores pequeños advierten de que venden por debajo de los costes de recolección.",
-   "porQue": "Presagia un alivio en los precios de la cesta de la compra de las familias, pero tensiona la solvencia del campo andaluz.",
+   "titulo": "Desplome del precio del aceite de oliva en origen pese a las medidas de retirada",
+   "resumen": "La autorización ministerial para drenar oferta del mercado no ha frenado la caída de precios, dejando a miles de pequeños productores españoles en una situación muy delicada.",
+   "porQue": "Afecta directamente al sector primario y a la rentabilidad del campo en España.",
    "pilar": "economia",
    "etiquetas": [
+    "aceite de oliva",
     "agricultura",
-    "espana",
-    "aceite",
-    "inflacion"
+    "economia",
+    "espana"
    ],
-   "importancia": 5,
-   "fuente": "El País Economía",
+   "importancia": 6,
+   "fuente": "Cinco Días",
    "fuentes": [
+    "Cinco Días",
     "El País Economía"
    ],
    "url": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
@@ -665,603 +528,133 @@
    "reaccion": ""
   },
   {
-   "id": "7e30958e060e",
-   "titulo": "La mitad de las empresas prevé más ventas en 2027 pese al parón",
-   "resumen": "La última encuesta del Banco de España refleja que el 50% de las compañías nacionales confía en aumentar su facturación el próximo año, aunque alertan de un estancamiento en la contratación de personal. El precio de la energía y la inestabilidad política figuran como los mayores temores.",
-   "porQue": "Apunta a una resistencia de los ingresos corporativos españoles acompañada de cautela en la creación de nuevos empleos.",
+   "id": "be95271435fd",
+   "titulo": "Miles de menores migrantes aguardan en Ceuta y Canarias su traslado",
+   "resumen": "Unos 6.000 menores se encuentran a la espera de ser reubicados mientras PP y Vox controlan las mayorías que pueden tumbar el reparto obligatorio entre comunidades autónomas.",
+   "porQue": "Plantea un desafío humanitario y político de primer orden sobre la gestión de la inmigración en España.",
+   "pilar": "global",
+   "etiquetas": [
+    "inmigracion",
+    "menores",
+    "canarias",
+    "ceuta"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/politica/20261227/11717250/6000-menores-esperan-ceuta-canarias-traslados-peninsula.html",
+   "fecha": "2026-12-27T05:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c845f0b481e7",
+   "titulo": "Solaria cae un 21% en bolsa a pesar de la mejora en sus previsiones de beneficios",
+   "resumen": "Los analistas han elevado sustancialmente las estimaciones de ganancias para la compañía fotovoltaica, pero los inversores continúan penalizando sus títulos en el parqué.",
+   "porQue": "Refleja las dudas y la volatilidad que atraviesa el sector de las energías renovables en los mercados financieros.",
+   "pilar": "economia",
+   "etiquetas": [
+    "solaria",
+    "bolsa",
+    "renovables",
+    "energia"
+   ],
+   "importancia": 5,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-27/los-tres-valores-del-ibex-que-caen-en-bolsa-pese-a-la-mejora-de-sus-perspectivas-de-beneficios.html",
+   "fecha": "2026-12-27T04:25:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b8dce99e2242",
+   "titulo": "Goiko frena su expansión y pide tregua a sus acreedores por una deuda de 15 millones",
+   "resumen": "La cadena de restauración ha presentado una hoja de ruta centrada en consolidar su negocio actual y rescatar al cliente antes de abrir nuevos locales o subir los precios de su carta.",
+   "porQue": "Ilustra las dificultades financieras y de gestión que afrontan las marcas de restauración ante la presión de los fondos.",
    "pilar": "emprendimiento",
    "etiquetas": [
-    "empresas",
-    "banco de espana",
-    "empleo",
-    "negocios"
+    "goiko",
+    "restauracion",
+    "deuda",
+    "startups"
    ],
    "importancia": 5,
    "fuente": "El Español Invertia",
    "fuentes": [
     "El Español Invertia"
    ],
-   "url": "https://www.elespanol.com/invertia/empresas/20261226/mitad-empresas-espanolas-espera-aumentar-ventas-ano-viene-pese-desaceleracion-economica/1003744506224_0.html",
-   "fecha": "2026-12-26T04:00:00.000Z",
+   "url": "https://www.elespanol.com/invertia/empresas/distribucion/20261227/goiko-planta-cara-fondo-sandton-pide-tiempo-pagar-deuda-millones/1003744504173_0.html",
+   "fecha": "2026-12-27T04:00:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "a77df3eb6f4e",
-   "titulo": "Bancos y neobancos compiten con las telecos vendiendo eSIM de viaje",
-   "resumen": "Entidades financieras como Revolut, Nickel, Santander, BBVA y N26 han comenzado a comercializar paquetes de datos móviles y eSIM internacionales para sus clientes que viajan al extranjero. Esta oferta complementaria busca rentabilizar la relación con usuarios móviles y arañar ingresos a las operadoras.",
-   "porQue": "Confirma la creciente convergencia entre servicios financieros digitales y telecomunicaciones en aplicaciones bancarias.",
+   "id": "af93217a7363",
+   "titulo": "AUMdrive cierra una ronda presemilla de 890.000 euros para predecir flujos en fondos",
+   "resumen": "La startup española ha levantado financiación liderada por Next Tier GVC Gaesco y prepara una ronda mayor de cerca de 6 millones para consolidar su tecnología analítica.",
+   "porQue": "Demuestra el dinamismo del ecosistema de tecnología financiera y captación de capital en el segmento B2B.",
    "pilar": "emprendimiento",
    "etiquetas": [
-    "fintech",
-    "telecomunicaciones",
-    "banca",
-    "viajes"
-   ],
-   "importancia": 4,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/invertia/empresas/banca/20261226/revolut-nickel-datos-moviles-viajar-extranjero-abren-paso-banca/1003744506243_0.html",
-   "fecha": "2026-12-26T04:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "bb861c8a0e20",
-   "titulo": "Citroën y Fiat resisten el empuje de las marcas chinas de eléctricos",
-   "resumen": "Citroën y Fiat se mantienen como las dos únicas firmas automotrices europeas que han ganado cuota de mercado en 2026 gracias a sus vehículos de bajo coste con la plataforma Smart Car. No obstante, fabricantes asiáticos como BYD y MG continúan superándolas en volumen neto de matriculaciones.",
-   "porQue": "Señala que los modelos eléctricos de gama de entrada son la única vía europea eficaz para frenar el sorpasso del motor chino.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "automovil",
-    "stellantis",
-    "vehiculo electrico",
-    "europa"
-   ],
-   "importancia": 5,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/motor/20261226/avance-chino-europa-no-frena-citroen-fiat-unicas-marcas-europeas-ganan-cuota-mercado/1003744505042_0.html",
-   "fecha": "2026-12-26T04:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "edb6029b3d6f",
-   "titulo": "La consultora española Nalba firma en México para crecer en Latam",
-   "resumen": "La consultora española especializada en tecnología para el sector financiero Nalba ha suscrito su primer gran contrato en México con uno de los mayores bancos del país. La empresa prevé que el mercado latinoamericano aporte un tercio de su negocio en los dos próximos años.",
-   "porQue": "Muestra la expansión exterior de las pymes y consultoras tecnológicas españolas en el sector de pagos y banca en América Latina.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "consultoria",
-    "fintech",
     "startups",
-    "mexico"
-   ],
-   "importancia": 4,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/invertia/disruptores-americas/20261226/nalba-desembarca-latinoamerica-firma-primer-proyecto-mayores-bancos-mexico/1003744499778_0.html",
-   "fecha": "2026-12-26T04:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "7a184277f253",
-   "titulo": "Hacer verde el desierto: lecciones de China, Libia y España",
-   "resumen": "Grandes iniciativas como la Muralla Verde de China, el trasvase de agua subterránea fósil en Libia o las reforestaciones históricas en la península ibérica demuestran las limitaciones ecológicas de intentar cultivar tierras secas. Los científicos alertan de que estas transformaciones consumen más recursos hídricos de los que generan.",
-   "porQue": "Advierte sobre las trampas climáticas de proyectos faraónicos que ignoran el equilibrio hídrico frente a la desertificación.",
-   "pilar": "global",
-   "etiquetas": [
-    "desertificacion",
-    "agua",
-    "medio ambiente",
-    "ciencia"
-   ],
-   "importancia": 5,
-   "fuente": "El País Clima",
-   "fuentes": [
-    "El País Clima",
-    "El País"
-   ],
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-26/el-arrakis-de-dune-no-es-solo-ficcion-tres-intentos-reales-de-hacer-verde-el-desierto.html",
-   "fecha": "2026-12-26T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "7051d7c7db96",
-   "titulo": "Un conector averiado frustra un paseo espacial en la estación orbital",
-   "resumen": "Dos astronautas de la Estación Espacial Internacional se vieron obligados a interrumpir una caminata de emergencia en Nochebuena tras no poder desconectar una tubería de amoníaco defectuosa. La bomba de refrigeración averiada obligará a reprogramar la misión en las próximas semanas.",
-   "porQue": "Subraya los riesgos operacionales y el envejecimiento de los sistemas auxiliares del complejo orbital internacional.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "espacio",
-    "nasa",
-    "iss",
-    "ciencia"
-   ],
-   "importancia": 5,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-24T20:54:43.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e83682b4ef24",
-   "titulo": "Una de cada cinco mujeres con discapacidad sufre violencia machista",
-   "resumen": "Un informe estatal revela que casi el 20% de las mujeres con discapacidad severa en España ha padecido agresiones físicas o sexuales por parte de parejas o exparejas. El estudio alerta de barreras adicionales para pedir ayuda y una elevada indefensión ante agresores de su entorno.",
-   "porQue": "Exige adaptar con urgencia los protocolos de protección y asistencia judicial a perfiles con especial grado de vulnerabilidad.",
-   "pilar": "global",
-   "etiquetas": [
-    "igualdad",
-    "espana",
-    "sociedad",
-    "discapacidad"
-   ],
-   "importancia": 5,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/sociedad/2026-12-26/las-mujeres-con-discapacidad-mas-expuestas-a-la-violencia-machista-el-ataque-siempre-era-a-mi-por-la-sordera.html",
-   "fecha": "2026-12-26T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "6977db7a4ba0",
-   "titulo": "Portugal abrirá en 2027 la licitación para renovar su flota de cazas",
-   "resumen": "El Gobierno de Lisboa planea convocar en 2027 el concurso de sustitución de su aviación militar con ofertas sobre la mesa de Lockheed Martin con el F-35, Saab con el Gripen, Dassault con el Rafale y el consorcio Eurofighter. Washington presiona activamente para que Portugal se decante por tecnología estadounidense.",
-   "porQue": "Constituye un contrato multimillonario de defensa en la fachada atlántica europea en pleno rearme continental.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "defensa",
-    "portugal",
-    "otan",
-    "aviacion"
+    "fintech",
+    "inversion",
+    "espana"
    ],
    "importancia": 5,
    "fuente": "El Español Invertia",
    "fuentes": [
     "El Español Invertia"
    ],
-   "url": "https://www.elespanol.com/observatorio-defensa/20261226/pugna-nuevo-caza-portugal-eurofighter-saab-dassault-lockheed-martin-mueven-hilos/1003744503295_0.html",
-   "fecha": "2026-12-26T04:00:00.000Z",
+   "url": "https://www.elespanol.com/invertia/mis-finanzas/fondos-de-inversion/20261227/aumdrive-startup-predice-flujos-fondos-augura-state-street-mutua-guiaran-ventas-verano/1003744506777_0.html",
+   "fecha": "2026-12-27T04:00:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "c89fbb4aa13f",
-   "titulo": "Rusia reanuda los bombardeos sobre Ucrania tras expirar la tregua navideña",
-   "resumen": "Las fuerzas rusas han lanzado una nueva oleada de misiles y drones contra diversas ciudades ucranianas, incluidas Kiev, Odesa y Zaporiyia, nada más vencer la tregua de 48 horas. En la capital ucraniana se reporta al menos un fallecido y 13 heridos tras el impacto en zonas residenciales e infraestructuras críticas. Las alarmas antiaéreas continúan activas en gran parte del país.",
-   "porQue": "El reinicio inmediato de los ataques evidencia el fracaso de cualquier distensión diplomática y agrava la crisis energética ucraniana en pleno invierno.",
+   "id": "09781ebd3ef4",
+   "titulo": "Violentas protestas en Israel contra el nuevo Gobierno y advertencias de seguridad",
+   "resumen": "Miles de personas se han manifestado en Tel Aviv en concentraciones que han derivado en graves altercados. La clase política ha alertado contra la polarización extrema y las amenazas a cargos electos.",
+   "porQue": "Muestra la profunda fractura social e institucional que atraviesa Israel bajo el nuevo mandato.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "ucrania",
-    "rusia",
-    "guerra"
-   ],
-   "importancia": 8,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-26T13:05:14.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ec64b96615ce",
-   "titulo": "Un ataque de Boko Haram causa la muerte de 56 soldados en Chad",
-   "resumen": "Milicianos yihadistas emboscaron a una patrulla del ejército chadiano en la región del lago Chad, cerca de la frontera con Níger, dejando 56 militares fallecidos y 145 heridos. Las fuerzas armadas aseguran haber abatido a unos 200 combatientes durante los combates.",
-   "porQue": "Evidencia el fuerte repunte de la insurgencia yihadista en la región del Sahel y la vulnerabilidad de las fuerzas de seguridad locales.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "chad",
-    "terrorismo",
-    "sahel",
-    "seguridad"
+    "israel",
+    "protestas",
+    "politica",
+    "oriente medio"
    ],
    "importancia": 7,
    "fuente": "The Guardian World",
    "fuentes": [
     "The Guardian World"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-   "fecha": "2026-12-26T07:15:27.000Z",
+   "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "fecha": "2026-12-27T01:52:53.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "bf870791dc54",
-   "titulo": "Las lluvias torrenciales en Ecuador dejan al menos 17 muertos y graves deslaves",
-   "resumen": "Al menos 17 personas han fallecido a causa de corrimientos de tierra e inundaciones provocados por el temporal en Ecuador. La catástrofe ha obligado además a paralizar por completo las operaciones en la principal refinería de petróleo del país.",
-   "porQue": "Agrava la crisis humanitaria y económica en la región andina tras semanas de devastación climática extrema.",
-   "pilar": "global",
+   "id": "6ca8c53b90fe",
+   "titulo": "Serbia acude a las urnas en unas elecciones presidenciales marcadas por la tragedia industrial",
+   "resumen": "Más de seis millones de serbios están convocados a votar en unos comicios ensombrecidos por una reciente explosión en una fábrica de armas que costó la vida a 20 personas.",
+   "porQue": "Define el rumbo democrático de los Balcanes occidentales en un clima de alta tensión social.",
+   "pilar": "ultima",
    "etiquetas": [
-    "ecuador",
-    "clima",
-    "inundaciones",
-    "desastres"
-   ],
-   "importancia": 7,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-   "fecha": "2026-12-26T07:27:33.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "6fe94347cb0f",
-   "titulo": "Iberia e Ikea confirman ciberataques que comprometen datos de sus clientes",
-   "resumen": "Ambas multinacionales han admitido sendos incidentes de seguridad en España que han expuesto datos personales durante la campaña comercial de Navidad. Los expertos de ciberseguridad alertan sobre un posible incremento de fraudes y estafas dirigidas a los usuarios afectados.",
-   "porQue": "Afecta de forma directa a miles de usuarios en España en días clave de desplazamientos y compras festivas.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ciberseguridad",
-    "españa",
-    "iberia",
-    "privacidad"
+    "serbia",
+    "elecciones",
+    "balcanes"
    ],
    "importancia": 6,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
-   "fecha": "2026-12-26T07:33:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8e1a9a04a147",
-   "titulo": "Un tercer petrolero se incendia tras chocar con una mina en el estrecho de Ormuz",
-   "resumen": "Un buque cisterna se ha incendiado en aguas del estrecho de Ormuz tras impactar contra una mina marítima en una zona restringida, según ha informado la Armada iraní. Se trata del tercer incidente similar en pocos días en una de las rutas marítimas más transitadas del mundo. Varios remolcadores y equipos de emergencia han sido movilizados para contener el fuego y asistir a la tripulación.",
-   "porQue": "La colocación de minas en este paso marítimo estratégico amenaza directamente el suministro mundial de petróleo y eleva el riesgo de una grave escalada bélica regional.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "petróleo",
-    "oriente medio",
-    "estrecho de ormuz",
-    "seguridad"
-   ],
-   "importancia": 8,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press"
-   ],
-   "url": "https://www.europapress.es/internacional/noticia-tercer-petrolero-incendia-impactar-contra-mina-maritima-estrecho-ormuz-20261226111307.html",
-   "fecha": "2026-12-26T10:13:07.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "02b0abab86fa",
-   "titulo": "Boko Haram mata a 56 militares en un ataque coordinado en Chad",
-   "resumen": "Al menos 56 soldados del ejército de Chad murieron y otros 145 resultaron heridos tras una emboscada de milicianos de Boko Haram cerca de la frontera con Níger. Las autoridades militares chadianas informaron haber abatido a 200 atacantes durante los combates posteriores.",
-   "porQue": "Supone uno de los peores reveses militares para Yamena y confirma el avance de la insurgencia armada en la cuenca del lago Chad.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "chad",
-    "boko haram",
-    "sahel",
-    "terrorismo"
-   ],
-   "importancia": 7,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/internacional/20261226/11717105/boko-haram-mata-soldados-chad.html",
-   "fecha": "2026-12-26T09:27:17.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "dc260f6d60f3",
-   "titulo": "Sudán califica de \"declaración de guerra\" la supuesta agresión militar de Etiopía",
-   "resumen": "El Gobierno sudanés denunció incursiones transfronterizas etíopes en apoyo de las Fuerzas de Apoyo Rápido (RSF) y las catalogó de acto bélico abierto. El Ejecutivo de Adís Abeba desmintió cualquier implicación oficial y reclamó un alto el fuego inmediato en la frontera.",
-   "porQue": "Eleva el riesgo de que la guerra interna de Sudán degenere en un choque armado directo entre estados del Cuerno de África.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "sudán",
-    "etiopía",
-    "conflicto",
-    "áfrica"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-   "fecha": "2026-12-26T07:55:15.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "ece23823543e",
-   "titulo": "Fuertes lluvias e inundaciones en Ecuador dejan al menos 17 muertos",
-   "resumen": "Intensas precipitaciones provocaron riadas y deslizamientos de tierra en varios puntos de Ecuador, dejando un saldo de 17 fallecidos. El temporal forzó también la detención preventiva de las operaciones en la mayor refinería de petróleo del país.",
-   "porQue": "Combina una tragedia humanitaria por desastre natural con la interrupción crítica del suministro de hidrocarburos nacional.",
-   "pilar": "global",
-   "etiquetas": [
-    "ecuador",
-    "inundaciones",
-    "clima",
-    "desastres"
-   ],
-   "importancia": 6,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/internacional/20261226/11717072/fuertes-lluvias-ecuador-dejan-17-muertos.html",
-   "fecha": "2026-12-26T08:29:55.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "aa620a757e2a",
-   "titulo": "La OMS pide datos urgentes ante nuevos casos del coronavirus MERS en China",
-   "resumen": "La Organización Mundial de la Salud ha instado a la comunidad internacional a compartir información epidemiológica tras detectarse nuevos contagios del síndrome respiratorio de Oriente Medio (MERS) en territorio chino. Los casos ya han provocado al menos una víctima mortal sin que por ahora se haya identificado una cadena de transmisión clara. Las autoridades sanitarias chinas investigan el origen del reservorio animal o contagio.",
-   "porQue": "El MERS presenta una tasa de letalidad cercana al 35%, por lo que cualquier rebrote sin nexo epidemiológico evidente despierta alertas globales de bioseguridad.",
-   "pilar": "global",
-   "etiquetas": [
-    "salud",
-    "china",
-    "oms",
-    "pandemias"
-   ],
-   "importancia": 8,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/internacional/oms-urge-los-paises-compartir-informacion-sobre-coronavirus-mers-tras-resurgir-con-nuevos-casos-china_7077887_0.html",
-   "fecha": "2026-12-26T12:39:57.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "cc452220385a",
-   "titulo": "Irak refuerza la seguridad ante las amenazas de milicias a la embajada de EE. UU.",
-   "resumen": "El Ministerio del Interior iraquí ha ordenado un despliegue de emergencia en Bagdad tras las advertencias del grupo proiraní Kataib Hezbolá, que ha instado a los ciudadanos a mantenerse lejos de la legación estadounidense. Unidades blindadas de las fuerzas especiales han acordonado los accesos a la Zona Verde para prevenir asaltos o bombardeos. La embajada norteamericana permanece en máxima alerta.",
-   "porQue": "Un ataque coordinado de milicias aliadas de Irán contra instalaciones estadounidenses podría desatar represalias militares directas y desestabilizar Irak.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "irak",
-    "eeuu",
-    "oriente medio",
-    "seguridad"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-   "fecha": "2026-12-26T12:38:46.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "dfb296adb362",
-   "titulo": "Al menos 17 muertos en Ecuador por intensas lluvias vinculadas a El Niño",
-   "resumen": "Las precipitaciones torrenciales han provocado inundaciones repentinas y deslizamientos de tierra en la provincia de Esmeraldas, en el norte de Ecuador, causando al menos 17 fallecidos y centenares de damnificados. Los servicios de socorro buscan a decenas de desaparecidos bajo el lodo mientras colapsan puentes y vías de comunicación. Los meteorólogos atribuyen la agresividad del temporal al episodio extraordinario de El Niño.",
-   "porQue": "Demuestra la vulnerabilidad de las infraestructuras andinas ante eventos meteorológicos extremos intensificados por la crisis climática en la región.",
-   "pilar": "global",
-   "etiquetas": [
-    "ecuador",
-    "el niño",
-    "clima",
-    "catástrofes"
-   ],
-   "importancia": 7,
-   "fuente": "BBC Mundo",
-   "fuentes": [
-    "BBC Mundo"
-   ],
-   "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-26T12:06:51.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b09d9e1e312d",
-   "titulo": "Un petrolero se incendia en el estrecho de Ormuz tras chocar con una mina naval",
-   "resumen": "La Marina iraní informó del incendio de un buque petrolero tras impactar contra una mina en el estrecho de Ormuz. Equipos de rescate acudieron a la zona para contener las llamas y evitar un vertido mayor. El incidente afecta al paso marítimo más crítico para el comercio global de crudo.",
-   "porQue": "Cualquier amenaza al tráfico en Ormuz eleva el riesgo de confrontación bélica e impacta directamente en los precios mundiales de la energía.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "petróleo",
-    "irán",
-    "oriente próximo",
-    "estrecho de ormuz"
-   ],
-   "importancia": 8,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "fecha": "2026-12-26T16:55:29.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f66c5749b14a",
-   "titulo": "Polonia y Finlandia denuncian nuevas violaciones de su espacio aéreo por parte de Rusia",
-   "resumen": "Polonia ha afirmado que un dron ruso violó su espacio aéreo y cayó cerca de Hrubieszów, horas después de que cazas polacos interceptaran un avión militar en el Báltico. Por su parte, Finlandia ha reportado otro incidente con un misil y asegura que no descarta ningún escenario.",
-   "porQue": "Aumenta la preocupación internacional ante el riesgo real de que la guerra en Ucrania se expanda hacia territorio de la OTAN.",
-   "pilar": "global",
-   "etiquetas": [
-    "rusia",
-    "polonia",
-    "finlandia",
-    "otans"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
-   "fecha": "2026-12-26T21:02:56.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "1465074952d8",
-   "titulo": "Nuevos ataques rusos dejan sin calefacción a miles de edificios en Kiev",
-   "resumen": "Moscú reanudó los ataques con misiles y drones contra la capital ucraniana nada más expirar la tregua navideña, causando al menos un muerto. El impacto en infraestructuras básicas ha dejado sin suministro térmico a miles de bloques de viviendas en pleno invierno. Kiev advierte de que las fuerzas rusas preparan una ofensiva aérea masiva antes de fin de año.",
-   "porQue": "Agrava la crisis humanitaria de la población civil ucraniana al desmantelar la red de calefacción durante los meses más fríos.",
-   "pilar": "global",
-   "etiquetas": [
-    "ucrania",
-    "rusia",
-    "kiev",
-    "guerra"
-   ],
-   "importancia": 8,
    "fuente": "France 24 ES",
    "fuentes": [
     "France 24 ES"
    ],
-   "url": "https://www.france24.com/es/europa/20261226-ucrania-miles-de-edificios-sin-calefacci%C3%B3n-en-kiev-tras-la-reanudaci%C3%B3n-de-los-ataques-rusos",
-   "fecha": "2026-12-26T17:10:49.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "219f7678c64e",
-   "titulo": "Buques de guerra de EE. UU. frente a Cuba elevan la tensión en el Caribe",
-   "resumen": "El despliegue de navíos anfibios y operaciones militares estadounidenses cerca de las costas cubanas y de la bahía de Guantánamo ha disparado las alertas en La Habana. La movilización coincide con advertencias de congresistas en Washington que piden cautela ante una posible acción militar de la Administración Trump. La aviación civil ha tenido que ajustar rutas sobre el sur de Florida por maniobras especiales.",
-   "porQue": "Abre un foco de fricción militar directo entre Estados Unidos y Cuba con potencial de desestabilizar la región caribeña.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "cuba",
-    "caribe",
-    "defensa"
-   ],
-   "importancia": 7,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "fecha": "2026-12-26T17:15:53.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "81a4f828af89",
-   "titulo": "Israel asegura haber matado al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
-   "resumen": "El ejército israelí ha llevado a cabo un bombardeo en el Monte Líbano, cerca de Beirut, dirigido contra Bilal Abu Issa, identificado como el jefe militar o del Estado Mayor de Hezbolá. El ataque ha desencadenado protestas masivas y bloqueos en las carreteras hacia el aeropuerto de la capital libanesa.",
-   "porQue": "Supone la escalada más grave en el frente norte y el golpe de mayor entidad contra la milicia libanesa en el último año.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "israel",
-    "hezbolá",
-    "libano",
-    "medio-oriente"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
-   "fecha": "2026-12-26T22:39:30.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "c943083bcac3",
-   "titulo": "Un buque de guerra de EE.UU. se sitúa frente a las costas de Cuba en plena tensión",
-   "resumen": "El buque USS Hershel 'Woody' Williams ha sido avistado frente a las costas cubanas transportando helicópteros militares vinculados a operaciones recientes en la región. El presidente cubano, Miguel Díaz-Canel, ha advertido que 'no habrá rendición' ante posibles amenazas.",
-   "porQue": "Eleva drásticamente la tensión geopolítica en el Caribe y el riesgo de una confrontación militar directa entre Estados Unidos y Cuba.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "cuba",
-    "eeuu",
-    "caribe",
-    "tensiones"
-   ],
-   "importancia": 8,
-   "fuente": "BBC Mundo",
-   "fuentes": [
-    "BBC Mundo",
-    "France 24 ES"
-   ],
-   "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-26T22:44:01.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "02869d176882",
-   "titulo": "Protestas masivas en Tel Aviv contra el gobierno israelí con enfrentamientos policiales",
-   "resumen": "Cientos de partidarios del exprimer ministro Netanyahu se han manifestado en Tel Aviv al grito de 'hasta que caiga el Gobierno', rompiendo perímetros de seguridad y cortando una autopista principal. Los disturbios se saldaron con varios agentes heridos y cargas policiales con granadas aturdidoras.",
-   "porQue": "Refleja la profunda polarización y la extrema inestabilidad política interna que vive Israel en plena crisis de seguridad.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "israel",
-    "netanyahu",
-    "protestas",
-    "politica"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
-   "fecha": "2026-12-26T20:44:31.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "a0b85d93888d",
-   "titulo": "Al menos 20 muertos en Nigeria en una estampida durante un reparto navideño de alimentos",
-   "resumen": "Una nueva estampida mortal se ha producido en Nigeria durante un evento de la comunidad cristiana para la distribución de comida y regalos con motivo del Boxing Day. El suceso deja al menos 20 mujeres fallecidas tras registrarse otro incidente similar el día anterior.",
-   "porQue": "Pone de relieve la extrema vulnerabilidad alimentaria y la gravedad de las crisis humanitarias en el país africano.",
-   "pilar": "global",
-   "etiquetas": [
-    "nigeria",
-    "crisis-humanitaria",
-    "hambre",
-    "africa"
-   ],
-   "importancia": 7,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia",
-    "20minutos",
-    "DW Español"
-   ],
-   "url": "https://www.lavanguardia.com/internacional/20261226/11717255/20-muertos-nigeria-nueva-estampida-reparto-navideno-alimentos.html",
-   "fecha": "2026-12-26T21:18:00.000Z",
+   "url": "https://www.france24.com/es/video/20261227-serbia-vota-en-unas-presidenciales-marcadas-por-el-impulso-estudiantil",
+   "fecha": "2026-12-27T01:31:39.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

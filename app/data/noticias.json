@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-28T06:45:47.247Z",
- "actualizado": "2026-12-28T06:45:47.247Z",
+ "actualizado": "2026-12-28T11:17:17.890Z",
  "modo": "ia",
  "top3": [
   "e9f04a283e8a",
@@ -34,9 +34,9 @@
   },
   {
    "id": "5fb0a309ed8f",
-   "titulo": "Trump rechaza firmar el veto estricto a chips de IA pero permite su aprobación",
-   "resumen": "El presidente electo Donald Trump anunció que no rubricará el proyecto de ley que restringe fuertemente la exportación de chips de inteligencia artificial para no dañar los lazos con China, aunque dejará que entre en vigor sin su firma. La medida bipartidista busca salvaguardar la supremacía tecnológica frente a Pekín. El sector tecnológico sigue pendiente de cómo se aplicará el marco regulatorio definitivo.",
-   "porQue": "Modela el equilibrio comercial entre las dos superpotencias y condiciona el despliegue global de infraestructura avanzada de IA.",
+   "titulo": "Trump avanza que no firmará el proyecto de ley sobre restricciones de chips de IA",
+   "resumen": "Donald Trump ha anunciado que no firmará la ley que endurece los límites a la exportación de chips de inteligencia artificial a China. El mandatario argumenta que perjudicaría la relación con Pekín, aunque permitirá que la norma avance sin su rúbrica.",
+   "porQue": "Afecta directamente a la estrategia global de control tecnológico sobre la IA y a los gigantes de semiconductores estadounidenses.",
    "pilar": "tecnologia",
    "etiquetas": [
     "ia",
@@ -51,9 +51,9 @@
     "BBC Business"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-28T04:52:41.000Z",
-   "ultimaHora": false,
-   "reaccion": "La industria europea de semiconductores teme quedar atrapada en la guerra regulatoria, mientras los inversores vigilan si las excepciones ejecutivas aliviarán el negocio de los grandes fabricantes de chips."
+   "fecha": "2026-12-28T08:29:23.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
   },
   {
    "id": "2acc05a62bc1",
@@ -327,7 +327,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-28T03:10:33.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -774,6 +774,98 @@
    "url": "https://www.lavanguardia.com/deportes/20261228/11717672/cambio-historico-cuatro-trampolines-mujeres-vuelan.html",
    "fecha": "2026-12-28T05:00:00.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c668deaba0e0",
+   "titulo": "EE.UU. lanza un ataque de precisión contra instalaciones militares en La Habana",
+   "resumen": "El presidente Donald Trump ha confirmado un ataque militar estadounidense que destruyó una instalación militar y un astillero naval en la capital de Cuba. La acción, ejecutada con 32 bombas de precisión, ha dejado al menos un herido según las autoridades cubanas, que han calificado la ofensiva de atentado inaceptable.",
+   "porQue": "Representa una escalada drástica y sin precedentes en las relaciones bilaterales entre Estados Unidos y Cuba tras décadas de tensión.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "eeuu",
+    "la habana",
+    "donald trump"
+   ],
+   "importancia": 9,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera",
+    "CNBC",
+    "The Guardian World"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+   "fecha": "2026-12-28T10:52:09.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6945938c969e",
+   "titulo": "Singapur imputa a Megaspeed por contrabando de chips de Nvidia",
+   "resumen": "La Fiscalía de Singapur ha imputado por contrabando a la empresa Megaspeed, vinculada al escándalo de desvío de semiconductores hacia China. La compañía estuvo en el centro de la polémica por la implicación de su antigua directora general.",
+   "porQue": "Evidencia los esfuerzos internacionales para frenar la elusión de sanciones tecnológicas impuestas a China en la cadena de suministro de IA.",
+   "pilar": "economia",
+   "etiquetas": [
+    "nvidia",
+    "chips",
+    "singapur",
+    "china"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
+   "fecha": "2026-12-28T09:32:33.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "d7af3bc51231",
+   "titulo": "CIE Automotive adquiere el grupo catalán Zanini por 230 millones",
+   "resumen": "La compañía vasca CIE Automotive ha comprado el 100% del grupo catalán Zanini en una operación valorada en 230 millones de euros. Zanini cuenta con unos 1.800 empleados y catorce plantas productivas repartidas en diez países.",
+   "porQue": "Es una de las mayores operaciones corporativas industriales recientes en España dentro del sector de componentes de automoción.",
+   "pilar": "economia",
+   "etiquetas": [
+    "automocion",
+    "catalunya",
+    "euskadi",
+    "fusiones"
+   ],
+   "importancia": 6,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es",
+    "Europa Press Economía"
+   ],
+   "url": "https://www.eldiario.es/euskadi/vasca-cie-automotive-adquiere-100-grupo-catalan-zanini-230-millones-euros_1_13761162.html",
+   "fecha": "2026-12-28T08:38:51.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f749ede63b70",
+   "titulo": "IndraMind adquiere los activos de Graphext para impulsar su IA agéntica",
+   "resumen": "La filial de Indra, IndraMind, ha cerrado un acuerdo para hacerse con los activos tecnológicos de Graphext. La startup madrileña está especializada en herramientas de análisis avanzado y visualización de datos basados en inteligencia artificial.",
+   "porQue": "Refuerza las capacidades tecnológicas de Indra en el ecosistema de análisis de datos y la inteligencia artificial en España.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "indra",
+    "ia",
+    "startups",
+    "datos"
+   ],
+   "importancia": 6,
+   "fuente": "Europa Press Economía",
+   "fuentes": [
+    "Europa Press Economía"
+   ],
+   "url": "https://www.europapress.es/economia/noticia-indramind-adquiere-activos-graphext-ampliar-capacidades-ia-agentica-analisis-datos-20261228114130.html",
+   "fecha": "2026-12-28T10:41:30.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

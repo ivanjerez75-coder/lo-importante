@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-28T06:45:47.247Z",
- "actualizado": "2026-12-28T12:33:27.890Z",
+ "actualizado": "2026-12-28T19:08:00.906Z",
  "modo": "ia",
  "top3": [
   "e9f04a283e8a",
@@ -52,7 +52,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-28T08:29:23.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -797,7 +797,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
    "fecha": "2026-12-28T10:52:09.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -820,7 +820,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
    "fecha": "2026-12-28T09:32:33.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -843,7 +843,7 @@
    ],
    "url": "https://www.eldiario.es/euskadi/vasca-cie-automotive-adquiere-100-grupo-catalan-zanini-230-millones-euros_1_13761162.html",
    "fecha": "2026-12-28T08:38:51.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -865,7 +865,7 @@
    ],
    "url": "https://www.europapress.es/economia/noticia-indramind-adquiere-activos-graphext-ampliar-capacidades-ia-agentica-analisis-datos-20261228114130.html",
    "fecha": "2026-12-28T10:41:30.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -890,6 +890,95 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
    "fecha": "2026-12-28T12:25:03.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f526ab5d44c5",
+   "titulo": "Cuba rompe relaciones con EE. UU. y Trump amenaza con nuevos ataques militares",
+   "resumen": "El presidente estadounidense advirtió de que empleará más fuerza militar si la isla responde a la ofensiva contra astilleros en La Habana. Por su parte, el Ejecutivo cubano anunció la ruptura de relaciones diplomáticas bilaterales y defendió su derecho a proteger su soberanía.",
+   "porQue": "Representa la crisis diplomática y militar más grave entre Washington y La Habana en décadas, con riesgo inminente de una escalada bélica regional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "estados unidos",
+    "donald trump",
+    "defensa"
+   ],
+   "importancia": 9,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+   "fecha": "2026-12-28T19:04:04.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4becdfc87a34",
+   "titulo": "Putin admite que un misil ruso violó el espacio aéreo de Finlandia por un fallo técnico",
+   "resumen": "El presidente ruso reconoció ante su homólogo finlandés que un misil de crucero cruzó la frontera la semana pasada de forma involuntaria. Vladímir Putin calificó el incidente de grave y aseguró a Helsinki que adoptará medidas para que no vuelva a repetirse.",
+   "porQue": "Reduce la tensión inmediata en el flanco nórdico de la OTAN tras una incursión territorial que amenazaba con activar protocolos de defensa aliada.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "rusia",
+    "finlandia",
+    "otan",
+    "putin"
+   ],
+   "importancia": 8,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/putin-promete-que-no-se-repetirá-un-incidente-como-el-de-finlandia/a-80309587?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-28T17:44:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2640ea6c938e",
+   "titulo": "Al menos 41 muertos en Bangladés en choques por el fallido regreso de Hasina",
+   "resumen": "Una oleada de violencia política ha dejado decenas de fallecidos en varias regiones del país tras el intento frustrado de retorno de la ex primera ministra Sheikh Hasina desde India. La exmandataria, condenada a muerte por la represión de 2024, tuvo que regresar a Calcuta al hallar la frontera cerrada.",
+   "porQue": "Agrava la inestabilidad institucional y la violencia armada en un país de 170 millones de habitantes bajo un frágil gobierno provisional.",
+   "pilar": "global",
+   "etiquetas": [
+    "bangladés",
+    "protestas",
+    "crisis política"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/planeta-futuro/2026-12-28/varios-muertos-en-banglades-en-una-ola-de-violencia-previa-al-fallido-regreso-de-la-ex-primera-ministra-hasina.html",
+   "fecha": "2026-12-28T17:29:09.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6cd6af4aa364",
+   "titulo": "PNV, Frente Amplio y Compromís trasladan al Rey su veto a un Gobierno de PP y Vox",
+   "resumen": "La primera jornada de consultas para la investidura concluyó con el único respaldo cerrado de UPN a Alberto Núñez Feijóo. Las fuerzas nacionalistas y de izquierdas comunicaron formalmente a Felipe VI su negativa a facilitar un Ejecutivo condicionado por la ultraderecha.",
+   "porQue": "Cierra las vías de negociación del candidato popular con partidos bisagra y deja su investidura a expensas de una compleja aritmética parlamentaria.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "investidura",
+    "feijóo",
+    "congreso"
+   ],
+   "importancia": 6,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/politica/pnv-compromis-trasladan-rey-rechazo-acuerdo-pp-vox-preocupa-normalizacion-extrema-derecha_1_13762540.html",
+   "fecha": "2026-12-28T17:44:13.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

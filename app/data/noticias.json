@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-28T06:45:47.247Z",
- "actualizado": "2026-12-28T11:17:17.890Z",
+ "actualizado": "2026-12-28T12:33:27.890Z",
  "modo": "ia",
  "top3": [
   "e9f04a283e8a",
@@ -74,7 +74,7 @@
    ],
    "url": "https://www.20minutos.es/nacional/cambio-gobierno-entra-hoy-su-recta-final-con-las-consultas-rey-que-daran-paso-investidura-feijoo_7078029_0.html",
    "fecha": "2026-12-28T05:59:46.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -213,7 +213,7 @@
    ],
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
    "fecha": "2026-12-28T06:27:01.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -865,6 +865,31 @@
    ],
    "url": "https://www.europapress.es/economia/noticia-indramind-adquiere-activos-graphext-ampliar-capacidades-ia-agentica-analisis-datos-20261228114130.html",
    "fecha": "2026-12-28T10:41:30.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "733d05d8d86b",
+   "titulo": "Estados Unidos lanza un ataque de precisión contra una instalación militar en Cuba",
+   "resumen": "El presidente estadounidense, Donald Trump, ha ordenado un bombardeo contra una instalación naval y un astillero en La Habana para destruir un supuesto programa de drones y misiles. El régimen cubano confirma un herido y daños materiales limitados, tildando la agresión de injustificada y contraria al derecho internacional.",
+   "porQue": "Marca una escalada militar drástica y sin precedentes recientes de Washington contra la isla, sacudiendo la geopolítica regional y disparando la tensión internacional.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cuba",
+    "eeuu",
+    "trump",
+    "geopolitica"
+   ],
+   "importancia": 9,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "France 24 ES",
+    "Cinco Días",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+   "fecha": "2026-12-28T12:25:03.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-27T05:54:34.622Z",
- "actualizado": "2026-12-27T18:54:36.252Z",
+ "actualizado": "2026-12-28T00:02:30.631Z",
  "modo": "ia",
  "top3": [
   "9f92ca6717ab",
@@ -877,7 +877,7 @@
    ],
    "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
    "fecha": "2026-12-27T13:03:18.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1010,7 +1010,7 @@
    ],
    "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
    "fecha": "2026-12-27T18:01:45.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -1033,6 +1033,116 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-27/varios-muertos-la-mayoria-mujeresen-varias-estampidas-durante-el-reparto-de-arroz-en-nigeria-por-navidad.html",
    "fecha": "2026-12-27T17:21:08.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "3c62977e41c1",
+   "titulo": "Radomir Saicic arrasa en las presidenciales de Serbia",
+   "resumen": "El profesor de química Radomir Saicic, candidato de la Lista Estudiantil, ha obtenido más del 80% de los votos en las elecciones presidenciales de Serbia tras escrutarse la mitad de los sufragios, derrotando al movimiento de Vucic.",
+   "porQue": "Supone un vuelco político histórico en Serbia impulsado por un movimiento social y estudiantil.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "serbia",
+    "elecciones",
+    "balcanes"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html",
+   "fecha": "2026-12-27T22:36:07.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "5e3048663fe0",
+   "titulo": "Tensión máxima entre EE. UU. y Cuba tras las declaraciones de Trump",
+   "resumen": "Donald Trump ha afirmado que Estados Unidos tiene la oportunidad de 'liberar a Cuba' y ha criticado el despliegue de drones y misiles en la isla. Por su parte, el presidente cubano, Miguel Díaz-Canel, ha respondido que no temen a la guerra y defenderán su soberanía.",
+   "porQue": "Eleva drásticamente la tensión geopolítica en el Caribe con amenazas explícitas de una posible intervención militar estadounidense.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "eeuu",
+    "trump",
+    "caribe"
+   ],
+   "importancia": 9,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
+   "fecha": "2026-12-27T21:47:58.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "00cd8d31c586",
+   "titulo": "La epidemia de ébola en la República Democrática del Congo supera los 14.000 casos",
+   "resumen": "Siete meses después de declararse el brote de la cepa Bundibugyo en la RDC, los contagios superan los 14.000 y las muertes rebasan las 7.000, mientras las autoridades sanitarias alertan sobre la aparición de nuevos focos.",
+   "porQue": "Evidencia una crisis sanitaria de gran magnitud con graves riesgos de expansión regional y pérdida de vidas humanas.",
+   "pilar": "global",
+   "etiquetas": [
+    "ebola",
+    "rdc",
+    "salud",
+    "africa"
+   ],
+   "importancia": 8,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/video/20261227-rd-congo-supera-los-14-000-casos-de-%C3%A9bola-preocupan-nuevos-focos",
+   "fecha": "2026-12-27T23:35:52.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "2dcfe76474be",
+   "titulo": "Una estampida en un concierto en Camerún deja más de 20 muertos",
+   "resumen": "Al menos veinte personas han muerto en una estampida humana en el estadio militar de Ngoa-Ekellé, en Yaundé, cuando una multitud intentaba entrar por la fuerza a un concierto del rapero franco-congoleño Tiakola.",
+   "porQue": "Representa una grave tragedia humanitaria con numerosas víctimas mortales en un evento masivo.",
+   "pilar": "global",
+   "etiquetas": [
+    "camerun",
+    "sucesos",
+    "africa"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/video/20261227-estampida-en-concierto-de-tiakola-en-yaund%C3%A9-camer%C3%BAn-deja-m%C3%A1s-de-20-muertos",
+   "fecha": "2026-12-27T23:11:38.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9b78e6a7a5c0",
+   "titulo": "Trump rechaza firmar la ley de control de chips pero permite su tramitación",
+   "resumen": "El presidente estadounidense ha anunciado que no firmará la ley aprobada por unanimidad en el Congreso que restringe la exportación de microprocesadores a China, aunque dejará que se convierta en ley automáticamente sin su rúbrica.",
+   "porQue": "Condiciona la estrategia tecnológica global y la relación comercial entre Estados Unidos y el gigante asiático en un sector clave.",
+   "pilar": "economia",
+   "etiquetas": [
+    "chips",
+    "eeuu",
+    "china",
+    "tecnologia"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html",
+   "fecha": "2026-12-27T22:15:19.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

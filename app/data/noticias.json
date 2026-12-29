@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-29T10:52:52.268Z",
- "actualizado": "2026-12-29T11:43:30.997Z",
+ "actualizado": "2026-12-29T12:38:19.181Z",
  "modo": "ia",
  "top3": [
   "b7685870ef93",
@@ -33,15 +33,15 @@
   },
   {
    "id": "4008a7008ebc",
-   "titulo": "Finlandia y la OTAN elevan la vigilancia tras el paso de un misil ruso",
-   "resumen": "La OTAN ha reforzado la monitorización aérea en el norte de Europa tras detectarse la incursión de un proyectil en territorio finlandés, la segunda en un mes. Vladímir Putin ofreció explicaciones directas a Helsinki achacando lo sucedido a un fallo técnico involuntario.",
-   "porQue": "Aumenta la tensión operativa en la frontera directa entre la Alianza Atlántica y Rusia ante el temor a incidentes de cálculo erróneo.",
+   "titulo": "Finlandia y la OTAN refuerzan la vigilancia tras una nueva entrada de misiles",
+   "resumen": "Las autoridades finlandesas y la OTAN han incrementado los controles en su espacio aéreo tras registrarse la segunda incursión de misiles en suelo europeo en apenas un mes. Vladimir Putin ha atribuido el incidente a un fallo técnico en una inusual explicación directa al presidente finés.",
+   "porQue": "Eleva el riesgo de confrontación directa entre Rusia y la Alianza Atlántica en el flanco europeo oriental.",
    "pilar": "ultima",
    "etiquetas": [
     "otan",
-    "finlandia",
     "rusia",
-    "putin"
+    "finlandia",
+    "seguridad"
    ],
    "importancia": 8,
    "fuente": "El País",
@@ -617,45 +617,90 @@
   },
   {
    "id": "bd24e87d9a5e",
-   "titulo": "Abascal confirma al Rey que apoyará la investidura de Feijóo",
-   "resumen": "El líder de Vox ha trasladado a Felipe VI su respaldo formal a la investidura del dirigente del Partido Popular tras cerrar la ronda de consultas. A pesar de admitir distancias ideológicas y una negociación compleja, la formación garantiza sus votos en el Congreso.",
-   "porQue": "Despeja la mayoría parlamentaria necesaria para desbloquear la formación de un nuevo Gobierno en España.",
+   "titulo": "Abascal traslada al Rey su apoyo a la investidura de Feijóo",
+   "resumen": "El líder de Vox, Santiago Abascal, ha confirmado a Felipe VI en la ronda de consultas que apoyará la investidura de Alberto Núñez Feijóo como presidente del Gobierno. Abascal ha señalado que las negociaciones avanzan aunque siguen siendo complejas debido a las distancias en diversos asuntos.",
+   "porQue": "Desbloquea el escenario de gobernabilidad en España ante una investidura clave para la próxima legislatura.",
    "pilar": "ultima",
    "etiquetas": [
-    "investidura",
-    "pp",
+    "españa",
     "vox",
-    "gobierno"
+    "pp",
+    "investidura"
    ],
    "importancia": 7,
    "fuente": "El País",
    "fuentes": [
-    "El País"
+    "El País",
+    "Cinco Días"
    ],
    "url": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "fecha": "2026-12-29T11:38:44.000Z",
+   "fecha": "2026-12-29T12:30:25.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "1091a38e58b1",
-   "titulo": "Trump amenaza con nuevos ataques a Cuba y Díaz-Canel rechaza negociar",
-   "resumen": "La tensión en el Caribe escala después de que Donald Trump advirtiera de futuros bombardeos si la isla toma represalias por el ataque de precisión en La Habana. Por su parte, aliados clave como el Reino Unido se han desmarcado de Washington al considerar que la acción carece de base legal.",
-   "porQue": "Eleva el riesgo de un enfrentamiento armado directo en la región y fractura el consenso diplomático entre las potencias occidentales.",
+   "titulo": "Trump mantiene las amenazas tras el ataque a Cuba y La Habana rechaza negociar bajo presión",
+   "resumen": "Estados Unidos ha dejado la puerta abierta a nuevos ataques tras bombardear una instalación militar en el puerto de La Habana. El presidente cubano, Miguel Díaz-Canel, ha tachado la acción de golpe limitado y ha asegurado que no cederán ante las presiones de Washington.",
+   "porQue": "Supone una escalada drástica y sin precedentes recientes en las tensiones geopolíticas entre Estados Unidos y Cuba en el Caribe.",
    "pilar": "ultima",
    "etiquetas": [
-    "cuba",
     "eeuu",
-    "trump",
-    "conflicto"
+    "cuba",
+    "geopolitica",
+    "trump"
    ],
-   "importancia": 8,
+   "importancia": 9,
    "fuente": "BBC Mundo",
    "fuentes": [
     "BBC Mundo"
    ],
    "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-29T11:41:46.655Z",
+   "fecha": "2026-12-29T12:36:43.969Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "64d8bded2103",
+   "titulo": "PP y Vox rebajan las sanciones por contaminar el Mar Menor en Murcia",
+   "resumen": "La Asamblea de Murcia ha habilitado este 29 de diciembre para tramitar de urgencia una reforma impulsada por PP y Vox que suaviza las sanciones por contaminar el Mar Menor. La modificación legislativa busca aprobarse antes de que concluya el año.",
+   "porQue": "Reduce el marco de protección ambiental en uno de los ecosistemas más degradados y protegidos formalmente de España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "medio ambiente",
+    "murcia",
+    "mar menor",
+    "politica"
+   ],
+   "importancia": 6,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/murcia/politica/pp-vox-descafeinan-sanciones-contaminar-mar-menor_1_13763943.html",
+   "fecha": "2026-12-29T11:59:44.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9418eecb254f",
+   "titulo": "Euskadi blindará las zonas tensionadas si se deroga la ley de vivienda",
+   "resumen": "El Gobierno vasco prepara un frente común con Navarra y Cataluña y nuevas reformas normativas para proteger las bonificaciones fiscales y los topes a los alquileres en áreas tensionadas ante una posible derogación de la normativa estatal por parte de PP y Vox.",
+   "porQue": "Anticipa un pulso territorial y legislativo de gran calado en España sobre la regulación del mercado inmobiliario y el acceso a la vivienda.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "vivienda",
+    "euskadi",
+    "cataluña",
+    "alquiler"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/euskadi/euskadi-blindara-zonas-tensionadas-si-pp-vox-derogan-ley-vivienda-frente-comun-navarra-catalunya_1_13763593.html",
+   "fecha": "2026-12-29T12:10:27.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-29T10:52:52.268Z",
- "actualizado": "2026-12-29T10:52:52.268Z",
+ "actualizado": "2026-12-29T11:43:30.997Z",
  "modo": "ia",
  "top3": [
   "b7685870ef93",
@@ -28,22 +28,22 @@
    ],
    "url": "https://www.france24.com/es/video/20261229-cuba-rompe-relaciones-con-ee-uu-tras-ataque-contra-la-habana",
    "fecha": "2026-12-29T00:00:08.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "La Unión Europea mantiene su preocupación y evita condenar explícitamente el ataque, mientras China y Rusia han llevado la crisis ante el Consejo de Seguridad de la ONU y aerolíneas como American Airlines suspenden sus vuelos."
   },
   {
    "id": "4008a7008ebc",
-   "titulo": "Finlandia y la OTAN refuerzan la vigilancia tras una nueva entrada de misiles rusos",
-   "resumen": "Vladímir Putin atribuyó a un 'fallo técnico' la incursión de un misil de crucero en espacio aéreo finés, la segunda en apenas un mes. El presidente ruso prometió al mandatario de Finlandia que adoptará medidas para evitar que vuelva a suceder.",
-   "porQue": "Pone a prueba los mecanismos de defensa de la Alianza Atlántica en el flanco norte y eleva la tensión militar en el continente europeo.",
-   "pilar": "global",
+   "titulo": "Finlandia y la OTAN elevan la vigilancia tras el paso de un misil ruso",
+   "resumen": "La OTAN ha reforzado la monitorización aérea en el norte de Europa tras detectarse la incursión de un proyectil en territorio finlandés, la segunda en un mes. Vladímir Putin ofreció explicaciones directas a Helsinki achacando lo sucedido a un fallo técnico involuntario.",
+   "porQue": "Aumenta la tensión operativa en la frontera directa entre la Alianza Atlántica y Rusia ante el temor a incidentes de cálculo erróneo.",
+   "pilar": "ultima",
    "etiquetas": [
     "otan",
-    "rusia",
     "finlandia",
-    "misiles"
+    "rusia",
+    "putin"
    ],
-   "importancia": 9,
+   "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
@@ -51,8 +51,8 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
    "fecha": "2026-12-29T09:56:09.000Z",
-   "ultimaHora": false,
-   "reaccion": "El Kremlin ha intentado calmar los ánimos achacándolo a un error técnico, pero Helsinki y la OTAN han intensificado de forma notable la monitorización de sus fronteras."
+   "ultimaHora": true,
+   "reaccion": ""
   },
   {
    "id": "430460246d4f",
@@ -613,6 +613,50 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-29T10:11:39.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "bd24e87d9a5e",
+   "titulo": "Abascal confirma al Rey que apoyará la investidura de Feijóo",
+   "resumen": "El líder de Vox ha trasladado a Felipe VI su respaldo formal a la investidura del dirigente del Partido Popular tras cerrar la ronda de consultas. A pesar de admitir distancias ideológicas y una negociación compleja, la formación garantiza sus votos en el Congreso.",
+   "porQue": "Despeja la mayoría parlamentaria necesaria para desbloquear la formación de un nuevo Gobierno en España.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "investidura",
+    "pp",
+    "vox",
+    "gobierno"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
+   "fecha": "2026-12-29T11:38:44.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1091a38e58b1",
+   "titulo": "Trump amenaza con nuevos ataques a Cuba y Díaz-Canel rechaza negociar",
+   "resumen": "La tensión en el Caribe escala después de que Donald Trump advirtiera de futuros bombardeos si la isla toma represalias por el ataque de precisión en La Habana. Por su parte, aliados clave como el Reino Unido se han desmarcado de Washington al considerar que la acción carece de base legal.",
+   "porQue": "Eleva el riesgo de un enfrentamiento armado directo en la región y fractura el consenso diplomático entre las potencias occidentales.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cuba",
+    "eeuu",
+    "trump",
+    "conflicto"
+   ],
+   "importancia": 8,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-29T11:41:46.655Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

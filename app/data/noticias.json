@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-28T06:45:47.247Z",
- "actualizado": "2026-12-28T19:08:00.906Z",
+ "actualizado": "2026-12-29T03:04:16.714Z",
  "modo": "ia",
  "top3": [
   "e9f04a283e8a",
@@ -870,27 +870,26 @@
   },
   {
    "id": "733d05d8d86b",
-   "titulo": "Estados Unidos lanza un ataque de precisión contra una instalación militar en Cuba",
-   "resumen": "El presidente estadounidense, Donald Trump, ha ordenado un bombardeo contra una instalación naval y un astillero en La Habana para destruir un supuesto programa de drones y misiles. El régimen cubano confirma un herido y daños materiales limitados, tildando la agresión de injustificada y contraria al derecho internacional.",
-   "porQue": "Marca una escalada militar drástica y sin precedentes recientes de Washington contra la isla, sacudiendo la geopolítica regional y disparando la tensión internacional.",
-   "pilar": "ultima",
+   "titulo": "Estados Unidos lanza un ataque de precisión contra Cuba y destruye instalaciones en La Habana",
+   "resumen": "El presidente Donald Trump ordenó un bombardeo contra una instalación naval en el puerto de La Habana, justificándolo como una medida de seguridad nacional para eliminar un supuesto programa de drones y misiles. El régimen cubano calificó la ofensiva de agresión imperial y rompió relaciones diplomáticas con Washington.",
+   "porQue": "Supone la primera acción militar directa de Estados Unidos en suelo cubano en más de 60 años, alterando drásticamente la geopolítica regional.",
+   "pilar": "geopolitica",
    "etiquetas": [
     "cuba",
     "eeuu",
     "trump",
-    "geopolitica"
+    "la habana"
    ],
-   "importancia": 9,
+   "importancia": 10,
    "fuente": "El País",
    "fuentes": [
     "El País",
     "France 24 ES",
-    "Cinco Días",
     "El País Internacional"
    ],
    "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
-   "fecha": "2026-12-28T12:25:03.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-29T01:26:14.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -914,7 +913,7 @@
    ],
    "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
    "fecha": "2026-12-28T19:04:04.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -936,7 +935,7 @@
    ],
    "url": "https://www.dw.com/es/putin-promete-que-no-se-repetirá-un-incidente-como-el-de-finlandia/a-80309587?maca=spa-rss-sp-all-1122-rdf",
    "fecha": "2026-12-28T17:44:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -957,7 +956,7 @@
    ],
    "url": "https://elpais.com/planeta-futuro/2026-12-28/varios-muertos-en-banglades-en-una-ola-de-violencia-previa-al-fallido-regreso-de-la-ex-primera-ministra-hasina.html",
    "fecha": "2026-12-28T17:29:09.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -979,6 +978,94 @@
    ],
    "url": "https://www.eldiario.es/politica/pnv-compromis-trasladan-rey-rechazo-acuerdo-pp-vox-preocupa-normalizacion-extrema-derecha_1_13762540.html",
    "fecha": "2026-12-28T17:44:13.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "a3c8aaea9a04",
+   "titulo": "American Airlines suspende los vuelos a Cuba tras el veto de la FAA",
+   "resumen": "La aerolínea estadounidense ha paralizado temporalmente sus conexiones con la isla al menos hasta el 2 de enero, cumpliendo con la prohibición impuesta por la Administración Federal de Aviación tras el ataque militar.",
+   "porQue": "Afecta de manera inmediata al transporte y las comunicaciones aéreas entre ambos países en medio de una crisis diplomática abierta.",
+   "pilar": "economia",
+   "etiquetas": [
+    "cuba",
+    "aerolineas",
+    "eeuu",
+    "transporte"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "fecha": "2026-12-29T01:13:25.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "82b149c40e21",
+   "titulo": "EE. UU. destruye un dron marítimo iraní sospechoso de colocar minas en Ormuz",
+   "resumen": "Un avión militar estadounidense neutralizó con munición de precisión una embarcación no tripulada iraní en el estrecho de Ormuz que presuntamente planeaba minar la zona.",
+   "porQue": "Eleva la tensión en una de las rutas energéticas más críticas del planeta y pone a prueba la estabilidad en Oriente Medio.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "iran",
+    "eeuu",
+    "ormuz",
+    "oriente medio"
+   ],
+   "importancia": 8,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/eeuu-destruye-dron-marítimo-iraní-sospechoso-de-colocar-minas-en-ormuz/a-80311182?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-29T02:06:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "52e5775be283",
+   "titulo": "Alerta por riesgo de incendios forestales catastróficos en el sur de Australia",
+   "resumen": "Las autoridades han decretado la prohibición total de hacer fuego y alertan de condiciones extremas debido a las altas temperaturas y fuertes vientos que azotan Victoria y Australia del Sur.",
+   "porQue": "El calor extremo y la sequedad incrementan drásticamente el peligro de catástrofes naturales en la región.",
+   "pilar": "global",
+   "etiquetas": [
+    "australia",
+    "incendios",
+    "clima",
+    "emergencia"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+   "fecha": "2026-12-29T00:56:13.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "67f8ea8a7950",
+   "titulo": "La UE evita condenar el ataque a Cuba y pide máxima contención",
+   "resumen": "Los Veintiséis han emitido un comunicado conjunto —sin la firma de Eslovaquia— en el que reclaman respeto al Derecho Internacional y la liberación de presos políticos, evitando un posicionamiento de condena explícita.",
+   "porQue": "Refleja las divisiones y la prudencia de la diplomacia europea ante una crisis repentina que desestabiliza el continente americano.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "union europea",
+    "cuba",
+    "diplomacia",
+    "eeuu"
+   ],
+   "importancia": 7,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/internacional/noticia-ue-evita-condenar-ataque-eeuu-cuba-comunicado-firma-eslovaquia-20261229013711.html",
+   "fecha": "2026-12-29T00:37:11.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

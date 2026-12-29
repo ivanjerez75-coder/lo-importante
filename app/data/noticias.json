@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-29T10:52:52.268Z",
- "actualizado": "2026-12-29T12:38:19.181Z",
+ "actualizado": "2026-12-29T21:16:29.169Z",
  "modo": "ia",
  "top3": [
   "b7685870ef93",
@@ -51,7 +51,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
    "fecha": "2026-12-29T09:56:09.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -189,7 +189,7 @@
    ],
    "url": "https://www.dw.com/es/trump-bajo-presión-en-ee-uu-por-su-ofensiva-militar-contra-cuba/a-80312351?maca=spa-rss-sp-all-1122-rdf",
    "fecha": "2026-12-29T10:32:00.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -480,7 +480,7 @@
    ],
    "url": "https://www.lavanguardia.com/vida/20261229/11718630/retrasos-incidencia-senalizacion-ave-alta-velocidad-madrid-andalucia.html",
    "fecha": "2026-12-29T09:45:28.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -635,7 +635,7 @@
    ],
    "url": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
    "fecha": "2026-12-29T12:30:25.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -657,7 +657,7 @@
    ],
    "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-29T12:36:43.969Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -679,7 +679,7 @@
    ],
    "url": "https://www.eldiario.es/murcia/politica/pp-vox-descafeinan-sanciones-contaminar-mar-menor_1_13763943.html",
    "fecha": "2026-12-29T11:59:44.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -701,6 +701,94 @@
    ],
    "url": "https://www.eldiario.es/euskadi/euskadi-blindara-zonas-tensionadas-si-pp-vox-derogan-ley-vivienda-frente-comun-navarra-catalunya_1_13763593.html",
    "fecha": "2026-12-29T12:10:27.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "476eaa797443",
+   "titulo": "La ONU condena el ataque de EE. UU. a Cuba mientras Trump avisa de nuevas acciones",
+   "resumen": "El Consejo de Seguridad de la ONU celebró una tensa reunión de urgencia donde la mayoría de miembros y el secretario general condenaron el ataque estadounidense por violar el derecho internacional. Donald Trump justificó la ofensiva para destruir drones y advirtió de que mantiene la puerta abierta a nuevas operaciones militares en la isla.",
+   "porQue": "La escalada bélica en el Caribe amenaza con desestabilizar la región y abre una profunda brecha diplomática entre Washington y la comunidad internacional.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "estados unidos",
+    "onu",
+    "trump"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
+   "fecha": "2026-12-29T20:51:49.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e39d2f6c83ca",
+   "titulo": "Google confirma el robo del código de sus modelos de IA Gemini tras una brecha de seguridad",
+   "resumen": "Google ha revelado que un atacante utilizó credenciales de un empleado para sustraer el código fuente de dos de sus modelos de inteligencia artificial Gemini desde un entorno de pruebas. La compañía detalló la intrusión en un informe regulatorio tras detectar el acceso no autorizado la semana pasada.",
+   "porQue": "Expone la vulnerabilidad de la propiedad intelectual más crítica de Silicon Valley en plena carrera global por el liderazgo de los modelos fundacionales de IA.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "google",
+    "gemini",
+    "ia",
+    "ciberseguridad"
+   ],
+   "importancia": 8,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "fecha": "2026-12-29T21:08:46.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "23d8af0652be",
+   "titulo": "Detienen en Barcelona al 'hacker' del ciberataque a la DGT cometido con IA",
+   "resumen": "La Guardia Civil ha arrestado en Barcelona a un ciudadano de origen chino acusado de perpetrar el ciberataque contra las bases de datos de la Dirección General de Tráfico. En el registro de su domicilio se hallaron herramientas de inteligencia artificial empleadas para vulnerar los sistemas e información sustraída del organismo.",
+   "porQue": "Confirma el uso de herramientas avanzadas de inteligencia artificial para vulnerar infraestructuras críticas estatales y robar datos de millones de conductores.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "barcelona",
+    "dgt",
+    "ciberseguridad",
+    "ia"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
+   "fecha": "2026-12-29T20:51:28.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "33ba99d0e13c",
+   "titulo": "Hacienda eleva a 1.033 euros la deducción de IRPF para blindar la subida del SMI",
+   "resumen": "El Ministerio de Hacienda aumentará la deducción en el IRPF para las rentas del trabajo más bajas a partir del 1 de enero. Esta medida compensa el incremento de 65 euros en el salario mínimo interprofesional para garantizar que sus perceptores queden exentos de tributación.",
+   "porQue": "Asegura que el aumento del salario mínimo se traslade íntegramente al bolsillo de los trabajadores con menores ingresos sin retenciones fiscales añadidas.",
+   "pilar": "economia",
+   "etiquetas": [
+    "hacienda",
+    "irpf",
+    "smi",
+    "españa"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/economia/20261229/11718666/hacienda-eleva-1-033-euros-deduccion-irpf-trabajadores-salarios-bajos-partir-1-enero.html",
+   "fecha": "2026-12-29T20:25:00.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

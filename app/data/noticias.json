@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-30T10:47:36.299Z",
- "actualizado": "2026-12-30T11:17:21.262Z",
+ "actualizado": "2026-12-30T11:58:46.555Z",
  "modo": "ia",
  "top3": [
   "911b0418227d",
@@ -76,15 +76,14 @@
   },
   {
    "id": "7b91e58084be",
-   "titulo": "Google denuncia el robo de código avanzado de inteligencia artificial en un hackeo",
-   "resumen": "Google confirmó la sustracción de código fuente confidencial de sus modelos de IA más avanzados tras una brecha de seguridad durante las fechas navideñas. La compañía investiga el incidente dentro de una oleada de ciberataques coordinados contra desarrollos de frontera.",
-   "porQue": "Compromete propiedad intelectual crítica en el núcleo de la carrera tecnológica y expone la vulnerabilidad de las grandes tecnológicas ante el espionaje industrial.",
+   "titulo": "Google confirma el robo de código de sus modelos de inteligencia artificial más avanzados",
+   "resumen": "La compañía tecnológica sufrió una brecha de seguridad durante las fiestas navideñas en la que atacantes accedieron y sustrajeron código propietario de sus sistemas punteros. El hackeo coincide con una oleada de ataques dirigidos específicamente a obtener capacidades avanzadas de IA.",
+   "porQue": "Supone una de las filtraciones más graves en el corazón de la industria de la IA y reabre las alarmas sobre la seguridad de los modelos frontera.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "google",
     "ia",
-    "ciberseguridad",
-    "espionaje"
+    "google",
+    "ciberseguridad"
    ],
    "importancia": 7,
    "fuente": "BBC World",
@@ -99,15 +98,15 @@
   },
   {
    "id": "1091a38e58b1",
-   "titulo": "Trump insiste en la vía militar sobre Cuba mientras La Habana rechaza negociar",
-   "resumen": "Donald Trump no descartó nuevas operaciones militares tras el bombardeo estadounidense a una instalación del puerto de La Habana. Por su parte, el presidente Miguel Díaz-Canel calificó el ataque de agresión intolerable y advirtió de que Cuba no dialogará bajo intimidación.",
-   "porQue": "Supone la escalada militar directa más peligrosa entre Washington y La Habana en décadas con riesgo de choque abierto en el Caribe.",
+   "titulo": "Trump amenaza con nuevos ataques a Cuba y Díaz-Canel rechaza negociar",
+   "resumen": "Tras el bombardeo de precisión estadounidense sobre una base naval en La Habana, Donald Trump dejó abierta la posibilidad de lanzar nuevas operaciones militares. El presidente cubano calificó la acción como un ataque limitado pero criminal y aseguró que la isla no se someterá a chantajes ni negociará bajo presión.",
+   "porQue": "La escalada militar entre Washington y La Habana abre un foco imprevisto de conflicto bélico a las puertas de Estados Unidos con riesgo de desestabilización caribeña.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "estados unidos",
+    "eeuu",
     "cuba",
-    "defensa",
-    "donald trump"
+    "conflicto",
+    "trump"
    ],
    "importancia": 8,
    "fuente": "BBC Mundo",
@@ -115,7 +114,7 @@
     "BBC Mundo"
    ],
    "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-30T11:16:40.464Z",
+   "fecha": "2026-12-30T11:54:56.992Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -474,17 +473,17 @@
   },
   {
    "id": "799119d7c6cb",
-   "titulo": "Detenido en Barcelona el autor del ciberataque con IA a los sistemas de la DGT",
-   "resumen": "La Policía Nacional arrestó en Barcelona a un joven acusado de valerse de herramientas de inteligencia artificial para burlar la seguridad de la DGT. El organismo ha empezado a restablecer de forma progresiva sus plataformas telemáticas, priorizando la matriculación de vehículos.",
-   "porQue": "Desbloquea días de parálisis en el registro de vehículos y constata el salto del cibercrimen mediante IA contra servicios esenciales del Estado.",
+   "titulo": "Detenido en Barcelona el presunto autor del ciberataque a la DGT perpetrado con IA",
+   "resumen": "La Policía y la Guardia Civil han arrestado en Barcelona a un joven de poco más de veinte años acusado de vulnerar los sistemas de Tráfico utilizando herramientas de inteligencia artificial. El ataque forzó la suspensión de gestiones críticas a nivel estatal, si bien la DGT ya ha comenzado a reactivar trámites como las matriculaciones.",
+   "porQue": "Muestra la vulnerabilidad de infraestructuras críticas del Estado ante ciberataques sofisticados lanzados por actores individuales mediante IA.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "dgt",
     "ciberseguridad",
-    "ia",
-    "barcelona"
+    "dgt",
+    "barcelona",
+    "ia"
    ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "El País",
    "fuentes": [
     "El País",
@@ -800,6 +799,29 @@
    "url": "https://www.eldiario.es/spin/actor-gta-vi-demanda-rockstar-games-supuesto-indebido-imagen-pm_1_13765790.html",
    "fecha": "2026-12-30T09:44:59.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d8ee0e30b67f",
+   "titulo": "Turquía retira los misiles rusos S-400 de su territorio para aplacar a Washington",
+   "resumen": "El Gobierno turco ha comunicado formalmente a Estados Unidos la salida de su territorio de los sistemas antiaéreos rusos S-400, que habrían sido transferidos a Indonesia. El repliegue pretende zanjar un lustro de tensiones estratégicas y despejar el camino para levantar las sanciones militares estadounidenses.",
+   "porQue": "Elimina el mayor escollo en las relaciones militares dentro de la OTAN y debilita la influencia armamentística de Moscú sobre Ankara.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "turquía",
+    "eeuu",
+    "otan",
+    "defensa"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html",
+   "fecha": "2026-12-30T10:43:15.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

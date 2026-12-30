@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-30T10:47:36.299Z",
- "actualizado": "2026-12-30T10:47:36.299Z",
+ "actualizado": "2026-12-30T11:17:21.262Z",
  "modo": "ia",
  "top3": [
   "911b0418227d",
@@ -76,15 +76,15 @@
   },
   {
    "id": "7b91e58084be",
-   "titulo": "Google denuncia robo de código de IA en ataque cibernético navideño",
-   "resumen": "La empresa confirmó que hackers sustrajeron fragmentos de código avanzado de sus sistemas de inteligencia artificial durante una brecha ocurrida en la víspera de Navidad. El ataque se suma a una oleada de intrusiones vinculadas al auge de herramientas de IA.",
-   "porQue": "El robo de tecnología de IA compromete la seguridad de datos y acelera la carrera de ciberdefensa global.",
+   "titulo": "Google denuncia el robo de código avanzado de inteligencia artificial en un hackeo",
+   "resumen": "Google confirmó la sustracción de código fuente confidencial de sus modelos de IA más avanzados tras una brecha de seguridad durante las fechas navideñas. La compañía investiga el incidente dentro de una oleada de ciberataques coordinados contra desarrollos de frontera.",
+   "porQue": "Compromete propiedad intelectual crítica en el núcleo de la carrera tecnológica y expone la vulnerabilidad de las grandes tecnológicas ante el espionaje industrial.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "ciberseguridad",
-    "ia",
     "google",
-    "hack"
+    "ia",
+    "ciberseguridad",
+    "espionaje"
    ],
    "importancia": 7,
    "fuente": "BBC World",
@@ -93,31 +93,31 @@
     "BBC Business"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-30T03:43:45.000Z",
+   "fecha": "2026-12-30T10:47:35.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "1091a38e58b1",
-   "titulo": "Trump deja la puerta abierta a nuevos ataques y Cuba rechaza negociar bajo presión",
-   "resumen": "Tras el ataque de precisión de EE. UU. que destruyó una instalación militar en La Habana, el presidente estadounidense insinuó posibles nuevas ofensivas. El gobierno cubano calificó el hecho de “golpe limitado” y descartó cualquier negociación bajo coacción.",
-   "porQue": "El enfrentamiento eleva la tensión geopolítica en el Caribe y puede repercutir en la seguridad regional.",
+   "titulo": "Trump insiste en la vía militar sobre Cuba mientras La Habana rechaza negociar",
+   "resumen": "Donald Trump no descartó nuevas operaciones militares tras el bombardeo estadounidense a una instalación del puerto de La Habana. Por su parte, el presidente Miguel Díaz-Canel calificó el ataque de agresión intolerable y advirtió de que Cuba no dialogará bajo intimidación.",
+   "porQue": "Supone la escalada militar directa más peligrosa entre Washington y La Habana en décadas con riesgo de choque abierto en el Caribe.",
    "pilar": "geopolitica",
    "etiquetas": [
+    "estados unidos",
     "cuba",
-    "eeuu",
-    "ataque",
-    "politica"
+    "defensa",
+    "donald trump"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "BBC Mundo",
    "fuentes": [
     "BBC Mundo"
    ],
    "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-30T10:37:25.967Z",
+   "fecha": "2026-12-30T11:16:40.464Z",
    "ultimaHora": true,
-   "reaccion": "Tras la última edición, donde se informó del ataque aéreo cubano, EE. UU. mantiene la amenaza de futuras acciones, mientras Cuba sigue sin abrir canales de diálogo."
+   "reaccion": ""
   },
   {
    "id": "3a895756970f",
@@ -207,16 +207,17 @@
   },
   {
    "id": "3bd900303c1c",
-   "titulo": "El Salario Mínimo Interprofesional sube un 5,3% a 1.286 euros mensuales",
-   "resumen": "A partir del 1 de enero de 2027 el SMI aumentará un 5,3%, alcanzando 1.286 euros al mes en 14 pagas, lo que equivale a 42,87 euros diarios o 18.004 euros anuales.",
-   "porQue": "Afectará a millones de trabajadores y a la competitividad de las empresas españolas.",
+   "titulo": "El salario mínimo sube un 5,3% en España hasta situarse en los 1.286 euros al mes",
+   "resumen": "El Salario Mínimo Interprofesional se incrementa a partir del 1 de enero hasta los 1.286 euros mensuales en 14 pagas, sumando 18.004 euros al año. El alza beneficiará a los trabajadores que perciben las rentas más bajas con una retribución diaria fijada en 42,87 euros.",
+   "porQue": "Aumenta de forma directa el poder adquisitivo de más de dos millones de personas en España ante la persistencia de los altos costes básicos.",
    "pilar": "economia",
    "etiquetas": [
     "smi",
     "salarios",
-    "politica laboral"
+    "españa",
+    "empleo"
    ],
-   "importancia": 6,
+   "importancia": 7,
    "fuente": "Europa Press",
    "fuentes": [
     "Europa Press",
@@ -224,29 +225,31 @@
    ],
    "url": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
    "fecha": "2026-12-30T09:11:49.000Z",
-   "ultimaHora": false,
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "c580435bea10",
-   "titulo": "La inflación en España retrocede al 3,5% en diciembre",
-   "resumen": "El IPC se redujo al 3,5% en diciembre, el nivel más bajo en seis meses, impulsado por la caída del precio de los carburantes, aunque se prevé que siga alta en 2027.",
-   "porQue": "Indicador clave para la política monetaria y el poder adquisitivo de los hogares.",
+   "titulo": "La inflación en España cierra el año en el 3,5% gracias a la bajada de carburantes",
+   "resumen": "El IPC español se moderó en diciembre al 3,5% interanual, situándose en su cota más baja en seis meses gracias a la caída del precio de la energía y los combustibles. Pese al respiro de fin de año, las previsiones apuntan a que los precios se mantendrán rígidos durante 2027.",
+   "porQue": "Alivia levemente las presiones sobre el gasto de los hogares, aunque consolida una inflación estructural difícil de doblegar.",
    "pilar": "economia",
    "etiquetas": [
     "inflación",
     "ipc",
+    "españa",
     "carburantes"
    ],
    "importancia": 6,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "Cinco Días"
+    "Cinco Días",
+    "El País Economía"
    ],
    "url": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
    "fecha": "2026-12-30T08:44:28.000Z",
-   "ultimaHora": false,
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -269,7 +272,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-30T02:28:36.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -471,16 +474,17 @@
   },
   {
    "id": "799119d7c6cb",
-   "titulo": "Detenido en Barcelona al presunto autor del ciberataque a la DGT",
-   "resumen": "Un joven de veinte años fue arrestado en Barcelona bajo sospecha de haber usado una herramienta de IA para vulnerar los sistemas de seguridad de la Dirección General de Tráfico, provocando la interrupción temporal de la matriculación de vehículos.",
-   "porQue": "Ilustra el uso emergente de IA en cibercrimen y la respuesta policial a amenazas tecnológicas.",
-   "pilar": "ultima",
+   "titulo": "Detenido en Barcelona el autor del ciberataque con IA a los sistemas de la DGT",
+   "resumen": "La Policía Nacional arrestó en Barcelona a un joven acusado de valerse de herramientas de inteligencia artificial para burlar la seguridad de la DGT. El organismo ha empezado a restablecer de forma progresiva sus plataformas telemáticas, priorizando la matriculación de vehículos.",
+   "porQue": "Desbloquea días de parálisis en el registro de vehículos y constata el salto del cibercrimen mediante IA contra servicios esenciales del Estado.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "ciberataque",
+    "dgt",
+    "ciberseguridad",
     "ia",
-    "policía"
+    "barcelona"
    ],
-   "importancia": 5,
+   "importancia": 7,
    "fuente": "El País",
    "fuentes": [
     "El País",

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-29T10:52:52.268Z",
- "actualizado": "2026-12-29T21:16:29.169Z",
+ "actualizado": "2026-12-30T02:46:52.865Z",
  "modo": "ia",
  "top3": [
   "b7685870ef93",
@@ -789,6 +789,73 @@
    ],
    "url": "https://www.lavanguardia.com/economia/20261229/11718666/hacienda-eleva-1-033-euros-deduccion-irpf-trabajadores-salarios-bajos-partir-1-enero.html",
    "fecha": "2026-12-29T20:25:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "7928b3009395",
+   "titulo": "EE. UU. defiende su ataque a Cuba ante duras críticas en la ONU",
+   "resumen": "Washington defendió ante el Consejo de Seguridad de la ONU su ataque contra una instalación militar en La Habana frente al rechazo de China, Rusia y aliados europeos. El secretario general António Guterres acusó a EE. UU. de violar el derecho internacional, mientras Donald Trump no descarta nuevas acciones militares.",
+   "porQue": "La acción militar en el Caribe agrava la crisis regional y genera un inusual distanciamiento entre Washington y sus socios occidentales.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "cuba",
+    "onu",
+    "defensa"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-30T01:21:28.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7b91e58084be",
+   "titulo": "Google confirma el robo de código avanzado de IA tras un ciberataque",
+   "resumen": "Google ha revelado que piratas informáticos lograron sustraer código confidencial de sus modelos de inteligencia artificial más punteros durante la pasada Navidad. El incidente se suma a una creciente ola de ofensivas cibernéticas dirigidas contra los principales centros de desarrollo de IA.",
+   "porQue": "Expone las vulnerabilidades de seguridad en el sector más estratégico de la tecnología mundial ante el creciente espionaje corporativo y estatal.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "google",
+    "ia",
+    "ciberseguridad",
+    "tecnologia"
+   ],
+   "importancia": 7,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World",
+    "BBC Business"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-30T02:07:18.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f982345df982",
+   "titulo": "Rusia ataca Kiev con misiles a pocas horas de la tregua de Año Nuevo",
+   "resumen": "Las fuerzas rusas lanzaron una nueva oleada de misiles contra la capital ucraniana poco antes del inicio previsto del alto el fuego festivo. El ataque intensifica la presión sobre Kiev tras una breve pausa durante la Navidad.",
+   "porQue": "Confirma la fragilidad de las pausas pactadas sobre el terreno y mantiene la amenaza constante sobre la infraestructura energética de Ucrania en pleno invierno.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "kiev"
+   ],
+   "importancia": 7,
+   "fuente": "DW Español",
+   "fuentes": [
+    "DW Español"
+   ],
+   "url": "https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-año-nuevo/a-80317754?maca=spa-rss-sp-all-1122-rdf",
+   "fecha": "2026-12-30T00:12:00.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

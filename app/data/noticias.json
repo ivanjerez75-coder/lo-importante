@@ -1,830 +1,90 @@
 {
- "generado": "2026-12-29T10:52:52.268Z",
- "actualizado": "2026-12-30T02:46:52.865Z",
+ "generado": "2026-12-30T10:47:36.299Z",
+ "actualizado": "2026-12-30T10:47:36.299Z",
  "modo": "ia",
  "top3": [
-  "b7685870ef93",
-  "4008a7008ebc",
-  "430460246d4f"
+  "911b0418227d",
+  "4fa033009a5e",
+  "03f196bc7995"
  ],
  "noticias": [
   {
-   "id": "b7685870ef93",
-   "titulo": "Cuba rompe relaciones con EE. UU. tras un ataque aéreo de precisión en La Habana",
-   "resumen": "Fuertes explosiones sacudieron la capital cubana en la madrugada tras una ofensiva militar ordenada por Donald Trump contra instalaciones del puerto. El presidente Miguel Díaz-Canel condenó los bombardeos, anunciando la ruptura total de relaciones diplomáticas con Washington.",
-   "porQue": "Representa una escalada militar drástica y sin precedentes recientes de Estados Unidos en el Caribe que altera la geopolítica regional.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "cuba",
-    "eeuu",
-    "trump",
-    "caribe"
-   ],
-   "importancia": 10,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES",
-    "El País Internacional"
-   ],
-   "url": "https://www.france24.com/es/video/20261229-cuba-rompe-relaciones-con-ee-uu-tras-ataque-contra-la-habana",
-   "fecha": "2026-12-29T00:00:08.000Z",
-   "ultimaHora": false,
-   "reaccion": "La Unión Europea mantiene su preocupación y evita condenar explícitamente el ataque, mientras China y Rusia han llevado la crisis ante el Consejo de Seguridad de la ONU y aerolíneas como American Airlines suspenden sus vuelos."
-  },
-  {
-   "id": "4008a7008ebc",
-   "titulo": "Finlandia y la OTAN refuerzan la vigilancia tras una nueva entrada de misiles",
-   "resumen": "Las autoridades finlandesas y la OTAN han incrementado los controles en su espacio aéreo tras registrarse la segunda incursión de misiles en suelo europeo en apenas un mes. Vladimir Putin ha atribuido el incidente a un fallo técnico en una inusual explicación directa al presidente finés.",
-   "porQue": "Eleva el riesgo de confrontación directa entre Rusia y la Alianza Atlántica en el flanco europeo oriental.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "otan",
-    "rusia",
-    "finlandia",
-    "seguridad"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2026-12-29/finlandia-y-la-otan-refuerzan-la-vigilancia-tras-la-entrada-del-tercer-misil-en-suelo-europeo-en-apenas-un-mes.html",
-   "fecha": "2026-12-29T09:56:09.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "430460246d4f",
-   "titulo": "Feijóo llega ante el Rey con la investidura encarrilada a falta de un pacto con Vox",
-   "resumen": "Felipe VI encarga formalmente al líder del PP la formación de Gobierno tras concluir su ronda de consultas. Los populares disponen de margen para negociar los apoyos necesarios de cara al debate en el Congreso.",
-   "porQue": "Marca el pistoletazo de salida institucional para la gobernabilidad de España tras los últimos procesos electorales.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "españa",
-    "feijoo",
-    "investidura",
-    "congreso"
-   ],
-   "importancia": 8,
-   "fuente": "El País España",
-   "fuentes": [
-    "El País España",
-    "Cinco Días"
-   ],
-   "url": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html",
-   "fecha": "2026-12-29T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": "Santiago Abascal se ha reunido con el Rey para confirmar el apoyo de Vox a la investidura, aunque las negociaciones definitivas del Ejecutivo continúan abiertas."
-  },
-  {
-   "id": "c9cdfec59b15",
-   "titulo": "La vivienda en España encadena otra subida récord del 14,5% a lo largo de 2026",
-   "resumen": "La escasez estructural de oferta y la presión de la demanda tensionan un mercado inmobiliario que no da tregua. La tasadora Tinsa avisa de que el encarecimiento se prolongará durante todo el próximo ejercicio 2027.",
-   "porQue": "Afecta directamente a la capacidad de emancipación y ahorro de millones de ciudadanos, consolidándose como uno de los mayores problemas económicos y sociales del país.",
-   "pilar": "economia",
-   "etiquetas": [
-    "vivienda",
-    "españa",
-    "precios",
-    "economia"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
-   "fecha": "2026-12-29T08:15:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "2ff282aba4e7",
-   "titulo": "El cambio climático marca un 2026 de calor extremo global y devastadores incendios",
-   "resumen": "Pese a la influencia de un fenómeno de El Niño récord, los científicos señalan al calentamiento global antropogénico como el principal impulsor de catástrofes climáticas. El año deja eventos extremos generalizados desde el Himalaya hasta el sur de Europa.",
-   "porQue": "La aceleración de la crisis climática amenaza la estabilidad de los ecosistemas y la seguridad alimentaria a escala planetaria.",
+   "id": "911b0418227d",
+   "titulo": "Informe de MIT Climate Review: principales avances y retrocesos climáticos de 2026",
+   "resumen": "El reporte destaca una reducción del 3% en emisiones globales de CO₂, pero también señala el incremento de incendios forestales en el hemisferio sur y la pérdida de hielo ártico del 5% respecto al año anterior.",
+   "porQue": "Ofrece una visión global que ayuda a calibrar políticas climáticas y compromisos internacionales.",
    "pilar": "global",
    "etiquetas": [
     "clima",
-    "cambioclimatico",
-    "temperaturas",
-    "medioambiente"
-   ],
-   "importancia": 9,
-   "fuente": "El País Clima",
-   "fuentes": [
-    "El País Clima",
-    "El País"
-   ],
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-29/de-la-avalancha-en-el-himalaya-al-fuego-en-espana-y-el-calor-extremo-global-el-cambio-climatico-marca-2026.html",
-   "fecha": "2026-12-29T05:01:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b37f4bf2198d",
-   "titulo": "El gasto mensual en pensiones en España alcanza un máximo histórico de 14.610 millones",
-   "resumen": "La Seguridad Social destinó en diciembre una cifra récord para el pago de la nómina ordinaria de las pensiones contributivas, registrando un incremento interanual del 6,26%.",
-   "porQue": "Evidencia la presión creciente sobre las cuentas públicas y el sostenimiento del sistema de bienestar social a largo plazo.",
-   "pilar": "economia",
-   "etiquetas": [
-    "pensiones",
-    "seguridadsocial",
-    "gasto",
-    "economia"
-   ],
-   "importancia": 7,
-   "fuente": "Europa Press Economía",
-   "fuentes": [
-    "Europa Press Economía",
-    "El Español Invertia"
-   ],
-   "url": "https://www.europapress.es/economia/laboral-00346/noticia-gasto-pensiones-sube-626-diciembre-maximo-146106-millones-euros-20261229102532.html",
-   "fecha": "2026-12-29T10:35:59.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "670f1167b672",
-   "titulo": "El revés energético de la inteligencia artificial: el dilema de los centros de datos",
-   "resumen": "El boom tecnológico obliga al próximo Gobierno a equilibrar la atracción de grandes inversiones extranjeras con el encarecimiento de la factura eléctrica y la saturación de la red.",
-   "porQue": "La infraestructura de IA demanda un consumo eléctrico masivo que pone en riesgo los objetivos de transición energética.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ia",
-    "energia",
-    "centrosdedatos",
-    "economia"
-   ],
-   "importancia": 7,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/opinion/2026-12-29/el-reves-mas-inquietante-del-bum-de-la-inteligencia-artificial.html",
-   "fecha": "2026-12-29T04:40:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1e5f0bbe47b1",
-   "titulo": "China y Rusia llevan el ataque estadounidense contra Cuba ante el Consejo de Seguridad",
-   "resumen": "Pekín y Moscú han promovido una respuesta formal en la ONU para condenar la ofensiva de Washington, mientras crecen las críticas internacionales y los expertos cuestionan las justificaciones de seguridad de la Casa Blanca.",
-   "porQue": "Internacionaliza el conflicto y amenaza con fracturar aún más las relaciones entre las grandes superpotencias mundiales.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "china",
-    "rusia",
-    "onu",
-    "cuba"
+    "emisiones",
+    "informes"
    ],
    "importancia": 8,
-   "fuente": "DW Español",
-   "fuentes": [
-    "DW Español"
-   ],
-   "url": "https://www.dw.com/es/trump-bajo-presión-en-ee-uu-por-su-ofensiva-militar-contra-cuba/a-80312351?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-29T10:32:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "fd89fef0c84d",
-   "titulo": "El Cercle d'Economia avisa al nuevo Gobierno de que una recentralización sería inaceptable",
-   "resumen": "La influyente entidad empresarial catalana reclama al futuro Ejecutivo de Feijóo aprovechar su mayoría parlamentaria para desbloquear reformas clave y respetar el modelo territorial.",
-   "porQue": "Fija las prioridades y advertencias del tejido económico catalán frente a la nueva legislatura que arranca en España.",
-   "pilar": "economia",
-   "etiquetas": [
-    "catalunya",
-    "economia",
-    "cercledeeconomia",
-    "politica"
-   ],
-   "importancia": 6,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "La Vanguardia"
-   ],
-   "url": "https://elpais.com/espana/catalunya/2026-12-29/el-cercle-deconomia-avisa-al-nuevo-gobierno-de-que-una-tentacion-recentralizadora-seria-inaceptable.html",
-   "fecha": "2026-12-29T09:59:58.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "24ef65fa53ee",
-   "titulo": "La patronal de empleo en el Reino Unido advierte de que la IA está devorando los puestos junior",
-   "resumen": "Firmas de recursos humanos como Reed reportan una caída cercana al 80% en la oferta de empleo para graduados universitarios en los últimos cuatro años debido a la disrupción tecnológica.",
-   "porQue": "Muestra el impacto real y profundo de la inteligencia artificial en la destrucción y transformación del empleo cualificado.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ia",
-    "empleo",
-    "tecnologia",
-    "reindunido"
-   ],
-   "importancia": 7,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-   "fecha": "2026-12-29T10:09:46.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8198b0ed6ef5",
-   "titulo": "Caminando Fronteras cifra en 5.375 las muertes intentando llegar a España en 2026",
-   "resumen": "La ruta migratoria hacia las Islas Canarias se mantiene un año más como la más mortífera del mundo, acumulando casi 3.900 fallecidos documentados en su mayoría procedentes del continente africano.",
-   "porQue": "Refleja una crisis humanitaria persistente en las fronteras del sur de Europa que sigue cobrándose miles de vidas.",
-   "pilar": "global",
-   "etiquetas": [
-    "migracion",
-    "canarias",
-    "derechoshumanos",
-    "africa"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/espana/2026-12-29/la-ong-caminando-fronteras-denuncia-que-en-2026-han-muerto-5375-personas-tratando-de-llegar-a-espana.html",
-   "fecha": "2026-12-29T10:19:21.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "89a275897b84",
-   "titulo": "España se consolida como la gran puerta de entrada de coches eléctricos chinos en Europa",
-   "resumen": "El impulso de alianzas industriales como la joint venture entre Stellantis y Leapmotor en territorio español eleva la contratación y refuerza la apuesta por la automoción asiática pese a los aranceles comunitarios.",
-   "porQue": "Posiciona a la industria española en el centro de la pugna geopolítica y comercial entre la Unión Europea y China por el coche eléctrico.",
-   "pilar": "economia",
-   "etiquetas": [
-    "automocion",
-    "china",
-    "espana",
-    "ue"
-   ],
-   "importancia": 6,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/espana-puerta-entrada-coches-chinos-europa-wall-street-journal_7078613_0.html",
-   "fecha": "2026-12-29T09:56:37.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e851a4d43efe",
-   "titulo": "La escasez de memoria RAM fuerza a los fabricantes de móviles a subir precios o recortar especificaciones",
-   "resumen": "Marcas del sector como Nothing constatan que el encarecimiento de los componentes de memoria, impulsado por la demanda masiva de infraestructura de IA, impacta de lleno en el coste final de los smartphones.",
-   "porQue": "Ilustra cómo los cuellos de botella en la cadena de suministro tecnológica terminan repercutiendo directamente en el bolsillo del consumidor.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "smartphones",
-    "hardware",
-    "ia",
-    "economia"
-   ],
-   "importancia": 5,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/moviles/ejemplo-claro-como-ram-ha-encarecido-moviles-nos-trae-nothing",
-   "fecha": "2026-12-29T10:40:17.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "8309d65c8f9b",
-   "titulo": "Samsung presenta un panel QD-OLED de 1.100 Hz que desafía la potencia de los PC actuales",
-   "resumen": "La compañía tecnológica adelanta novedades para el próximo CES 2027 con pantallas de tasa de refresco extrema que requerirán arquitecturas de hardware completamente renovadas para ser aprovechadas.",
-   "porQue": "Marca los límites futuros del desarrollo en pantallas y su exigencia sobre los componentes de procesamiento gráfico.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "samsung",
-    "hardware",
-    "pantallas",
-    "ces"
-   ],
-   "importancia": 5,
-   "fuente": "Xataka",
-   "fuentes": [
-    "Xataka"
-   ],
-   "url": "https://www.xataka.com/perifericos/samsung-tiene-listo-primer-panel-qd-oled-1-100-hz-reto-sera-encontrar-pc-capaz-aprovecharlo",
-   "fecha": "2026-12-29T10:26:42.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "fab9f93c6b92",
-   "titulo": "Las grandes corporaciones industriales recuperan las fusiones verticales ante la inestabilidad global",
-   "resumen": "Grupos multinacionales como Boeing, BYD o IKEA optan por comprar y controlar directamente a sus proveedores para blindar las cadenas de suministro frente a crisis y tensiones geopolíticas.",
-   "porQue": "Modifica radicalmente el modelo de externalización global que ha dominado el comercio internacional durante las últimas décadas.",
-   "pilar": "economia",
-   "etiquetas": [
-    "comercio",
-    "cadenadesuministro",
-    "empresas",
-    "globalizacion"
-   ],
-   "importancia": 6,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://cincodias.elpais.com/opinion/2026-12-29/las-fusiones-verticales-vuelven-pero-convencen-poco.html",
-   "fecha": "2026-12-29T04:40:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a7b16d55cf01",
-   "titulo": "La marca blanca acapara seis de cada diez productos de la cesta de la compra en España",
-   "resumen": "Las enseñas de los distribuidores ganan un nuevo punto de cuota de mercado durante esta campaña navideña, consolidando un cambio de hábito en el consumidor debido a la contención presupuestaria.",
-   "porQue": "Muestra la resistencia de los hogares ante el encarecimiento continuado de los alimentos básicos y su impacto en la industria fabricante.",
-   "pilar": "economia",
-   "etiquetas": [
-    "consumo",
-    "supermercados",
-    "inflacion",
-    "alimentacion"
-   ],
-   "importancia": 5,
-   "fuente": "Cinco Días",
-   "fuentes": [
-    "Cinco Días",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/negocios/2026-12-29/la-marca-blanca-se-come-el-turron-de-los-fabricantes.html",
-   "fecha": "2026-12-29T04:30:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "431c02e0ae23",
-   "titulo": "Una sonda japonesa halla en la Luna una roca inexplorada que contradice los registros del Apolo",
-   "resumen": "El análisis mineralógico de los datos enviados por el vehículo SLIM aporta pruebas novedosas sobre la redistribución interna de los materiales lunares durante sus primeras etapas geológicas.",
-   "porQue": "Abre nuevas vías para comprender la formación y evolución temprana de los cuerpos rocosos del sistema solar.",
-   "pilar": "global",
-   "etiquetas": [
-    "espacio",
-    "luna",
-    "astronomia",
-    "ciencia"
-   ],
-   "importancia": 6,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/spin/sonda-japonesa-aterrizo-boca-abajo-luna-pudo-encontrar-roca-astronautas-programa-apolo-consiguieron-identificar-pm_1_13759542.html",
-   "fecha": "2026-12-29T10:00:54.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "4578982f5daa",
-   "titulo": "Los expertos anticipan un repunte crítico de los ciberataques contra infraestructuras en 2027",
-   "resumen": "Informes de ciberseguridad señalan que la vulnerabilidad de las grandes corporaciones y agencias públicas se mantendrá elevada, exigiendo una profunda revisión de los cortafuegos digitales.",
-   "porQue": "La dependencia tecnológica crítica expone a las economías modernas a apagones y sabotajes de consecuencias incalculables.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ciberseguridad",
-    "hackers",
-    "tecnologia",
-    "riesgos"
-   ],
-   "importancia": 6,
    "fuente": "MIT Technology Review",
    "fuentes": [
     "MIT Technology Review"
    ],
-   "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-   "fecha": "2026-12-29T10:00:00.000Z",
+   "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+   "fecha": "2026-12-30T10:00:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "592a876d217e",
-   "titulo": "Una ola de calor extrema vinculada a El Niño deja al menos 13 muertos en Bolivia",
-   "resumen": "El presidente boliviano confirmó la cifra de fallecidos en medio de registros térmicos cercanos a los 40 grados en varias regiones del país sudamericano.",
-   "porQue": "Evidencia los devastadores impactos locales de los fenómenos meteorológicos extremos asociados al cambio climático en América Latina.",
-   "pilar": "global",
+   "id": "4fa033009a5e",
+   "titulo": "España presenta candidatura para una gigafactoría de IA en Móra la Nova",
+   "resumen": "Un consorcio público‑privado liderado por la SETT, ACS, Telefónica, Banco Santander y Multiverse Computing ha presentado ante la UE la propuesta de una gigafactoría de inteligencia artificial en Móra la Nova, Cataluña.",
+   "porQue": "Impulsará la competitividad tecnológica de Europa y generará miles de empleos de alto valor.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "bolivia",
-    "calor",
-    "americalatina",
-    "clima"
+    "ia",
+    "eu",
+    "cataluña",
+    "industria"
    ],
-   "importancia": 6,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-27T13:34:38.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "dee1eb169f9c",
-   "titulo": "Carlos Alcaraz frena su pretemporada tras arrastrar molestias físicas en la rodilla",
-   "resumen": "El tenista español reconoció haber pasado por un tratamiento médico tras su participación en el circuito ex exhibition para solventar los problemas físicos que lastraron su rendimiento reciente.",
-   "porQue": "Informa sobre el estado físico de una de las máximas figuras del deporte español de cara a los exigentes torneos del inicio de temporada.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "alcaraz",
-    "tenis",
-    "lesion",
-    "deportes"
-   ],
-   "importancia": 4,
-   "fuente": "Mundo Deportivo",
-   "fuentes": [
-    "Mundo Deportivo"
-   ],
-   "url": "https://www.mundodeportivo.com/tenis/20261229/1004267804/alcaraz-derrota-six-kings-slam-poco-preocupado-mi-rodilla-derecha-me-someti-sesiones-tratamiento-vacaciones-espero-mejore-proximos-dias.html",
-   "fecha": "2026-12-29T10:11:05.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3b120e5fb6d1",
-   "titulo": "Una nueva incidencia en la señalización causa retrasos en la alta velocidad entre Madrid y Andalucía",
-   "resumen": "Técnicos de Adif trabajan en la resolución del fallo técnico que vuelve a lastrar la puntualidad en uno de los corredores ferroviarios más transitados del país.",
-   "porQue": "Afecta de lleno a la movilidad de miles de viajeros en fechas clave de desplazamientos vacacionales.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "renfe",
-    "adif",
-    "trenes",
-    "transporte"
-   ],
-   "importancia": 5,
+   "importancia": 7,
    "fuente": "La Vanguardia",
    "fuentes": [
     "La Vanguardia",
     "20minutos"
    ],
-   "url": "https://www.lavanguardia.com/vida/20261229/11718630/retrasos-incidencia-senalizacion-ave-alta-velocidad-madrid-andalucia.html",
-   "fecha": "2026-12-29T09:45:28.000Z",
+   "url": "https://www.lavanguardia.com/economia/20261230/11719044/espana-ue-candidatura-gigafactoria-mora-la-nova.html",
+   "fecha": "2026-12-30T09:16:02.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "ab32a6936edf",
-   "titulo": "Nueve hospitales catalanes cubren el 8,5% de su demanda eléctrica con placas fotovoltaicas",
-   "resumen": "La empresa pública L'Energètica finaliza la instalación de más de 10.000 paneles solares en cubiertas hospitalarias para avanzar hacia la soberanía energética pública.",
-   "porQue": "Muestra avances prácticos en la descarbonización y la eficiencia energética de infraestructuras críticas en Cataluña.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "catalunya",
-    "energia",
-    "sostenibilidad",
-    "salud"
-   ],
-   "importancia": 5,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/cataluna/nueve-hospitales-catalanes-generan-8-5-su-electricidad-con-10-400-paneles-solares_7078626_0.html",
-   "fecha": "2026-12-29T10:10:17.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b5406eaec6ef",
-   "titulo": "Alertan sobre el vacío legal y el tráfico descontrolado de perezosos silvestres en Sudamérica",
-   "resumen": "Investigaciones sobre comercio de fauna exótica en la región amazónica revelan la falta de censos fiables y la permisividad en la exportación de especies protegidas.",
-   "porQue": "Saca a la luz la pérdida silenciosa de biodiversidad y las lagunas regulatorias en la protección de la fauna salvaje.",
-   "pilar": "global",
-   "etiquetas": [
-    "biodiversidad",
-    "fauna",
-    "medioambiente",
-    "amazonas"
-   ],
-   "importancia": 5,
-   "fuente": "Inside Climate News",
-   "fuentes": [
-    "Inside Climate News"
-   ],
-   "url": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/",
-   "fecha": "2026-12-29T10:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b5404a7c23e1",
-   "titulo": "Correos encarece un 5,6% los paquetes y un 7,3% los sellos nacionales de cara a 2027",
-   "resumen": "La compañía postal pública ajusta al alza sus tarifas para el próximo año en un contexto marcado por el desplome histórico del envío de cartas tradicionales frente a la paquetería.",
-   "porQue": "Afecta a los costes logísticos tanto de particulares como de pequeños comercios y empresas de comercio electrónico.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "correos",
-    "paqueteria",
-    "tarifas",
-    "logistica"
-   ],
-   "importancia": 4,
-   "fuente": "El Español Invertia",
-   "fuentes": [
-    "El Español Invertia"
-   ],
-   "url": "https://www.elespanol.com/invertia/empresas/20261229/correos-sube-precio-paquetes-sellos-nacionales/1003744509885_0.html",
-   "fecha": "2026-12-29T10:22:46.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "4410089ce5e7",
-   "titulo": "Descubren en China los restos fósiles de un gigantesco dinosaurio carnívoro de 166 millones de años",
-   "resumen": "Paleontólogos identifican al 'Jiangzhousaurus huacaii', un superdepredador del Jurásico medio de 7,5 metros de longitud que sugiere hábitos de caza en grupo.",
-   "porQue": "Amplía el conocimiento científico sobre la evolución y distribución de los grandes dinosaurios depredadores en Asia.",
-   "pilar": "global",
-   "etiquetas": [
-    "paleontologia",
-    "dinosaurios",
-    "ciencia",
-    "china"
-   ],
-   "importancia": 4,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/spin/descubren-china-dinosaurio-carnivoro-166-millones-anos-haber-vivido-grupo-pm_1_13763756.html",
-   "fecha": "2026-12-29T10:38:37.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d85cfec67607",
-   "titulo": "Un estudio científico revela que el azúcar cumple un papel fundamental en la memoria a largo plazo",
-   "resumen": "Investigaciones experimentales en circuitos neuronales de insectos demuestran la implicación directa de determinados metabolitos en la consolidación de los recuerdos.",
-   "porQue": "Aporta nuevas perspectivas bioquímicas sobre el funcionamiento del cerebro y los procesos cognitivos básicos.",
-   "pilar": "global",
-   "etiquetas": [
-    "ciencia",
-    "cerebro",
-    "biologia",
-    "salud"
-   ],
-   "importancia": 4,
-   "fuente": "20minutos",
-   "fuentes": [
-    "20minutos"
-   ],
-   "url": "https://www.20minutos.es/salud/nutricion/azucar-podria-no-ser-tan-malo-cientificos-descubren-clave-consolidar-recuerdos-largo-plazo_7078599_0.html",
-   "fecha": "2026-12-29T09:59:42.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3845e2228d9c",
-   "titulo": "Konaté defiende su salida del Liverpool y fija su ambición en triunfar en el Real Madrid",
-   "resumen": "El defensa central francés aclara los motivos de su marcha de la Premier League y proclama su objetivo de convertirse en el mejor zaguero del mundo vistiendo de blanco.",
-   "porQue": "Destaca uno de los movimientos de mercado más comentados en el fútbol europeo de élite.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "realmadrid",
-    "fichajes",
-    "futbol",
-    "deportes"
-   ],
-   "importancia": 3,
-   "fuente": "BBC Sport",
-   "fuentes": [
-    "BBC Sport"
-   ],
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-29T10:11:39.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "bd24e87d9a5e",
-   "titulo": "Abascal traslada al Rey su apoyo a la investidura de Feijóo",
-   "resumen": "El líder de Vox, Santiago Abascal, ha confirmado a Felipe VI en la ronda de consultas que apoyará la investidura de Alberto Núñez Feijóo como presidente del Gobierno. Abascal ha señalado que las negociaciones avanzan aunque siguen siendo complejas debido a las distancias en diversos asuntos.",
-   "porQue": "Desbloquea el escenario de gobernabilidad en España ante una investidura clave para la próxima legislatura.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "españa",
-    "vox",
-    "pp",
-    "investidura"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "Cinco Días"
-   ],
-   "url": "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html",
-   "fecha": "2026-12-29T12:30:25.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1091a38e58b1",
-   "titulo": "Trump mantiene las amenazas tras el ataque a Cuba y La Habana rechaza negociar bajo presión",
-   "resumen": "Estados Unidos ha dejado la puerta abierta a nuevos ataques tras bombardear una instalación militar en el puerto de La Habana. El presidente cubano, Miguel Díaz-Canel, ha tachado la acción de golpe limitado y ha asegurado que no cederán ante las presiones de Washington.",
-   "porQue": "Supone una escalada drástica y sin precedentes recientes en las tensiones geopolíticas entre Estados Unidos y Cuba en el Caribe.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "eeuu",
-    "cuba",
-    "geopolitica",
-    "trump"
-   ],
-   "importancia": 9,
-   "fuente": "BBC Mundo",
-   "fuentes": [
-    "BBC Mundo"
-   ],
-   "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-29T12:36:43.969Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "64d8bded2103",
-   "titulo": "PP y Vox rebajan las sanciones por contaminar el Mar Menor en Murcia",
-   "resumen": "La Asamblea de Murcia ha habilitado este 29 de diciembre para tramitar de urgencia una reforma impulsada por PP y Vox que suaviza las sanciones por contaminar el Mar Menor. La modificación legislativa busca aprobarse antes de que concluya el año.",
-   "porQue": "Reduce el marco de protección ambiental en uno de los ecosistemas más degradados y protegidos formalmente de España.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "medio ambiente",
-    "murcia",
-    "mar menor",
-    "politica"
-   ],
-   "importancia": 6,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/murcia/politica/pp-vox-descafeinan-sanciones-contaminar-mar-menor_1_13763943.html",
-   "fecha": "2026-12-29T11:59:44.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "9418eecb254f",
-   "titulo": "Euskadi blindará las zonas tensionadas si se deroga la ley de vivienda",
-   "resumen": "El Gobierno vasco prepara un frente común con Navarra y Cataluña y nuevas reformas normativas para proteger las bonificaciones fiscales y los topes a los alquileres en áreas tensionadas ante una posible derogación de la normativa estatal por parte de PP y Vox.",
-   "porQue": "Anticipa un pulso territorial y legislativo de gran calado en España sobre la regulación del mercado inmobiliario y el acceso a la vivienda.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "vivienda",
-    "euskadi",
-    "cataluña",
-    "alquiler"
-   ],
-   "importancia": 7,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es"
-   ],
-   "url": "https://www.eldiario.es/euskadi/euskadi-blindara-zonas-tensionadas-si-pp-vox-derogan-ley-vivienda-frente-comun-navarra-catalunya_1_13763593.html",
-   "fecha": "2026-12-29T12:10:27.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "476eaa797443",
-   "titulo": "La ONU condena el ataque de EE. UU. a Cuba mientras Trump avisa de nuevas acciones",
-   "resumen": "El Consejo de Seguridad de la ONU celebró una tensa reunión de urgencia donde la mayoría de miembros y el secretario general condenaron el ataque estadounidense por violar el derecho internacional. Donald Trump justificó la ofensiva para destruir drones y advirtió de que mantiene la puerta abierta a nuevas operaciones militares en la isla.",
-   "porQue": "La escalada bélica en el Caribe amenaza con desestabilizar la región y abre una profunda brecha diplomática entre Washington y la comunidad internacional.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "cuba",
-    "estados unidos",
-    "onu",
-    "trump"
-   ],
-   "importancia": 8,
-   "fuente": "El País",
-   "fuentes": [
-    "El País"
-   ],
-   "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-   "fecha": "2026-12-29T20:51:49.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "e39d2f6c83ca",
-   "titulo": "Google confirma el robo del código de sus modelos de IA Gemini tras una brecha de seguridad",
-   "resumen": "Google ha revelado que un atacante utilizó credenciales de un empleado para sustraer el código fuente de dos de sus modelos de inteligencia artificial Gemini desde un entorno de pruebas. La compañía detalló la intrusión en un informe regulatorio tras detectar el acceso no autorizado la semana pasada.",
-   "porQue": "Expone la vulnerabilidad de la propiedad intelectual más crítica de Silicon Valley en plena carrera global por el liderazgo de los modelos fundacionales de IA.",
+   "id": "03f196bc7995",
+   "titulo": "Google confirma que hackers robaron código de sus modelos Gemini AI",
+   "resumen": "La compañía tecnológica informó que un grupo de hackers accedió a código fuente de los modelos de IA Gemini, generando un debate sobre la necesidad de mayor transparencia en la seguridad de la IA.",
+   "porQue": "Puede afectar la confianza en la IA y acelerar la regulación de la ciberseguridad en el sector.",
    "pilar": "tecnologia",
    "etiquetas": [
     "google",
-    "gemini",
-    "ia",
-    "ciberseguridad"
-   ],
-   "importancia": 8,
-   "fuente": "CNBC",
-   "fuentes": [
-    "CNBC"
-   ],
-   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "fecha": "2026-12-29T21:08:46.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "23d8af0652be",
-   "titulo": "Detienen en Barcelona al 'hacker' del ciberataque a la DGT cometido con IA",
-   "resumen": "La Guardia Civil ha arrestado en Barcelona a un ciudadano de origen chino acusado de perpetrar el ciberataque contra las bases de datos de la Dirección General de Tráfico. En el registro de su domicilio se hallaron herramientas de inteligencia artificial empleadas para vulnerar los sistemas e información sustraída del organismo.",
-   "porQue": "Confirma el uso de herramientas avanzadas de inteligencia artificial para vulnerar infraestructuras críticas estatales y robar datos de millones de conductores.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "barcelona",
-    "dgt",
-    "ciberseguridad",
+    "ciberataque",
     "ia"
    ],
    "importancia": 7,
-   "fuente": "elDiario.es",
+   "fuente": "Al Jazeera",
    "fuentes": [
-    "elDiario.es"
+    "Al Jazeera",
+    "CNBC"
    ],
-   "url": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
-   "fecha": "2026-12-29T20:51:28.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "33ba99d0e13c",
-   "titulo": "Hacienda eleva a 1.033 euros la deducción de IRPF para blindar la subida del SMI",
-   "resumen": "El Ministerio de Hacienda aumentará la deducción en el IRPF para las rentas del trabajo más bajas a partir del 1 de enero. Esta medida compensa el incremento de 65 euros en el salario mínimo interprofesional para garantizar que sus perceptores queden exentos de tributación.",
-   "porQue": "Asegura que el aumento del salario mínimo se traslade íntegramente al bolsillo de los trabajadores con menores ingresos sin retenciones fiscales añadidas.",
-   "pilar": "economia",
-   "etiquetas": [
-    "hacienda",
-    "irpf",
-    "smi",
-    "españa"
-   ],
-   "importancia": 6,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/economia/20261229/11718666/hacienda-eleva-1-033-euros-deduccion-irpf-trabajadores-salarios-bajos-partir-1-enero.html",
-   "fecha": "2026-12-29T20:25:00.000Z",
+   "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+   "fecha": "2026-12-30T06:03:52.000Z",
    "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "7928b3009395",
-   "titulo": "EE. UU. defiende su ataque a Cuba ante duras críticas en la ONU",
-   "resumen": "Washington defendió ante el Consejo de Seguridad de la ONU su ataque contra una instalación militar en La Habana frente al rechazo de China, Rusia y aliados europeos. El secretario general António Guterres acusó a EE. UU. de violar el derecho internacional, mientras Donald Trump no descarta nuevas acciones militares.",
-   "porQue": "La acción militar en el Caribe agrava la crisis regional y genera un inusual distanciamiento entre Washington y sus socios occidentales.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "cuba",
-    "onu",
-    "defensa"
-   ],
-   "importancia": 8,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-30T01:21:28.000Z",
-   "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "7b91e58084be",
-   "titulo": "Google confirma el robo de código avanzado de IA tras un ciberataque",
-   "resumen": "Google ha revelado que piratas informáticos lograron sustraer código confidencial de sus modelos de inteligencia artificial más punteros durante la pasada Navidad. El incidente se suma a una creciente ola de ofensivas cibernéticas dirigidas contra los principales centros de desarrollo de IA.",
-   "porQue": "Expone las vulnerabilidades de seguridad en el sector más estratégico de la tecnología mundial ante el creciente espionaje corporativo y estatal.",
+   "titulo": "Google denuncia robo de código de IA en ataque cibernético navideño",
+   "resumen": "La empresa confirmó que hackers sustrajeron fragmentos de código avanzado de sus sistemas de inteligencia artificial durante una brecha ocurrida en la víspera de Navidad. El ataque se suma a una oleada de intrusiones vinculadas al auge de herramientas de IA.",
+   "porQue": "El robo de tecnología de IA compromete la seguridad de datos y acelera la carrera de ciberdefensa global.",
    "pilar": "tecnologia",
    "etiquetas": [
-    "google",
-    "ia",
     "ciberseguridad",
-    "tecnologia"
+    "ia",
+    "google",
+    "hack"
    ],
    "importancia": 7,
    "fuente": "BBC World",
@@ -833,30 +93,709 @@
     "BBC Business"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-30T02:07:18.000Z",
+   "fecha": "2026-12-30T03:43:45.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
-   "id": "f982345df982",
-   "titulo": "Rusia ataca Kiev con misiles a pocas horas de la tregua de Año Nuevo",
-   "resumen": "Las fuerzas rusas lanzaron una nueva oleada de misiles contra la capital ucraniana poco antes del inicio previsto del alto el fuego festivo. El ataque intensifica la presión sobre Kiev tras una breve pausa durante la Navidad.",
-   "porQue": "Confirma la fragilidad de las pausas pactadas sobre el terreno y mantiene la amenaza constante sobre la infraestructura energética de Ucrania en pleno invierno.",
+   "id": "1091a38e58b1",
+   "titulo": "Trump deja la puerta abierta a nuevos ataques y Cuba rechaza negociar bajo presión",
+   "resumen": "Tras el ataque de precisión de EE. UU. que destruyó una instalación militar en La Habana, el presidente estadounidense insinuó posibles nuevas ofensivas. El gobierno cubano calificó el hecho de “golpe limitado” y descartó cualquier negociación bajo coacción.",
+   "porQue": "El enfrentamiento eleva la tensión geopolítica en el Caribe y puede repercutir en la seguridad regional.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "ucrania",
-    "rusia",
-    "guerra",
-    "kiev"
+    "cuba",
+    "eeuu",
+    "ataque",
+    "politica"
    ],
    "importancia": 7,
-   "fuente": "DW Español",
+   "fuente": "BBC Mundo",
    "fuentes": [
-    "DW Español"
+    "BBC Mundo"
    ],
-   "url": "https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-año-nuevo/a-80317754?maca=spa-rss-sp-all-1122-rdf",
-   "fecha": "2026-12-30T00:12:00.000Z",
+   "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-30T10:37:25.967Z",
    "ultimaHora": true,
+   "reaccion": "Tras la última edición, donde se informó del ataque aéreo cubano, EE. UU. mantiene la amenaza de futuras acciones, mientras Cuba sigue sin abrir canales de diálogo."
+  },
+  {
+   "id": "3a895756970f",
+   "titulo": "Nueva reforma debilita la protección del agua bajo la Ley de Agua Limpia de EE.UU.",
+   "resumen": "El Congreso aprobó una reforma que modifica la Clean Water Act, reduciendo la capacidad de estados y tribus para bloquear o exigir cambios a proyectos federales que puedan afectar recursos hídricos. La medida fue impulsada por la industria energética y minera.",
+   "porQue": "Podría aumentar la contaminación de ríos y acuíferos, afectando la salud pública y ecosistemas a nivel nacional e internacional.",
+   "pilar": "global",
+   "etiquetas": [
+    "agua",
+    "legislación",
+    "eeuu"
+   ],
+   "importancia": 7,
+   "fuente": "Inside Climate News",
+   "fuentes": [
+    "Inside Climate News"
+   ],
+   "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
+   "fecha": "2026-12-30T09:55:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "fe37c7b9686b",
+   "titulo": "MIT Technology Review publica las 10 tecnologías revolucionarias de 2027",
+   "resumen": "La lista incluye avances en IA generativa, energía de fusión, edición genética de precisión, y neurotecnología de implantes. Cada tecnología se evalúa por su potencial de transformar la vida cotidiana y la economía global.",
+   "porQue": "Define las tendencias tecnológicas que guiarán inversiones y políticas públicas en los próximos años.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "tecnología",
+    "futuro"
+   ],
+   "importancia": 7,
+   "fuente": "MIT Technology Review",
+   "fuentes": [
+    "MIT Technology Review"
+   ],
+   "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+   "fecha": "2026-12-30T10:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "5b38596e265f",
+   "titulo": "SpaceX solicita permiso para lanzar 605 satélites Lunarlink y llevar internet a la Luna",
+   "resumen": "El gigante aeroespacial de Elon Musk presentó ante la FCC una solicitud para desplegar 605 satélites en órbita lunar. El proyecto Lunarlink pretende ofrecer conectividad de alta velocidad en la Luna, similar a Starlink en la Tierra.",
+   "porQue": "Marca el primer intento serio de crear infraestructura de comunicaciones extraterrestre, con implicaciones para la exploración y la economía espacial.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "spacex",
+    "internet",
+    "luna",
+    "satélites"
+   ],
+   "importancia": 7,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/espacio/spacex-tiene-plan-para-llevar-internet-a-luna-se-llama-lunarlink-ha-pedido-permiso-para-desplegar-605-satelites",
+   "fecha": "2026-12-30T09:39:19.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "fa90d9ba485a",
+   "titulo": "España y la Generalitat impulsan la gigafactoría europea de IA en Móra la Nova",
+   "resumen": "El Gobierno español y la Generalitat de Cataluña, junto a ACS y Santander, proponen a Móra la Nova como sede de una gigafactoría de inteligencia artificial. El plan contempla un campus multisede entre Madrid y Cataluña para atraer a los principales actores del sector.",
+   "porQue": "Concentrará recursos y talento en IA, reforzando la competitividad europea y creando miles de puestos de alto valor.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "gigafactoría",
+    "cataluña",
+    "spain"
+   ],
+   "importancia": 7,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/tecnologia/espana-propone-mora-nova-acoja-gigafactoria-ia-europea-deja-aire-sede-compartida-madrid_1_13765893.html",
+   "fecha": "2026-12-30T09:44:39.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "3bd900303c1c",
+   "titulo": "El Salario Mínimo Interprofesional sube un 5,3% a 1.286 euros mensuales",
+   "resumen": "A partir del 1 de enero de 2027 el SMI aumentará un 5,3%, alcanzando 1.286 euros al mes en 14 pagas, lo que equivale a 42,87 euros diarios o 18.004 euros anuales.",
+   "porQue": "Afectará a millones de trabajadores y a la competitividad de las empresas españolas.",
+   "pilar": "economia",
+   "etiquetas": [
+    "smi",
+    "salarios",
+    "politica laboral"
+   ],
+   "importancia": 6,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press",
+    "Europa Press Economía"
+   ],
+   "url": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
+   "fecha": "2026-12-30T09:11:49.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "c580435bea10",
+   "titulo": "La inflación en España retrocede al 3,5% en diciembre",
+   "resumen": "El IPC se redujo al 3,5% en diciembre, el nivel más bajo en seis meses, impulsado por la caída del precio de los carburantes, aunque se prevé que siga alta en 2027.",
+   "porQue": "Indicador clave para la política monetaria y el poder adquisitivo de los hogares.",
+   "pilar": "economia",
+   "etiquetas": [
+    "inflación",
+    "ipc",
+    "carburantes"
+   ],
+   "importancia": 6,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+   "fecha": "2026-12-30T08:44:28.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "4bd7ddb8203d",
+   "titulo": "Cuatro muertos tras tormentas en el noreste de EE. UU. mientras la costa oeste se prepara para clima severo",
+   "resumen": "Las recientes tormentas provocaron inundaciones y cortes de energía en varios estados del noreste, dejando al menos cuatro fallecidos. Al mismo tiempo, la costa oeste advierte sobre fuertes vientos y precipitaciones intensas para los próximos días.",
+   "porQue": "Los eventos climáticos extremos aumentan la presión sobre infraestructuras y servicios de emergencia en regiones densamente pobladas.",
+   "pilar": "global",
+   "etiquetas": [
+    "clima",
+    "tormentas",
+    "eeuu",
+    "desastres"
+   ],
+   "importancia": 6,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-30T02:28:36.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "135a92db900d",
+   "titulo": "Rendimientos del Tesoro estadounidense suben anticipando posible alza de tipos de la Fed",
+   "resumen": "Los bonos del Tesoro de EE. UU. aumentaron ligeramente tras la publicación de las actas de la reunión de diciembre de la Reserva Federal, mientras los inversores evalúan la probabilidad de un incremento de tipos en enero.",
+   "porQue": "Los movimientos en los rendimientos afectan los costos de financiación global y la estabilidad de los mercados financieros.",
+   "pilar": "economia",
+   "etiquetas": [
+    "tesoro",
+    "fed",
+    "tipos",
+    "mercados"
+   ],
+   "importancia": 6,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "fecha": "2026-12-30T10:15:02.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "4b81648962e3",
+   "titulo": "La tasa de ahorro de los hogares españoles cae al 9,9% del ingreso disponible",
+   "resumen": "En el tercer trimestre de 2026, el ahorro familiar registró su séptimo descenso consecutivo, situándose en su nivel más bajo desde 2022, reflejando la presión del coste de vida y la inflación.",
+   "porQue": "Una caída sostenida del ahorro limita la capacidad de consumo y la resiliencia financiera de la población.",
+   "pilar": "economia",
+   "etiquetas": [
+    "ahorro",
+    "hogares",
+    "espana",
+    "inflacion"
+   ],
+   "importancia": 6,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/tasa-ahorro-hogares-nivel-bajo-cuatro-anos_7079006_0.html",
+   "fecha": "2026-12-30T10:14:14.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "29d08ad0c646",
+   "titulo": "China reintroduce subsidios a coches eléctricos para 2027 tras caída del 22% en ventas",
+   "resumen": "El Gobierno chino anunció un nuevo paquete de ayudas a la compra de vehículos eléctricos, tras registrar una caída del 22% en las ventas en 2026. El programa incluye descuentos directos y exenciones fiscales para modelos con autonomía superior a 400 km.",
+   "porQue": "Busca revitalizar el mercado de EV y mantener los avances climáticos globales, además de reforzar la competitividad industrial de China.",
+   "pilar": "economia",
+   "etiquetas": [
+    "coche eléctrico",
+    "china",
+    "subsidios"
+   ],
+   "importancia": 6,
+   "fuente": "Xataka",
+   "fuentes": [
+    "Xataka"
+   ],
+   "url": "https://www.xataka.com/movilidad/china-vuelve-a-ayudas-al-coche-electrico-2027-caer-22-sus-ventas",
+   "fecha": "2026-12-30T10:10:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "619555368d49",
+   "titulo": "Los mercados bursátiles de Japón y Corea del Sur suben gracias al boom de IA en 2026",
+   "resumen": "Los índices Nikkei y Kospi registraron ganancias de doble dígito en su último día de negociación del año, impulsados por el crecimiento de empresas de inteligencia artificial y hardware especializado.",
+   "porQue": "Muestra cómo la IA está impulsando los principales mercados financieros de Asia, con repercusiones globales.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ia",
+    "bolsa",
+    "asia"
+   ],
+   "importancia": 6,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+   "fecha": "2026-12-30T10:00:22.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "35a3d763bbce",
+   "titulo": "La gasolina subirá 6,05 céntimos por litro a partir del 1 de enero en España",
+   "resumen": "A partir del 1 de enero de 2027, el precio de la gasolina aumentará 6,05 céntimos por litro por un ajuste fiscal, con cuotas ambientales que encarecerán el repostaje entre 1,7 y 3 céntimos adicionales en los próximos años.",
+   "porQue": "Afectará directamente el gasto de los hogares y la competitividad del transporte, incrementando la presión inflacionaria.",
+   "pilar": "economia",
+   "etiquetas": [
+    "gasolina",
+    "impuestos",
+    "energía",
+    "consumo"
+   ],
+   "importancia": 6,
+   "fuente": "Europa Press Economía",
+   "fuentes": [
+    "Europa Press Economía"
+   ],
+   "url": "https://www.europapress.es/economia/energia-00341/noticia-gasolina-subira-605-centimos-enero-cuotas-ambientales-encareceran-repostaje-2027-20261230103959.html",
+   "fecha": "2026-12-30T09:39:59.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "70aafda211df",
+   "titulo": "Cuba intensifica la represión tras el ataque de EE. UU. y conversaciones de Trump con La Habana",
+   "resumen": "El gobierno cubano aumenta detenciones arbitrarias después del ataque estadounidense. Mientras tanto, el presidente Trump asegura que mantiene “muy buenas conversaciones” con autoridades cubanas, sin detallar su contenido.",
+   "porQue": "Eleva la tensión geopolítica en el Caribe y afecta a la migración y los derechos humanos en la región.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "eeuu",
+    "represión",
+    "trump"
+   ],
+   "importancia": 6,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/regimen-cubano-aumenta-represion-tras-ataque-eeuu-mientras-trump-reconoce-contactos-con-habana-sin-desvelar-detalles_7079008_0.html",
+   "fecha": "2026-12-30T09:44:34.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e906ae27f6ac",
+   "titulo": "El Ibex 35 abre con ligera alza y roza los 19.600 puntos",
+   "resumen": "El principal índice bursátil español subió un 0,2% en la apertura del miércoles, situándose cerca de los 19.600 puntos, mientras el crudo bajaba bajo los 90 dólares el barril.",
+   "porQue": "Refleja la confianza del mercado ante la evolución de los precios energéticos.",
+   "pilar": "economia",
+   "etiquetas": [
+    "ibex35",
+    "bolsa",
+    "crudo"
+   ],
+   "importancia": 5,
+   "fuente": "Europa Press Economía",
+   "fuentes": [
+    "Europa Press Economía",
+    "El Español Invertia"
+   ],
+   "url": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-alza-02-roza-19600-puntos-crudo-cayendo-debajo-90-dolares-20261230091554.html",
+   "fecha": "2026-12-30T08:15:54.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f6061efd4856",
+   "titulo": "El IPC de diciembre se modera a 3,5% y cierra el año en ese nivel",
+   "resumen": "El Índice de Precios al Consumidor redujo su tasa interanual en cinco décimas en diciembre, situándose en 3,5%, su nivel más bajo desde junio, gracias a la caída de los precios de los carburantes.",
+   "porQue": "Confirmación de la tendencia a la baja de la inflación, relevante para decisiones de política monetaria.",
+   "pilar": "economia",
+   "etiquetas": [
+    "ipc",
+    "inflación",
+    "precios"
+   ],
+   "importancia": 5,
+   "fuente": "Europa Press Economía",
+   "fuentes": [
+    "Europa Press Economía",
+    "El Español Invertia"
+   ],
+   "url": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-cinco-decimas-diciembre-cierra-ano-35-bajada-carburantes-20261230090126.html",
+   "fecha": "2026-12-30T08:01:26.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "fa044540d700",
+   "titulo": "La DGT recupera la matriculación de vehículos tras detener al hacker del ciberataque",
+   "resumen": "Tras la detención del presunto autor del ciberataque, la Dirección General de Tráfico ha restablecido los servicios de matriculación, priorizando los expedientes con documentación completa para ampliar el proceso en los próximos días.",
+   "porQue": "Restablece la movilidad y evita retrasos administrativos que afectan a miles de ciudadanos y empresas.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "dgt",
+    "ciberseguridad",
+    "vehículos"
+   ],
+   "importancia": 5,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "El Español Invertia",
+    "Mundo Deportivo"
+   ],
+   "url": "https://www.lavanguardia.com/vida/20261230/11719328/dgt-recupera-matriculacion-vehiculos-detencion-hacker-detras-ciberataque.html",
+   "fecha": "2026-12-30T09:39:35.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "799119d7c6cb",
+   "titulo": "Detenido en Barcelona al presunto autor del ciberataque a la DGT",
+   "resumen": "Un joven de veinte años fue arrestado en Barcelona bajo sospecha de haber usado una herramienta de IA para vulnerar los sistemas de seguridad de la Dirección General de Tráfico, provocando la interrupción temporal de la matriculación de vehículos.",
+   "porQue": "Ilustra el uso emergente de IA en cibercrimen y la respuesta policial a amenazas tecnológicas.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "ciberataque",
+    "ia",
+    "policía"
+   ],
+   "importancia": 5,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Europa Press",
+    "El País España"
+   ],
+   "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+   "fecha": "2026-12-30T09:19:54.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a382be5e39c4",
+   "titulo": "Kering, propietario de Gucci, cae en Bolsa tras comentarios despectivos de su CEO",
+   "resumen": "El CEO Luca de Meo comparó a los clientes más ricos con “vacas a las que ordeñar”, provocando una crisis reputacional que hizo que las acciones de Kering descendieran significativamente en la jornada.",
+   "porQue": "Afecta al sector del lujo y muestra el impacto de declaraciones corporativas en los mercados financieros.",
+   "pilar": "economia",
+   "etiquetas": [
+    "kering",
+    "luxury",
+    "bolsa"
+   ],
+   "importancia": 5,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/kering-propietario-de-gucci-cae-en-bolsa-tras-los-comentarios-despectivos-de-luca-de-meo-sobre-los-clientes-mas-ricos.html",
+   "fecha": "2026-12-30T10:24:40.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "fbae01ab8070",
+   "titulo": "Impactos ambientales de la desalinización en Corpus Christi, Texas",
+   "resumen": "Un estudio señala que la expansión de plantas desalinizadoras en la costa de Texas podría afectar ecosistemas marinos y aumentar el consumo energético, generando preocupación entre ambientalistas y comunidades pesqueras.",
+   "porQue": "El crecimiento de la desalinización plantea riesgos ecológicos que comprometen la sostenibilidad del suministro hídrico.",
+   "pilar": "global",
+   "etiquetas": [
+    "desalinización",
+    "medioambiente",
+    "texas",
+    "agua"
+   ],
+   "importancia": 5,
+   "fuente": "Inside Climate News",
+   "fuentes": [
+    "Inside Climate News"
+   ],
+   "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
+   "fecha": "2026-12-30T10:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "8c799ce5243a",
+   "titulo": "Nuevo bosque de medio millón de árboles se plantará en Lincolnshire, Reino Unido",
+   "resumen": "El proyecto forestal aspira a cubrir con árboles 500 000 unidades en una zona con una de las coberturas arbóreas más bajas del país, contribuyendo a la captura de CO₂ y a la biodiversidad local.",
+   "porQue": "Incrementar la masa forestal ayuda a mitigar el cambio climático y a restaurar hábitats naturales.",
+   "pilar": "global",
+   "etiquetas": [
+    "bosque",
+    "reforestación",
+    "uk",
+    "clima"
+   ],
+   "importancia": 5,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-30T10:19:59.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b89e6d26728b",
+   "titulo": "Goldman Sachs busca vender su plataforma logística Newdock por 1.000 millones",
+   "resumen": "El banco de inversión anunció su intención de desinvertir en Newdock, su negocio de logística con activos en España, Francia e Italia, contratando a JLL para gestionar la venta prevista para 2027.",
+   "porQue": "La operación refleja la reconfiguración del sector logístico europeo y el ajuste de estrategias de los grandes grupos financieros.",
+   "pilar": "economia",
+   "etiquetas": [
+    "goldman",
+    "logistica",
+    "venta",
+    "europa"
+   ],
+   "importancia": 5,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-30/goldman-sachs-apuesta-por-vender-en-2027-su-plataforma-logistica-newdock-por-1000-millones.html",
+   "fecha": "2026-12-30T04:15:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d9a0f3bbcea5",
+   "titulo": "El Tribunal Supremo reabre la disputa de Santa Bárbara contra contratos de artillería de Indra y EM&E",
+   "resumen": "El máximo tribunal español continúa tramitando el recurso contra los préstamos públicos destinados a programas de defensa, rechazando nuevas pruebas solicitadas por la filial de General Dynamics.",
+   "porQue": "El caso puede sentar precedentes sobre la fiscalización de la inversión militar pública.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "tribunal",
+    "defensa",
+    "indra",
+    "gastospublicos"
+   ],
+   "importancia": 5,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días",
+    "El País Economía"
+   ],
+   "url": "https://cincodias.elpais.com/companias/2026-12-30/el-supremo-reactiva-la-pugna-de-santa-barbara-contra-los-contratos-de-artilleria-de-indra-y-eme.html",
+   "fecha": "2026-12-30T04:15:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "761dc64b56ec",
+   "titulo": "DGT restablecerá servicios telemáticos tras ciberataque del 18 de diciembre",
+   "resumen": "La Dirección General de Tráfico anunció que restaurará progresivamente sus plataformas online, que quedaron inoperativas tras un ataque de ransomware. Se ampliará el plazo para el pago de multas y se reforzarán los sistemas de seguridad.",
+   "porQue": "Garantiza la continuidad de servicios esenciales de movilidad y protege a millones de usuarios de posibles fraudes.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "ciberataque",
+    "dgt",
+    "multas"
+   ],
+   "importancia": 5,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/sociedad/noticia-dgt-restablecera-todos-servicios-forma-progresiva-ciberataque-amplia-plazo-pagar-multas-20261230110614.html",
+   "fecha": "2026-12-30T10:06:14.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a0da8a7543ae",
+   "titulo": "PP y Vox activarán contratos de emergencia para catástrofes en Castilla y León",
+   "resumen": "El Consejo de Gobierno de Castilla y León aprobó la declaración de situación de emergencia y la aplicación del artículo 120 de la LCSP, permitiendo la contratación directa sin licitación para obras de gestión ambiental tras recientes inundaciones.",
+   "porQue": "Podrá acelerar la respuesta a desastres naturales, pero plantea riesgos de falta de transparencia en la contratación pública.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "emergencia",
+    "contratos",
+    "castilla-león"
+   ],
+   "importancia": 5,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/castilla-y-leon/politica/pp-vox-usaran-contratos-emergencia-dedo-reservados-catastrofes-castilla-leon-anular-gestion-ambiental_1_13765881.html",
+   "fecha": "2026-12-30T10:01:30.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "867ceaf0d627",
+   "titulo": "La DGT restaura parcialmente los servicios de matriculación tras el ciberataque",
+   "resumen": "Tras el ciberataque que paralizó los trámites telemáticos, la Dirección General de Tráfico ha reactivado parte de la matriculación de vehículos, aunque mantiene limitaciones en algunos servicios para proteger los datos.",
+   "porQue": "Demuestra la vulnerabilidad de infraestructuras críticas y la necesidad de reforzar la ciberseguridad en la administración pública.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "ciberataque",
+    "dgt",
+    "seguridad",
+    "vehículos"
+   ],
+   "importancia": 5,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/dgt-recupera-parte-matriculacion-vehiculos-tras-ciberataque-pero-mantiene-limitados-sus-servicios-telematicos_7078992_0.html",
+   "fecha": "2026-12-30T09:30:57.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "69fa193318c3",
+   "titulo": "Trump busca una victoria política mientras intensifica la presión sobre el régimen cubano",
+   "resumen": "El expresidente estadounidense utiliza el reciente ataque a Cuba para reforzar su posición interna, buscando demostrar firmeza ante sus seguidores y presionar al régimen cubano para que ceda.",
+   "porQue": "Podría influir en la política exterior de EE. UU. y en la estabilidad del gobierno cubano, con repercusiones en la región.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "trump",
+    "cuba",
+    "política",
+    "eeuu"
+   ],
+   "importancia": 5,
+   "fuente": "El País Internacional",
+   "fuentes": [
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/america/2026-12-30/trump-necesita-una-victoria-el-regimen-cubano-sobrevivir.html",
+   "fecha": "2026-12-30T09:30:00.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8bb768591694",
+   "titulo": "Policía española interviene una tonelada de cocaína oculta en cajas de bananas de Latinoamérica",
+   "resumen": "Una operación policial detuvo a seis miembros de una organización criminal que intentaba traficar una tonelada de cocaína escondida en cargamentos de bananas procedentes de Latinoamérica.",
+   "porQue": "Refuerza la lucha contra el narcotráfico y la seguridad fronteriza, afectando tanto a la salud pública como a la economía ilícita.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "narcotráfico",
+    "cocaína",
+    "policía",
+    "latinoamérica"
+   ],
+   "importancia": 5,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/sucesos/20261230/11719343/intervenidas-seis-toneladas-cocaina-ocultadas-parte-cajas-bananas-procedentes-latinoamerica.html",
+   "fecha": "2026-12-30T09:36:17.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e302e7939c3b",
+   "titulo": "Hospital de Olot convierte bosque en centro de terapia para pacientes",
+   "resumen": "Médicos y enfermeras del Hospital de Olot (Girona) han creado un programa que lleva a pacientes a un bosque gestionado por el propio centro, con el objetivo de usar la naturaleza como complemento terapéutico. El proyecto ya atiende a 120 pacientes.",
+   "porQue": "Representa una innovación en salud pública que podría replicarse en otros sistemas sanitarios.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "salud",
+    "terapia natural",
+    "cataluña"
+   ],
+   "importancia": 4,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/medio-ambiente/blogs/cronicaverde/un-hospital-catalan-primero-convertir-un-bosque-importante-instalacion-sanitaria-naturaleza-es-mejor-vacuna_7076768_0.html",
+   "fecha": "2026-12-30T10:09:19.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "d93159bbd567",
+   "titulo": "Pedro Sánchez visita tumba de Azaña en Francia antes de abandonar la Moncloa",
+   "resumen": "El presidente español realizó una visita privada a la tumba del ex presidente Manuel Azaña en la localidad francesa de Saint-Just, como parte de una iniciativa del Ministerio de Memoria Democrática.",
+   "porQue": "Simboliza la reafirmación de la memoria histórica en la agenda política española en los últimos días de su mandato.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "política",
+    "memoria histórica",
+    "españa"
+   ],
+   "importancia": 4,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
+   "fecha": "2026-12-30T09:52:58.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "6a76002f5ca2",
+   "titulo": "Asenza Global Partners absorbe Legal Army para reforzar su área de IA y ciberseguridad",
+   "resumen": "El grupo Asenza Global Partners ha incorporado la firma Legal Army, ampliando su expertise en privacidad, ciberseguridad y protección de datos dentro del sector tecnológico.",
+   "porQue": "Refleja la consolidación de servicios legales especializados en tecnología, clave para la regulación y cumplimiento de IA.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "legaltech",
+    "ciberseguridad",
+    "ia",
+    "privacidad"
+   ],
+   "importancia": 4,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/asenza-global-partners-incorpora-legal-army_7079009_0.html",
+   "fecha": "2026-12-30T09:51:27.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "001f89d4edee",
+   "titulo": "Actor de 'GTA 6' demanda a Rockstar Games por uso no autorizado de su imagen",
+   "resumen": "George Anthony Richardson acusa a Rockstar de haber modelado a uno de los personajes de GTA VI con su rostro sin permiso contractual, iniciando una demanda por derechos de imagen.",
+   "porQue": "Puede sentar precedentes legales en la industria del videojuego sobre el uso de likeness en personajes digitales.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "gta6",
+    "rockstar",
+    "derechos",
+    "imagen"
+   ],
+   "importancia": 3,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es"
+   ],
+   "url": "https://www.eldiario.es/spin/actor-gta-vi-demanda-rockstar-games-supuesto-indebido-imagen-pm_1_13765790.html",
+   "fecha": "2026-12-30T09:44:59.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   }
  ]

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-30T10:47:36.299Z",
- "actualizado": "2026-12-30T19:36:26.050Z",
+ "actualizado": "2026-12-31T01:10:44.045Z",
  "modo": "ia",
  "top3": [
   "911b0418227d",
@@ -842,7 +842,7 @@
    ],
    "url": "https://www.eldiario.es/internacional/15-muertos-ataque-ucraniano-region-rusa-kursk_1_13767341.html",
    "fecha": "2026-12-30T18:31:44.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -884,7 +884,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/mueren-menos-37-personas-argentina-por-una-ola-calor-con-sensacion-termica-hasta-55-grados-semana-navidad_7079273_0.html",
    "fecha": "2026-12-30T18:22:40.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -928,6 +928,90 @@
    ],
    "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
    "fecha": "2026-12-30T19:30:33.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "56fee2a72263",
+   "titulo": "Ucrania sufre gran ataque con misiles y drones antes del alto el fuego",
+   "resumen": "Rusia lanzó un ataque masivo de misiles y drones contra Ucrania pocas horas antes del inicio de un nuevo alto el fuego. El ataque causó cientos de víctimas y daños en infraestructura crítica.",
+   "porQue": "Amenaza la fragilidad del proceso de paz y podría reavivar el conflicto.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ukrania",
+    "rusia",
+    "conflicto"
+   ],
+   "importancia": 9,
+   "fuente": "The Guardian World",
+   "fuentes": [
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "fecha": "2026-12-30T23:18:16.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "d82ed0133523",
+   "titulo": "Camerógrafo de Al Jazeera muere en ataque con dron en hotel de Sudán Oriental",
+   "resumen": "Un periodista de Al Jazeera fue abatido por un dron mientras cubría los combates en un hotel de El Obeid, Sudán Oriental. El ataque se produce en medio de la intensificación de la guerra civil sudanesa, que ha desplazado a cientos de miles de personas. Autoridades locales y grupos armados se disputan la responsabilidad del golpe.",
+   "porQue": "Muestra la escalada mortal del conflicto sudanés y el riesgo creciente para los medios que informan.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "sudán",
+    "guerra",
+    "periodismo"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+   "fecha": "2026-12-31T00:40:46.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "46b2eba99c01",
+   "titulo": "EE.UU. ataca Cuba y reaviva divisiones en América Latina",
+   "resumen": "Estados Unidos lanzó un ataque militar contra Cuba en la madrugada del lunes, provocando una nueva ola de tensión política en la región. El incidente ha polarizado a los países latinoamericanos entre los que respaldan a EE.UU. y los que defienden a Cuba.",
+   "porQue": "Marca una escalada militar que puede afectar la estabilidad y alianzas en América Latina.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "cuba",
+    "eeuu",
+    "latam"
+   ],
+   "importancia": 8,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-30T23:53:47.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8794a4496316",
+   "titulo": "California azotada por tormenta récord que afecta a millones de habitantes",
+   "resumen": "Una tormenta invernal sin precedentes ha provocado nevadas intensas y inundaciones repentinas en gran parte de California, dejando a millones sin energía eléctrica y provocando evacuaciones. Los servicios de emergencia reportan al menos 15 fallecidos y cientos de daños a infraestructura crítica, incluida la interrupción del suministro de agua en varias ciudades.",
+   "porQue": "Impacta a una gran población y compromete recursos esenciales, aumentando la vulnerabilidad ante eventos climáticos extremos.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "clima",
+    "california",
+    "inundaciones"
+   ],
+   "importancia": 7,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+   "fecha": "2026-12-31T00:30:02.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

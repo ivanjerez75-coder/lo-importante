@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-31T09:30:21.572Z",
- "actualizado": "2026-12-31T09:30:21.572Z",
+ "actualizado": "2026-12-31T10:42:52.266Z",
  "modo": "ia",
  "top3": [
   "ad2c0f8a971c",
@@ -10,17 +10,17 @@
  "noticias": [
   {
    "id": "ad2c0f8a971c",
-   "titulo": "Trump veta los coches chinos en EE. UU. hasta 2042 y grava el cobre",
-   "resumen": "La Casa Blanca ha firmado una orden que prohíbe la entrada de vehículos de fabricantes chinos o con más del 25% de capital del país asiático durante 15 años. Paralelamente, Washington ha aprobado un arancel inmediato del 15% sobre las importaciones de cobre refinado, provocando un repunte en el mercado de materias primas.",
-   "porQue": "Supone el mayor blindaje proteccionista automotriz en décadas y acelera la desconexión industrial entre Washington y Pekín.",
+   "titulo": "EE UU prohíbe la venta de coches chinos al menos hasta 2042",
+   "resumen": "La Casa Blanca ha aprobado una ley que bloquea el mercado estadounidense a los vehículos chinos por motivos de seguridad nacional, además de imponer un arancel del 15% al cobre.",
+   "porQue": "Marca un nuevo hito en la guerra comercial global y fragmenta drásticamente el sector automovilístico mundial.",
    "pilar": "economia",
    "etiquetas": [
-    "aranceles",
     "china",
     "eeuu",
-    "automóvil"
+    "aranceles",
+    "automovil"
    ],
-   "importancia": 8,
+   "importancia": 9,
    "fuente": "El País",
    "fuentes": [
     "El País",
@@ -28,7 +28,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
    "fecha": "2026-12-31T08:47:18.000Z",
-   "ultimaHora": false,
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -51,7 +51,7 @@
    ],
    "url": "https://www.france24.com/es/video/20261231-informe-desde-j%C3%A1rkiv-entra-en-vigor-la-tregua-entre-rusia-y-ucrania",
    "fecha": "2026-12-31T01:26:39.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Tras los ataques masivos rusos previos a la medianoche, ambos ejércitos observan el cese temporal mientras Kiev presiona a los mediadores internacionales para convertir la pausa en un alto el fuego duradero."
   },
   {
@@ -78,17 +78,17 @@
   },
   {
    "id": "3107503c5639",
-   "titulo": "Al menos 60 desaparecidos tras una gran avalancha de nieve en Cachemira",
-   "resumen": "Un alud masivo ha sepultado decenas de viviendas en la remota aldea de Gund Gul Sheikh, en la zona administrada por India, tras las mayores nevadas en décadas. Los equipos de rescate afrontan enormes dificultades de acceso por carreteras cortadas y las autoridades dan por fallecidas a la mayoría de víctimas.",
-   "porQue": "Refleja el impacto destructivo de los eventos meteorológicos invernales extremos en comunidades vulnerables y aisladas del Himalaya.",
+   "titulo": "Al menos 60 muertos en una avalancha en la Cachemira india",
+   "resumen": "Una masiva avalancha sepultó una aldea en la región de Gurez durante la peor tormenta invernal en más de medio siglo, dejando cerca de 60 fallecidos y numerosos desaparecidos.",
+   "porQue": "Es una de las mayores catástrofes humanitarias recientes por frío extremo en el Himalaya.",
    "pilar": "global",
    "etiquetas": [
-    "clima",
-    "avalancha",
+    "cachemira",
     "india",
-    "desastre"
+    "avalancha",
+    "clima"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "BBC Ciencia y Medio Ambiente",
    "fuentes": [
     "BBC Ciencia y Medio Ambiente",
@@ -96,23 +96,23 @@
     "Al Jazeera"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-31T09:06:05.000Z",
+   "fecha": "2026-12-31T10:33:42.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
   {
    "id": "b84b78051402",
-   "titulo": "La CIA desmiente a Trump y descarta la amenaza de drones cubanos",
-   "resumen": "Un informe de la agencia de inteligencia estadounidense ha determinado que los drones del ejército cubano carecen del alcance técnico para llegar a territorio de Estados Unidos. La conclusión contradice la justificación esgrimida por Donald Trump para ordenar los bombardeos sobre bases e instalaciones militares en la isla caribeña.",
-   "porQue": "Desmonta la base operativa del reciente ataque militar sobre Cuba y profundiza la fricción entre la Casa Blanca y su comunidad de inteligencia.",
+   "titulo": "La CIA desmiente a Trump y descarta que los drones cubanos pudiesen alcanzar EE UU",
+   "resumen": "Un informe de los servicios de inteligencia estadounidenses concluye que los aparatos de la isla carecían de la autonomía necesaria para llegar al continente norteamericano.",
+   "porQue": "Contrasta directamente con la justificación oficial esgrimida por la Casa Blanca para justificar los ataques.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "cuba",
     "eeuu",
+    "cuba",
     "cia",
-    "defensa"
+    "trump"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "El País",
    "fuentes": [
     "El País",
@@ -120,8 +120,8 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
    "fecha": "2026-12-31T08:00:23.000Z",
-   "ultimaHora": false,
-   "reaccion": "El desmentido de los servicios de espionaje debilita la posición de Washington ante la ONU y eleva las críticas diplomáticas latinoamericanas tras la ofensiva en La Habana."
+   "ultimaHora": true,
+   "reaccion": ""
   },
   {
    "id": "3bd900303c1c",
@@ -736,6 +736,29 @@
    "url": "https://www.mundodeportivo.com/running/20261231/1004267927/donde-ver-cursa-dels-nassos-2026-directo-horario-seguimiento-directo-carrera-san-silvestre-barcelona-crs.html",
    "fecha": "2026-12-31T07:55:00.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "47f3d4007678",
+   "titulo": "Trump sopesa nuevos ataques contra Irán tras los bombardeos en Cuba",
+   "resumen": "Altos cargos de la Administración estadounidense se han reunido en Mar-a-Lago para valorar posibles escenarios militares contra Teherán y La Habana.",
+   "porQue": "Dispara la tensión geopolítica global y provoca turbulencias inmediatas en los mercados energéticos.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "eeuu",
+    "iran",
+    "cuba",
+    "trump"
+   ],
+   "importancia": 9,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos",
+    "DW Español"
+   ],
+   "url": "https://www.20minutos.es/internacional/trump-sopesa-lanzar-una-nueva-oleada-ataques-gran-escala-contra-iran-tras-los-bombardeos-cuba_7079364_0.html",
+   "fecha": "2026-12-31T09:39:17.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-31T09:30:21.572Z",
- "actualizado": "2026-12-31T11:38:05.838Z",
+ "actualizado": "2026-12-31T17:55:58.667Z",
  "modo": "ia",
  "top3": [
   "ad2c0f8a971c",
@@ -29,7 +29,7 @@
    ],
    "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
    "fecha": "2026-12-31T08:47:18.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -57,15 +57,15 @@
   },
   {
    "id": "3bb5155a866f",
-   "titulo": "El petróleo se dispara ante posibles nuevos ataques de EE. UU. a Irán",
-   "resumen": "Los precios del crudo Brent y WTI han registrado alzas superiores al 4% tras publicarse informes de inteligencia que apuntan a que Donald Trump sopesa bombardeos de represalia sobre territorio iraní. La escalada bélica coincide con una subida del rendimiento de los bonos estadounidenses del Tesoro por encima del 5,1%.",
-   "porQue": "Una reapertura de hostilidades directas en Oriente Medio amenaza con reactivar la inflación energética global de forma inmediata.",
+   "titulo": "El petróleo sube un 6% ante la amenaza de nuevos ataques de EE. UU. a Irán",
+   "resumen": "Los precios del crudo se han disparado tras publicarse que Donald Trump evalúa nuevos ataques a gran escala contra territorio iraní. La reunión del presidente con su cúpula de seguridad nacional ha reactivado con fuerza la prima de riesgo en los mercados energéticos al cierre de 2026.",
+   "porQue": "Una escalada bélica directa en Oriente Próximo amenaza con tensionar el suministro global de energía y reactivar la inflación mundial.",
    "pilar": "economia",
    "etiquetas": [
     "petróleo",
     "irán",
     "eeuu",
-    "inflación"
+    "geopolítica"
    ],
    "importancia": 8,
    "fuente": "CNBC",
@@ -73,7 +73,7 @@
     "CNBC"
    ],
    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "fecha": "2026-12-31T08:40:01.000Z",
+   "fecha": "2026-12-31T16:52:54.000Z",
    "ultimaHora": true,
    "reaccion": ""
   },
@@ -98,7 +98,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-31T10:33:42.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -121,7 +121,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
    "fecha": "2026-12-31T08:00:23.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -375,7 +375,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-noreste-de-turquia.html",
    "fecha": "2026-12-31T08:09:56.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -759,7 +759,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/trump-sopesa-lanzar-una-nueva-oleada-ataques-gran-escala-contra-iran-tras-los-bombardeos-cuba_7079364_0.html",
    "fecha": "2026-12-31T09:39:17.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -782,7 +782,7 @@
    ],
    "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
    "fecha": "2026-12-31T10:45:05.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -804,7 +804,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
    "fecha": "2026-12-31T11:25:36.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -827,6 +827,76 @@
    ],
    "url": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
    "fecha": "2026-12-31T11:09:22.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "58cb47aa7a8f",
+   "titulo": "Al menos 28 muertos y decenas de desaparecidos por un alud en Cachemira",
+   "resumen": "Una gran avalancha provocada por el peor temporal de nieve en décadas ha sepultado una aldea en la zona administrada por India. Los equipos de rescate han recuperado ya 28 cadáveres y temen que hasta 65 personas hayan perdido la vida bajo la nieve.",
+   "porQue": "La catástrofe evidencia la vulnerabilidad de las poblaciones del Himalaya ante fenómenos meteorológicos invernales extremos.",
+   "pilar": "global",
+   "etiquetas": [
+    "catástrofe",
+    "india",
+    "clima",
+    "avalancha"
+   ],
+   "importancia": 7,
+   "fuente": "The Guardian Clima",
+   "fuentes": [
+    "The Guardian Clima",
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World",
+    "Al Jazeera",
+    "The Guardian World"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+   "fecha": "2026-12-31T17:53:40.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cad80d5fd399",
+   "titulo": "Rusia y Ucrania intercambian 700 prisioneros de guerra antes de fin de año",
+   "resumen": "Moscú y Kiev han concluido un canje de 350 prisioneros por bando, completado a través de conversaciones mediadas por Estados Unidos en Abu Dabi. Con este acuerdo se alcanzan los 3.404 combatientes liberados, mientras persisten acusaciones mutuas de violación de la tregua.",
+   "porQue": "Supone uno de los mayores intercambios humanitarios del conflicto en un contexto de estancamiento diplomático total.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "diplomacia"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/europa/20261231-rusia-y-ucrania-concretan-un-nuevo-canje-de-700-prisioneros-en-medio-de-la-breve-tregua-de-a%C3%B1o-nuevo",
+   "fecha": "2026-12-31T15:44:42.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "475048f77069",
+   "titulo": "La OMS confirma un cuarto caso de MERS en China e investiga contagio humano",
+   "resumen": "La Organización Mundial de la Salud ha certificado el cuarto caso de MERS en el país en un mes. La persona afectada es asintomática, convive con un infectado previo y no tuvo contacto con animales ni antecedentes de viaje fuera de la zona.",
+   "porQue": "La sospecha de transmisión comunitaria entre personas de un virus respiratorio de alta letalidad activa las alarmas epidemiológicas globales.",
+   "pilar": "global",
+   "etiquetas": [
+    "mers",
+    "pandemia",
+    "china",
+    "salud"
+   ],
+   "importancia": 7,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/vida/20261231/11720365/oms-certifica-cuarto-positivo-mers-mes-china.html",
+   "fecha": "2026-12-31T15:58:22.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

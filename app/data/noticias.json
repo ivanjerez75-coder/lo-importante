@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-31T09:30:21.572Z",
- "actualizado": "2026-12-31T17:55:58.667Z",
+ "actualizado": "2026-12-31T23:41:04.035Z",
  "modo": "ia",
  "top3": [
   "ad2c0f8a971c",
@@ -74,7 +74,7 @@
    ],
    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
    "fecha": "2026-12-31T16:52:54.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -103,25 +103,25 @@
   },
   {
    "id": "b84b78051402",
-   "titulo": "La CIA desmiente a Trump y descarta que los drones cubanos pudiesen alcanzar EE UU",
-   "resumen": "Un informe de los servicios de inteligencia estadounidenses concluye que los aparatos de la isla carecían de la autonomía necesaria para llegar al continente norteamericano.",
-   "porQue": "Contrasta directamente con la justificación oficial esgrimida por la Casa Blanca para justificar los ataques.",
+   "titulo": "La CIA desmiente a Trump y descarta que drones cubanos puedan alcanzar territorio de EE. UU.",
+   "resumen": "Informes de los servicios de inteligencia estadounidenses han concluido que los artefactos aéreos de Cuba carecen del alcance para llegar a la península de Florida. Las conclusiones contradicen las afirmaciones del presidente Donald Trump, quien justificaba medidas de presión alegando amenazas a su mansión de Mar-a-Lago.",
+   "porQue": "La contradicción interna debilita el argumento de la Casa Blanca para justificar una mayor escalada militar preventiva en el Caribe.",
    "pilar": "geopolitica",
    "etiquetas": [
     "eeuu",
     "cuba",
-    "cia",
+    "defensa",
     "trump"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "El País",
    "fuentes": [
     "El País",
     "El País Internacional"
    ],
    "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
-   "fecha": "2026-12-31T08:00:23.000Z",
-   "ultimaHora": false,
+   "fecha": "2026-12-31T20:50:41.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -875,7 +875,7 @@
    ],
    "url": "https://www.france24.com/es/europa/20261231-rusia-y-ucrania-concretan-un-nuevo-canje-de-700-prisioneros-en-medio-de-la-breve-tregua-de-a%C3%B1o-nuevo",
    "fecha": "2026-12-31T15:44:42.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -897,6 +897,72 @@
    ],
    "url": "https://www.lavanguardia.com/vida/20261231/11720365/oms-certifica-cuarto-positivo-mers-mes-china.html",
    "fecha": "2026-12-31T15:58:22.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "f98e7f950aef",
+   "titulo": "EE. UU. eleva al 35% los aranceles a los vehículos de Canadá y reactiva la guerra comercial",
+   "resumen": "Donald Trump ha ordenado incrementar los gravámenes a los automóviles y piezas canadienses del 25% al 35%, justificando la decisión en motivos de seguridad nacional. La medida golpea directamente a la industria automotriz norteamericana, la segunda más grande del mundo tras China.",
+   "porQue": "Amenaza con romper las cadenas integradas de suministro del sector automotor y desatar represalias arancelarias inmediatas de Ottawa.",
+   "pilar": "economia",
+   "etiquetas": [
+    "aranceles",
+    "eeuu",
+    "canadá",
+    "automóvil"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-31T23:26:28.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "d647268212e7",
+   "titulo": "El precio del petróleo sube más de un 7% ante el temor a nuevos ataques de EE. UU. a Irán",
+   "resumen": "El crudo ha registrado un repunte superior al 7% en las últimas horas debido a la creciente tensión geopolítica en Oriente Próximo. El mercado descuenta una inminente ofensiva militar estadounidense contra objetivos iraníes tras los últimos movimientos de Washington en la región.",
+   "porQue": "Un encarecimiento súbito de la energía reactivaría las presiones inflacionarias globales y condicionaría las bajadas de tipos de interés.",
+   "pilar": "economia",
+   "etiquetas": [
+    "petróleo",
+    "energía",
+    "eeuu",
+    "irán"
+   ],
+   "importancia": 8,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html",
+   "fecha": "2026-12-31T21:01:56.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "9d68c017c020",
+   "titulo": "Ucrania y Rusia canjean 700 prisioneros en medio de una frágil tregua de Año Nuevo",
+   "resumen": "Moscú y Kiev han ejecutado un masivo intercambio de 700 prisioneros de guerra coincidiendo con una tregua temporal de 48 horas por Nochevieja. Pese a este avance humanitario, ambos bandos ya se han acusado mutuamente de romper el alto el fuego con ataques aislados.",
+   "porQue": "Constituye uno de los mayores canjes del conflicto, aunque las denuncias cruzadas confirman la inviabilidad a corto plazo de un cese de hostilidades duradero.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "derechos humanos"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/video/20261231-ucrania-y-rusia-intercambian-700-prisioneros-en-medio-de-una-fr%C3%A1gil-tregua-de-a%C3%B1o-nuevo",
+   "fecha": "2026-12-31T21:06:29.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

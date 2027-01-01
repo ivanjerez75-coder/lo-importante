@@ -1,6 +1,6 @@
 {
  "generado": "2027-01-01T06:59:41.481Z",
- "actualizado": "2027-01-01T16:47:11.247Z",
+ "actualizado": "2027-01-01T23:43:55.508Z",
  "modo": "ia",
  "top3": [
   "58cb47aa7a8f",
@@ -28,7 +28,7 @@
    ],
    "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
    "fecha": "2027-01-01T15:17:33.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -52,7 +52,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
    "fecha": "2027-01-01T14:16:47.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -283,15 +283,14 @@
   },
   {
    "id": "f33bc3025718",
-   "titulo": "Un temporal sin precedentes deja un tornado en Los Ángeles e inunda California",
-   "resumen": "Una potente tormenta invernal acompañada de un tornado atípico ha azotado el sur de California durante la Nochevieja, provocando inundaciones repentinas y cortes eléctricos masivos a más de 35.000 hogares. El temporal obligó a suspender por primera vez en su historia el emblemático Desfile de las Rosas de Pasadena. Los servicios de emergencia permanecen en alerta máxima ante el riesgo de deslaves.",
-   "porQue": "Ilustra el recrudecimiento de perturbaciones climáticas extremas en zonas de alta densidad urbana habitualmente secas.",
+   "titulo": "Suspendido por primera vez en su historia el Rose Bowl por un tornado en Los Ángeles",
+   "resumen": "Las fuertes tormentas, inundaciones y una inusual amenaza de tornado obligaron a posponer por primera vez en más de 100 años el tradicional partido de fútbol americano del Rose Bowl en Los Ángeles. Las autoridades emitieron alertas de evacuación ante el temporal extremo que golpea el sur de California.",
+   "porQue": "Los fenómenos meteorológicos extremos cada vez más frecuentes ponen de relieve el impacto del cambio climático en grandes eventos e infraestructuras.",
    "pilar": "global",
    "etiquetas": [
     "clima",
-    "california",
-    "inundaciones",
-    "tormenta"
+    "eeuu",
+    "tormentas"
    ],
    "importancia": 6,
    "fuente": "BBC Ciencia y Medio Ambiente",
@@ -300,8 +299,8 @@
     "BBC World"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2027-01-01T02:52:11.000Z",
-   "ultimaHora": false,
+   "fecha": "2027-01-01T21:48:47.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   },
   {
@@ -908,7 +907,7 @@
    ],
    "url": "https://www.20minutos.es/internacional/rusia-ucrania-se-acusan-mutuamente-violar-tregua-ano-nuevo-con-miles-ataques-con-drones-misiles_7079612_0.html",
    "fecha": "2027-01-01T11:10:37.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -953,7 +952,7 @@
    ],
    "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
    "fecha": "2027-01-01T16:29:05.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -975,7 +974,7 @@
    ],
    "url": "https://www.france24.com/es/medio-oriente/20270101-israel-mata-a-18-palestinos-en-gaza-y-ham%C3%A1s-acusa-a-eisenkot-de-intensificar-el-genocidio",
    "fecha": "2027-01-01T16:09:10.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -997,6 +996,93 @@
    ],
    "url": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html",
    "fecha": "2027-01-01T15:29:48.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "1cd28b5bd8f8",
+   "titulo": "EE. UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán",
+   "resumen": "Estados Unidos e Israel han llevado a cabo una nueva ofensiva militar contra Irán, registrándose potentes detonaciones en Teherán, Isfahan y otras ciudades. El presidente Donald Trump justificó la acción por la conducta de Teherán en los últimos meses, mientras la televisión estatal reportaba ataques aéreos y con drones.",
+   "porQue": "Una escalada militar directa entre Estados Unidos, Israel e Irán amenaza con desestabilizar por completo Oriente Medio y disparar la tensión geopolítica global.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "iran",
+    "eeuu",
+    "israel",
+    "oriente medio"
+   ],
+   "importancia": 9,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo",
+    "El País"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-01T23:31:14.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "812e4b17031c",
+   "titulo": "Ocho heridos al explotar un camión en Manhattan en pleno día de Año Nuevo",
+   "resumen": "Al menos ocho personas resultaron heridas, dos de ellas de gravedad, tras la explosión de un camión de caja en el distrito de Manhattan, en Nueva York. La policía descartó indicios de terrorismo y apuntó preliminarmente a un accidente relacionado con una cocina portátil en el interior del vehículo.",
+   "porQue": "Un suceso con múltiples heridos en una zona céntrica de Nueva York genera gran alarma inicial y moviliza los protocolos de seguridad antiterrorista.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "eeuu",
+    "nueva york",
+    "sucesos"
+   ],
+   "importancia": 5,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+   "fecha": "2027-01-01T21:49:52.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "8a716821ca85",
+   "titulo": "El Centro Dramático Nacional suspende la venta de entradas por un ciberataque",
+   "resumen": "El Centro Dramático Nacional se ha visto obligado a suspender temporalmente la venta de entradas debido a un incidente de ciberseguridad que ha afectado a la empresa proveedora del servicio de emisión de tiques. El sector cultural se suma así a la creciente lista de entidades golpeadas por brechas digitales.",
+   "porQue": "Pone de manifiesto la vulnerabilidad continua de las infraestructuras digitales y proveedores externos frente a la ciberdelincuencia.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ciberseguridad",
+    "espana",
+    "tecnologia"
+   ],
+   "importancia": 5,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es",
+    "20minutos"
+   ],
+   "url": "https://www.eldiario.es/cultura/centro-dramatico-nacional-suspende-venta-entradas-incidente-seguridad_1_13769675.html",
+   "fecha": "2027-01-01T21:44:34.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "65c7e416fae1",
+   "titulo": "Un bombardeo en Colombia ordenado por De la Espriella deja al menos 31 muertos",
+   "resumen": "El presidente de Colombia, Abelardo de la Espriella, ha informado de un operativo militar en el departamento de La Guajira contra las Autodefensas Conquistadoras de la Sierra Nevada que se saldó con al menos 31 supuestos narcoterroristas muertos. El ataque marca un inicio de año con la seguridad nacional bajo fuerte presión.",
+   "porQue": "Marca un endurecimiento drástico de la política de seguridad y el uso de la fuerza militar bajo la nueva administración en Colombia.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "colombia",
+    "seguridad",
+    "latinoamérica"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Mundo",
+   "fuentes": [
+    "BBC Mundo"
+   ],
+   "url": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-01T22:19:27.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

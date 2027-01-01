@@ -1,6 +1,6 @@
 {
  "generado": "2027-01-01T06:59:41.481Z",
- "actualizado": "2027-01-01T11:52:32.407Z",
+ "actualizado": "2027-01-01T16:47:11.247Z",
  "modo": "ia",
  "top3": [
   "58cb47aa7a8f",
@@ -10,34 +10,32 @@
  "noticias": [
   {
    "id": "58cb47aa7a8f",
-   "titulo": "Al menos 65 desaparecidos y decenas de muertos por un alud masivo en Cachemira",
-   "resumen": "Una gigantesca avalancha de nieve sepultó por completo la aldea de Gund Gul Sheikh, en la Cachemira administrada por India, tras el peor temporal invernal en varias décadas. Los servicios de rescate han recuperado hasta ahora 28 cadáveres mientras continúan las labores de búsqueda en condiciones extremas. Se teme que la cifra final de fallecidos supere las 65 personas.",
-   "porQue": "Evidencia la creciente vulnerabilidad de las poblaciones del Himalaya ante fenómenos meteorológicos extremos intensificados por el cambio climático.",
+   "titulo": "Al menos 65 desaparecidos tras sepultar un alud una aldea en la Cachemira india",
+   "resumen": "Una avalancha masiva cubrió un poblado entero en el valle de Gurez durante el temporal de invierno más severo registrado en décadas. Los equipos de rescate han recuperado 28 cuerpos, pero las labores avanzan con lentitud por el mal tiempo extremo.",
+   "porQue": "El siniestro evidencia el aumento de fenómenos meteorológicos catastróficos en el Himalaya y la alta vulnerabilidad de sus comunidades aisladas.",
    "pilar": "global",
    "etiquetas": [
     "catástrofe",
-    "himalaya",
+    "india",
     "clima",
-    "india"
+    "avalancha"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "The Guardian Clima",
    "fuentes": [
     "The Guardian Clima",
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World",
-    "The Guardian World"
+    "BBC Ciencia y Medio Ambiente"
    ],
    "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-   "fecha": "2027-01-01T01:43:18.000Z",
-   "ultimaHora": false,
-   "reaccion": "Las brigadas de rescate confirman el hallazgo de casi una treintena de cadáveres mientras el temporal extremo dificulta la localización de decenas de personas todavía sepultadas bajo la nieve."
+   "fecha": "2027-01-01T15:17:33.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
   },
   {
    "id": "f98e7f950aef",
-   "titulo": "Trump eleva los aranceles a los vehículos de Canadá al 35% y aviva la guerra comercial",
-   "resumen": "El presidente de Estados Unidos ha incrementado los gravámenes comerciales a las importaciones automotrices procedentes de Canadá del 25% al 35%. La Casa Blanca justifica la decisión en la protección de la industria nacional y motivos de seguridad fronteriza. La medida amenaza con desestabilizar la cadena de valor automotriz más integrada del continente.",
-   "porQue": "Golpea de lleno al segundo mayor mercado automotriz del planeta y presagia represalias comerciales inmediatas en Norteamérica.",
+   "titulo": "EE. UU. eleva los aranceles a los coches de Canadá y agrava la guerra comercial",
+   "resumen": "Donald Trump ha anunciado un incremento de los gravámenes sobre la automoción canadiense, elevando la fricción comercial en Norteamérica. Expertos alertan de que la medida impactará con dureza en el segundo mayor sector automovilístico del mundo tras el de China.",
+   "porQue": "La decisión amenaza con fracturar las cadenas de suministro industriales integradas y reavivar la inflación en el mercado regional.",
    "pilar": "economia",
    "etiquetas": [
     "aranceles",
@@ -45,16 +43,17 @@
     "canadá",
     "comercio"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World",
+    "Al Jazeera",
     "BBC Business"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2027-01-01T04:10:27.000Z",
-   "ultimaHora": false,
-   "reaccion": "Analistas y la industria automotriz norteamericana alertan del riesgo inminente de ruptura en las cadenas de suministro integradas entre EE. UU., Canadá y México tras la subida arancelaria."
+   "fecha": "2027-01-01T14:16:47.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
   },
   {
    "id": "16e7c636bccc",
@@ -820,7 +819,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
    "fecha": "2027-01-01T10:06:43.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -842,7 +841,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "fecha": "2027-01-01T10:41:37.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -865,7 +864,7 @@
    ],
    "url": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html",
    "fecha": "2027-01-01T08:54:35.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -887,7 +886,7 @@
    ],
    "url": "https://elpais.com/internacional/2027-01-01/el-presidente-taiwanes-responde-a-trump-taiwan-es-taiwan-y-china-es-china.html",
    "fecha": "2027-01-01T10:15:15.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -931,6 +930,73 @@
    ],
    "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
    "fecha": "2027-01-01T10:13:51.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "cbd85273dd07",
+   "titulo": "Cuba conmemora el aniversario de su Revolución en máxima alerta militar",
+   "resumen": "La Habana conmemoró los 68 años del proceso revolucionario con un amplio despliegue defensivo tras el reciente bombardeo estadounidense en la isla. Tanto el presidente Miguel Díaz-Canel como Raúl Castro advirtieron de que el país afronta la coyuntura de mayor amenaza de su historia moderna.",
+   "porQue": "La escalada militar directa entre Washington y el régimen cubano dispara el riesgo de un conflicto regional abierto en el Caribe.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "eeuu",
+    "geopolitica",
+    "defensa"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+   "fecha": "2027-01-01T16:29:05.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "1342bdfec1d6",
+   "titulo": "Ataques israelíes dejan al menos 18 muertos en Gaza en el primer día del año",
+   "resumen": "Una serie de bombardeos israelíes en distintos puntos de la Franja de Gaza causó al menos 18 víctimas mortales este viernes, entre ellas dos niños. El primer ministro israelí, Gadi Eisenkot, mantiene la ofensiva tras comprometerse a erradicar el control de Hamás.",
+   "porQue": "La reactivación de las incursiones letales dinamita las posibilidades de consolidar una tregua efectiva y agrava la emergencia civil gazatí.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "gaza",
+    "israel",
+    "conflicto",
+    "oriente medio"
+   ],
+   "importancia": 7,
+   "fuente": "France 24 ES",
+   "fuentes": [
+    "France 24 ES"
+   ],
+   "url": "https://www.france24.com/es/medio-oriente/20270101-israel-mata-a-18-palestinos-en-gaza-y-ham%C3%A1s-acusa-a-eisenkot-de-intensificar-el-genocidio",
+   "fecha": "2027-01-01T16:09:10.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cb64d934e6f9",
+   "titulo": "La borrasca Eric pone en aviso a casi toda España con alerta por viento en Cataluña",
+   "resumen": "Un total de 15 comunidades autónomas afrontan situaciones de riesgo por viento, lluvia, nieve y oleaje debido al avance de la borrasca Eric. En Cataluña, Protección Civil ha activado avisos ante rachas que superarán los 72 km/h en Barcelona, Tarragona y Girona.",
+   "porQue": "El frente invernal complicará las comunicaciones terrestres y la navegación marítima en todo el territorio durante el fin de semana festivo.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "borrasca eric",
+    "cataluña",
+    "españa",
+    "temporal"
+   ],
+   "importancia": 6,
+   "fuente": "Europa Press",
+   "fuentes": [
+    "Europa Press"
+   ],
+   "url": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html",
+   "fecha": "2027-01-01T15:29:48.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

@@ -1,6 +1,6 @@
 {
  "generado": "2027-01-01T06:59:41.481Z",
- "actualizado": "2027-01-01T10:59:27.305Z",
+ "actualizado": "2027-01-01T11:52:32.407Z",
  "modo": "ia",
  "top3": [
   "58cb47aa7a8f",
@@ -803,15 +803,14 @@
   },
   {
    "id": "e044c17659b4",
-   "titulo": "Una avalancha sepulta una aldea en Cachemira y deja más de 40 muertos",
-   "resumen": "Al menos 40 personas han muerto y decenas continúan desaparecidas tras quedar enterrada una localidad remota en el valle de Gurez, en la Cachemira india. Los equipos de rescate avanzan en su segundo día de labores bajo extremas condiciones meteorológicas. Las autoridades locales temen que la cifra de víctimas mortales aumente en las próximas horas.",
-   "porQue": "Representa uno de los peores desastres climáticos recientes en la cordillera del Himalaya, afectando a comunidades aisladas con difícil acceso humanitario.",
+   "titulo": "Al menos 40 muertos y decenas de desaparecidos por un alud en Cachemira",
+   "resumen": "Una gran avalancha de nieve ha sepultado una aldea remota en el valle de Gurez, provocando la muerte de más de 40 personas. Las labores de rescate continúan por segundo día en condiciones extremas y las autoridades temen un aumento del balance de víctimas.",
+   "porQue": "Es una de las catástrofes naturales más graves de los últimos meses en la región montañosa, con comunidades enteras aisladas.",
    "pilar": "global",
    "etiquetas": [
     "cachemira",
-    "avalancha",
-    "clima",
-    "desastres"
+    "catástrofe",
+    "rescate"
    ],
    "importancia": 7,
    "fuente": "BBC Ciencia y Medio Ambiente",
@@ -871,15 +870,14 @@
   },
   {
    "id": "310e31c3882e",
-   "titulo": "El presidente de Taiwán responde a Trump y defiende la soberanía frente a Pekín",
-   "resumen": "El presidente taiwanés, Lai Ching-te, replicó a Donald Trump insistiendo en que «Taiwán es Taiwán y China es China», calificando sus recientes comentarios de ajenos a la realidad. Las declaraciones del mandatario estadounidense habían generado inquietud en la isla tras recibir el beneplácito de las autoridades de Pekín.",
-   "porQue": "La postura ambigua de la nueva Administración estadounidense debilita el statu quo diplomático y altera el equilibrio defensivo en el estrecho de Taiwán.",
+   "titulo": "El presidente taiwanés replica a Trump: “Taiwán es Taiwán y China es China”",
+   "resumen": "Lai Ching-te ha respondido públicamente a las declaraciones de Donald Trump, calificándolas de ajenas a la realidad tras recibir el beneplácito de Pekín. El líder taiwanés reafirmó que el futuro de la isla y su estatus democrático no están sujetos a la tutela china.",
+   "porQue": "Abre una grieta diplomática explícita e inusual entre Taipéi y la Casa Blanca en pleno pulso geoestratégico en el Indopacífico.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "taiwán",
+    "taiwan",
     "china",
-    "estados unidos",
-    "asia"
+    "eeuu"
    ],
    "importancia": 7,
    "fuente": "El País",
@@ -889,6 +887,50 @@
    ],
    "url": "https://elpais.com/internacional/2027-01-01/el-presidente-taiwanes-responde-a-trump-taiwan-es-taiwan-y-china-es-china.html",
    "fecha": "2027-01-01T10:15:15.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "cc737da7973f",
+   "titulo": "Rusia y Ucrania se acusan de violar la tregua de Año Nuevo con misiles y drones",
+   "resumen": "Moscú y Kiev han cruzado denuncias sobre miles de vulneraciones del cese el fuego pactado para Año Nuevo tras registrarse ataques aéreos en varios puntos. Al menos seis civiles han muerto en territorio ucraniano, aunque la actividad bélica general en el frente se mantiene reducida.",
+   "porQue": "Demuestra la enorme fragilidad de cualquier pausa en los combates y la dificultad de establecer mecanismos de verificación sobre el terreno.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "ucrania",
+    "rusia",
+    "guerra",
+    "tregua"
+   ],
+   "importancia": 7,
+   "fuente": "20minutos",
+   "fuentes": [
+    "20minutos"
+   ],
+   "url": "https://www.20minutos.es/internacional/rusia-ucrania-se-acusan-mutuamente-violar-tregua-ano-nuevo-con-miles-ataques-con-drones-misiles_7079612_0.html",
+   "fecha": "2027-01-01T11:10:37.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6056f508ff4f",
+   "titulo": "Ataques de Israel en Gaza matan al menos a 12 personas, la mayoría de una familia",
+   "resumen": "Varios bombardeos del ejército israelí en la Franja han dejado al menos 12 fallecidos, entre ellos siete miembros de un mismo núcleo familiar. Decenas de palestinos han muerto en las últimas tres semanas tras el endurecimiento de las operaciones bajo el nuevo gabinete de Gadi Eisenkot.",
+   "porQue": "La reactivación de ataques letales sobre áreas civiles aleja las opciones de mediación y agrava la crisis humanitaria en el enclave.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "gaza",
+    "israel",
+    "oriente próximo"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+   "fecha": "2027-01-01T10:13:51.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

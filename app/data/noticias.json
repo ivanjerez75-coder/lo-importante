@@ -1,6 +1,6 @@
 {
  "generado": "2027-01-01T06:59:41.481Z",
- "actualizado": "2027-01-01T06:59:41.481Z",
+ "actualizado": "2027-01-01T10:59:27.305Z",
  "modo": "ia",
  "top3": [
   "58cb47aa7a8f",
@@ -30,7 +30,7 @@
    ],
    "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
    "fecha": "2027-01-01T01:43:18.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Las brigadas de rescate confirman el hallazgo de casi una treintena de cadáveres mientras el temporal extremo dificulta la localización de decenas de personas todavía sepultadas bajo la nieve."
   },
   {
@@ -122,7 +122,7 @@
    ],
    "url": "https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html",
    "fecha": "2027-01-01T04:30:01.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -302,7 +302,7 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
    "fecha": "2027-01-01T02:52:11.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
@@ -799,6 +799,97 @@
    "url": "https://elpais.com/salud-y-bienestar/2027-01-01/demencia-y-creatividad-que-ocurre-en-el-cerebro-cuando-emerge-un-talento-artistico-inesperado.html",
    "fecha": "2027-01-01T04:30:01.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "e044c17659b4",
+   "titulo": "Una avalancha sepulta una aldea en Cachemira y deja más de 40 muertos",
+   "resumen": "Al menos 40 personas han muerto y decenas continúan desaparecidas tras quedar enterrada una localidad remota en el valle de Gurez, en la Cachemira india. Los equipos de rescate avanzan en su segundo día de labores bajo extremas condiciones meteorológicas. Las autoridades locales temen que la cifra de víctimas mortales aumente en las próximas horas.",
+   "porQue": "Representa uno de los peores desastres climáticos recientes en la cordillera del Himalaya, afectando a comunidades aisladas con difícil acceso humanitario.",
+   "pilar": "global",
+   "etiquetas": [
+    "cachemira",
+    "avalancha",
+    "clima",
+    "desastres"
+   ],
+   "importancia": 7,
+   "fuente": "BBC Ciencia y Medio Ambiente",
+   "fuentes": [
+    "BBC Ciencia y Medio Ambiente",
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-01T10:06:43.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "3ccf670547e9",
+   "titulo": "Raúl Castro rompe el silencio tras los ataques de EE. UU. mientras Trump eleva la presión",
+   "resumen": "En sus primeras declaraciones tras el bombardeo estadounidense en la isla, Raúl Castro afirmó a través de la televisión estatal que Cuba superará los obstáculos. Por su parte, Donald Trump sostuvo que la familia Castro acabará abandonando el país y reiteró que todas las opciones siguen sobre la mesa. La Habana mantiene el despliegue militar mientras afirma estar abierta a un diálogo serio que respete su soberanía.",
+   "porQue": "La confrontación directa entre Washington y La Habana abre el periodo de mayor incertidumbre política y riesgo de intervención militar en Cuba en décadas.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "cuba",
+    "estados unidos",
+    "trump",
+    "caribe"
+   ],
+   "importancia": 8,
+   "fuente": "BBC World",
+   "fuentes": [
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "fecha": "2027-01-01T10:41:37.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "a7d8c04d2bdf",
+   "titulo": "Trump advierte a Irán y Teherán responde que está listo para la guerra",
+   "resumen": "Donald Trump declaró que no hay una acción militar inminente contra Irán, aunque advirtió de que la República Islámica se está «portando mal». El ministro de Exteriores iraní, Abbas Araqchi, contestó de inmediato exigiendo el fin de las amenazas y asegurando que su país se encuentra más preparado que nunca para un conflicto armado.",
+   "porQue": "Cualquier escalada entre ambos países amenaza con reactivar la inestabilidad energética en Oriente Próximo y derivar en un choque regional de gran escala.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "iran",
+    "estados unidos",
+    "petróleo",
+    "defensa"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html",
+   "fecha": "2027-01-01T08:54:35.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "310e31c3882e",
+   "titulo": "El presidente de Taiwán responde a Trump y defiende la soberanía frente a Pekín",
+   "resumen": "El presidente taiwanés, Lai Ching-te, replicó a Donald Trump insistiendo en que «Taiwán es Taiwán y China es China», calificando sus recientes comentarios de ajenos a la realidad. Las declaraciones del mandatario estadounidense habían generado inquietud en la isla tras recibir el beneplácito de las autoridades de Pekín.",
+   "porQue": "La postura ambigua de la nueva Administración estadounidense debilita el statu quo diplomático y altera el equilibrio defensivo en el estrecho de Taiwán.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "taiwán",
+    "china",
+    "estados unidos",
+    "asia"
+   ],
+   "importancia": 7,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2027-01-01/el-presidente-taiwanes-responde-a-trump-taiwan-es-taiwan-y-china-es-china.html",
+   "fecha": "2027-01-01T10:15:15.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]

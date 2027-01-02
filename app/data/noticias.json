@@ -1,6 +1,6 @@
 {
  "generado": "2027-01-02T06:29:34.726Z",
- "actualizado": "2027-01-02T10:14:04.154Z",
+ "actualizado": "2027-01-02T10:52:24.587Z",
  "modo": "ia",
  "top3": [
   "fbd9a6bce0cf",
@@ -708,17 +708,17 @@
   },
   {
    "id": "f1e1dc231cd1",
-   "titulo": "Israel activa alarmas y refugios ante una oleada de proyectiles iraníes",
-   "resumen": "Millones de residentes en Tel Aviv y el centro del país han acudido a los refugios antiaéreos tras dispararse las alarmas por proyectiles procedentes de Irán. Hospitales y servicios de emergencia han trasladado a pacientes e instalaciones críticas a zonas subterráneas.",
-   "porQue": "Confirma el inicio inmediato de las represalias directas de Teherán sobre territorio israelí.",
+   "titulo": "Irán lanza misiles contra Israel y bases de EE UU en el Golfo Pérsico",
+   "resumen": "Teherán ha respondido a los ataques con el lanzamiento de oleadas de proyectiles hacia Tel Aviv, lo que ha obligado a trasladar a la población y hospitales a refugios subterráneos. La Guardia Revolucionaria afirma además haber atacado posiciones de la Quinta Flota estadounidense en Baréin y objetivos militares en otros países del Golfo.",
+   "porQue": "La réplica directa contra tropas de Washington y territorio israelí sitúa a Oriente Próximo al borde de una guerra regional total.",
    "pilar": "ultima",
    "etiquetas": [
-    "israel",
     "irán",
-    "defensa",
-    "misiles"
+    "israel",
+    "oriente próximo",
+    "eeuu"
    ],
-   "importancia": 8,
+   "importancia": 9,
    "fuente": "El País",
    "fuentes": [
     "El País",
@@ -770,6 +770,74 @@
    ],
    "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
    "fecha": "2027-01-02T08:56:20.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "e63db793e02a",
+   "titulo": "EE UU e Israel atacan Irán con el líder supremo Mojtaba Jameneí como objetivo",
+   "resumen": "Estados Unidos e Israel han ejecutado una ofensiva aérea a gran escala contra instalaciones estratégicas y altos mandos iraníes. Donald Trump aseguró que existen altas probabilidades de que Jameneí haya muerto en la operación, mientras Teherán confirmó el fallecimiento del dirigente ultraconservador Saeed Jalili. Los ataques dejan de momento al menos 28 muertos en varias provincias.",
+   "porQue": "La eventual eliminación de la máxima autoridad de la República Islámica precipita una crisis sin precedentes de consecuencias impredecibles para la estabilidad global.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "irán",
+    "eeuu",
+    "israel",
+    "conflicto"
+   ],
+   "importancia": 9,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html",
+   "fecha": "2027-01-02T10:17:50.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "7ccc6ceee6dd",
+   "titulo": "El petróleo sube un 7% tras los ataques a Irán y amenaza los 100 dólares",
+   "resumen": "El precio del barril de crudo se ha disparado hasta un 7% en las primeras horas posteriores a la ofensiva aliada contra Irán. Las aerolíneas han alterado rutas comerciales en Oriente Próximo y analistas financieros advierten del peligro inminente de disrupciones en el estrecho de Ormuz.",
+   "porQue": "Un encarecimiento repentino y sostenido de la energía reactivaría presiones inflacionarias y aumentaría el riesgo de recesión internacional.",
+   "pilar": "economia",
+   "etiquetas": [
+    "petróleo",
+    "energía",
+    "inflación",
+    "mercados"
+   ],
+   "importancia": 8,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/economia/20270102/11720860/precio-petroleo-dispara-7-ataque-ee-uu-e-israel-iran.html",
+   "fecha": "2027-01-02T09:58:30.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "6d316510c744",
+   "titulo": "La borrasca Eric pone en aviso a 15 comunidades autónomas en España",
+   "resumen": "La Agencia Estatal de Meteorología ha activado alertas en casi todo el territorio español y Melilla debido a un fuerte temporal de viento, oleaje, lluvia y nevadas. Se anticipan rachas muy intensas y dificultades en la red viaria durante el fin de semana.",
+   "porQue": "El fenómeno afectará de forma generalizada a los desplazamientos y las actividades al aire libre en el país en plenas festividades.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "españa",
+    "temporal",
+    "clima",
+    "aemet"
+   ],
+   "importancia": 5,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia",
+    "20minutos"
+   ],
+   "url": "https://www.lavanguardia.com/natural/20270102/11720846/borrasca-eric-pone-aviso-toda-espana-viento-oleaje-lluvia-nieve.html",
+   "fecha": "2027-01-02T10:06:09.000Z",
    "ultimaHora": true,
    "reaccion": ""
   }

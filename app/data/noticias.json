@@ -1,117 +1,141 @@
 {
- "generado": "2027-01-01T06:59:41.481Z",
- "actualizado": "2027-01-01T23:43:55.508Z",
+ "generado": "2027-01-02T06:29:34.726Z",
+ "actualizado": "2027-01-02T06:29:34.726Z",
  "modo": "ia",
  "top3": [
+  "fbd9a6bce0cf",
   "58cb47aa7a8f",
-  "f98e7f950aef",
-  "16e7c636bccc"
+  "f98e7f950aef"
  ],
  "noticias": [
   {
-   "id": "58cb47aa7a8f",
-   "titulo": "Al menos 65 desaparecidos tras sepultar un alud una aldea en la Cachemira india",
-   "resumen": "Una avalancha masiva cubrió un poblado entero en el valle de Gurez durante el temporal de invierno más severo registrado en décadas. Los equipos de rescate han recuperado 28 cuerpos, pero las labores avanzan con lentitud por el mal tiempo extremo.",
-   "porQue": "El siniestro evidencia el aumento de fenómenos meteorológicos catastróficos en el Himalaya y la alta vulnerabilidad de sus comunidades aisladas.",
+   "id": "fbd9a6bce0cf",
+   "titulo": "EE UU e Israel lanzan una nueva oleada de bombardeos masivos contra Irán",
+   "resumen": "Estados Unidos e Israel han retomado los ataques a gran escala contra Irán ordenados por Donald Trump, incluyendo el uso de la bomba MOAB en el estrecho de Ormuz e intentos de golpear a la cúpula iraní. Teherán ha respondido con bombardeos contra bases y posiciones en varios países de la región.",
+   "porQue": "La escalada bélica en Oriente Medio amenaza con desestabilizar por completo la región y encarecer drásticamente los mercados energéticos globales.",
    "pilar": "global",
    "etiquetas": [
-    "catástrofe",
-    "india",
-    "clima",
-    "avalancha"
+    "iran",
+    "eeuu",
+    "israel",
+    "oriente medio"
    ],
-   "importancia": 7,
+   "importancia": 10,
+   "fuente": "elDiario.es",
+   "fuentes": [
+    "elDiario.es",
+    "20minutos"
+   ],
+   "url": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html",
+   "fecha": "2027-01-01T23:27:20.000Z",
+   "ultimaHora": true,
+   "reaccion": "Los mercados internacionales reaccionan con fuertes subidas en el petróleo y el oro ante el temor a una conflagración regional prolongada tras el uso de armamento estratégico como la bomba MOAB por parte de EE. UU."
+  },
+  {
+   "id": "58cb47aa7a8f",
+   "titulo": "Al menos 65 desaparecidos y 28 cuerpos recuperados tras una avalancha en Cachemira",
+   "resumen": "Una masiva avalancha de nieve provocada por el peor temporal invernal en décadas ha sepultado por completo una aldea en la Cachemira administrada por India. Las labores de rescate se han visto gravemente dificultadas por el corte de carreteras y redes móviles.",
+   "porQue": "Es una catástrofe humanitaria de enorme gravedad que evidencia la vulnerabilidad de las poblaciones montañosas ante fenómenos meteorológicos extremos.",
+   "pilar": "global",
+   "etiquetas": [
+    "india",
+    "cachemira",
+    "clima",
+    "catástrofe"
+   ],
+   "importancia": 9,
    "fuente": "The Guardian Clima",
    "fuentes": [
     "The Guardian Clima",
     "BBC Ciencia y Medio Ambiente"
    ],
    "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-   "fecha": "2027-01-01T15:17:33.000Z",
+   "fecha": "2027-01-01T17:44:05.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "Los equipos de rescate locales continúan cavando contrarreloj de forma manual ante la falta de maquinaria pesada, mientras se eleva el temor a que la cifra de víctimas mortales supere el centenar."
   },
   {
    "id": "f98e7f950aef",
-   "titulo": "EE. UU. eleva los aranceles a los coches de Canadá y agrava la guerra comercial",
-   "resumen": "Donald Trump ha anunciado un incremento de los gravámenes sobre la automoción canadiense, elevando la fricción comercial en Norteamérica. Expertos alertan de que la medida impactará con dureza en el segundo mayor sector automovilístico del mundo tras el de China.",
-   "porQue": "La decisión amenaza con fracturar las cadenas de suministro industriales integradas y reavivar la inflación en el mercado regional.",
+   "titulo": "Trump eleva los aranceles a los automóviles de Canadá en plena escalada comercial",
+   "resumen": "El presidente estadounidense ha incrementado los gravámenes a la industria de la automoción canadiense, tensionando la relación comercial en Norteamérica. Analistas advierten del impacto negativo en una cadena de suministro que es la segunda mayor del mundo.",
+   "porQue": "Sacude las relaciones comerciales bilaterales y amenaza con encarecer los vehículos y desestabilizar la industria en todo el continente americano.",
    "pilar": "economia",
    "etiquetas": [
     "aranceles",
+    "canada",
     "eeuu",
-    "canadá",
     "comercio"
    ],
-   "importancia": 7,
+   "importancia": 8,
    "fuente": "BBC World",
    "fuentes": [
     "BBC World",
-    "Al Jazeera",
     "BBC Business"
    ],
    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2027-01-01T14:16:47.000Z",
+   "fecha": "2027-01-01T04:10:27.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "El sector de la automoción norteamericano y las autoridades canadienses preparan medidas de represalia comercial y denuncian que la medida rompe los acuerdos de libre comercio vigentes."
   },
   {
-   "id": "16e7c636bccc",
-   "titulo": "Gaza supera los 75.000 muertos tras más de tres años de ofensiva militar",
-   "resumen": "Las autoridades sanitarias de la Franja y observadores internacionales confirman que el balance acumulado de víctimas mortales por fuego israelí desde octubre de 2023 rebasa los 75.000 gazatíes. Las cifras, reconocidas ya por las distintas partes en conflicto, ilustran la magnitud de la devastación humana y material. La mayoría de la población gazatí sigue desplazada en condiciones humanitarias límite.",
-   "porQue": "Marca un punto sin retorno en la crisis humanitaria de Oriente Próximo y en el debate jurídico sobre crímenes de guerra a escala global.",
-   "pilar": "global",
+   "id": "29c8c7c973aa",
+   "titulo": "Apple recupera el trono mundial y desplaza a Nvidia en el olimpo corporativo",
+   "resumen": "A pesar del enfriamiento bursátil de las últimas semanas en el sector de los semiconductores, Apple vuelve a situarse como la empresa con mayor capitalización del mundo. La tecnología continúa dominando de forma férrea las primeras posiciones bursátiles globales.",
+   "porQue": "Marca el pulso de la valoración de los gigantes tecnológicos y refleja el cambio constante en el liderazgo de los mercados financieros globales.",
+   "pilar": "economia",
    "etiquetas": [
-    "gaza",
-    "israel",
-    "crisis humanitaria",
-    "derechos humanos"
+    "apple",
+    "nvidia",
+    "bolsa",
+    "tecnología"
    ],
-   "importancia": 8,
+   "importancia": 7,
    "fuente": "El País",
    "fuentes": [
     "El País",
-    "El País Internacional"
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://elpais.com/internacional/2027-01-01/nos-limitaremos-a-mirar-en-2027.html",
-   "fecha": "2027-01-01T04:30:01.000Z",
+   "url": "https://elpais.com/economia/2027-01-02/las-100-mayores-empresas-del-mundo-la-caida-de-nvidia-devuelve-a-apple-a-lo-mas-alto.html",
+   "fecha": "2027-01-02T04:45:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "ad2c0f8a971c",
-   "titulo": "Estados Unidos veta formalmente los vehículos chinos hasta el año 2042",
-   "resumen": "Donald Trump ha promulgado la legislación que prohíbe la importación y comercialización de automóviles fabricados en China durante al menos quince años, con opción de prórroga indefinida. La normativa invoca riesgos de ciberseguridad por el software conectado y la necesidad de salvaguardar el empleo industrial estadounidense. Se trata de la mayor restricción comercial impuesta al sector automovilístico en décadas.",
-   "porQue": "Aísla al mercado estadounidense del mayor productor mundial de coches eléctricos y profundiza la fractura tecnológica y geopolítica entre Washington y Pekín.",
-   "pilar": "geopolitica",
+   "id": "2e729c0c672c",
+   "titulo": "Noruega se perfila como modelo global para convertir recursos en patrimonio por la IA",
+   "resumen": "El país nórdico, que supo gestionar históricamente sus recursos naturales para beneficio colectivo, se estudia como el espejo en el que mirarse ante la irrupción masiva de la inteligencia artificial. La gestión de la riqueza generada por la tecnología exige nuevos pactos sociales.",
+   "porQue": "Ofrece una posible hoja de ruta económica y social para evitar que la concentración de riqueza de la IA genere mayores desigualdades.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "china",
-    "eeuu",
-    "automóvil",
-    "vehículo eléctrico"
+    "ia",
+    "noruega",
+    "economia",
+    "futuro"
    ],
-   "importancia": 8,
-   "fuente": "Cinco Días",
+   "importancia": 7,
+   "fuente": "El País",
    "fuentes": [
+    "El País",
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-   "fecha": "2026-12-31T12:06:15.000Z",
+   "url": "https://cincodias.elpais.com/opinion/2027-01-02/las-claves-quiza-podamos-ser-noruega.html",
+   "fecha": "2027-01-02T04:40:00.000Z",
    "ultimaHora": false,
-   "reaccion": "El sector automotriz estadounidense respalda la medida para frenar el avance del vehículo eléctrico chino, mientras Pekín evalúa represalias comerciales contra exportaciones estadounidenses."
+   "reaccion": ""
   },
   {
-   "id": "d9e09f0398b7",
-   "titulo": "Un ciberataque a la DGT paraliza matriculaciones, controles e ITV en toda España",
-   "resumen": "El ataque informático detectado en la Dirección General de Tráfico a finales de diciembre mantiene bloqueados los sistemas operativos del organismo en todo el país. La incidencia impide formalizar matriculaciones de vehículos, registrar inspecciones técnicas y gestionar cobros de sanciones administrativas. Los cuerpos policiales han tenido que limitar o realizar de forma manual sus comprobaciones telemáticas en carretera.",
-   "porQue": "Colapsa la operativa diaria de concesionarios, talleres y gestorías en España y pone en entredicho la seguridad de las infraestructuras críticas estatales.",
+   "id": "4dbfef84267e",
+   "titulo": "El arranque de la nueva legislatura en España se ve sacudido por una intensa agenda judicial",
+   "resumen": "El PSOE afronta el inicio parlamentario en el punto de mira por causas judiciales, mientras el PP intenta pasar página de la sentencia del caso Kitchen. Las declaraciones previstas de implicados en enero aceleran la tensión política en Madrid.",
+   "porQue": "Condiciona la estabilidad política del Gobierno central y la estrategia de los principales partidos en el inicio del nuevo ciclo político.",
    "pilar": "ultima",
    "etiquetas": [
-    "dgt",
-    "ciberataque",
     "españa",
-    "tráfico"
+    "politica",
+    "corrupción",
+    "congreso"
    ],
    "importancia": 7,
    "fuente": "El País",
@@ -119,112 +143,22 @@
     "El País",
     "El País España"
    ],
-   "url": "https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html",
-   "fecha": "2027-01-01T04:30:01.000Z",
+   "url": "https://elpais.com/espana/2027-01-02/la-intensa-agenda-judicial-marca-el-arranque-de-la-nueva-legislatura-con-el-psoe-en-el-disparadero.html",
+   "fecha": "2027-01-02T04:30:01.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "98f7d998dee1",
-   "titulo": "España bate récord de inversión en startups tecnológicas con 5.033 millones en 2026",
-   "resumen": "El ecosistema emprendedor español cerró el último ejercicio con 5.033 millones de euros captados a través de 316 rondas de financiación, lo que supone un crecimiento interanual del 56,8%. El impulso de grandes megarondas internacionales y el despegue de sectores como 'fintech' y 'deep tech' han liderado el volumen captado. Barcelona y Madrid consolidaron su posición como polos de referencia para el capital riesgo continental.",
-   "porQue": "Demuestra la madurez del tejido tecnológico nacional y su capacidad de retener y atraer grandes volúmenes de capital internacional.",
-   "pilar": "emprendimiento",
-   "etiquetas": [
-    "startups",
-    "españa",
-    "financiación",
-    "capital riesgo"
-   ],
-   "importancia": 6,
-   "fuente": "El Referente",
-   "fuentes": [
-    "El Referente"
-   ],
-   "url": "https://elreferente.es/actualidad/espana-bate-su-record-historico-de-inversion-en-empresas-tech-con-mas-de-5-000-millones-de-euros-en-2026/",
-   "fecha": "2027-01-01T05:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "fbc266d6a2a7",
-   "titulo": "España culmina la reforma de las pensiones y sitúa la edad legal de retiro en 67 años",
-   "resumen": "Este 1 de enero culmina el periodo transitorio de 15 años iniciado con la reforma de 2011 para retrasar la edad ordinaria de jubilación a los 67 años para quienes no alcancen la cotización requerida. Quienes acumulen 38 años y medio cotizados podrán seguir retirándose a los 65 años con el 100% de la pensión. La edad media real de jubilación se sitúa actualmente en España en los 65,4 años.",
-   "porQue": "Afecta de forma directa a la planificación laboral y financiera de millones de trabajadores españoles ante el reto demográfico de la Seguridad Social.",
+   "id": "7725b8e51e56",
+   "titulo": "Crisis de conductores en España: más de 35.000 puestos vacantes sin cubrir",
+   "resumen": "El sector del transporte por carretera, taxi y VTC sufre una escasez crónica de personal con más de 35.000 puestos libres. Las patronales reclaman reducir la burocracia y mejorar el reconocimiento profesional para atraer candidatos.",
+   "porQue": "Afecta directamente a la cadena de suministro, la movilidad urbana y la competitividad logística de la economía española.",
    "pilar": "economia",
    "etiquetas": [
-    "pensiones",
-    "jubilación",
+    "transporte",
+    "empleo",
     "españa",
-    "empleo"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Economía"
-   ],
-   "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
-   "fecha": "2027-01-01T04:45:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3bd900303c1c",
-   "titulo": "El salario mínimo interprofesional sube un 5,3% en España hasta los 1.286 euros",
-   "resumen": "El salario mínimo interprofesional (SMI) se eleva a partir de este 1 de enero a 1.286 euros al mes en 14 pagas, lo que equivale a 18.004 euros brutos anuales. El incremento beneficia a cerca de dos millones y medio de asalariados con las remuneraciones más bajas. La medida mantiene el compromiso del Ejecutivo de situar el SMI en el 60% del salario medio nacional.",
-   "porQue": "Incrementa el poder adquisitivo de los trabajadores con menor renta pero eleva la presión sobre los costes operativos de pequeñas empresas.",
-   "pilar": "economia",
-   "etiquetas": [
-    "smi",
-    "españa",
-    "salarios",
-    "laboral"
-   ],
-   "importancia": 7,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press",
-    "Europa Press Economía"
-   ],
-   "url": "https://www.europapress.es/economia/laboral-00346/noticia-smi-sube-53-partir-viernes-1286-euros-mensuales-20261230101149.html",
-   "fecha": "2026-12-30T09:11:49.000Z",
-   "ultimaHora": false,
-   "reaccion": "La medida entra en vigor este 1 de enero beneficiando a más de dos millones y medio de trabajadores, en medio del debate sobre su impacto en los costes laborales de las pymes."
-  },
-  {
-   "id": "20cf774c0fdf",
-   "titulo": "La misión de cascos azules de la ONU inicia su repliegue de un año en el sur de Líbano",
-   "resumen": "La Fuerza Provisional de las Naciones Unidas en Líbano (Finul) ha comenzado el proceso de retirada progresiva acordado para los próximos doce meses. La salida se produce con parte del sur libanés todavía bajo control militar del ejército israelí y sin un dispositivo de seguridad sustituto. Diversos observadores alertan de un grave vacío de control en la divisoria entre ambos países.",
-   "porQue": "Elimina el amortiguador internacional que evitaba choques directos y dispara el riesgo de ocupación territorial prolongada en la frontera libanesa.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "líbano",
-    "onu",
-    "israel",
-    "conflicto"
-   ],
-   "importancia": 7,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/internacional/20270101/11719806/libano-queda-cascos-azules.html",
-   "fecha": "2027-01-01T05:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "efdf6414adf7",
-   "titulo": "La falta de capacidad en la red eléctrica colapsa inversiones industriales en España",
-   "resumen": "Decenas de proyectos fabriles, nuevos centros de procesamiento de datos y promociones residenciales se encuentran paralizados por carecer de punto de conexión eléctrica a la red. El sector denuncia que, pese a la abundancia de generación renovable, la infraestructura de transporte y distribución es incapaz de asumir la demanda solicitada. Las empresas exigen un plan urgente de ampliación a Red Eléctrica y al Gobierno.",
-   "porQue": "Pone en peligro miles de millones de euros en inversión industrial y tecnológica en plena carrera por la reindustrialización de España.",
-   "pilar": "economia",
-   "etiquetas": [
-    "energía",
-    "red eléctrica",
-    "industria",
-    "españa"
+    "logística"
    ],
    "importancia": 6,
    "fuente": "Cinco Días",
@@ -232,67 +166,47 @@
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html",
-   "fecha": "2027-01-01T04:40:00.000Z",
+   "url": "https://elpais.com/economia/negocios/2027-01-02/se-busca-conductor-miles-de-puestos-y-pocos-candidatos.html",
+   "fecha": "2027-01-02T04:30:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "c9ccd9567ba2",
-   "titulo": "La OMS alerta de que el 65% de las enfermedades infecciosas emergentes son zoonosis",
-   "resumen": "Expertos epidemiológicos de la Organización Mundial de la Salud advierten del aumento acelerado de patógenos que saltan de animales a seres humanos debido a la deforestación y la pérdida de biodiversidad. La representante del organismo Ana Rivière subraya que enfermedades antes circunscritas a zonas remotas están alcanzando grandes urbes. El organismo reclama reforzar los sistemas globales de vigilancia preventiva.",
-   "porQue": "Anticipa el origen de las futuras pandemias y obliga a replantear la relación entre salud ambiental, actividad agropecuaria y sanidad pública.",
-   "pilar": "global",
+   "id": "940a85e4aba8",
+   "titulo": "Marruecos se consolida como potencia logística con sus megapuertos atlánticos y mediterráneos",
+   "resumen": "El país magrebí impulsa el complejo de Nador West Med, amplía Tánger Med y ultima una salida directa al Atlántico orientada a conectar a los países del Sahel. Esta red de infraestructuras refuerza su posición geoestratégica en el norte de África.",
+   "porQue": "Redibuja las rutas comerciales del Mediterráneo occidental y de la fachada atlántica africana, compitiendo directamente con los puertos del sur de Europa.",
+   "pilar": "geopolitica",
    "etiquetas": [
-    "salud",
-    "oms",
-    "zoonosis",
-    "pandemias"
+    "marruecos",
+    "puertos",
+    "comercio",
+    "áfrica"
    ],
    "importancia": 7,
-   "fuente": "La Vanguardia",
+   "fuente": "Cinco Días",
    "fuentes": [
-    "La Vanguardia"
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://www.lavanguardia.com/natural/20270101/11719815/ana-riviere-65-enfermedades-epidemicas-emergentes-son-origen-animal.html",
-   "fecha": "2027-01-01T05:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f694dd97d749",
-   "titulo": "Reino Unido veta de por vida la venta de tabaco a cualquier persona nacida desde 2009",
-   "resumen": "Ha entrado en vigor en el Reino Unido la ley que prohíbe de manera permanente la compra de cigarrillos y productos de tabaco a quienes hayan nacido a partir de 2008. La normativa eleva un año la edad legal de adquisición de tabaco de forma consecutiva e indefinida. Las autoridades sanitarias británicas esperan erradicar el consumo de nicotina en las nuevas generaciones.",
-   "porQue": "Constituye un precedente regulatorio pionero en Europa que traslada la presión antitabaco a los parlamentos de la Unión Europea.",
-   "pilar": "global",
-   "etiquetas": [
-    "salud",
-    "tabaco",
-    "reino unido",
-    "legislación"
-   ],
-   "importancia": 6,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
-   "fecha": "2027-01-01T05:00:10.000Z",
+   "url": "https://elpais.com/economia/negocios/carta-del-corresponsal/2027-01-02/marruecos-se-echa-al-mar.html",
+   "fecha": "2027-01-02T04:30:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "f33bc3025718",
-   "titulo": "Suspendido por primera vez en su historia el Rose Bowl por un tornado en Los Ángeles",
-   "resumen": "Las fuertes tormentas, inundaciones y una inusual amenaza de tornado obligaron a posponer por primera vez en más de 100 años el tradicional partido de fútbol americano del Rose Bowl en Los Ángeles. Las autoridades emitieron alertas de evacuación ante el temporal extremo que golpea el sur de California.",
-   "porQue": "Los fenómenos meteorológicos extremos cada vez más frecuentes ponen de relieve el impacto del cambio climático en grandes eventos e infraestructuras.",
+   "titulo": "Tormentas extremas y amenaza de tornado obligan a suspender por primera vez el Rose Bowl",
+   "resumen": "Un temporal histórico con inundaciones repentinas y alerta de tornado en Los Ángeles ha forzado la cancelación del tradicional partido de fútbol americano de Año Nuevo. Más de 35.000 clientes sufrieron cortes de luz en todo el estado de California.",
+   "porQue": "Ilustra el impacto cada vez más disruptivo de los fenómenos meteorológicos extremos en grandes eventos y en infraestructuras urbanas.",
    "pilar": "global",
    "etiquetas": [
     "clima",
     "eeuu",
-    "tormentas"
+    "california",
+    "tormenta"
    ],
-   "importancia": 6,
+   "importancia": 7,
    "fuente": "BBC Ciencia y Medio Ambiente",
    "fuentes": [
     "BBC Ciencia y Medio Ambiente",
@@ -300,314 +214,68 @@
    ],
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
    "fecha": "2027-01-01T21:48:47.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "abdd4a9e5c78",
-   "titulo": "Hacienda elabora un informe de urgencia tras el ciberataque a la Agencia Tributaria",
-   "resumen": "El Ministerio de Hacienda trabaja en un informe exhaustivo de daños sobre la intrusión informática sufrida por los sistemas informáticos de la Agencia Tributaria (AEAT). El documento será entregado a los nuevos mandos ministeriales para evaluar si existió filtración o exfiltración de información fiscal confidencial. El ataque se suma a la reciente ola de vulnerabilidades sufridas por organismos públicos españoles.",
-   "porQue": "Abre interrogantes sobre la custodia de la información patrimonial y fiscal más sensible de millones de contribuyentes y empresas en España.",
+   "id": "fbc266d6a2a7",
+   "titulo": "España eleva oficialmente la edad legal de jubilación a los 67 años",
+   "resumen": "Culmina el periodo transitorio de 15 años acordado en 2011 para retrasar progresivamente la edad de retiro en España. A pesar de ello, la edad efectiva media de jubilación en el país se sitúa actualmente en los 65,4 años.",
+   "porQue": "Marca un hito histórico en las reformas estructurales del sistema público de pensiones frente al reto demográfico del envejecimiento.",
    "pilar": "economia",
    "etiquetas": [
-    "hacienda",
-    "ciberataque",
-    "ciberseguridad",
-    "españa"
-   ],
-   "importancia": 6,
-   "fuente": "Europa Press Economía",
-   "fuentes": [
-    "Europa Press Economía",
-    "El Español Invertia"
-   ],
-   "url": "https://www.europapress.es/economia/fiscal-00347/noticia-hacienda-trabaja-documento-ciberataque-aeat-entregarlo-nuevo-lider-ministerio-20261231131854.html",
-   "fecha": "2026-12-31T12:59:55.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "e6a1ae55fd1a",
-   "titulo": "Tesla exhibe sus robots humanoides mientras crece el recelo sobre el empleo",
-   "resumen": "Tesla ha presentado nuevos avances operativos de sus humanoides Optimus orientados a desempeñar tareas repetitivas en líneas de montaje automovilísticas y almacenes logísticos. La compañía afirma que estos autómatas reducirán drásticamente los costes productivos en los próximos ejercicios. El anuncio coincide con crecientes advertencias sindicales y académicas sobre la destrucción neta de puestos industriales no cualificados.",
-   "porQue": "Acelera la carrera comercial por reemplazar mano de obra física mediante robótica avanzada impulsada por modelos de inteligencia artificial.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "robótica",
-    "ia",
-    "tesla",
-    "empleo"
-   ],
-   "importancia": 6,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-   "fecha": "2027-01-01T05:17:12.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "6b5927eb010c",
-   "titulo": "El auge de la IA y los coches eléctricos dispara el consumo eléctrico en Reino Unido",
-   "resumen": "El consumo de electricidad en Gran Bretaña creció en 2026 por tercer año consecutivo, poniendo fin a dos décadas ininterrumpidas de descensos estructurales en la demanda. Un informe de Carbon Brief atribuye este repunte a la expansión del parque automotor eléctrico y a la proliferación de centros de datos destinados a IA. Varios parlamentarios advierten de que la red británica no soportará estos objetivos sin inversiones multimillonarias.",
-   "porQue": "Demuestra la paradoja de la transición digital, cuya demanda masiva de potencia computacional amenaza con descarrilar los compromisos de descarbonización.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "energía",
-    "centros de datos",
-    "ia",
-    "vehículo eléctrico"
-   ],
-   "importancia": 6,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
-   "fecha": "2027-01-01T06:00:13.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1e6b3f29fffb",
-   "titulo": "Un operador de cámara de Al Jazeera muere en un bombardeo con dron en Sudán",
-   "resumen": "El reportero gráfico Al-Tayeb Hassan falleció durante un ataque aéreo con dron que impactó contra un hotel en la ciudad sudanesa de Gedaref. La ofensiva se produjo en el marco de una serie de explosiones coordinadas que sacudieron la región. Las organizaciones internacionales de prensa denunciaron la escalada deliberada de agresiones contra profesionales de la información en el conflicto civil sudanés.",
-   "porQue": "Visibiliza la brutalidad de la guerra en Sudán y el apagón informativo forzado en uno de los conflictos más olvidados del mundo.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "sudán",
-    "guerra",
-    "periodismo",
-    "ddhh"
-   ],
-   "importancia": 6,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "Al Jazeera"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-31T21:17:56.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "15755d3c645e",
-   "titulo": "España asume la postura de dureza migratoria de la UE tras un nuevo récord de llegadas",
-   "resumen": "El balance de 2026 constató un incremento generalizado de las entradas irregulares a España, con especial presión sobre la ruta migratoria hacia las Islas Canarias. Ante esta situación, el Ejecutivo español ha respaldado los mecanismos más severos de control fronterizo y agilización de retornos impulsados en Bruselas. Las ONG alertan del endurecimiento del asilo y de la falta de rutas seguras.",
-   "porQue": "Modifica el eje de la política exterior española hacia el control restrictivo pactado con los socios de la Unión Europea.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "migración",
+    "pensiones",
+    "jubilación",
     "españa",
-    "canarias",
-    "unión europea"
+    "seguridad social"
    ],
-   "importancia": 6,
-   "fuente": "La Vanguardia",
+   "importancia": 8,
+   "fuente": "Cinco Días",
    "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/politica/20270101/11720361/espana-suma-linea-dura-ue-inmigracion-llegadas-auge.html",
-   "fecha": "2027-01-01T05:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "400a368439a7",
-   "titulo": "Los repartidores de plataformas van a la huelga en Año Nuevo contra la precariedad",
-   "resumen": "Comisiones Obreras convocó a una jornada de paros a cerca de 27.000 repartidores de reparto de comida a domicilio durante la jornada de Año Nuevo en España. El sindicato denuncia abusos retributivos, penalizaciones algorítmicas opacas y precariedad laboral endémica pese a la entrada en vigor de la Ley Rider. La protesta busca forzar a las aplicaciones a negociar un convenio colectivo sectorial con garantías reales.",
-   "porQue": "Refleja el enquistamiento del conflicto laboral en la 'gig economy' y el desafío de hacer cumplir la legislación laboral en plataformas digitales.",
-   "pilar": "economia",
-   "etiquetas": [
-    "riders",
-    "huelga",
-    "laboral",
-    "españa"
-   ],
-   "importancia": 5,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
     "Cinco Días",
     "El País Economía"
    ],
-   "url": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
+   "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
    "fecha": "2027-01-01T04:45:01.000Z",
    "ultimaHora": false,
-   "reaccion": ""
+   "reaccion": "Los expertos en seguridad social debaten sobre la suficiencia de estas medidas ante la presión demográfica, mientras sindicatos y patronal vigilan la evolución de la jubilación anticipada."
   },
   {
-   "id": "b8248b618db0",
-   "titulo": "El gigante de supermercados Woolworths sufre pérdidas de 647 millones por un ciberataque",
-   "resumen": "La mayor cadena australiana de distribución alimentaria, Woolworths, cifró en 647 millones de dólares el impacto financiero global del ciberataque que tumbó sus canales comerciales en diciembre. El incidente obligó a suspender temporalmente operaciones digitales y asumir costes de remediación y posibles sanciones regulatorias. El caso se sitúa entre los incidentes de seguridad digital más costosos del sector 'retail' mundial.",
-   "porQue": "Subraya el descomunal coste económico que suponen los fallos de ciberseguridad en el comercio minorista tradicional y la vulnerabilidad de las cadenas de suministro.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ciberseguridad",
-    "empresas",
-    "australia",
-    "retail"
-   ],
-   "importancia": 6,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World",
-    "BBC Business"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-31T01:52:39.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "d3747858a928",
-   "titulo": "Putin y Zelenski lanzan discursos belicistas en Año Nuevo pese a la tregua temporal",
-   "resumen": "En sus mensajes tradicionales de comienzo de año, Vladímir Putin prometió la victoria incondicional de Rusia y elogió el esfuerzo militar de su población, mientras Volodímir Zelenski instó a los ucranianos a mantener la resistencia contra la agresión invasora. Las declaraciones se emitieron durante el cese de hostilidades de 48 horas acordado para Nochevieja, ensombreciendo cualquier perspectiva de negociación duradera.",
-   "porQue": "Confirma que el conflicto se encamina hacia una guerra de desgaste prolongada en 2027 sin margen para compromisos de paz inmediatos.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ucrania",
-    "rusia",
-    "guerra",
-    "zelenski"
-   ],
-   "importancia": 7,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-   "fecha": "2027-01-01T05:54:42.000Z",
-   "ultimaHora": false,
-   "reaccion": "Tras completarse el canje masivo de prisioneros en Abu Dabi, ambos mandatarios mantienen discursos bélicos inflexibles de cara al nuevo año a pesar del cese temporal del fuego."
-  },
-  {
-   "id": "37842e04be73",
-   "titulo": "Los peajes de las autopistas estatales suben hasta un 5,67% este 1 de enero en España",
-   "resumen": "Las tarifas de las autopistas dependientes del Estado experimentan desde hoy un incremento de entre el 4,54% y el 5,67% debido a la eliminación de las subvenciones gubernamentales que amortiguaban la subida del IPC. Por su parte, los tramos rescatados y gestionados por SEITT se encarecen un 2%, manteniendo no obstante la gratuidad en horario nocturno. La subida repercutirá en el transporte pesado y los desplazamientos por carretera.",
-   "porQue": "Incrementa los costes logísticos del transporte terrestre de mercancías y el gasto de los desplazamientos interurbanos.",
+   "id": "b5989745c8b5",
+   "titulo": "El euro cumple 25 años en la calle en pleno debate sobre la digitalización monetaria",
+   "resumen": "La moneda única europea celebra su cuarto de siglo de circulación cotidiana mientras el pago digital y con reloj inteligente desplaza al efectivo. No obstante, los riesgos de ciberataques y posibles apagones revalorizan la seguridad del dinero físico.",
+   "porQue": "Celebra la consolidación del mayor proyecto de integración monetaria de la historia y plantea los retos de seguridad ante la digitalización total.",
    "pilar": "economia",
    "etiquetas": [
-    "peajes",
-    "autopistas",
-    "transporte",
-    "españa"
-   ],
-   "importancia": 5,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press",
-    "Europa Press Economía"
-   ],
-   "url": "https://www.europapress.es/economia/transportes-00343/noticia-peajes-autopistas-estatales-subiran-454-567-2027-eliminarse-subvenciones-20261231120041.html",
-   "fecha": "2026-12-31T11:00:41.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "b5868e95c283",
-   "titulo": "La proliferación de currículums generados con IA fuerza a las empresas a procesos clásicos",
-   "resumen": "La avalancha de candidaturas de empleo redactadas y optimizadas de forma masiva mediante modelos generativos de IA está colapsando los departamentos de selección. Ante la pérdida de autenticidad y el fraude curricular, firmas de consultoría y grandes compañías han comenzado a reintroducir entrevistas presenciales sin dispositivos y pruebas prácticas en tiempo real.",
-   "porQue": "Muestra cómo el uso masivo de herramientas de IA está devaluando los procesos de contratación digital y obligando al retorno al contacto humano directo.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ia",
-    "empleo",
-    "recursos humanos",
-    "startups"
-   ],
-   "importancia": 5,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/tecnologia/20270101/11719365/inteligencia-artificial-ia-reclutamiento-empresas-curriculums.html",
-   "fecha": "2027-01-01T05:00:00.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "5671fc09bed4",
-   "titulo": "España cierra 2026 con 52 mujeres asesinadas por violencia de género",
-   "resumen": "El balance oficial contabiliza 52 víctimas mortales por violencia machista durante el último año en España, repuntando respecto al ejercicio previo. Los servicios de apoyo del 016 y los casos bajo seguimiento del sistema policial VioGén experimentaron un incremento paralelo de consultas y medidas de protección. Expertos institucionales reclaman blindar el consenso político y reforzar la prevención en entornos cercanos.",
-   "porQue": "Pone de manifiesto la persistencia de una lacra estructural y la urgencia de mantener la eficacia de los recursos públicos de protección.",
-   "pilar": "global",
-   "etiquetas": [
-    "violencia de género",
-    "españa",
-    "sociedad",
-    "seguridad"
+    "euro",
+    "banco central europeo",
+    "economia",
+    "pagos"
    ],
    "importancia": 6,
-   "fuente": "El País",
+   "fuente": "Cinco Días",
    "fuentes": [
-    "El País"
+    "Cinco Días",
+    "El País Economía"
    ],
-   "url": "https://elpais.com/sociedad/2027-01-01/2026-termina-con-52-mujeres-asesinadas-en-un-ano-marcado-por-la-llegada-del-negacionismo-al-gobierno.html",
-   "fecha": "2027-01-01T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "04bb3262a012",
-   "titulo": "Wall Street y la City alertan de riesgos comerciales y dudas sobre la IA en 2027",
-   "resumen": "Aunque el consenso mayoritario de analistas bursátiles proyecta un crecimiento económico global moderado y bajadas de tipos, los principales bancos de inversión advierten de dos grandes incertidumbres: la política arancelaria agresiva de la Casa Blanca y la falta de retorno financiero en las multimillonarias inversiones destinadas a infraestructuras de inteligencia artificial.",
-   "porQue": "Define los dos vectores clave de volatilidad macroeconómica que marcarán las decisiones financieras y empresariales en el arranque del año.",
-   "pilar": "economia",
-   "etiquetas": [
-    "mercados",
-    "wall street",
-    "ia",
-    "aranceles"
-   ],
-   "importancia": 6,
-   "fuente": "The Guardian World",
-   "fuentes": [
-    "The Guardian World"
-   ],
-   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-   "fecha": "2027-01-01T05:00:10.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "9d1aa8001c33",
-   "titulo": "El régimen y los clanes en Irán castigan con feminicidios a mujeres sin velo",
-   "resumen": "Pese a que las autoridades de las principales urbes de Irán han relajado la persecución callejera del hiyab, una oleada de crímenes de honor y feminicidios intrafamiliares está castigando a las jóvenes que deciden desprenderse del velo. Colectivos de derechos humanos denuncian que las leyes patriarcales vigentes amparan con penas irrisorias a los agresores familiares.",
-   "porQue": "Refleja la resistencia violenta del conservadurismo radical frente a las conquistas civiles ganadas por el movimiento de mujeres iraníes.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "irán",
-    "derechos humanos",
-    "mujeres",
-    "sociedad"
-   ],
-   "importancia": 6,
-   "fuente": "La Vanguardia",
-   "fuentes": [
-    "La Vanguardia"
-   ],
-   "url": "https://www.lavanguardia.com/internacional/20270101/11720391/precio-supremo-muchas-mujeres-todavia-pagan-quitarse-velo-iran.html",
-   "fecha": "2027-01-01T05:00:00.000Z",
+   "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
+   "fecha": "2027-01-01T04:30:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
    "id": "7353ebb9e89e",
-   "titulo": "El Ibex 35 cierra 2026 con una subida del 12,8% y cuatro años consecutivos al alza",
-   "resumen": "El principal índice de la Bolsa española despidió el ejercicio con un avance del 12,8%, situándose entre las plazas más rentables del continente a pesar de la volatilidad en los precios energéticos y las correcciones de valores tecnológicos. El selectivo nacional compensó el menor dinamismo de la gran banca con el buen desempeño del sector turístico y las empresas industriales.",
-   "porQue": "Confirma la resiliencia del mercado de renta variable español frente a las turbulencias de los mercados internacionales.",
+   "titulo": "El Ibex 35 cierra un año de volatilidad con una subida anual del 12,8%",
+   "resumen": "La bolsa española encadena su cuarto ejercicio consecutivo al alza impulsada pese a la crisis petrolera, la inflación y las dudas en torno a la inteligencia artificial. A pesar del buen tono general, Italia ha arrebatado el liderazgo de rentabilidad en Europa en el tramo final.",
+   "porQue": "Resume el comportamiento financiero de la economía española en un entorno internacional complejo marcado por la incertidumbre energética.",
    "pilar": "economia",
    "etiquetas": [
     "ibex 35",
     "bolsa",
-    "españa",
-    "mercados"
+    "economia",
+    "españa"
    ],
-   "importancia": 5,
+   "importancia": 6,
    "fuente": "Cinco Días",
    "fuentes": [
     "Cinco Días",
@@ -619,471 +287,399 @@
    "reaccion": ""
   },
   {
-   "id": "c33650d8d8e8",
-   "titulo": "Amancio Ortega supera a Arnault como mayor fortuna europea en un 2026 de récord",
-   "resumen": "El ranking anual de patrimonios globales cerró 2026 con Elon Musk aproximándose a la barrera psicológica del billón de dólares, impulsado por sus participaciones en IA y el sector espacial. En el ámbito europeo, el fundador de Inditex Amancio Ortega desbancó al dueño de LVMH Bernard Arnault tras un ejercicio brillante del grupo textil frente al retroceso del lujo tradicional.",
-   "porQue": "Ilustra el cambio de ciclo entre el comercio minorista eficiente y el declive coyuntural del sector del lujo en los mercados globales.",
-   "pilar": "economia",
+   "id": "61a1d59aa6d1",
+   "titulo": "China proyecta un tren de levitación magnética en tubos de vacío a 1.000 km/h",
+   "resumen": "El gigante asiático avanza en el desarrollo de trenes ultrarápidos basados en propulsión electromagnética y tubos de baja presión. El objetivo es recortar drásticamente los tiempos de viaje entre grandes metrópolis para competir directamente con la aviación comercial.",
+   "porQue": "Supone un salto tecnológico radical en el transporte de alta velocidad que redefinirá la movilidad de pasajeros a gran escala.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "fortunas",
-    "inditex",
-    "amancio ortega",
-    "musk"
+    "china",
+    "transporte",
+    "trenes",
+    "innovación"
    ],
-   "importancia": 5,
-   "fuente": "Cinco Días",
+   "importancia": 7,
+   "fuente": "elDiario.es",
    "fuentes": [
-    "Cinco Días",
-    "El País Economía"
+    "elDiario.es"
    ],
-   "url": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
-   "fecha": "2026-12-31T04:30:01.000Z",
+   "url": "https://www.eldiario.es/spin/china-quiere-construir-tren-flote-vias-alcance-1-000-km-h-competir-aviones-comerciales-pm_1_13768562.html",
+   "fecha": "2027-01-02T06:00:37.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "b5989745c8b5",
-   "titulo": "El euro cumple 25 años en circulación física amenazado por la digitalización",
-   "resumen": "Se cumple un cuarto de siglo desde que el 1 de enero de 2002 los ciudadanos de doce países europeos comenzaran a utilizar las monedas y billetes comunes del euro. Aunque los pagos electrónicos con tarjeta o dispositivos móviles representan hoy la gran mayoría de operaciones en los comercios, los bancos centrales advierten de la necesidad de conservar el efectivo frente al riesgo de apagones o ciberataques.",
-   "porQue": "Plantea el debate sobre la soberanía monetaria de la eurozona y la resiliencia de los sistemas de pago ante posibles fallos tecnológicos.",
+   "id": "c66efbe25ecc",
+   "titulo": "Catalunya, Euskadi y Navarra pactan una estrategia común para blindar las políticas de vivienda",
+   "resumen": "Las tres autonomías se alían para preservar las restricciones en zonas tensionadas y mantener los mecanismos de protección si decae la legislación estatal. Buscan asegurar herramientas propias frente al encarecimiento histórico del mercado inmobiliario.",
+   "porQue": "Coordinación política autonómica inédita en España para hacer frente a la crisis de la vivienda y la regulación del alquiler.",
    "pilar": "economia",
    "etiquetas": [
-    "euro",
-    "bce",
-    "efectivo",
-    "economía"
+    "vivienda",
+    "catalunya",
+    "alquiler",
+    "politica"
    ],
-   "importancia": 5,
-   "fuente": "El País",
+   "importancia": 7,
+   "fuente": "La Vanguardia",
    "fuentes": [
-    "El País",
-    "Cinco Días",
-    "El País Economía"
+    "La Vanguardia"
    ],
-   "url": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
-   "fecha": "2027-01-01T04:30:00.000Z",
+   "url": "https://www.lavanguardia.com/politica/20270102/11720346/catalunya-euskadi-navarra-alian-preservar-politicas-vivienda.html",
+   "fecha": "2027-01-02T05:00:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "b9ab1843ece9",
-   "titulo": "Año nuevo, precios nuevos: guía de subidas y congelaciones en España en 2027",
-   "resumen": "El cambio de calendario activa en España incrementos en los precios de la vivienda en alquiler, peajes de autopistas, contratos de telefonía y tarifas del gas, mientras que se abaratan ciertos costes regulados de la luz. En el plano de las rentas, suben el salario mínimo, las pensiones contributivas y los salarios de los empleados públicos para amortiguar el encarecimiento de la vida.",
-   "porQue": "Determina directamente el presupuesto de las familias y la evolución de los costes fijos de autónomos y empresas en España.",
-   "pilar": "economia",
+   "id": "d35321889e86",
+   "titulo": "El impacto de un misil en Finlandia agrava la tensión por la ofensiva híbrida rusa en Europa",
+   "resumen": "Las autoridades finlandesas han confirmado el impacto de un proyectil en su territorio, un episodio que refuerza las alertas sobre las operaciones híbridas y de sabotaje de Moscú contra los países europeos fronterizos.",
+   "porQue": "Incrementa la presión militar y de seguridad en el flanco norte de la OTAN en plena escalada de tensiones con Rusia.",
+   "pilar": "geopolitica",
    "etiquetas": [
-    "precios",
-    "inflación",
+    "rusia",
+    "finlandia",
+    "seguridad",
+    "europa"
+   ],
+   "importancia": 8,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/internacional/20270102/11720418/sombra-guerra-invierno.html",
+   "fecha": "2027-01-02T05:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "4dfae3512ab2",
+   "titulo": "Robots agrícolas con IA se desplazan por los invernaderos para anticipar plagas y cosechas",
+   "resumen": "En los invernaderos de Almería operan sistemas robóticos guiados por inteligencia artificial que analizan el estado de los cultivos por encima de las plantas. Su función es detectar anomalías fitosanitarias de forma precoz y optimizar la producción.",
+   "porQue": "Demuestra la aplicación práctica de la IA y la robótica avanzada para transformar la agricultura intensiva y mejorar su sostenibilidad.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "ia",
+    "agricultura",
+    "robotica",
+    "innovación"
+   ],
+   "importancia": 6,
+   "fuente": "La Vanguardia",
+   "fuentes": [
+    "La Vanguardia"
+   ],
+   "url": "https://www.lavanguardia.com/neo/ia/20270102/11712954/ana-maria-molina-empresaria-experta-robotica-agricola-humanoides-son-utiles-campo.html",
+   "fecha": "2027-01-02T05:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "e3a6d233d50b",
+   "titulo": "España será el único país europeo en presenciar un eclipse solar total en 2027",
+   "resumen": "El sur de la península ibérica, con especial protagonismo de Ceuta, acogerá el próximo eclipse total de Sol que podrá verse en Europa. El fenómeno ofrecerá una ocultación completa del astro visible desde territorio español.",
+   "porQue": "Acontecimiento científico y astronómico de primer orden que atraerá un gran interés internacional y turístico al sur de España.",
+   "pilar": "global",
+   "etiquetas": [
+    "ciencia",
+    "astronomía",
     "españa",
-    "consumo"
+    "eclipse"
    ],
    "importancia": 5,
    "fuente": "La Vanguardia",
    "fuentes": [
     "La Vanguardia"
    ],
-   "url": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html",
-   "fecha": "2027-01-01T05:00:00.000Z",
+   "url": "https://www.lavanguardia.com/vida/20270102/11720519/2027-trae-eclipse-total-espana-sera-visible-sur-peninsula.html",
+   "fecha": "2027-01-02T05:00:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "b1ff2501edfc",
-   "titulo": "Trump nombra a Lee Zeldin como embajador interino de EE. UU. ante Naciones Unidas",
-   "resumen": "El presidente electo ha seleccionado a quien fuera director de la agencia de protección medioambiental (EPA), Lee Zeldin, para asumir el cargo de embajador estadounidense ante la ONU tras la salida de Mike Waltz hacia la Casa Blanca. Zeldin es conocido por su postura crítica hacia el multilateralismo y las resoluciones climáticas de Naciones Unidas.",
-   "porQue": "Presagia un endurecimiento de la política exterior estadounidense y mayores tensiones diplomáticas en el Consejo de Seguridad de la ONU.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "eeuu",
-    "onu",
-    "trump",
-    "diplomacia"
-   ],
-   "importancia": 5,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera",
-    "The Guardian World"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-   "fecha": "2026-12-31T22:48:10.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "5c06a71ac53e",
-   "titulo": "El Supremo de California bloquea el plan de Newsom de conmutar todas las penas de muerte",
-   "resumen": "El Tribunal Supremo de California ha paralizado el intento del gobernador saliente Gavin Newsom de conmutar las condenas a muerte de los 548 reclusos que integran el mayor corredor de la muerte de Estados Unidos. La corte argumentó defectos de forma y extralimitación competencial en la resolución ejecutiva colectiva. La medida deja el destino de los condenados en manos de la futura administración.",
-   "porQue": "Frena un histórico intento institucional de abolir en la práctica la pena capital en el estado más poblado del país.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "justicia",
-    "california",
-    "eeuu",
-    "derechos humanos"
-   ],
-   "importancia": 5,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
-   "fecha": "2027-01-01T04:47:57.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "938bc3343cac",
-   "titulo": "La joven promesa inglesa JJ Gabriel deja el Manchester United y ficha por el Real Madrid",
-   "resumen": "El futbolista de 16 años JJ Gabriel, considerado una de las perlas con mayor proyección de la cantera inglesa, ha completado su incorporación al Real Madrid tras desvincularse del Manchester United. El atacante comenzará su periplo formativo en las categorías filiales de la entidad madridista en la tercera categoría del fútbol español.",
-   "porQue": "Demuestra la estrategia agresiva de los grandes clubes europeos por captar talento adolescente en origen antes de que alcancen el mercado profesional.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "fútbol",
-    "real madrid",
-    "fichajes",
-    "cantera"
-   ],
-   "importancia": 4,
-   "fuente": "Al Jazeera",
-   "fuentes": [
-    "Al Jazeera"
-   ],
-   "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-   "fecha": "2027-01-01T06:02:08.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "fa770928cdb0",
-   "titulo": "Wembanyama revoluciona la NBA al cumplirse el primer tercio de la temporada",
-   "resumen": "Los San Antonio Spurs lideran los pronósticos al anillo gracias al rendimiento dominante de Victor Wembanyama, consolidado ya como la gran figura global de la competición. Entretanto, los vigentes campeones New York Knicks atraviesan una severa racha negativa mientras Celtics, Lakers y 76ers se disputan las primeras plazas de sus conferencias.",
-   "porQue": "Confirma el cambio de guardia generacional que está reconfigurando la jerarquía y el atractivo comercial de la liga estadounidense.",
-   "pilar": "deporte",
-   "etiquetas": [
-    "nba",
-    "baloncesto",
-    "wembanyama",
-    "deporte"
-   ],
-   "importancia": 4,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Deportes"
-   ],
-   "url": "https://elpais.com/us/2027-01-01/seis-claves-y-un-bonus-track-de-la-nba-en-el-primer-tercio-de-la-temporada.html",
-   "fecha": "2027-01-01T04:30:01.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "f60e46684b81",
-   "titulo": "Neurólogos investigan por qué la demencia despierta un talento artístico inesperado",
-   "resumen": "Estudios neurológicos recientes profundizan en casos de personas que, tras manifestar afecciones neurodegenerativas o demencia frontotemporal, desarrollan de forma repentina una gran habilidad para la pintura o la música. Los especialistas apuntan a que la pérdida de inhibición en áreas frontales dañadas libera capacidades creativas latentes en el hemisferio posterior.",
-   "porQue": "Abre nuevas vías terapéuticas no farmacológicas para preservar la identidad y mejorar la calidad de vida de pacientes con deterioro cognitivo.",
+   "id": "87e0981e338c",
+   "titulo": "Drones médicos reducen de días a horas el transporte de muestras en Uganda",
+   "resumen": "Una iniciativa sanitaria en Uganda utiliza vehículos aéreos no tripulados para trasladar muestras clínicas a laboratorios nacionales con gran rapidez. El sistema recorta los plazos de diagnóstico en zonas con infraestructuras terrestres deficientes.",
+   "porQue": "Ejemplifica el uso de la tecnología dron para resolver problemas críticos de salud pública en países en desarrollo.",
    "pilar": "global",
    "etiquetas": [
-    "ciencia",
-    "neurología",
     "salud",
-    "cerebro"
+    "drones",
+    "uganda",
+    "innovación"
    ],
-   "importancia": 5,
-   "fuente": "El País",
+   "importancia": 6,
+   "fuente": "La Vanguardia",
    "fuentes": [
-    "El País"
+    "La Vanguardia"
    ],
-   "url": "https://elpais.com/salud-y-bienestar/2027-01-01/demencia-y-creatividad-que-ocurre-en-el-cerebro-cuando-emerge-un-talento-artistico-inesperado.html",
-   "fecha": "2027-01-01T04:30:01.000Z",
+   "url": "https://www.lavanguardia.com/tecnologia/20270102/11720584/asi-son-drones-medicos-buscan-revolucionar-atencion-sanitaria-uganda.html",
+   "fecha": "2027-01-02T05:00:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "e044c17659b4",
-   "titulo": "Al menos 40 muertos y decenas de desaparecidos por un alud en Cachemira",
-   "resumen": "Una gran avalancha de nieve ha sepultado una aldea remota en el valle de Gurez, provocando la muerte de más de 40 personas. Las labores de rescate continúan por segundo día en condiciones extremas y las autoridades temen un aumento del balance de víctimas.",
-   "porQue": "Es una de las catástrofes naturales más graves de los últimos meses en la región montañosa, con comunidades enteras aisladas.",
-   "pilar": "global",
+   "id": "ff6b745d6406",
+   "titulo": "Claves de ciberseguridad: la llave universal de hardware para blindar cuentas online",
+   "resumen": "Ante la sofisticación de los ataques informáticos impulsados por IA, los expertos recomiendan el uso de llaves físicas de autenticación multifactor. Este sistema impide el acceso a cuentas incluso si los hackers logran robar la contraseña.",
+   "porQue": "Ofrece una solución práctica y urgente para proteger la privacidad digital de los usuarios frente al aumento global del ciberdelito.",
+   "pilar": "tecnologia",
    "etiquetas": [
-    "cachemira",
-    "catástrofe",
-    "rescate"
+    "ciberseguridad",
+    "ia",
+    "tecnología",
+    "privacidad"
    ],
-   "importancia": 7,
-   "fuente": "BBC Ciencia y Medio Ambiente",
-   "fuentes": [
-    "BBC Ciencia y Medio Ambiente",
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2027-01-01T10:06:43.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "3ccf670547e9",
-   "titulo": "Raúl Castro rompe el silencio tras los ataques de EE. UU. mientras Trump eleva la presión",
-   "resumen": "En sus primeras declaraciones tras el bombardeo estadounidense en la isla, Raúl Castro afirmó a través de la televisión estatal que Cuba superará los obstáculos. Por su parte, Donald Trump sostuvo que la familia Castro acabará abandonando el país y reiteró que todas las opciones siguen sobre la mesa. La Habana mantiene el despliegue militar mientras afirma estar abierta a un diálogo serio que respete su soberanía.",
-   "porQue": "La confrontación directa entre Washington y La Habana abre el periodo de mayor incertidumbre política y riesgo de intervención militar en Cuba en décadas.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "cuba",
-    "estados unidos",
-    "trump",
-    "caribe"
-   ],
-   "importancia": 8,
-   "fuente": "BBC World",
-   "fuentes": [
-    "BBC World"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2027-01-01T10:41:37.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "a7d8c04d2bdf",
-   "titulo": "Trump advierte a Irán y Teherán responde que está listo para la guerra",
-   "resumen": "Donald Trump declaró que no hay una acción militar inminente contra Irán, aunque advirtió de que la República Islámica se está «portando mal». El ministro de Exteriores iraní, Abbas Araqchi, contestó de inmediato exigiendo el fin de las amenazas y asegurando que su país se encuentra más preparado que nunca para un conflicto armado.",
-   "porQue": "Cualquier escalada entre ambos países amenaza con reactivar la inestabilidad energética en Oriente Próximo y derivar en un choque regional de gran escala.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "iran",
-    "estados unidos",
-    "petróleo",
-    "defensa"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html",
-   "fecha": "2027-01-01T08:54:35.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "310e31c3882e",
-   "titulo": "El presidente taiwanés replica a Trump: “Taiwán es Taiwán y China es China”",
-   "resumen": "Lai Ching-te ha respondido públicamente a las declaraciones de Donald Trump, calificándolas de ajenas a la realidad tras recibir el beneplácito de Pekín. El líder taiwanés reafirmó que el futuro de la isla y su estatus democrático no están sujetos a la tutela china.",
-   "porQue": "Abre una grieta diplomática explícita e inusual entre Taipéi y la Casa Blanca en pleno pulso geoestratégico en el Indopacífico.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "taiwan",
-    "china",
-    "eeuu"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2027-01-01/el-presidente-taiwanes-responde-a-trump-taiwan-es-taiwan-y-china-es-china.html",
-   "fecha": "2027-01-01T10:15:15.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "cc737da7973f",
-   "titulo": "Rusia y Ucrania se acusan de violar la tregua de Año Nuevo con misiles y drones",
-   "resumen": "Moscú y Kiev han cruzado denuncias sobre miles de vulneraciones del cese el fuego pactado para Año Nuevo tras registrarse ataques aéreos en varios puntos. Al menos seis civiles han muerto en territorio ucraniano, aunque la actividad bélica general en el frente se mantiene reducida.",
-   "porQue": "Demuestra la enorme fragilidad de cualquier pausa en los combates y la dificultad de establecer mecanismos de verificación sobre el terreno.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "ucrania",
-    "rusia",
-    "guerra",
-    "tregua"
-   ],
-   "importancia": 7,
+   "importancia": 6,
    "fuente": "20minutos",
    "fuentes": [
     "20minutos"
    ],
-   "url": "https://www.20minutos.es/internacional/rusia-ucrania-se-acusan-mutuamente-violar-tregua-ano-nuevo-con-miles-ataques-con-drones-misiles_7079612_0.html",
-   "fecha": "2027-01-01T11:10:37.000Z",
+   "url": "https://www.20minutos.es/ofertas-descuentos/una-sola-llave-para-proteger-todas-tus-cuentas-aunque-un-hacker-tenga-tu-contrasena-no-podra-entrar_7079579_0.html",
+   "fecha": "2027-01-02T05:00:00.000Z",
    "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "6056f508ff4f",
-   "titulo": "Ataques de Israel en Gaza matan al menos a 12 personas, la mayoría de una familia",
-   "resumen": "Varios bombardeos del ejército israelí en la Franja han dejado al menos 12 fallecidos, entre ellos siete miembros de un mismo núcleo familiar. Decenas de palestinos han muerto en las últimas tres semanas tras el endurecimiento de las operaciones bajo el nuevo gabinete de Gadi Eisenkot.",
-   "porQue": "La reactivación de ataques letales sobre áreas civiles aleja las opciones de mediación y agrava la crisis humanitaria en el enclave.",
+   "id": "e4e0c642f485",
+   "titulo": "Taiwán teme un efecto dominó tras los movimientos de Estados Unidos en Cuba e Irán",
+   "resumen": "Las declaraciones y acciones militares de la administración Trump contra Teherán y La Habana han encendido las alarmas en Taipéi. El temor principal en la isla es que Pekín interprete la agresividad exterior de Washington como una ventana de oportunidad.",
+   "porQue": "Aumenta la inestabilidad geopolítica en el Indo-Pacífico y eleva el riesgo de lectura errónea en el conflicto territorial con China.",
    "pilar": "geopolitica",
    "etiquetas": [
-    "gaza",
-    "israel",
-    "oriente próximo"
-   ],
-   "importancia": 7,
-   "fuente": "El País",
-   "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
-   "fecha": "2027-01-01T10:13:51.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "cbd85273dd07",
-   "titulo": "Cuba conmemora el aniversario de su Revolución en máxima alerta militar",
-   "resumen": "La Habana conmemoró los 68 años del proceso revolucionario con un amplio despliegue defensivo tras el reciente bombardeo estadounidense en la isla. Tanto el presidente Miguel Díaz-Canel como Raúl Castro advirtieron de que el país afronta la coyuntura de mayor amenaza de su historia moderna.",
-   "porQue": "La escalada militar directa entre Washington y el régimen cubano dispara el riesgo de un conflicto regional abierto en el Caribe.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "cuba",
+    "taiwan",
+    "china",
     "eeuu",
-    "geopolitica",
-    "defensa"
+    "geopolítica"
    ],
    "importancia": 8,
    "fuente": "El País",
    "fuentes": [
-    "El País",
-    "El País Internacional"
-   ],
-   "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
-   "fecha": "2027-01-01T16:29:05.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1342bdfec1d6",
-   "titulo": "Ataques israelíes dejan al menos 18 muertos en Gaza en el primer día del año",
-   "resumen": "Una serie de bombardeos israelíes en distintos puntos de la Franja de Gaza causó al menos 18 víctimas mortales este viernes, entre ellas dos niños. El primer ministro israelí, Gadi Eisenkot, mantiene la ofensiva tras comprometerse a erradicar el control de Hamás.",
-   "porQue": "La reactivación de las incursiones letales dinamita las posibilidades de consolidar una tregua efectiva y agrava la emergencia civil gazatí.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "gaza",
-    "israel",
-    "conflicto",
-    "oriente medio"
-   ],
-   "importancia": 7,
-   "fuente": "France 24 ES",
-   "fuentes": [
-    "France 24 ES"
-   ],
-   "url": "https://www.france24.com/es/medio-oriente/20270101-israel-mata-a-18-palestinos-en-gaza-y-ham%C3%A1s-acusa-a-eisenkot-de-intensificar-el-genocidio",
-   "fecha": "2027-01-01T16:09:10.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "cb64d934e6f9",
-   "titulo": "La borrasca Eric pone en aviso a casi toda España con alerta por viento en Cataluña",
-   "resumen": "Un total de 15 comunidades autónomas afrontan situaciones de riesgo por viento, lluvia, nieve y oleaje debido al avance de la borrasca Eric. En Cataluña, Protección Civil ha activado avisos ante rachas que superarán los 72 km/h en Barcelona, Tarragona y Girona.",
-   "porQue": "El frente invernal complicará las comunicaciones terrestres y la navegación marítima en todo el territorio durante el fin de semana festivo.",
-   "pilar": "ultima",
-   "etiquetas": [
-    "borrasca eric",
-    "cataluña",
-    "españa",
-    "temporal"
-   ],
-   "importancia": 6,
-   "fuente": "Europa Press",
-   "fuentes": [
-    "Europa Press"
-   ],
-   "url": "https://www.europapress.es/sociedad/noticia-borrasca-eric-pone-aviso-casi-toda-espana-viento-oleaje-lluvia-nieve-20270101162948.html",
-   "fecha": "2027-01-01T15:29:48.000Z",
-   "ultimaHora": false,
-   "reaccion": ""
-  },
-  {
-   "id": "1cd28b5bd8f8",
-   "titulo": "EE. UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán",
-   "resumen": "Estados Unidos e Israel han llevado a cabo una nueva ofensiva militar contra Irán, registrándose potentes detonaciones en Teherán, Isfahan y otras ciudades. El presidente Donald Trump justificó la acción por la conducta de Teherán en los últimos meses, mientras la televisión estatal reportaba ataques aéreos y con drones.",
-   "porQue": "Una escalada militar directa entre Estados Unidos, Israel e Irán amenaza con desestabilizar por completo Oriente Medio y disparar la tensión geopolítica global.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "iran",
-    "eeuu",
-    "israel",
-    "oriente medio"
-   ],
-   "importancia": 9,
-   "fuente": "BBC Mundo",
-   "fuentes": [
-    "BBC Mundo",
     "El País"
    ],
-   "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2027-01-01T23:31:14.000Z",
-   "ultimaHora": true,
+   "url": "https://elpais.com/us/2027-01-02/taiwan-teme-un-efecto-domino-tras-el-ataque-de-trump-a-cuba.html",
+   "fecha": "2027-01-02T04:30:01.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   },
   {
-   "id": "812e4b17031c",
-   "titulo": "Ocho heridos al explotar un camión en Manhattan en pleno día de Año Nuevo",
-   "resumen": "Al menos ocho personas resultaron heridas, dos de ellas de gravedad, tras la explosión de un camión de caja en el distrito de Manhattan, en Nueva York. La policía descartó indicios de terrorismo y apuntó preliminarmente a un accidente relacionado con una cocina portátil en el interior del vehículo.",
-   "porQue": "Un suceso con múltiples heridos en una zona céntrica de Nueva York genera gran alarma inicial y moviliza los protocolos de seguridad antiterrorista.",
-   "pilar": "ultima",
+   "id": "3b9e1cabeffd",
+   "titulo": "El precio de la vivienda en España supera los máximos históricos de la burbuja de 2008",
+   "resumen": "Los datos de cierre de año confirman que el coste de adquisición de la vivienda ha rebasado los niveles récord registrados antes del estallido financiero de 2008. Este problema estructural se consolida como el principal desafío económico y social de la legislatura.",
+   "porQue": "Condiciona la economía de las familias, la emancipación juvenil y el debate político en torno al acceso a la vivienda en España.",
+   "pilar": "economia",
    "etiquetas": [
-    "eeuu",
-    "nueva york",
-    "sucesos"
+    "vivienda",
+    "economia",
+    "españa",
+    "inmobiliario"
    ],
-   "importancia": 5,
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País"
+   ],
+   "url": "https://elpais.com/opinion/2027-01-02/pico-inmobiliario-historico.html",
+   "fecha": "2027-01-02T04:30:01.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "88abca4b6e4c",
+   "titulo": "Bitcoin se enfrenta a su mayor crisis de confianza por la presión macro y la amenaza cuántica",
+   "resumen": "La principal criptomoneda atraviesa un año de desencanto marcado por un entorno macroeconómico adverso y la sombra futura de la computación cuántica sobre su seguridad criptográfica. Su supervivencia a largo plazo dependerá de la fe de los inversores.",
+   "porQue": "Pone a prueba la resiliencia del ecosistema cripto frente a los riesgos tecnológicos y regulatorios globales.",
+   "pilar": "economia",
+   "etiquetas": [
+    "bitcoin",
+    "criptomonedas",
+    "economia",
+    "tecnología"
+   ],
+   "importancia": 6,
+   "fuente": "Cinco Días",
+   "fuentes": [
+    "Cinco Días"
+   ],
+   "url": "https://cincodias.elpais.com/criptoactivos/2027-01-02/el-ano-del-desencanto-bitcoin-se-enfrenta-a-su-mayor-crisis-de-confianza.html",
+   "fecha": "2027-01-02T04:30:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "5754ea27f7cb",
+   "titulo": "La volatilidad y los riesgos en la financiación de la IA amenazan a las bolsas en 2027",
+   "resumen": "Informes estratégicos advierten de que las tensiones de crédito y la alta dependencia de liquidez en el ecosistema de la inteligencia artificial serán las principales amenazas para los mercados bursátiles. Pese a todo, los analistas confieren resistencia a la renta variable europea.",
+   "porQue": "Mide el pulso financiero del sector tecnológico más dinámico y su posible contagio al conjunto de los mercados bursátiles.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "ia",
+    "bolsa",
+    "finanzas",
+    "startups"
+   ],
+   "importancia": 6,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/invertia/mercados/20270102/ia-volatilidad-grandes-pesadillas-bolsas-analistas-creen-mercado-puede-resistir/1003744505569_0.html",
+   "fecha": "2027-01-02T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "4b0b677914fb",
+   "titulo": "La escasez de vivienda en España lleva al límite legal la selección de inquilinos",
+   "resumen": "La extrema competencia en el mercado del alquiler obliga a muchos aspirantes a compartir información muy íntima, historiales financieros y fotografías con los propietarios para conseguir un piso. Los procesos rozan los límites de la legalidad en protección de datos.",
+   "porQue": "Refleja la crudeza de la crisis habitacional en España y las barreras abusivas a las que se enfrentan los ciudadanos para alquilar.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "vivienda",
+    "alquiler",
+    "españa",
+    "sociedad"
+   ],
+   "importancia": 7,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/invertia/observatorios/vivienda/20270102/falta-vivienda-lleva-limite-legal-procesos-seleccion-inquilinos-alquiler-espana/1003744510407_0.html",
+   "fecha": "2027-01-02T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "2b7aadd39a96",
+   "titulo": "Ucrania moviliza 1.000 millones de euros de la UE para acelerar su industria militar en 2027",
+   "resumen": "El Gobierno de Kiev destinará fondos europeos a priorizar la defensa antiaérea, la munición y la tecnología antidron de fabricación propia. El objetivo es solventar los cuellos de botella en el suministro militar frente a Rusia.",
+   "porQue": "Clave para la sostenibilidad de la defensa ucraniana y el desarrollo de su tejido industrial militar en plena guerra.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "ucrania",
+    "defensa",
+    "unión europea",
+    "industria"
+   ],
+   "importancia": 7,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/observatorio-defensa/20270102/kiev-moviliza-millones-ue-acelerar-rearme-blindar-industria/1003744512197_0.html",
+   "fecha": "2027-01-02T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "00f3e3053d12",
+   "titulo": "El alto coste del hidrógeno verde en Europa frena su competitividad frente al gas fósil",
+   "resumen": "Con un precio que ronda los 160 euros en Europa, el hidrógeno verde sigue lejos de competir económicamente con los combustibles tradicionales, pese a los esfuerzos comunitarios. Los datos de mercado evidencian las dificultades de la transición energética industrial.",
+   "porQue": "Muestra los obstáculos económicos y de costes que ralentizan la descarbonización real de la industria pesada europea.",
+   "pilar": "economia",
+   "etiquetas": [
+    "energia",
+    "hidrógeno verde",
+    "europa",
+    "sostenibilidad"
+   ],
+   "importancia": 6,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/invertia/empresas/energia/20270102/hidrogeno-verde-euros-europa-lejos-competir-gas-solo-acerco-inicio-guerra-ucrania/1003744511946_0.html",
+   "fecha": "2027-01-02T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "b2022131d1ed",
+   "titulo": "Los centros de datos de los hiperescaladores se enfrentan a su prueba de fuego energética en 2027",
+   "resumen": "La explosión de la demanda de computación para inteligencia artificial sitúa a los centros de datos ante un reto crítico de suministro eléctrico y sostenibilidad. Las grandes tecnológicas deben buscar fuentes estables de energía para evitar apagones de red.",
+   "porQue": "La infraestructura física de la IA choca con los límites energéticos globales, condicionando las inversiones del sector.",
+   "pilar": "emprendimiento",
+   "etiquetas": [
+    "centros de datos",
+    "ia",
+    "energia",
+    "tecnología"
+   ],
+   "importancia": 7,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/invertia/opinion/20270102/hiperescaladores-centros-datos-enfrentan-prueba-fuego/1003744512451_13.html",
+   "fecha": "2027-01-02T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "99170204b6d8",
+   "titulo": "Los supermercados implantan precios dinámicos con hasta siete tarifas según el día",
+   "resumen": "Cadenas de distribución en España comienzan a testar tarifas variables en función de la demanda, incluyendo incrementos de precios en domingos y festivos mediante el uso de etiquetas electrónicas. Es un modelo importado del comercio online.",
+   "porQue": "Modifica los hábitos de consumo cotidianos y abre el debate sobre la regulación de los precios en productos de primera necesidad.",
+   "pilar": "economia",
+   "etiquetas": [
+    "supermercados",
+    "precios",
+    "consumo",
+    "comercio"
+   ],
+   "importancia": 6,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/invertia/empresas/distribucion/20270102/precios-dinamicos-llegan-supermercados-super-prueba-tiendas-ensena-suma-malaga/1003744510809_0.html",
+   "fecha": "2027-01-02T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "0d99c35bb9db",
+   "titulo": "Rusia adapta su caza furtivo Su-57 para que el copiloto controle enjambres de drones",
+   "resumen": "Moscú imita las tácticas avanzadas introduciendo una versión biplaza de su caza de combate para integrar a un operador de drones directamente en cabina. Esta configuración busca acelerar las capacidades aéreas de nueva generación.",
+   "porQue": "Refleja la evolución de la guerra aérea moderna hacia la simbiosis entre cazas tripulados y sistemas autónomos no tripulados.",
+   "pilar": "tecnologia",
+   "etiquetas": [
+    "rusia",
+    "drones",
+    "defensa",
+    "tecnología"
+   ],
+   "importancia": 6,
+   "fuente": "El Español Invertia",
+   "fuentes": [
+    "El Español Invertia"
+   ],
+   "url": "https://www.elespanol.com/observatorio-defensa/20270102/rusia-imita-tactica-china-destinara-segunda-cabina-version-biplaza-caza-su-57-operador-drones/1003744511809_0.html",
+   "fecha": "2027-01-02T04:00:00.000Z",
+   "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "05cdfc4381c4",
+   "titulo": "Lamine Yamal recibe el alta médica y apunta al derbi catalán contra el Espanyol",
+   "resumen": "La joven estrella del FC Barcelona regresa tras un mes de baja por lesión y se perfila como titular para el encuentro en Cornellà. El delantero acumula unas cifras sobresalientes esta temporada en todas las competiciones.",
+   "porQue": "Noticia de interés deportivo local sobre el regreso del jugador más determinante de la competición nacional.",
+   "pilar": "deporte",
+   "etiquetas": [
+    "fc barcelona",
+    "lamine yamal",
+    "fútbol",
+    "laliga"
+   ],
+   "importancia": 4,
    "fuente": "Al Jazeera",
    "fuentes": [
     "Al Jazeera"
    ],
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-   "fecha": "2027-01-01T21:49:52.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "8a716821ca85",
-   "titulo": "El Centro Dramático Nacional suspende la venta de entradas por un ciberataque",
-   "resumen": "El Centro Dramático Nacional se ha visto obligado a suspender temporalmente la venta de entradas debido a un incidente de ciberseguridad que ha afectado a la empresa proveedora del servicio de emisión de tiques. El sector cultural se suma así a la creciente lista de entidades golpeadas por brechas digitales.",
-   "porQue": "Pone de manifiesto la vulnerabilidad continua de las infraestructuras digitales y proveedores externos frente a la ciberdelincuencia.",
-   "pilar": "tecnologia",
-   "etiquetas": [
-    "ciberseguridad",
-    "espana",
-    "tecnologia"
-   ],
-   "importancia": 5,
-   "fuente": "elDiario.es",
-   "fuentes": [
-    "elDiario.es",
-    "20minutos"
-   ],
-   "url": "https://www.eldiario.es/cultura/centro-dramatico-nacional-suspende-venta-entradas-incidente-seguridad_1_13769675.html",
-   "fecha": "2027-01-01T21:44:34.000Z",
-   "ultimaHora": true,
-   "reaccion": ""
-  },
-  {
-   "id": "65c7e416fae1",
-   "titulo": "Un bombardeo en Colombia ordenado por De la Espriella deja al menos 31 muertos",
-   "resumen": "El presidente de Colombia, Abelardo de la Espriella, ha informado de un operativo militar en el departamento de La Guajira contra las Autodefensas Conquistadoras de la Sierra Nevada que se saldó con al menos 31 supuestos narcoterroristas muertos. El ataque marca un inicio de año con la seguridad nacional bajo fuerte presión.",
-   "porQue": "Marca un endurecimiento drástico de la política de seguridad y el uso de la fuerza militar bajo la nueva administración en Colombia.",
-   "pilar": "geopolitica",
-   "etiquetas": [
-    "colombia",
-    "seguridad",
-    "latinoamérica"
-   ],
-   "importancia": 7,
-   "fuente": "BBC Mundo",
-   "fuentes": [
-    "BBC Mundo"
-   ],
-   "url": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2027-01-01T22:19:27.000Z",
-   "ultimaHora": true,
+   "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+   "fecha": "2027-01-02T05:37:43.000Z",
+   "ultimaHora": false,
    "reaccion": ""
   }
  ]

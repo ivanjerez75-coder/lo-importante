@@ -1,6 +1,6 @@
 {
  "generado": "2027-01-02T06:29:34.726Z",
- "actualizado": "2027-01-02T06:29:34.726Z",
+ "actualizado": "2027-01-02T10:14:04.154Z",
  "modo": "ia",
  "top3": [
   "fbd9a6bce0cf",
@@ -28,7 +28,7 @@
    ],
    "url": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html",
    "fecha": "2027-01-01T23:27:20.000Z",
-   "ultimaHora": true,
+   "ultimaHora": false,
    "reaccion": "Los mercados internacionales reaccionan con fuertes subidas en el petróleo y el oro ante el temor a una conflagración regional prolongada tras el uso de armamento estratégico como la bomba MOAB por parte de EE. UU."
   },
   {
@@ -680,6 +680,97 @@
    "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
    "fecha": "2027-01-02T05:37:43.000Z",
    "ultimaHora": false,
+   "reaccion": ""
+  },
+  {
+   "id": "19457f9d5fdb",
+   "titulo": "EE. UU. e Israel lanzan bombardeos masivos contra Irán y causan decenas de muertos",
+   "resumen": "Una ofensiva militar conjunta ha golpeado puntos clave en varias ciudades iraníes, incluidas Teherán, Isfahán y Mashhad, dejando al menos 28 muertos. Las autoridades iraníes han prometido una respuesta contundente tras el ataque a infraestructuras estratégicas y mandos militares.",
+   "porQue": "La reactivación de bombardeos directos a gran escala sitúa a la región al borde de una guerra abierta prolongada.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "irán",
+    "eeuu",
+    "israel",
+    "conflicto"
+   ],
+   "importancia": 9,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional",
+    "DW Español"
+   ],
+   "url": "https://elpais.com/internacional/2027-01-02/el-presidente-de-iran-advierte-de-que-la-respuesta-a-los-ataques-de-ee-uu-e-israel-sera-aplastante.html",
+   "fecha": "2027-01-02T09:29:06.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "f1e1dc231cd1",
+   "titulo": "Israel activa alarmas y refugios ante una oleada de proyectiles iraníes",
+   "resumen": "Millones de residentes en Tel Aviv y el centro del país han acudido a los refugios antiaéreos tras dispararse las alarmas por proyectiles procedentes de Irán. Hospitales y servicios de emergencia han trasladado a pacientes e instalaciones críticas a zonas subterráneas.",
+   "porQue": "Confirma el inicio inmediato de las represalias directas de Teherán sobre territorio israelí.",
+   "pilar": "ultima",
+   "etiquetas": [
+    "israel",
+    "irán",
+    "defensa",
+    "misiles"
+   ],
+   "importancia": 8,
+   "fuente": "El País",
+   "fuentes": [
+    "El País",
+    "El País Internacional"
+   ],
+   "url": "https://elpais.com/internacional/2027-01-02/los-israelies-regresan-a-los-refugios-bajo-la-primera-oleada-de-proyectiles-iranies-en-meses.html",
+   "fecha": "2027-01-02T09:49:26.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "c4143cef37b4",
+   "titulo": "Irán ataca bases militares de Estados Unidos en cuatro países del golfo Pérsico",
+   "resumen": "La Guardia Revolucionaria iraní ha lanzado ataques con misiles y drones contra instalaciones militares estadounidenses y radares en cuatro Estados de la zona del Golfo. Teherán asegura haber alcanzado objetivos vinculados a la logística de la Quinta Flota en Baréin.",
+   "porQue": "Amplía el teatro de operaciones involucrando directamente a los países árabes aliados de Washington y amenaza las rutas comerciales del estrecho de Ormuz.",
+   "pilar": "geopolitica",
+   "etiquetas": [
+    "golfo pérsico",
+    "irán",
+    "eeuu",
+    "escalada"
+   ],
+   "importancia": 8,
+   "fuente": "Al Jazeera",
+   "fuentes": [
+    "Al Jazeera"
+   ],
+   "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+   "fecha": "2027-01-02T08:42:48.000Z",
+   "ultimaHora": true,
+   "reaccion": ""
+  },
+  {
+   "id": "22860d0d32d4",
+   "titulo": "El tráfico aéreo en Oriente Próximo sufre graves cancelaciones por la escalada",
+   "resumen": "Aerolíneas como Emirates han suspendido la facturación y salida de vuelos desde Dubái debido a las restricciones del espacio aéreo provocadas por los intercambios de proyectiles. Múltiples vuelos comerciales internacionales han tenido que desviarse a aeropuertos de Omán y Arabia Saudí.",
+   "porQue": "Afecta de inmediato a uno de los principales nudos globales de transporte de pasajeros y mercancías entre Europa y Asia.",
+   "pilar": "economia",
+   "etiquetas": [
+    "aviación",
+    "transporte",
+    "oriente próximo",
+    "comercio"
+   ],
+   "importancia": 7,
+   "fuente": "CNBC",
+   "fuentes": [
+    "CNBC"
+   ],
+   "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "fecha": "2027-01-02T08:56:20.000Z",
+   "ultimaHora": true,
    "reaccion": ""
   }
  ]
